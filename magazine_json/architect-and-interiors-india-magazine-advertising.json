@@ -1,0 +1,1139 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55b7d81e8ead0e48288b464d",
+      "artWorkFormats": [
+        "PDF",
+        "TIFF",
+        "AI",
+        "PSD"
+      ],
+      "categories": [
+        "Interior Design And Architecture"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "All India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "magazine",
+        "magazines",
+        "advertise",
+        "advertising",
+        "advertisement",
+        "rate",
+        "price",
+        "cost",
+        "architect and interiors india",
+        "architect and interiors india magazine",
+        "english",
+        "monthly",
+        "rs. 50",
+        "b2b",
+        "all india",
+        "Architect and Interiors India",
+        "Interior Design and Architecture",
+        "B2B",
+        "English",
+        "Monthly",
+        "Rs. 50",
+        "India",
+        "All India",
+        "full page",
+        "half page",
+        "inside front cover",
+        "inside back cover",
+        "back cover",
+        "double spread",
+        "false cover",
+        "french window",
+        "gate fold",
+        "Adult",
+        "West India",
+        "North India",
+        "Gate Fold",
+        "Full Page",
+        "Half Page",
+        "Double Spread",
+        "False Cover",
+        "French Window",
+        "Inside Front Cover",
+        "Inside Back Cover",
+        "Back Cover",
+        "Architectand",
+        "ArchitectandInteriors",
+        "Architectand Interiors",
+        "ArchitectandInteriors India",
+        "Cover Page",
+        "Architecht and interiors india",
+        "Architects & Interiors",
+        "Architects & Interiors India",
+        "Architects and Interiors",
+        "Architectural & Interiors",
+        "Architectural and Interiors",
+        "A+D",
+        "0",
+        "111",
+        231,
+        "IN",
+        231
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7d81e8ead0e48288b464d/1565801169843/3d663ad412d39a50320474e41aa208e9.JPG",
+      "thumbnail": "/images/medias/55b7d81e8ead0e48288b464d/55b7d81e8ead0e48288b464d_thumbnail.jpg",
+      "imageUrl": "/images/medias/55b7d81e8ead0e48288b464d/55b7d81e8ead0e48288b464d_main.jpg",
+      "views": 12773,
+      "name": "Architect and Interiors India",
+      "urlSlug": "architect-and-interiors-india-magazine-advertising",
+      "attributes": [
+        {
+          "showName": "Circulation",
+          "value": 74000,
+          "formatted_value": "74K",
+          "icon": "AccountGroupOutline"
+        },
+        {
+          "showName": "Frequency",
+          "value": "Monthly",
+          "icon": "CalendarClock"
+        },
+        {
+          "showName": "Language",
+          "value": "English",
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Cover Price",
+          "value": 50,
+          "formatted_value": 50
+        },
+        {
+          "showName": "Readership",
+          "value": 222000,
+          "formatted_value": "222K"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Interior Design And Architecture"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "digital": "No",
+      "timeline": {
+        "onShelfDate": "9th of every month",
+        "bookingDeadline": "20th of previous month",
+        "artWorkSubmission": "27th of previous month"
+      },
+      "uniqueId": 231,
+      "mediaOptions": [
+        {
+          "_id": "5a1262124775d222ceb37ccb",
+          "name": "Full Page",
+          "type": "Popular Media",
+          "_template": "5989506c8ead0ed1148b4568",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "full-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Regular"
+              ],
+              "_id": "5d2ec19f8a6317042377bba5",
+              "type": "select",
+              "name": "Position/Ad Type",
+              "difference": [],
+              "defaultValue": "Regular"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Full Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393486861/Full-Page.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260984"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5eb8ea1a921d050e0a002415",
+              "key": "Dimension",
+              "value": [
+                "Bleed - 23.5 x 31",
+                "Non Bleed - 21.5 x 29"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a002416",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a002417",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 185000,
+              "discountedRate": 150000,
+              "minimumBilling": 150000
+            }
+          },
+          "lastUpdated": "2021-03-25T13:09:55.573Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393486860/fullPage.png",
+          "description": "Full Page covers the entire page of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Bleed - 23.5 x 31,Non Bleed - 21.5 x 29"
+        },
+        {
+          "_id": "5a1262124775d222ceb37cbf",
+          "name": "Cover Page",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4567",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "cover-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Back Cover",
+                "Inside Back Cover",
+                "Inside Front Cover"
+              ],
+              "_id": "5d2ec19f8a6317042377bba0",
+              "type": "select",
+              "name": "Position",
+              "difference": [],
+              "defaultValue": "Back Cover"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Cover Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393483965/eb1e7e1b45faf0b5a6b60623799eea67.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260983"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5eb8ea1a921d050e0a002426",
+              "key": "Dimension",
+              "value": [
+                "Back Cover - Bleed - 23.5 x 31",
+                "Back Cover - Non Bleed - 21.5 x 29",
+                "Inside Back Cover - Bleed - 23.5 x 31",
+                "Inside Back Cover - Non Bleed - 21.5 x 29",
+                "Inside Front Cover - Bleed - 23.5 x 31",
+                "Inside Front Cover - Non Bleed - 21.5 x 29",
+                "False Cover - Bleed - 23.5 x 31",
+                "False Cover - Non Bleed - 21.5 x 29"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a002427",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a002428",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 270000,
+              "discountedRate": 225000,
+              "minimumBilling": 225000
+            }
+          },
+          "lastUpdated": "2021-03-25T13:15:54.196Z",
+          "description": "Ad is placed on the Inside Front Cover on the left hand side, Inside Back Cover on the right hand side and Back Cover of the Magazine.",
+          "unit": "Per Insert",
+          "dimension": "Back Cover - Bleed - 23.5 x 31,Back Cover - Non Bleed - 21.5 x 29,Inside Back Cover - Bleed - 23.5 x 31,Inside Back Cover - Non Bleed - 21.5 x 29,Inside Front Cover - Bleed - 23.5 x 31,Inside Front Cover - Non Bleed - 21.5 x 29,False Cover - Bleed - 23.5 x 31,False Cover - Non Bleed - 21.5 x 29"
+        },
+        {
+          "_id": "5a1262124775d222ceb37cbc",
+          "name": "Double Spread",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4569",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "double-spread",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Regular"
+              ],
+              "_id": "5d2ec19f8a6317042377bb92",
+              "type": "select",
+              "name": "Position",
+              "difference": [],
+              "defaultValue": "Regular"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Double Spread",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393480995/eec7a373a6b03d9fd45f8727589461eb.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260985"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5eb8ea1a921d050e0a00242e",
+              "key": "Dimension",
+              "value": [
+                "Regular - Bleed - 47 x 31",
+                "Regular - Non Bleed - 43 x 29",
+                "Center Page - Bleed - 47 x 31",
+                "Center Page - Non Bleed - 43 x 29"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a00242f",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a002430",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 250000,
+              "discountedRate": 210000,
+              "minimumBilling": 210000
+            }
+          },
+          "lastUpdated": "2021-03-25T13:18:21.007Z",
+          "description": "A Double Spread Ad spreads on two pages of the magazine. A Central Double Spread Ad is placed in the two middle pages of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Regular - Bleed - 47 x 31,Regular - Non Bleed - 43 x 29,Center Page - Bleed - 47 x 31,Center Page - Non Bleed - 43 x 29"
+        },
+        {
+          "_id": "5a1262124775d222ceb37cb9",
+          "name": "Gate Fold",
+          "type": "Premium Media",
+          "_template": "5989506d8ead0ed1148b456b",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 7
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "gate-fold",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Front Gate Fold"
+              ],
+              "_id": "5d2ec19f8a6317042377bb8d",
+              "type": "select",
+              "name": "Position",
+              "difference": [],
+              "defaultValue": "Front Gate Fold"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Gatefold",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393483929/40deb8d00e8f7cd114ab1edf1dc8f1af.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260987"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 350000,
+              "discountedRate": 295000,
+              "minimumBilling": 295000
+            }
+          },
+          "lastUpdated": "2021-03-25T13:18:46.854Z",
+          "description": "A page in the magazine folded to the same size as the other pages but intended to be opened out for reading.",
+          "unit": "Per Insert"
+        },
+        {
+          "_id": "605c8dea9b48312d3cecb143",
+          "name": "Half Page",
+          "type": "Popular Media",
+          "_template": "5989506d8ead0ed1148b456c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "half-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Regular"
+              ],
+              "_id": "5d2ec19f8a6317042377bba5",
+              "type": "select",
+              "name": "Position/Ad Type",
+              "difference": [],
+              "defaultValue": "Regular"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "605c8dea9b48312d3cecb149",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1616678136983/Half-Page%20%282%29_logo.jpg",
+              "type": "image"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5eb8ea1a921d050e0a002415",
+              "key": "Dimension",
+              "value": [
+                "Bleed - 23.5 x 31",
+                "Non Bleed - 21.5 x 29"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a002416",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a002417",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 75000,
+              "discountedRate": 67500,
+              "minimumBilling": 67500
+            }
+          },
+          "lastUpdated": "2021-03-25T13:15:28.720Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393480989/halfPage.png",
+          "description": "It covers half page of the magazine",
+          "unit": "Per Insert",
+          "dimension": "Bleed - 23.5 x 31,Non Bleed - 21.5 x 29"
+        }
+      ],
+      "about": "Architect and Interiors India Magazine advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to 222000 readers. Place your ad in the hands of the most valuable audience of Architect and Interiors India. With the circulation of over 74000 Architect and Interiors India Magazine offers a unique opportunity to advertise to its most frequent and valuable customers. As Architect and Interiors India Magazine carries limited advertisements, it ensures high visibility to all readers. Architect and Interiors India is a Monthly Magazine in the Interior Design And Architecture Segment. Architect and Interiors India advertising is utilized by a variety of brands to reach out to their target audience. Book Architect and Interiors India Magazine ads online today. You can explore Architect and Interiors India advertising rates, different types of media options and advertising costs in Media Options and Pricing tab.",
+      "sections": [
+        {
+          "_id": "5d2ec19f8a6317042377bbaa",
+          "contents": [
+            {
+              "_id": "5eb8ea1a921d050e0a00243c",
+              "heading": "Circulation Breakup",
+              "content": [
+                [
+                  "Regions",
+                  "Circulation"
+                ],
+                [
+                  "West India",
+                  "23560"
+                ],
+                [
+                  "North India",
+                  "17980"
+                ],
+                [
+                  "South India",
+                  "13640"
+                ],
+                [
+                  "East India",
+                  "6200"
+                ],
+                [
+                  "Others",
+                  "620"
+                ]
+              ],
+              "type": "table"
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a00243d",
+              "heading": "Readership Profile",
+              "content": [
+                [
+                  "Profile",
+                  "Split"
+                ],
+                [
+                  "Architects & Consultants",
+                  "43%"
+                ],
+                [
+                  "Interior Designers",
+                  "34%"
+                ],
+                [
+                  "Engineers & Surveyors",
+                  "7%"
+                ],
+                [
+                  "Students",
+                  "6%"
+                ],
+                [
+                  "Others",
+                  "10%"
+                ]
+              ],
+              "type": "table"
+            }
+          ],
+          "heading": "Facts and Figures of Architect and Interiors India Magazine",
+          "modified": true
+        },
+        {
+          "_id": "5d2ec19f8a6317042377bba9",
+          "contents": [
+            {
+              "_id": "5eb8ea1a921d050e0a002440",
+              "type": "text",
+              "content": "<p>Architect and Interiors India Magazine has carried advertisement of various brands covering multiple categories. Some of the brands who have advertised earlier are shown below:<br/></p>",
+              "heading": ""
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a002441",
+              "type": "table",
+              "content": [
+                [
+                  "Client Name",
+                  "Category"
+                ],
+                [
+                  "Mitsubishi Electric",
+                  "Air Conditioners"
+                ],
+                [
+                  "OTIS",
+                  "Elevator"
+                ],
+                [
+                  "Daikin",
+                  "Air Conditioning Manufacturer"
+                ],
+                [
+                  "FunderMax",
+                  "Manufacturer"
+                ],
+                [
+                  "Panasonic",
+                  "Electrical"
+                ]
+              ],
+              "heading": "Past Advertisers"
+            }
+          ],
+          "heading": "Who should advertise?"
+        },
+        {
+          "_id": "5d2ec19f8a6317042377bba8",
+          "contents": [
+            {
+              "_id": "5eb8ea1a921d050e0a002443",
+              "heading": "Steps in Execution",
+              "content": "<p><b>Step 1:</b> Select Variables: Media Option, Ad Position, Number of Insertions and Magazine Issue Dates.&#160;<br><span>In case you need any help with planning, please write to <b>help@TheMediaAnt.com</b></span></p>",
+              "type": "text"
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a002444",
+              "content": [
+                [
+                  "Variables",
+                  "Sample Variable Selections"
+                ],
+                [
+                  "Media Option",
+                  "Full Page/ Back Cover/ Gatefold"
+                ],
+                [
+                  "Ad Position",
+                  "Regular/ Premium/ Innovative"
+                ],
+                [
+                  "Number of Insertions",
+                  "1/ 3 / 7"
+                ],
+                [
+                  "Magazine Issue Dates",
+                  "January/ February/ May"
+                ]
+              ],
+              "type": "table",
+              "heading": ""
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a002445",
+              "content": "<p><b>Step 2:</b> Email the filled table to <b>help@TheMediaAnt.com </b>or <b>Create Package</b> online at <b>The Media An</b>t.</p><p><b>Step 3:</b> We will check the ad space availability and prevailing discount at the time of booking.</p><p><b>Step 4: </b>Upon confirmation of availability from our end, you need to submit the artwork and make the payment.</p>",
+              "type": "text",
+              "heading": ""
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a002446",
+              "heading": "Proof of execution",
+              "content": "<p><span>Post release of your ad in Architect and Interiors India Magazine, TheMediaAnt would deliver a hard copy of the magazine to the address shared during booking. In addition, a picture of the ad in Architect and Interiors India magazine's respective edition to be shared via email.<br/></span><br/></p>",
+              "type": "text"
+            }
+          ],
+          "heading": "Execution Process"
+        },
+        {
+          "_id": "5d2ec19f8a6317042377bba7",
+          "contents": [
+            {
+              "_id": "5eb8ea1a921d050e0a002448",
+              "type": "text",
+              "content": "<p>In addition to Architect\u00a0and Interiors India magazine advertising, one can explore more similar options and they are provided below.</p><div>1. Similar Magazines in Interior Design and Architecture Category<ul><li><a href=\"https://www.themediaant.com/magazine/woodnews-magazine-advertising\" target=\"_blank\">WoodNews</a></li><li><a href=\"https://www.themediaant.com/magazine/home-review-magazine-advertising\" target=\"_blank\">Home Review</a></li><li><a href=\"https://www.themediaant.com/magazine/designer-builder-magazine-advertising\" target=\"_blank\">Designer + Builder</a></li></ul>2. Click <a href=\"https://www.themediaant.com/magazine?categories=Interior%20Design%20and%20Architecture&sortBy=circulation\" target=\"_blank\">here</a> to view other magazines in Interior Design and Architecture Category. \u200b<br/></div>",
+              "heading": "Other options in Interior Design and Architecture Category"
+            }
+          ],
+          "heading": "Similar Media"
+        },
+        {
+          "_id": "5d2ec19f8a6317042377bba6",
+          "contents": [
+            {
+              "_id": "5eb8ea1a921d050e0a00244a",
+              "type": "text",
+              "content": "<p>Once the advertisement is printed in Architect and Interiors India Magazine, copies of Architect and Interiors India Magazine are sent to the client within one working week.<br/></p>",
+              "heading": "How do I know my ad has been placed?"
+            },
+            {
+              "_id": "5eb8ea1a921d050e0a00244b",
+              "type": "text",
+              "content": "<p>With in 10-12 days of publishing Architect and Interiors India Magazine you will likely to get the Hard Copy.<br/><br/></p>",
+              "heading": "When do I get the Hard copy of Architect and Interiors India Magazine?"
+            }
+          ],
+          "heading": "FAQs"
+        }
+      ],
+      "serviceTaxPercentage": 5,
+      "toolName": "magazine",
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the difference between Bleed and Non Bleed ad?",
+          "answer": "<p>Bleed is an ad type where content is beyond the area which will get trimmed while binding the magazine.\u00a0 Non Bleed ad is one where all content is within the safe area.\u00a0</p><p><br/></p><p><img src=\"https://tma-live.s3.ap-south-1.amazonaws.com/users/56101493c0ed7a5c1875c2e0/Sat%20Jan%2011%202020%2004%3A57%3A29%20GMT%2B0000%20%28UTC%29Tue%20Oct%2030%202018%2018_31_13%20GMT%2B0530%20%28IST%29Difference%20between%20bleed%20and%20non%20bleed%20ad.jpg\"/><br/></p>"
+        },
+        {
+          "question": "I have just placed my first ad in a magazine. Anything that I should be aware of?",
+          "answer": "<ol><li>There is\u00a0 a delay of upto 7 days in printing of the ad and magazines hitting the shelf</li><li>You will receive hard copy of the magazine with ad within 15 days of the publication. Magazine come to us first and then we courier it to you.\u00a0</li></ol>"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/architect-and-interiors-india-magazine-advertising/media-kit-Architect%20India%20MK.pdf",
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Interior Design And Architecture",
+      "content": "<p></p><p>To view Architect and Interiors India magazine online, please click on the link provided below: </p><p><a href=\"https://tma-live.s3.ap-south-1.amazonaws.com/sections/1565872981961/Architect_and_Interiors_India_July_2017.pdf\" target=\"_blank\">Link to Architect and Interiors India Magazine E-Copy</a></p><p><br/></p>",
+      "relatedMedias": [
+        {
+          "_id": "55b7e1078ead0e48288b4767",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7e1078ead0e48288b4767/1669629104203/elle%20decor%20logo_logo.png",
+          "name": "Elle Decor",
+          "urlSlug": "elle-decor-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7dcea8ead0e4b288b4592",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7dcea8ead0e4b288b4592/1565801169837/4e3e5689bbe2bdf2df161eff1d0ec1b1.png",
+          "name": "Good Homes",
+          "urlSlug": "good-homes-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "5731aa233fae3fba6a9187e7",
+          "urlSlug": "architectural-digest-magazine-advertising",
+          "name": "Architectural Digest",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5731aa233fae3fba6a9187e7/1565810948724/76e45db14750ccb98b6474188fd53e1d.jpg",
+          "toolName": "magazine"
+        }
+      ],
+      "title": "Advertising in Architect and Interiors India Magazine",
+      "description": "<h3>Why Advertise In Architect and Interiors India Magazine? </h3><p>Architect and Interiors India Magazine advertising provides a unique opportunity for brand owners. The Magazine itself is produced by quality publisher and is utilized by many prestigious, high-end brands to support their advertising campaigns. Architect and Interiors India Magazine advertising is a proven method to target decision-makers and opinion leaders with a high-income. Architect and Interiors India advertising offers multiple opportunities to target a captive audience in an uncluttered environment with inspiring advice, insights and host of fascinating features. Reach out to the decision makers and professionals across India by placing ads.</p><h3>Effectiveness Of Architect and Interiors India Magazine Advertising</h3><h4><b>Message Impact</b></h4><p>Full-page Architect and Interiors India Print Magazine ads rich with color and visual imagery can attract attention and enhance the visual presentation of your products. Magazines commonly use glossy finish and allow for full-color spreads. You can use bleed images or color backgrounds -- meaning have them extend all the way to the page edges, without a border -- to present a product image that really stands out.</p><h4><b>Audience Interest</b></h4><p>A major factor of Architect and Interiors India Magazine advertising effectiveness relative to many other media is the interest of the audience. Readers typically have strong interest in the theme or topic of Architect and Interiors India Magazine. Finding this close link between readers and your brand is critical to effectiveness.</p><h4><b>Repeated Exposure</b></h4><p>Also contributing to the effectiveness of Architect and Interiors India Magazine ads is the potential for ongoing, repeated exposure. Homeowners and businesses commonly have Magazine racks or other spaces where they keep Architect and Interiors India for other readers or repeat use. This gives you the potential to reach a large number of people with one copy and the same reader multiple times. Plus, since Architect and Interiors India Magazine are a static medium, readers can analyze or look at your message indefinitely.</p><p><h3>Ways In Which Architect and Interiors India Magazine Deliver Engagement</h3><ul><li> The strong positive brand values of the Architect and Interiors India Magazine can transfer onto the advertisements.</li><li>Because advertisements are relevant and valued, ad clutter is not a problem in Architect and Interiors India Magazine.</li><li>Readers take action as a result of seeing advertising in Architect and Interiors India Magazine.</li><li>Targeting with precision and without wastage is a key strength of Architect and Interiors India Magazine.</li><li>Creative formats such as gatefolds, textures, special papers, samples, sponsorship, advertisement features (\u2018advertorials\u2019), and so on can create additional impact and interaction.</li><li>Advertising in Architect and Interiors India Magazine is a great, cost-effective way to reach an exclusive group of affluent and highly educated managers, owners, professionals and executives.</li></p><h3>Tips For Architect and Interiors India Magazine Branding</h3><p><ul><li>Booking the ad space earlier helps with an optimum placement.</li><li>Architect and Interiors India Magazine is a product catalog and maintains a premium image. They have the right to reject creatives that don't abide by their aesthetic guidelines.</li></ul></p><p><h3>How The Media Ant Can Help You</h3>The Media Ant is uniquely positioned to help you grow your business with highly effective, targeted print media buying. We as an advertising agency provide advertisers with the opportunity to target key professionals. Magazine advertising can be an expensive business, and that's why we take time to study you and your market to ensure that your budget is well spent. We guarantee you the best rates for Magazine advertising.</p></p>"
+    },
+    "metaTags": {
+      "title": "Architect and Interiors India Magazine Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "keyWords": [
+        "Magazines advertising rates",
+        "Magazines ad rates,  Magazines media kit",
+        "Magazines card rates",
+        "Magazines advertisement details",
+        "Magazines pricing details",
+        "how to advertise in  Magazines in India",
+        "Magazines media rates",
+        "Magazines advertising manager",
+        "Magazines contact details",
+        "Magazines advertising contact",
+        "Magazines media contact",
+        "back cover",
+        "double spread",
+        "full page",
+        "inside back cover",
+        "inside front cover",
+        "circulation",
+        "frequency",
+        "readership",
+        "bleed",
+        "non bleed",
+        "cost of advertising in magazines",
+        "magazine rate card, ad magazine india"
+      ],
+      "description": "Architect and Interiors India Magazine Advertising is a proven way to increase your product's brand awareness. Find the Magazine Rate that fit your budget in just few clicks. Discover from the Best Architect and Interiors India Magazine Advertising Agency."
+    }
+  },
+  "__N_SSP": true
+}

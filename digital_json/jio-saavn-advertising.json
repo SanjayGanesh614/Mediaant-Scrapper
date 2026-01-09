@@ -1,0 +1,1325 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "5732d6513fae3fba6a91968f",
+      "artWorkFormats": [],
+      "categories": [
+        "Music"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Music",
+        "English",
+        "Downloads",
+        "Audio - 15sec",
+        "Audio - 20sec",
+        "Audio - 25sec",
+        "Audio - 30sec",
+        "50 Mn",
+        "saavn",
+        "Saavn",
+        "App",
+        "120 Mn",
+        "Monthly Impressions",
+        "Impressions/Month",
+        "46 Mn",
+        "100 Mn",
+        "17.5 Mn",
+        "Active Users/Month",
+        "Audio Banner - 15sec",
+        "Audio Banner - 20sec",
+        "Hindi",
+        "Banner - Run On Site - Smartphone",
+        "Native Banner & Text - Run On Site - Smartphone",
+        "Interstitial Banner - Run On Site - Smartphone",
+        "Banner - Run On Site - Tablet",
+        "Native Banner & Text - Run On Site - Tablet",
+        "Interstitial Banner - Run On Site - Tablet",
+        "Pre Roll Video - Smartphone",
+        "Pre Roll Video - Tablet",
+        "Audio  Banner - 15sec",
+        "Audio  Banner - 20sec",
+        "Entertainment",
+        "Audio",
+        "Audio Banner",
+        "Audio Banner - App",
+        "Native Banner",
+        "Banner",
+        "saavan saavn sakal times mumbai Sakal Times, Mumbai",
+        "Lead Generation",
+        "Brand Channel",
+        "Saavn, App",
+        "India",
+        "Video",
+        "Monthly Active Users",
+        "19 Mn",
+        "Jio Saavn, App",
+        "61 Mn",
+        "Native Ad",
+        "Others",
+        "Age",
+        "Gender",
+        "Interest Based Targeting",
+        "Language",
+        "100 Mn+",
+        "Multipe Languages",
+        "Logo Integration",
+        "jio",
+        "Masthead Banner",
+        "OTT",
+        "jiosaavn",
+        "1% - 2%",
+        "Expected CTR",
+        "CPM",
+        "Fixed",
+        "IN",
+        "jio savan",
+        "CPC",
+        "Geo"
+      ],
+      "tables": [],
+      "urlSlug": "jio-saavn-advertising",
+      "name": "Jio Saavn",
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5732d6513fae3fba6a91968f/1719473254289/jio%20hd%20gray_logo.png",
+      "website": "",
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 100000000,
+          "formatted_value": "100M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: Publisher(February 2025) Data"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "Others",
+            "CPM"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Managed"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "Hindi"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Music"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "mediaOptions": [
+        {
+          "_id": "5d0c7e9d7047ef5534200c6c",
+          "name": "Audio",
+          "type": "Popular Media",
+          "_template": "590c4f1a8ead0ea97af7c703",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Audio"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "audio",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".MP3"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Creative Spec- Audio+ Banner",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Restrictions",
+              "value": "#Maximum audio length 30 sec"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "audio",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "68666a68a38c01a2329959ba"
+            },
+            {
+              "defaultValue": "Native Audio Ad",
+              "name": "Audio Type",
+              "type": "select",
+              "values": [
+                "Native Audio Ad",
+                "Standard Audio with Banner Ad",
+                "Standard Audio without Banner Ad",
+                "Innovative Audio Ad"
+              ],
+              "difference": [],
+              "_id": "5fca02f0ba30d030ef86aee1",
+              "show": true
+            },
+            {
+              "defaultValue": "15 Sec",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "15 Sec",
+                "20 Sec",
+                "30 Sec",
+                "10 Sec"
+              ],
+              "difference": [],
+              "_id": "6304d31e74f75b56905b452b"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Gender",
+                "Age",
+                "Device",
+                "Affinity",
+                "Language",
+                "Content"
+              ],
+              "difference": [],
+              "_id": "67c154e74aaac5795b06faa5"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "2 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age",
+                "Gender",
+                "Device",
+                "Affinity",
+                "Content",
+                "Language"
+              ],
+              "difference": [],
+              "_id": "67c154e74aaac5795b06faa6"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Jio Saavn Native Audio Spot Advertising",
+              "url": "Qa5EiBqDFXA",
+              "type": "video",
+              "_id": "631b282a06d2a30177c8b71b",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1662722954137/Qa5EiBqDFXA_thumbnail.webp"
+            },
+            {
+              "name": "Jio Saavn Audio Advertising",
+              "url": "xUqFbLnSglc",
+              "type": "video",
+              "_id": "631b282a06d2a30177c8b71d",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1662722955325/xUqFbLnSglc_thumbnail.webp"
+            },
+            {
+              "name": "Jio Saavn Audio Companion Banner Advertising",
+              "url": "k7048CwsvYU",
+              "type": "video",
+              "_id": "631b282a06d2a30177c8b71c",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1662722954766/k7048CwsvYU_thumbnail.webp"
+            },
+            {
+              "name": "Innovative Audio Ad",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740656935680/Innovative%20Audio%20Ads_logo.png",
+              "type": "image",
+              "_id": "67c057c5f68bdd381fc15c6d"
+            },
+            {
+              "name": "Standard Audio Ad With Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740656935717/Standard%20Audio%20with%20banner_logo.png",
+              "type": "image",
+              "_id": "67c057c5f68bdd381fc15c6e"
+            },
+            {
+              "name": "Standard Audio Ad with out Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740656935725/Standard%20Audio%20without%20Banner_logo.png",
+              "type": "image",
+              "_id": "67c057c5f68bdd381fc15c6f"
+            },
+            {
+              "name": "Native Audio Ad",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740656935722/Native%20Audio%20Add_logo.png",
+              "type": "image",
+              "_id": "67c057c5f68bdd381fc15c70"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.17908,
+              "discountedRate": 0.1628,
+              "minimumBilling": 299999.8628
+            }
+          },
+          "lastUpdated": "2025-07-14T10:08:01.848Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393524606/Audio.png",
+          "description": "The Audio ad format offers four types of ad options. Native Audio features a 15-20 second non-dismissible audio ad that captures attention, followed by 15 minutes of high-share voice through multiple clickable display banners across the app for increased engagement. Standard Audio with Banner is a 10-30 second non-dismissible ad that plays between songs, with a clickable banner, making it effective during ultra-mobile moments like driving, cooking, or exercising. Standard Audio without Banner is a similar 10-30 second non-dismissible ad but without a banner, ensuring seamless engagement between songs. Dynamic or Innovative Audio Spot uses real-time data to personalize ad elements based on time, day, genre, and listener location, enhancing impact. The pricing model for this platform is CPM (Cost Per Impression), and various targeting options are available to optimize reach.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "6136053013b1667770896814",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            },
+            {
+              "key": "Estimated CTR",
+              "value": "2.0%-2.2%"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "68666abba38c01a232998d7d"
+            },
+            {
+              "defaultValue": "Overlay/Interstitial Banner",
+              "name": "Banner Type",
+              "type": "select",
+              "values": [
+                "Overlay/Interstitial Banner",
+                "Standard Banner",
+                "In Feed Banner",
+                "Innovative Banner"
+              ],
+              "difference": [],
+              "_id": "6136053013b1667770896816"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age",
+                "Gender",
+                "Language",
+                "Content",
+                "Affinity",
+                "Device"
+              ],
+              "difference": [],
+              "_id": "67c15185ad9e737945caeecf"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "2 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age",
+                "Gender",
+                "Language",
+                "Content",
+                "Affinity",
+                "Device"
+              ],
+              "difference": [],
+              "_id": "67c15185ad9e737945caeed0"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Jio Saavn In-Feed Banner Advertising",
+              "url": "bg8PvjA5URI",
+              "type": "video",
+              "_id": "631b282a06d2a30177c8b743",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1662722959369/bg8PvjA5URI_thumbnail.webp"
+            },
+            {
+              "name": "Jio Saavn Overlay Banner Advertising",
+              "url": "YX0UJM091qQ",
+              "type": "video",
+              "_id": "631b282a06d2a30177c8b744",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1662722959999/YX0UJM091qQ_thumbnail.webp"
+            },
+            {
+              "name": "Innovative banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740657031879/Innovative%20Banner_logo.png",
+              "type": "image",
+              "_id": "67c057c5f68bdd381fc15c86"
+            },
+            {
+              "name": "In feed banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740657031824/Infeed%20Banner_logo.png",
+              "type": "image",
+              "_id": "67c057c5f68bdd381fc15c87"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740657031879/Standard%20banner_logo.png",
+              "type": "image",
+              "_id": "67c057c5f68bdd381fc15c88"
+            },
+            {
+              "name": "Overlay/interstitial Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740657031851/Interstatial%20Banner%201_logo.png",
+              "type": "image",
+              "_id": "67c057c5f68bdd381fc15c89"
+            },
+            {
+              "name": "Overlay/interstitial Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740657031826/Interstatial%20Banner%20_logo.png",
+              "type": "image",
+              "_id": "67c057c5f68bdd381fc15c8a"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.19184,
+              "discountedRate": 0.1744,
+              "minimumBilling": 299999.9152
+            }
+          },
+          "lastUpdated": "2025-07-14T10:08:02.963Z",
+          "ribbon": {
+            "color": "ribbon-gray",
+            "recommended": false
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "The Banner ad format offers four types of ad options. Overlay/Interstitial Banner is a premium full-screen ad that appears during active listening sessions. It is non-dismissible for the first 5 seconds and supports various CTAs to drive user engagement. Standard Banner Showcase is an interactive, high-impact display unit placed in a prime location within the app, offering customizable ad placements. In-Feed Banner seamlessly integrates between content rows on the JioSaavn homepage, capturing user attention mid-scroll. Innovative Banner includes high-impact, interactive ad formats with immersive elements like swipe and tap, enhancing user engagement and brand visibility. The pricing model for this platform is CPM (Cost Per Impression). For more details, please check the Reference Image section.",
+          "unit": "Per Impressions"
+        },
+        {
+          "_id": "5c62745ac2f6b239a713d039",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Estimated CTR",
+              "value": "0.3-0.7%"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "68666b4b19caefffcdcea572"
+            },
+            {
+              "defaultValue": "10 Sec",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "10 Sec",
+                "20 Sec",
+                "30 Sec"
+              ],
+              "difference": [],
+              "_id": "6304d31e74f75b56905b4516"
+            },
+            {
+              "defaultValue": "Standard Video",
+              "name": "Video Type",
+              "type": "select",
+              "values": [
+                "Standard Video",
+                "Interactive video",
+                "Branded Session Video"
+              ],
+              "difference": [],
+              "_id": "67c15185ad9e737945caeedc"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age",
+                "Gender",
+                "Device",
+                "Affinity",
+                "Language",
+                "Content"
+              ],
+              "difference": [],
+              "_id": "67c15185ad9e737945caeede"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "2 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age",
+                "Gender",
+                "Device",
+                "Affinity",
+                "Language",
+                "Content"
+              ],
+              "difference": [],
+              "_id": "67c15185ad9e737945caeedf"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Jio Saavn Video Advertising",
+              "url": "LqPR-ws8IDM",
+              "type": "video",
+              "_id": "631b282a06d2a30177c8b701",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1662722953062/LqPR-ws8IDM_thumbnail.webp"
+            },
+            {
+              "name": "BRANDED SESSION Video",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740657386291/Branded%20Seasson%20video%20ads_logo.png",
+              "type": "image",
+              "_id": "67c057c5f68bdd381fc15ca0"
+            },
+            {
+              "name": "Standard Video",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740657386297/Standard%20Video_logo.png",
+              "type": "image",
+              "_id": "67c057c5f68bdd381fc15ca1"
+            },
+            {
+              "name": "Video Show Case Video",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740657386290/Video%20Showcase%20Video_logo.png",
+              "type": "image",
+              "_id": "67c057c5f68bdd381fc15ca2"
+            },
+            {
+              "name": "Innovative Video",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740657386214/Interactive%20video_logo.png",
+              "type": "image",
+              "_id": "67c057c5f68bdd381fc15ca3"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.19184,
+              "discountedRate": 0.1744,
+              "minimumBilling": 299999.9152
+            }
+          },
+          "lastUpdated": "2025-07-14T10:08:04.045Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "The Video ad format offers three types of ad options. Standard Video features non-skippable ads lasting 10 to 30 seconds, seamlessly playing between songs. It supports both vertical and horizontal videos for better adaptability. Interactive Video is a high-engagement premium format that allows brands to showcase multiple videos within a single ad unit, effectively highlighting key features and boosting product awareness through an immersive experience. Branded Session provides prime placement, offering users 30 minutes of uninterrupted listening after engaging with your brand\u2019s video, ensuring extended visibility and deeper engagement. The pricing model is CPM (Cost Per Impression), and various targeting options are available. For more details, please check the Reference Image section.",
+          "unit": "Per Impression"
+        }
+      ],
+      "about": "",
+      "views": 70797,
+      "businessNature": "Online Streaming",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>Jio Saavn Advertisement</strong></h2><p><strong>Looking to Place A Digital Advertisement? Jio Saavn Advertising </strong>will help with a targeted, data-driven advertising strategy for reaching consumers in every stage of the buying funnel and moving them from one stage of the buying funnel to the next.\u00a0<strong>Jio Saavn Advertising</strong> promotes business, products, and services to generate brand visibility, sales, and more among a large number of people.\u00a0</p><h2><strong>Jio Saavn Ads</strong></h2><p><strong>Confused On Which Platform To Place Your Digital Ads? Jio Saavn Ads </strong>will help companies with an impressive <a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Return On Investment</strong></a> for their marketing campaigns. The advertising sector is always changing and evolving, with <strong>Digital Advertising</strong> becoming a key player in the industry.\u00a0</p><p><strong>Jio Saavn Ads</strong> will help companies increase their marketing performance and build traction in their target markets using minimal effort. <strong>Online Advertising in Jio Saavn</strong>also comes with a massive amount of data. You can track the performance and target different audiences based on their preferences.\u00a0</p><h2><strong>Jio Saavn Advertisement Cost</strong></h2><p><strong>Jio Saavn Advertisement Cost</strong> will depend on the various media ad options chosen by the advertisers. Our pricing models for <strong>Jio Saavn Advertisement Rates </strong>are as per the ad option chosen and customise accordingly.<br/></p><p><a href=\"https://www.themediaant.com/ad-campaign-brief\" target=\"_blank\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></p><h3><strong>Jio Saavn Advertisement Rates</strong></h3><p><strong>Jio Saavn Advertisement Rates </strong>can be found by visiting the \u201cTop Choice\u201d section on \u201c<strong>Advertise on Jio Saavn</strong>\u201d will include all the <a href=\"https://www.themediaant.com/digital\"><strong>digital advertising ad options</strong></a> the companies can choose from according to their requirements. Various ad options like video ads, banner ads, and more are available for <strong>Jio Saavn Advertisement</strong> at discounted rates, from which brands and companies can select according to their requirements.</p><h3><strong>Jio Saavn Advertising Rates</strong></h3><p>Throug campaign execution proofs, advertisers will be able to monitor their <strong>digital ad campaigns</strong>. <a href=\"https://www.themediaant.com/mash\" target=\"_blank\"><strong>Check the best rates to advertise on digital platforms</strong></a> in The Media Ant's <strong>digital advertising planning tools</strong>.\u00a0</p><p>You can check out discounted <strong>Jio Saavn Advertisement Cost</strong> on the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>. Companies can pick the ads option most relevant to their needs and requirements.</p><h2><strong>Jio Saavn Advertisement Agency</strong></h2><p><strong>Looking to Advertise on Jio Saavn App? </strong>The Media Ant is <strong>India\u2019s leading digital advertising agency</strong> that provides the <strong>best rates for all your digital advertising needs</strong>. Having a presence across India in major cities like Bangalore, Mumbai, and Delhi.</p><p><strong>Where Can I Get The Best Digital Advertising Prices? </strong>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/ad-campaign-brief\" target=\"_blank\"><strong>digital advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best advertising plans in India</strong> and monitors them to ensure flawless execution and the best performance. <a href=\"https://www.themediaant.com/ads?tools=digital\" target=\"_blank\"><strong>Check Out</strong> <strong>Our Previous Ads for Digital Platforms</strong></a></p><p><strong>Who Does Digital Advertising? </strong>The Media Ant also measures campaign engagement and provides you with the <strong>best rates for</strong> <strong>digital advertising campaigns</strong>. You can check the <strong>best rates to advertise your brand on various digital platforms</strong> in The Media Ant's <strong>digital advertising planning</strong> tools.\u00a0</p><p><a href=\"https://www.themediaant.com/digital\" target=\"_blank\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></p><p>You can contact us by Phone, or Email. <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>FAQs for Advertising for Jio Saavn</strong></h3><h4><strong>How Can I Book Slots For Jio Saavn Advertisement?</strong></h4><p>Brands can book ad slots for <strong>Jio Saavn Advertisement </strong>by visiting the official website of The Media Ant. Companies can pick and choose their media ad options by logging into the website, selecting their ad option, and customizing it in the bag.\u00a0</p><p>Having a solid fanbase, <strong>advertising on</strong> <strong>Jio Saavn </strong>will provide brands and companies with a mass target audience. With a wide viewership, <strong>Jio Saavn</strong> is suitable for most companies and brands looking to launch new products, revamp their brand image and increase their brand awareness.\u00a0</p><h4><strong>Why Should I Advertise Jio Saavn Ads?</strong></h4><p>With a stronghold, <strong>Advertising for</strong> <strong>Jio Saavn</strong> is suitable for companies and brands looking to target a mass audience. <strong>Jio Saavn</strong> has big brand advertisers and sponsors from FMCG, E-Commerce, Wellness, Mobile Accessories, BFSI, Automobiles, and Service Provider backgrounds.\u00a0</p><p><strong>What Do You Get By Placing Jio Saavn Ads? </strong>Sponsors can find media options that meet all their advertising requirements. <strong>Jio Saavn Ad Rates</strong> and ad options offered by The Media Ant can help build brand awareness of your company.</p><h4><strong>Who Can Help Me With Jio Saavn Advertisements?</strong></h4><p><strong>Want to Place Your Digital Advertisement? Advertising for Jio Saavn </strong>can be advertised by visiting the official website of The Media Ant. Sponsors can select their <strong>Jio Saavn</strong> <strong>Ads</strong>, add them to the bag, checkout, and pay on the website.\u00a0</p><p>Sponsors can reach out to our in-house digital advertising team for more information on <strong>Jio Saavn Advertisement </strong><strong>rates</strong>.</p><h4><strong>What Happens After Jio Saavn Advertisement Is Displayed?</strong></h4><p>After displaying <strong>Jio Saavn</strong> <strong>Advertisement,</strong> sponsors will receive execution proof. Execution proofs will include screenshots of the ads and campaign reports of their progress over the duration of <strong>Jio Saavn</strong> <strong>Advertisements</strong>.</p><h4><strong>What Is Jio Saavn Ad Cost?</strong></h4><p><strong>Jio Saavn Ad Cost </strong>differs from media option to media option, which the clients can pick and choose from on our official website of The Media Ant. The Media Ant is a leading ad-buying platform that helps you with all your advertising needs. We aim to provide you with the best-discounted rates and have a presence in Bengaluru, Mumbai, and Delhi.</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "632d7c8d8b9ee4332b650a00",
+          "createdBy": {
+            "name": "Ritu John",
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John"
+          },
+          "activity": [
+            {
+              "_id": "632d815286375135f520cc70",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-23T09:50:10.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "632dacbad777e93aeb663a46",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-23T12:55:22.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "633175b24e885d5ca4b30df8",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-26T09:49:38.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "633176bb4e885d5ca4b30e02",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-26T09:54:03.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "6332d76e2cf92460749c4301",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-27T10:58:54.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63367774c0aa1a05f03a6557",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-30T04:58:28.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "635241fa46fb9507a05b6e29",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-10-21T06:53:46.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63bbd36d2e004a3ade0ba4f8",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-09T08:42:21.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63bd0eae2a95fd3ac9f5afd9",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-10T07:07:26.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63c007722a95fd3ac9f80308",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-12T13:13:22.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63da1665d7cf1214690ac4df",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-01T07:36:05.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63da443fe3b7561454e5203c",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-01T10:51:43.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "64b0fcea5787e627984558c4",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-07-14T07:44:42.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "67a062fbf7eb72d3d818086c",
+              "_user": "58216864520e910a38419a17",
+              "timestamp": "2025-02-03T06:32:27.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "67a4a31df9e45013048e6314",
+              "_user": "63e08afaca85761fda1de704",
+              "timestamp": "2025-02-06T11:55:09.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "67aeef5130e3dad170f7eb70",
+              "_user": "58216864520e910a38419a17",
+              "timestamp": "2025-02-14T07:22:57.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "67af01ef216165d183c70919",
+              "_user": "63e08afaca85761fda1de704",
+              "timestamp": "2025-02-14T08:42:23.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-09-23T09:29:49.263Z",
+          "updatedAt": "2025-02-14T08:42:23.092Z",
+          "__v": 0
+        }
+      ],
+      "toolName": "digital",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Onsitego",
+              "hyperLink": ""
+            },
+            {
+              "value": "Binomo",
+              "hyperLink": ""
+            },
+            {
+              "value": "Osim India",
+              "hyperLink": ""
+            },
+            {
+              "value": "Inorbit Mall",
+              "hyperLink": ""
+            },
+            {
+              "value": "Cello",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 75,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 25,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users  in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "18-24",
+                  "value": 42
+                },
+                {
+                  "name": "25-34",
+                  "value": 35
+                },
+                {
+                  "name": "35-44",
+                  "value": 16
+                },
+                {
+                  "name": "45-54",
+                  "value": 6
+                },
+                {
+                  "name": "55+",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 13
+                },
+                {
+                  "name": "Mid",
+                  "value": 32
+                },
+                {
+                  "name": "Low",
+                  "value": 55
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Income Level Distribution"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "YouTube(View)",
+              "hyperLink": "https://dl.themediaant.com/drive/63635778a74d0415f08586e4"
+            },
+            {
+              "value": "Vicks(View)",
+              "hyperLink": "https://dl.themediaant.com/drive/6363578ba74d0415f08586e6"
+            },
+            {
+              "value": "PizzaHut(View)",
+              "hyperLink": "https://dl.themediaant.com/drive/63635778a74d0415f08586e4"
+            },
+            {
+              "value": "Nearbuy(View)",
+              "hyperLink": "https://dl.themediaant.com/drive/62c6cdf7a160087e185ab0ed"
+            },
+            {
+              "value": "View All",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1740657887459/Savan+case+studies+new1.pptx"
+            }
+          ],
+          "title": "Case Studies"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in  Minutes",
+              "stats": [
+                {
+                  "name": "Per Day",
+                  "value": 100
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Average Time Spent"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Hindi",
+                  "value": 51
+                },
+                {
+                  "name": "Telugu",
+                  "value": 13
+                },
+                {
+                  "name": "Punjabi",
+                  "value": 9
+                },
+                {
+                  "name": "Bhojpuri",
+                  "value": 5
+                },
+                {
+                  "name": "Tamil",
+                  "value": 5
+                },
+                {
+                  "name": "English",
+                  "value": 4
+                },
+                {
+                  "name": "Kannada",
+                  "value": 4
+                },
+                {
+                  "name": "Haryanvi",
+                  "value": 2
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Language wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Hyderabad",
+                  "value": 6
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 5
+                },
+                {
+                  "name": "Bangalore",
+                  "value": 4
+                },
+                {
+                  "name": "Mumbai",
+                  "value": 3
+                },
+                {
+                  "name": "Ahmedabad",
+                  "value": 3
+                },
+                {
+                  "name": "Chennai",
+                  "value": 2
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "City wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "Cities in%",
+              "stats": [
+                {
+                  "name": "Patna",
+                  "value": 6
+                },
+                {
+                  "name": "Lucknow",
+                  "value": 5
+                },
+                {
+                  "name": "Indore",
+                  "value": 4
+                },
+                {
+                  "name": "Pune",
+                  "value": 3
+                },
+                {
+                  "name": "Bhubaneswar",
+                  "value": 3
+                },
+                {
+                  "name": "Jaipur",
+                  "value": 2
+                },
+                {
+                  "name": "Guwahati",
+                  "value": 2
+                },
+                {
+                  "name": "Bhopal",
+                  "value": 2
+                },
+                {
+                  "name": "Dehradun",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Other Area Covered"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/jio-saavn-advertising/media-kit-JioSaavn%20Media%20Kit%202025...pdf",
+      "locality": "",
+      "city": "",
+      "categoryName": "Music",
+      "content": "<p><strong></strong></p><p><strong style=\"font-size: 14px;\">Jio Saavn Ads\u00a0</strong><span style=\"font-size: 14px;float: none;\">help\u00a0reach more people and target consumers using online channels at every sales funnel stage.\u00a0</span><strong style=\"font-size: 14px;\">Jio Saavn Ads\u00a0</strong><span style=\"font-size: 14px;float: none;\">are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales.\u00a0With  100000000  monthly active users,\u00a0</span><b style=\"font-size: 14px;\">Jio Saavn Ads</b><span style=\"font-size: 14px;float: none;\">\u00a0target a large-scale audience using precision retargeting.</span><br/><b></b></p><p></p>",
+      "relatedMedias": [
+        {
+          "_id": "562e9ad78ead0e2b2e2009fe",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/562e9ad78ead0e2b2e2009fe/1719989369451/logoo_logo.png",
+          "name": "Gaana",
+          "urlSlug": "gaana-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "58a186d5ba02134e7189983e",
+          "urlSlug": "wynk-music-advertising",
+          "name": "Wynk Music",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58a186d5ba02134e7189983e/1565807043124/a1810c49712b737e53a33a44cc9307b9.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "5da02e2c39de6a0c79f56577",
+          "urlSlug": "spotify-advertising",
+          "toolName": "digital",
+          "name": "Spotify",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5da02e2c39de6a0c79f56577/1720007998879/Untitled%20design%20%2857%29_logo.png"
+        }
+      ],
+      "title": "Jio Saavn Advertising Cost"
+    },
+    "metaTags": {
+      "title": "Jio Saavn Advertising Cost | Jio Saavn Ads | Advertise On Jio Saavn",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Jio Saavn at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Jio Saavn ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

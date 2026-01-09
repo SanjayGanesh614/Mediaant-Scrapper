@@ -1,0 +1,492 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "5e86c9932cb8425020c0d103",
+      "artWorkFormats": [],
+      "categories": [],
+      "geography": [
+        {
+          "country": "India",
+          "region": "West India",
+          "state": "Maharashtra",
+          "city": "Mumbai",
+          "pincode": "400054",
+          "locality": "Santacruz West"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Bus Shelter - Santacruz West, Mumbai, 48487",
+        "outdoor",
+        48487,
+        "Outside Khira nagar / Bata Showroom - MW 0166",
+        "BACK LIT",
+        "Bus Shelter",
+        "Small",
+        "India",
+        "West India",
+        "Maharashtra",
+        "Mumbai",
+        "400054",
+        "Santacruz West",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "MH",
+        "IN",
+        "Premium Site",
+        "Outside Khira nagar  Bata Showroom - MW 0166",
+        "Premium",
+        "5087",
+        "Outside Khira Nagar  Bata Showroom,Khira Nagar S.V.Road,Santacruz W",
+        "NON LIT",
+        "86100",
+        "15961800",
+        "Khira Nagar Santacruz-W",
+        "Khira Nagar Santacruz-W",
+        "Bhim Wada",
+        "Bhim Wada",
+        "Konkan Division",
+        "Konkan Division",
+        "400047",
+        "400047"
+      ],
+      "tables": [],
+      "attributes": [
+        {
+          "showName": "Media Type",
+          "value": "Bus Shelter",
+          "icon": "SignCaution"
+        },
+        {
+          "showName": "Lighting",
+          "value": "NON LIT",
+          "icon": "LightbulbOnOutline"
+        },
+        {
+          "showName": "Landmark",
+          "value": "Outside Khira Nagar / Bata Showroom,Khira Nagar S.V.Road,Santacruz (W)",
+          "icon": "MapMarkerRadiusOutline"
+        },
+        {
+          "showName": "ID",
+          "value": 48487
+        },
+        {
+          "showName": "Unique Reach (Per day)",
+          "value": "86100",
+          "formatted_value": "86.1K",
+          "icon": "Account"
+        },
+        {
+          "showName": "Total Impressions",
+          "value": "15961800",
+          "formatted_value": "16M"
+        },
+        {
+          "showName": "Quantity",
+          "value": 1,
+          "formatted_value": 1
+        }
+      ],
+      "isActive": 1,
+      "toolName": "outdoor",
+      "name": "Bus Shelter - Santacruz (West) Mumbai, 48487",
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1754546793078/502.jpg",
+      "serviceTaxPercentage": 18,
+      "location": "Santacruz (West)",
+      "urlSlug": "bus-shelter-santacruz-west-mumbai-48487",
+      "mediaOptions": [
+        {
+          "_id": "5e8c2a3e26875b14084acb40",
+          "name": "Bus Shelter",
+          "type": "Popular Media",
+          "_template": "59198c6bcb8c0a9724fda730",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Frequency"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 7,
+              "formatted_value": 7,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "Top Panel :26 x 5,Side Panel:4 x 5.Size in (WXH) format and NO means this panel option is not available for this selected media."
+                },
+                {
+                  "key": "Total Area",
+                  "value": "150 sqft"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Start Date Execution Proof- Images will be provided within 24hrs once the campaign is live. (Lit Images will take a minimum of 2 working days). # Mid Monitoring Proof- Mid Monitoring Images will be provided only for 30+ days of campaigns. # End Date Images Proof- [Images](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1691749624687-Busshelter%20sample.jpg) and [Summary Report](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1691748894366-Summary%20Report%20%281%29.pptx) will be provided within 5-7 working days after the completion of the campaign. # Image PPT - It will consist of an Image with a newspaper, a close shot, and a long shot. # If the site is LIT - Then, LIT images will be provided.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign",
+              "required": true
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "1"
+            },
+            {
+              "key": "Documents Required",
+              "value": "NA"
+            }
+          ],
+          "urlSlug": "bus-shelter",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1754549425766/502.jpg",
+              "type": "image",
+              "_id": "6894594737ef6ef4588c5675"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Bus Shelter</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Bus shelter advertising is a street-level outdoor media format where brand advertisements are displayed on panels (typically 5x10 feet or 6x4 feet) installed at bus stops and transit points across {{location}}, offering eye-level visibility to both waiting commuters and passing traffic. These panels can be backlit or non-lit and are strategically positioned at locations where people naturally pause during their daily commute, creating a captive audience with dwell time of 5-15 minutes.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">What makes bus shelter advertising particularly effective in {{location}} is the combination of frequency and proximity\u2014commuters see the same shelter multiple times daily during their routine travel, building strong brand recall through repeated exposure. Unlike highway hoardings where viewers pass by in seconds, bus shelters allow for longer viewing time as people wait, making them ideal for messages that require more detailed communication or call-to-action elements like QR codes, website URLs, or promotional offers.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Bus shelters can be strategically selected near retail outlets, offices, residential areas, educational institutions, or commercial hubs in {{location}}, enabling precise geographic targeting to reach your desired audience exactly where they live, work, and shop. This makes them especially effective for hyperlocal campaigns, retail promotions, service-based businesses, and brands looking to dominate specific neighborhoods or zones within the city.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Bus Shelter Cost</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of bus shelter advertising in {{location}} typically ranges from \u20b98,000 to \u20b950,000 per shelter per month, depending on whether the shelter is backlit or non-lit, the location prominence, footfall density, and surrounding commercial activity. Standard non-lit bus shelters in residential or moderate-traffic areas cost between \u20b98,000 to \u20b920,000 per month, while premium backlit shelters positioned in high-visibility commercial zones, IT corridors, or near shopping districts range from \u20b925,000 to \u20b950,000 per month.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Backlit shelters command higher rates due to their 24-hour visibility and superior impact during evening hours and low-light conditions, making them more effective for brand recall. Additional costs include printing charges\u2014\u20b940-\u20b980 per square foot for non-lit materials and \u20b980-\u20b9150 per square foot for backlit materials\u2014and mounting charges ranging from \u20b9500 to \u20b92,500 per shelter.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">For a typical 3-month campaign covering 20-30 strategically placed bus shelters in {{location}}, total investment including media rental, printing, and installation ranges from \u20b93,00,000 to \u20b912,00,000 depending on the mix of backlit vs non-lit shelters and location selection.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The Media Ant helps you identify high-impact bus shelter clusters in {{location}} based on your target demographics, negotiate competitive bulk rates for multi-shelter campaigns, and manage end-to-end production and installation\u2014ensuring your brand achieves maximum local visibility and engagement at optimal cost.</span></p>"
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 1650.0000000000002,
+              "discountedRate": 1500,
+              "minimumBilling": 10500
+            }
+          },
+          "lastUpdated": "2025-08-07T07:44:05.787Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/outdoor/1566393508952/Bus%20Shelter.png",
+          "description": "Bus Shelter Advertisements are promotional campaigns to boost a hyperlocal audience's visibility. This advertising provides 24/7 brand exposure across urban, suburban, and high-traffic areas, reaching commuters, pedestrians, and motorists effectively.",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "61bc055ca1bb7918e3ada9e5",
+          "name": "Printing Charges",
+          "type": "Other Media",
+          "_template": "61b9e92196e7633342dcee04",
+          "attributes": [
+            {
+              "showName": "Lead Time (in days)",
+              "value": 2,
+              "formatted_value": 2
+            },
+            {
+              "showName": "Span",
+              "value": 2,
+              "formatted_value": 2,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "printing-charges",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665572173388/printing%20cartoon_logo.jpg",
+              "type": "image",
+              "_id": "63469d51495c692e226ad287"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Printing Charges</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Printing charges for outdoor advertising refer to the costs involved in producing high-quality visual materials for outdoor media formats such as billboards, hoardings, bus shelters, unipoles, gantries, and wall wraps. These charges cover the specialized printing processes required to create weather-resistant, durable, and vibrant outdoor creatives that can withstand various environmental conditions in {{location}}.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Outdoor printing uses advanced techniques like flex printing, vinyl printing, backlit printing, or digital large-format printing to ensure your brand message remains crisp, colorful, and visible even under harsh sunlight, rain, or dust. The quality of printing directly impacts the visibility and effectiveness of your outdoor campaign, making it a critical investment for brands looking to dominate high-traffic locations.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Whether it's a massive highway billboard or a series of transit ads across {{location}}, professional printing ensures your brand makes a lasting impression on daily commuters, pedestrians, and travelers, maximizing reach and brand recall in strategic outdoor locations.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Printing Cost</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of outdoor printing in {{location}} varies based on the media format, material type, size, and finish required. For standard flex printing on billboards and hoardings, prices typically range from \u20b940 to \u20b9120 per square foot. Premium options like backlit printing for bus shelters or unipoles cost between \u20b9120 to \u20b9300 per square foot, while specialized materials like vinyl wraps, mesh printing, or weather-resistant laminates may range from \u20b980 to \u20b9250 per square foot.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">For large-scale outdoor campaigns across {{location}}, total printing charges can range from \u20b930,000 to \u20b95,00,000 or more depending on the size, quantity of sites, and material specifications. Working with a media agency like The Media Ant ensures you get competitive printing rates, quality assurance, timely production, and seamless installation\u2014helping your brand shine across the outdoor landscape of {{location}}.</span></p>"
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 11,
+              "discountedRate": 10,
+              "minimumBilling": 1500
+            }
+          },
+          "lastUpdated": "2025-08-07T07:45:24.743Z",
+          "description": "Extra charges will be applicable for printing. For more information feel free to call us at 080-67415510 or email us at help@TheMediaAnt.com.",
+          "unit": "Per Sqft"
+        },
+        {
+          "_id": "61bc1573a1bb7918e3aec1b6",
+          "name": "Mounting Charges",
+          "type": "Other Media",
+          "_template": "61b9edd7d876ed33304c570c",
+          "attributes": [
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "mounting-charges",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665571730446/hoarding%20cartoon%20%281%29_logo.jpg",
+              "type": "image",
+              "_id": "63469b9c495c692e226ad282"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1639638464620/Mounting%20desi_logo.jpg",
+              "type": "image",
+              "_id": "61bae5c2d876ed33304c62fa"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Mounting Charges</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Mounting charges for outdoor advertising refer to the installation and setup costs involved in physically mounting printed creatives onto outdoor media structures like billboards, hoardings, unipoles, gantries, bus shelters, and building facades across {{location}}. These charges cover the skilled labor, equipment, safety measures, and technical expertise required to securely install your brand communication in high-visibility locations.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Professional mounting involves using specialized equipment such as hydraulic lifts, cranes, scaffolding, and safety harnesses to ensure the creative is installed perfectly\u2014taut, aligned, and damage-free. The mounting team also ensures proper tensioning of flex materials, secure fastening to prevent wind damage, and weatherproofing to maximize the lifespan of your outdoor campaign in {{location}}'s varying climatic conditions.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Quality mounting is crucial for campaign effectiveness\u2014poorly installed creatives can sag, tear, or become illegible, wasting your advertising investment. Whether it's a premium high-street hoarding or a network of transit shelters, expert mounting ensures your brand looks professional and impactful throughout the campaign duration in {{location}}.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Mounting Cost</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of mounting outdoor advertisements in {{location}} varies based on the media format, site accessibility, height, and installation complexity. For standard billboards and hoardings, mounting charges typically range from \u20b93,000 to \u20b915,000 per site. High-elevation structures like unipoles and gantries require specialized equipment and cost between \u20b98,000 to \u20b930,000 per installation.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Transit media like bus shelter mounting is relatively simpler and ranges from \u20b9500 to \u20b92,500 per shelter, while complex installations like building wraps, skywalk panels, or metro pillar ads may cost \u20b910,000 to \u20b950,000 or more depending on the scale and location accessibility in {{location}}.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">For large outdoor campaigns across multiple sites, total mounting charges can range from \u20b925,000 to \u20b93,00,000 or higher. Partnering with The Media Ant ensures you get experienced mounting teams, proper safety compliance, competitive rates, and on-time installation\u2014giving you peace of mind that your outdoor campaign in {{location}} is executed flawlessly.</span></p>"
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2500,
+              "discountedRate": 2000,
+              "minimumBilling": 2000
+            }
+          },
+          "lastUpdated": "2025-08-07T07:46:45.790Z",
+          "description": "Extra charges will be applicable for mounting. For more information feel free to call us at 080-67415510 or email us at help@TheMediaAnt.com.",
+          "unit": "Per Shelter"
+        }
+      ],
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>Bus Shelter Advertisement in Santacruz (West)\u00a0</strong></h2><p>Bus Shelter Advertisement in Santacruz (West) is a cost-effective way to advertise your business to a local audience. Ads in Bus Shelter will help companies build high demand for new products or services.</p><p>Using the Bus Shelter Advertisement in Santacruz (West)<strong>,</strong> brands can build a strong impact for the onlookers. Being a cost-effective medium of marketing, ads in Bus Shelter help target specific geographical locations and people stuck in traffic or moving in traffic will also be able to see it.</p><h2><strong>Bus Shelter Ads in Santacruz (West)</strong></h2><p>Bus Shelter Ads in Santacruz (West) effectively and efficiently cater to a large reach and improve brand awareness among a wide audience demographic. Using location-based targeting, advertisements in Bus Shelter will target potential customers from different walks of life.\u00a0</p><p>Bus Shelter Ads in Santacruz (West) are mainly high-traffic sheltered waiting areas for commuters waiting for their bus to arrive. These ads in Bus Shelters will help display promotional advertisements in curated locations in heavy-traffic areas.\u00a0</p><h2><strong>Bus Shelter Advertising Rates in Santacruz (West)</strong></h2><p>Bus Shelter Ads Rates in Santacruz (West) may vary depending on what is quoted by the vendor and the location of the advertisement. Various <a href=\"https://www.themediaant.com/outdoor?mediaTypes=Bus%20Shelter\">Bus Shelter Advertising </a>placement options are available at discounted rates, out of which brands and companies can select according to their requirements. Ad rates for Bus Shelters in Santacruz (West) depend on the customizations made to it.\u00a0</p><p>Our pricing models for Bus Shelter Advertising Rates in Santacruz (West) are some of the best in the market offering advertisers some of the best options for Bus Shelter Ads Rates in Santacruz (West).\u00a0</p><h2><strong>Bus Shelter Ads Cost in Santacruz (West)</strong></h2><p>Bus Shelter Ads Cost in Santacruz (West) depends on the location and the vendor's quoted price. The <strong>ad cost for Bus Shelter</strong> also includes the printing and mounting charge that can be incurred.</p><p><strong>Want To Place Your Bus Shelter Ads?</strong> Bus Shelter Ads are a relatively self-explanatory advertising medium that offers a wide reach. Bus Shelter Ads Cost in Santacruz (West) depends on the locality that the companies want their advertisements to target and the number of days ads will be displayed.</p><p>Bus Shelter Ads Cost in Santacruz (West) will also vary according to the number of Bus Shelters and the duration for which the advertisement will be displayed. Ads in Bus Shelters are an affordable transit advertising tactic that can help improve brand awareness.\u00a0</p><h2><strong>Bus Shelter Advertisement Rates in Santacruz (West)</strong></h2><p><strong>Looking for Bus Shelter Advertisement Rates? </strong>To check out Bus Shelter Advertisement Rates you can visit the media options section which is available on the \u201cBus Shelter Advertisement in Santacruz (West)\u201d page that will include the media option the companies can choose according to their requirements.</p><p>You can check out the best discounted Bus Shelter Advertisement Rates in Santacruz (West), by visiting the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>. Companies can pick the area most relevant to their needs and the audience they want to target.</p><h2><strong>Bus Shelter Advertising Agency in Santacruz (West)</strong></h2><p><strong>Looking to Place Your Advertisement in Bus Shelter? The Media Ant </strong>is <strong>one of India\u2019s leading outdoor advertising agencies</strong> that helps you with advertising and brand recognition needs.\u00a0</p><p>With a presence across top Indian cities like <a href=\"https://www.themediaant.com/outdoor?location=Bangalore%2C%20Karnataka%2C%20India&locationId=ChIJbU60yXAWrjsR4E9-UejD3_g&mediaTypes=Hoarding\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/outdoor?location=Mumbai%2C%20Maharashtra%2C%20India&locationId=ChIJwe1EZjDG5zsRaYxkjY_tpF0&mediaTypes=Hoarding\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/outdoor?location=Delhi%2C%20India&locationId=ChIJLbZ-NFv9DDkRQJY4FbcFcgM&mediaTypes=Hoarding\"><strong>Delhi</strong></a>, The Media Ant ensures you a one-stop solution for all your outdoor advertising needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/outdoor\"><strong>outdoor advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best Bus Shelter Advertising plans</strong> at the best possible rates available and flawless execution of the <strong>advertising in Bus Shelters</strong>.</p><p>Our best rates for advertising on <a href=\"https://www.themediaant.com/nontraditional\">non-traditional platforms</a> are available online on our website. As part of the execution process in outdoor advertising The Media Ant will provide advertisers with images or videos. Check out the execution details section in each media option.\u00a0</p><p>You can contact us by Phone or Email, which are mentioned on the contact page. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>FAQs on Bus Shelter Ads in Santacruz (West)</strong></h2><p>Here are some frequently asked questions about Ads in Bus Shelters.\u00a0</p><h3><strong>1. How To Advertise On A Santacruz (West) Bus Shelter?</strong></h3><p>To <strong>advertise in Bus Shelters</strong>, you can contact The Media Ant for all your outdoor advertising needs. We will help you find the best rates, plan the best advertising options and buy the best plans available in the market.</p><p><strong>Bus Shelter Ads </strong>are a good option for companies to target a large-scale audience using affordable advertising campaigns. Using advertisements in Bus Shelter, brands can reach commuters on the\u00a0</p><h3><strong>2. How Much Does It Cost To Advertise On A Santacruz (West) Bus Shelter?</strong></h3><p><strong>Ad Costs in Bus Shelters </strong>will depend on the vendor's approval as well as the duration of the ad placement. The Media Ant offers the best price in the market for Bus Shelter Ads and their execution.\u00a0</p><p>We are your one-stop destination for all advertising and media buying needs. Check out The Media Ant's official website to place your outdoor advertising now. <strong>Ad rates for Bus Shelters</strong> will also include the printing and mounting cost.</p><p>Using <strong>The Media Ant</strong>, you can find the<strong> best ad rates for Bus Shelters Advertising </strong>and execute them effortlessly and effectively to ensure brand visibility.\u00a0</p><h3><strong>3. How Effective Is Bus Shelter Advertising In Santacruz (West)?</strong></h3><p>Bus Shelter Ads have several reasons why they are effective and efficient ways to advertise your business. Being a high-traffic area, Bus Shelter Advertising will target a large audience who pass by, wait for their bus, or even commute on the bus.</p><p><strong>Bus Shelter Ads</strong> are an affordable way to market your business to a wide audience demographic. Bus Shelter Advertising campaigns are unique and help improve customer association and relationships.</p><h3><strong>4. Why Do You Advertise On Bus Shelter In Santacruz (West)?</strong></h3><p><strong>Bus Shelter Ads in Santacruz (West) </strong>are eye-catching and can be used to grab the easy attention of those passing by. Ads in Bus Shelter use bold colours and bright graphics to attract potential clients. Bus Shelter ad campaigns will help companies increase their chances of building customer relationships and awareness.</p><p>Ads in Bus Shelter will drive to bring you more traffic, improve brand awareness, and build customer retention, sales, and revenue growth.</p><h3><strong>5. How Does Bus Shelter Advertising Work?</strong></h3><p>Ads in Bus Shelters are displayed on the bus shelters, with an influx of passengers waiting for the bus to come. Bus Shelter ads are an effective way for brands to build awareness and recall among a wide range of hyperlocal audiences.\u00a0</p><p>These ads on Bus Shelter are an effective way to get your message across in a memorable way. Using bus shelter ads, brands can double the brand recall and significantly increase the customers' intent to purchase.</p>",
+              "heading": ""
+            }
+          ],
+          "_id": "637203d347a36d269aec354f",
+          "heading": ""
+        }
+      ],
+      "views": 141,
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Khira Nagar (Santacruz-W)",
+              "short_name": "Khira Nagar (Santacruz-W)",
+              "types": [
+                "establishment",
+                "point_of_interest",
+                "transit_station"
+              ]
+            },
+            {
+              "long_name": "Bhim Wada",
+              "short_name": "Bhim Wada",
+              "types": [
+                "political",
+                "sublocality",
+                "sublocality_level_2"
+              ]
+            },
+            {
+              "long_name": "Santacruz (West)",
+              "short_name": "Santacruz (West)",
+              "types": [
+                "political",
+                "sublocality",
+                "sublocality_level_1"
+              ]
+            },
+            {
+              "long_name": "Mumbai",
+              "short_name": "Mumbai",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Mumbai Suburban",
+              "short_name": "Mumbai Suburban",
+              "types": [
+                "administrative_area_level_3",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Konkan Division",
+              "short_name": "Konkan Division",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Maharashtra",
+              "short_name": "MH",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            },
+            {
+              "long_name": "400047",
+              "short_name": "400047",
+              "types": [
+                "postal_code"
+              ]
+            }
+          ],
+          "formatted_address": "Khira Nagar (Santacruz-W), Bhim Wada, Santacruz (West), Mumbai, Maharashtra 400047, India",
+          "geometry": {
+            "location": {
+              "lat": 19.086948,
+              "lng": 72.8381
+            },
+            "location_type": "GEOMETRIC_CENTER",
+            "viewport": {
+              "northeast": {
+                "lat": 19.0882989802915,
+                "lng": 72.83944898029152
+              },
+              "southwest": {
+                "lat": 19.0856010197085,
+                "lng": 72.83675101970852
+              }
+            }
+          },
+          "navigation_points": [
+            {
+              "location": {
+                "latitude": 19.0869481,
+                "longitude": 72.8381339
+              }
+            }
+          ],
+          "place_id": "ChIJ83sIdabJ5zsRfZz_XrrYH6Q",
+          "plus_code": {
+            "compound_code": "3RPQ+Q6 Mumbai, Maharashtra, India",
+            "global_code": "7JFJ3RPQ+Q6"
+          },
+          "types": [
+            "establishment",
+            "point_of_interest",
+            "transit_station"
+          ],
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              72.8381,
+              19.086948
+            ]
+          },
+          "hash": "in_mh_mumbai_santacruz-(west)"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the minimum duration for which I can book a hoarding?",
+          "answer": "<p>There is no minimum duration. You can book it even for a day.\u00a0</p>"
+        }
+      ],
+      "parivarthanSyncedAt": "2025-12-24T22:35:21.136Z",
+      "_mediaOptions": [],
+      "demographics": [],
+      "locality": "Santacruz (West)",
+      "city": "Mumbai",
+      "content": "<p><strong>Bus Shelter Ads in Santacruz (West)</strong> will build brand awareness and recall among potential customers. These\u00a0are out-of-home advertising tools targeting people who are waiting for their buses to arrive, commuting on the road, or just passing by. \u00a0Bus Shelters\u00a0are displayed repeatedly, and due to their frequency, ads in bus shelters are a good cost-effective option for wide reach and\u00a0establishing brand familiarity.</p>",
+      "relatedMedias": [],
+      "title": "Advertising on Bus Shelter in Santacruz (West)  48487",
+      "about": "<p>Bus Shelter Advertising in Santacruz (West) displays promotional campaigns to potential customers and helps improve visibility and brand recall. Bus Shelter Ads in Santacruz (West) helps deliver results  targeting a localized reach through repeated advertising using various real-life ad options. Bus Shelter Advertising in Santacruz (West) will reach out to a wide range of target audiences who commute via road. </p>"
+    },
+    "metaTags": {
+      "title": "Bus Shelter Advertising Cost in Santacruz (West)  48487",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Find out the cost of Bus Shelter Advertising in Santacruz (West)  48487. Get key insights on pricing and optimize your advertising budget for Outdoor Advertising."
+    }
+  },
+  "__N_SSP": true
+}

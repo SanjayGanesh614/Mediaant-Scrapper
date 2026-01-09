@@ -1,0 +1,1767 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "5aa1342189dd073a8c8f9eb4",
+      "artWorkFormats": [],
+      "categories": [
+        "News"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Dailyhunt",
+        "Current Affairs and News",
+        "App",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "English",
+        "30 Mn",
+        "Active Users/Month",
+        "Banner",
+        "Interstitial Banner",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Video",
+        "daily hunt",
+        "Daily-Hunt",
+        "News",
+        "dailyhunt.in",
+        "www.dailyhunt.in",
+        "dailyhunt.com",
+        "Homepage",
+        "Roadblock",
+        "Dailyhunt, App",
+        "India",
+        "Roadblock Banner",
+        "Native Ad",
+        "35 Mn",
+        "Monthly Active Users",
+        "App Install",
+        "CPI",
+        "RoadBlock",
+        "270+ MN",
+        "50+ MN",
+        "Daily Active Users",
+        "Multiple Languages",
+        "215+ MN",
+        "41+ MN",
+        "Pincode",
+        "Age",
+        "Gender",
+        "Weather",
+        "Genre/Section",
+        "Retargeting",
+        "Interest Based Targeting",
+        "Language",
+        "Section",
+        "Masthead Banner",
+        "Hyperlocal",
+        "Article",
+        "400 MN",
+        "281+ MN",
+        "72+ MN",
+        "Device",
+        "CPM",
+        "Fixed",
+        "CPC",
+        "IN",
+        "dailhunt",
+        "Native",
+        "Geo",
+        "Genre",
+        "Title Sponser",
+        "Polls",
+        "Assamese",
+        "Bengali",
+        "Bhojpuri",
+        "Gujarati",
+        "Kannada",
+        "Malayalam",
+        "Marathi",
+        "Odia",
+        "Punjabi",
+        "Tamil",
+        "Telugu"
+      ],
+      "tables": [],
+      "urlSlug": "dailyhunt-advertising",
+      "name": "Dailyhunt",
+      "isActive": 1,
+      "mediaOptions": [
+        {
+          "_id": "5aa26c8b89dd073a8c8fb174",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1739774160922/Banner.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM",
+                "CPC(Cost Per Click)"
+              ],
+              "difference": [],
+              "_id": "62b1a5eba044213c3efea2c6"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic",
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "634009a711d3e666582bf977"
+            },
+            {
+              "defaultValue": "Standard Banner",
+              "name": "Banner Types",
+              "type": "select",
+              "values": [
+                "Standard Banner",
+                "Large Display Banner",
+                "Page Inserts (PGI) Banner",
+                "Native Banner",
+                "Carousel Banner",
+                "Brand Story Banner",
+                "Canvas Landing page Banner",
+                "Business Listing Page Banner"
+              ],
+              "difference": [],
+              "_id": "634009a711d3e666582bf976"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age And Gender",
+                "Geo",
+                "Device",
+                "Intrest",
+                "Appography",
+                "Language",
+                "Genre"
+              ],
+              "difference": [],
+              "_id": "625d3976c5b2db053c1570db"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "2 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Language",
+                "Age And Gender",
+                "Geo",
+                "Device",
+                "Intrest",
+                "Genre",
+                "Appography"
+              ],
+              "difference": [],
+              "_id": "62b1a5eba044213c3efea2ca"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733305627662/Standard%20Banner_logo.png",
+              "type": "image",
+              "_id": "6750407569a933b4bc91100c"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733305627586/Brand%20story_logo.png",
+              "type": "image",
+              "_id": "6750407569a933b4bc91100d"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733305627612/Business%20Listing%20banner_logo.png",
+              "type": "image",
+              "_id": "6750407569a933b4bc91100e"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733305627572/Native%20Ads%20Bannet_logo.png",
+              "type": "image",
+              "_id": "6750407569a933b4bc91100f"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733305627624/Carousel%20Ads_logo.png",
+              "type": "image",
+              "_id": "6750407569a933b4bc911010"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733305627615/Page%20Insett%20Banner_logo.png",
+              "type": "image",
+              "_id": "6750407569a933b4bc911011"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733305627639/Canvas%20Landings_logo.png",
+              "type": "image",
+              "_id": "6750407569a933b4bc911012"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.0693,
+              "discountedRate": 0.0625,
+              "minimumBilling": 10000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:11:54.095Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "Dailyhunt Banner Ads are dynamic display ads designed to engage users on the platform, offering a variety of options to meet diverse advertising goals. These include Standard Banners, Large Display Banners, Page Insert Banners, Native and Carousel Banners, Brand Story Banners, Business Listing Page Banners, and Canvas Landing Page Banners. For more information about these banner options, please refer to the reference images and detailed dimensions",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "5aa26c8b89dd073a8c8fb16b",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1739771007057/Daily%20Hunt%20Video%20%282%29.xlsx)"
+                },
+                {
+                  "key": "Format",
+                  "value": ".MP4 / VAST"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "<10MB, Max 30 seconds"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "66d97d5d9b7f4398c585586d"
+            },
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "68300425947a551c50adcf12"
+            },
+            {
+              "defaultValue": "Instream Video",
+              "name": "Ad Placement",
+              "type": "select",
+              "values": [
+                "Instream Video",
+                "Outstream Video",
+                "Immersive Video"
+              ],
+              "difference": [],
+              "_id": "62fdd2542032075e64dff14b"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age And Gender",
+                "Geo",
+                "Device",
+                "Genre",
+                "Intrest",
+                "Appography",
+                "Language"
+              ],
+              "difference": [],
+              "_id": "62c52948830ca75b1ca45292",
+              "showName": ""
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "2 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age And Gender",
+                "Geo",
+                "Device",
+                "Genre",
+                "Intrest",
+                "Appography",
+                "Language"
+              ],
+              "difference": [],
+              "_id": "62c52948830ca75b1ca45293"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733313429841/Instream%20Video%20Ads_logo.png",
+              "type": "image",
+              "_id": "675044016ffbf6c2a37a1196"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733313429814/Immersive%20Video%20Ads_logo.png",
+              "type": "image",
+              "_id": "675044016ffbf6c2a37a1197"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733313429844/Outstream%20Video%20Ads_logo.png",
+              "type": "image",
+              "_id": "675044016ffbf6c2a37a1198"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.25586,
+              "discountedRate": 0.2326,
+              "minimumBilling": 150000.0184
+            }
+          },
+          "lastUpdated": "2025-07-14T10:11:55.668Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "Dailyhunt Video Ads are an effective way to engage users with visually compelling content. The platform offers three types of video ad options: Immersive Video, a full-screen, high-impact format that captivates users; Instream Video, which plays before, during, or after the content users are viewing; and Outstream Video, which appears as users scroll outside of content streams. For more details, please refer to the Detail Dimension section",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "5eb564fd921d050e0a00176c",
+          "name": "Article",
+          "type": "Premium Media",
+          "_template": "590c4ef88ead0ea97af7c595",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Text"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Other related details",
+              "value": "[Click Here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1739773512247/Daily%20Hunt%20Article.xlsx)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "article",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Single Language Text",
+              "name": "Article Type",
+              "type": "select",
+              "values": [
+                "Single Language Text",
+                "Multiple Language Text"
+              ],
+              "difference": [],
+              "_id": "60d344d6725ed8177de3dd8d"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733313730271/Article_logo.png",
+              "type": "image",
+              "_id": "6750451e69a933b4bc9118a3"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 255200,
+              "discountedRate": 232000,
+              "minimumBilling": 232000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:11:57.174Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393526977/Sponsored-Content-Image-%26-Text.png",
+          "description": "Article Ads are brand content ads that provide a detailed description of products and services.. Advertisers can showcase their ads through multiple articles, including options for Single Language Text or Multiple Language Text. For more details, please refer to the Other Related Details section",
+          "unit": "Per Article"
+        },
+        {
+          "_id": "5bffb3866dbf6b0d09373a63",
+          "name": "RoadBlock",
+          "type": "Premium Media",
+          "_template": "5d136a249094db71666ad9fa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPECS",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1739771007056/Dailyhunt%20Roadblock%20%282%29.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "roadblock",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "The Curtain Raiser",
+              "name": "Ad Type",
+              "type": "select",
+              "values": [
+                "The Curtain Raiser",
+                "The Bharat Darshan",
+                "The Immersive Experience",
+                "The Dominator",
+                "The Top NewsMaker - Display",
+                "The Top NewsMaker - Video",
+                "The Editor's Choice",
+                "The Prime NewsMaker",
+                "The Showstopper",
+                "Live Stream on Home Page",
+                "The Gateway to Bharat"
+              ],
+              "difference": [],
+              "_id": "5d08703b7dd24d5bb5b41e3c"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314213669/The%20Curtain%20Raiser_logo.png",
+              "type": "image",
+              "_id": "675046cc6ffbf6c2a37a19f7"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314213736/The%20Top%20NewsMaker_logo.png",
+              "type": "image",
+              "_id": "675046cc6ffbf6c2a37a19f8"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314213746/The%20Showstopper_logo.png",
+              "type": "image",
+              "_id": "675046cc6ffbf6c2a37a19f9"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314213715/The%20Gateway%20to%20Bharat_logo.png",
+              "type": "image",
+              "_id": "675046cc6ffbf6c2a37a19fa"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314213720/The%20Bharat%20Darshan_logo.png",
+              "type": "image",
+              "_id": "675046cc6ffbf6c2a37a19fb"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314213726/The%20Editor%27s%20Choice_logo.png",
+              "type": "image",
+              "_id": "675046cc6ffbf6c2a37a19fc"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314213738/The%20Prime%20NewsMaker_logo.png",
+              "type": "image",
+              "_id": "675046cc6ffbf6c2a37a19fd"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314213772/Live%20Stream%20on%20Home%20Page_logo.png",
+              "type": "image",
+              "_id": "675046cc6ffbf6c2a37a19fe"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314213695/The%20Dominator_logo.png",
+              "type": "image",
+              "_id": "675046cc6ffbf6c2a37a19ff"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Roadblock advertising is one of the most impactful ways to dominate a digital platform. With roadblock ads, your brand takes over an entire platform or its specific sections for a set duration, ensuring 100% share of voice. These ads are ideal for creating a powerful first impression, launching a product, or driving large-scale brand awareness. Whether on websites, apps, or OTT platforms, roadblock advertising guarantees maximum visibility and unmatched attention from your audience.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Roadblock Ads Cost\u00a0</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of {{name}} roadblock ads typically ranges from \u20b91.5 lakhs to \u20b950 lakhs or more. For smaller platforms or niche websites, the cost may start at \u20b91.5 lakhs for a 24-hour takeover. In contrast, premium platforms like high-traffic apps or OTT services may command rates as high as \u20b950 lakhs for the same duration, depending on their audience size and traffic volume\u200b</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">To get a tailored quote for your campaign, </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">contact The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where we ensure you get the best rates and maximize ROI for your roadblock ad campaigns.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Ads Benefits</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>100% Brand Visibility:</b> Roadblock ads give your brand exclusive attention, ensuring that no competing ads distract your audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> With total control over the platform, you can target a broad audience all at once, making it perfect for high-impact campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Boosted Brand Recall:</b> Roadblock ads create a lasting impression, especially during events, product launches, or seasonal sales.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Customizable Formats: </b>From homepage takeovers to app launch screens, roadblock ads offer creative flexibility to match your campaign goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High ROI:</b> With complete dominance of the platform, roadblock ads often yield excellent engagement and conversion rates.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Looking to dominate {{name}} with roadblock ads? Let The Media Ant help you craft and execute a campaign that stands out!</span></p>",
+            "metaTags": {
+              "title": "{{name}} Roadblock  Advertisement | {{name}} Roadblock  Ad Cost",
+              "description": "Advertise on {{name}} with affordable Roadblock  ads. Find the best {{name}} Roadblock  ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Roadblock Ads on {{name}}"
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 1278200,
+              "discountedRate": 1162000,
+              "minimumBilling": 1162000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:11:58.753Z",
+          "description": "Roadblock Ads are high-impact ads that dominate all placements on the Dailyhunt platform for 24 hours. Advertisers can choose from various Roadblock ad types, such as The Bharat Darshan, The Dominator, and The Editor's Choice. These ads will be placed across In-Feed, Story page, and the website for maximum visibility. For more details, please refer to the Detailed Dimension section",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "6750473b43874fb4a8752419",
+          "name": "Innovation",
+          "type": "Premium Media",
+          "_template": "5d1afd94ad046f4cfe6a314c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1739773512246/innovation.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "innovation",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Share Card",
+              "name": "Innovation Ad Type",
+              "type": "select",
+              "values": [
+                "Share Card",
+                "PGI Magazine",
+                "Native PGI",
+                "Smart Article"
+              ],
+              "difference": [],
+              "_id": "67504d4669a933b4bc913dff"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314950540/Native%20PGI%20Innovation_logo.png",
+              "type": "image",
+              "_id": "67504d4669a933b4bc913e00"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314950522/Share%20Card_logo.png",
+              "type": "image",
+              "_id": "67504d4669a933b4bc913e01"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314950526/PGI%20Magazine_logo.png",
+              "type": "image",
+              "_id": "67504d4669a933b4bc913e02"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314950515/Smart%20Article%20Innovativ%20ads_logo.png",
+              "type": "image",
+              "_id": "67504d4669a933b4bc913e03"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733314950489/Innovative%20PGI%20_logo.png",
+              "type": "image",
+              "_id": "67504d4669a933b4bc913e04"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733388372236/Dynamic%20Share%20card_logo.png",
+              "type": "image",
+              "_id": "6751685869a933b4bc91fc84"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.2662,
+              "discountedRate": 0.242,
+              "minimumBilling": 149999.828
+            }
+          },
+          "lastUpdated": "2025-07-14T10:12:00.606Z",
+          "description": "Innovation Ads on the Dailyhunt platform are creative and interactive ad formats designed to engage users in unique and impactful ways. The platform offers a variety of Innovation Ads, including Share Cards, Page Insert Magazines, Native Page Inserts, and Smart Articles. For more details about these ad options, please refer to the Detailed Dimension section",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "6750475143874fb4a875298d",
+          "name": "Polls",
+          "type": "Other Media",
+          "_template": "638edb096861ee230f59feba",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "<30MB for Static"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "990x505, 300x250, 600x600"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "polls",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Rapid Polls",
+              "name": "Poll Type",
+              "type": "select",
+              "values": [
+                "Rapid Polls",
+                "Brand Lift Study Polls"
+              ],
+              "difference": [],
+              "_id": "67504c45c33da0c2b674e80d"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733315592420/Polls%20ads_logo.png",
+              "type": "image",
+              "_id": "67504c45c33da0c2b674e80e"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733381304289/poll_logo.png",
+              "type": "image",
+              "_id": "67514cbb69a933b4bc91ddc0"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 255200,
+              "discountedRate": 232000,
+              "minimumBilling": 232000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:12:03.007Z",
+          "description": "Poll Ads on the Daily hunt platform enable advertisers to engage users through interactive polls within the content. There are two types of Poll Ads available: Rapid Poll and Brand Lift Study Poll. Rapid Poll Ads are quick, engaging polls that allow users to respond instantly, driving real-time feedback and increased engagement. Brand Lift Study Polls are survey-based ads designed to measure the impact of campaigns on brand awareness and user perception. For more details, please refer to the Detailed Dimension section",
+          "unit": "Per Poll"
+        },
+        {
+          "_id": "675047e569a933b4bc91294d",
+          "name": "Brand Engagement Package",
+          "type": "Other Media",
+          "_template": "675047a36ffbf6c2a37a1d7a",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "<30MB for Static"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "990x505, 300x250, 600x600, 600x800, 600x900, 960x1708"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "brand-engagement-package",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Video & Carousel",
+              "name": "Ad Type",
+              "type": "select",
+              "values": [
+                "Video & Carousel",
+                "Slideshow",
+                "Short Video",
+                "Product description",
+                "Branded Games",
+                "Smart Article"
+              ],
+              "difference": [],
+              "_id": "67504f1a69a933b4bc9146a2"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733316307054/Brand%20Engagement_logo.png",
+              "type": "image",
+              "_id": "67504f1a69a933b4bc9146a3"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.4477,
+              "discountedRate": 0.407,
+              "minimumBilling": 149999.84999999998
+            }
+          },
+          "lastUpdated": "2025-07-14T10:12:04.791Z",
+          "description": "Brand Engagement Formats refer to various advertising methods and strategies used to interact with and capture the attention of an audience we have different type of ad option available in this option for more details check Detailed Dimension section",
+          "unit": "Per Impression"
+        }
+      ],
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 360000000,
+          "formatted_value": "360M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: Publisher(November 2024) Data"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPC",
+            "CPM",
+            "Fixed"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Self and Managed"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English",
+            "Hindi",
+            "Assamese",
+            "Bengali",
+            "Bhojpuri",
+            "Gujarati",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Odia",
+            "Punjabi",
+            "Tamil",
+            "Telugu"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "News"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "logo": "https://tma-live.s3.amazonaws.com/medias/5aa1342189dd073a8c8f9eb4/1666004266184/Dailyhunt_logo.jpg",
+      "serviceTaxPercentage": 18,
+      "views": 24419,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>Dailyhunt is an Indian news aggregator that offers the latest news in 14 regional languages. Daily hunt was founded on 2011 by\u00a0Virendra Gupta.\u00a0With <b>over 125.9M monthly active users</b>, <b>Dailyhunt Advertising </b>has been helping companies grow their business by offering different types of ads that have proven successful in capturing customer attention. </p><p><strong>Daily Hunt Adverting </strong>presents a unique opportunity to reach the right target audience through a mix of the appropriate ad options, targeting, and presentation.\u00a0Around 25% target audience of <strong>Daily Hunt Ad</strong> uses the platform in the English language and 28% in the Hindi language, making it a good option for advertisers.<strong> Looking to Run Ads on Dailyhunt?</strong></p>",
+              "_id": "62d9371b09db31452526a66e",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Daily Hunt Advertisement</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Daily Hunt isn't just another news app\u2014it's India's digital bridge connecting urban aspirations with regional realities. From breaking news in Tamil to trending videos in Bengali, from political updates in Hindi to lifestyle content in Marathi, Daily Hunt (now evolved as Josh) reaches over 350 million users who consume content in their native languages. This makes it a cultural goldmine for brands aiming to penetrate Bharat\u2014India's authentic, diverse, and digitally awakening audience.</span></p><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">At The Media Ant, we recognize Daily Hunt as more than a content platform\u2014it's a trust ecosystem, a daily habit, a community connector. When users are actively consuming news, entertainment, and regional content, that's the perfect moment for your brand to establish genuine connections\u2014culturally relevant, locally resonant, and emotionally impactful.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What are the Benefits of Daily Hunt Advertising?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Daily Hunt offers brands an unprecedented opportunity to connect with India's massive regional audience during their most engaged content consumption moments. Here's why forward-thinking brands choose Daily Hunt advertising:</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. Massive Regional Language Reach</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With content in 15+ Indian languages including Hindi, Tamil, Telugu, Bengali, Marathi, and Gujarati, Daily Hunt helps brands communicate in the language of their target audience's heart\u2014driving deeper emotional connections and higher conversion rates.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. High-Intent News & Content Audience</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Users on Daily Hunt are actively seeking information, staying updated, and discovering trending content. This creates prime advertising moments when audiences are alert, engaged, and receptive to brand messages.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Tier 2 & Tier 3 City Dominance</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Daily Hunt excels in reaching audiences across smaller cities and towns\u2014Indore, Coimbatore, Kanpur, Nashik, and beyond. Perfect for brands expanding beyond metros into India's growing economic centers.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Cross-Format Advertising Opportunities</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">From native article placements to short video ads on Josh, sponsored content to display banners\u2014Daily Hunt offers diverse formats to match your campaign objectives and creative approach.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Trust-Based Content Environment</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Users trust Daily Hunt for reliable news and content, creating positive brand association opportunities. Your ads appear alongside credible journalism and trending entertainment, enhancing brand credibility.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What Types of Ads Can I Run on Daily Hunt?</b></span></h2><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. Native Content Advertising</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Branded articles and sponsored content that blend naturally with editorial content\u2014ideal for thought leadership, product education, and brand storytelling in regional languages.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Display Banner Ads</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">High-visibility banner placements across news feeds, article pages, and category sections\u2014excellent for brand awareness campaigns and product launches.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Video Ads on Josh Platform</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Short-form video advertisements integrated within Josh's entertainment content\u2014perfect for engaging younger demographics with creative, snackable brand content.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Push Notification Campaigns</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Targeted notifications delivered directly to user devices based on content interests, location, and behavior\u2014great for time-sensitive offers and event promotions.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Sponsored Stories & Articles</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Custom-written articles promoting your brand or product, published within relevant news categories\u2014building authority while driving awareness and consideration.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>6. Regional Festival & Event Integration</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Special advertising packages during regional festivals like Durga Puja in Bengal, Ganesh Chaturthi in Maharashtra, or local cultural events\u2014maximizing cultural relevance and engagement.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How Does Daily Hunt Advertising Work?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Daily Hunt's advertising ecosystem leverages advanced targeting capabilities combined with cultural insights to deliver contextually relevant brand experiences.</span></p><ul><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Demographics, language preferences, location (city/state), content interests (politics, sports, entertainment, business), and reading behavior patterns.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Content-Context Matching:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Ads are served alongside relevant content categories, ensuring your brand message aligns with user intent and content consumption mood.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Multi-Platform Delivery:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Daily Hunt app, Josh short video platform, mobile web, and integrated email newsletters for comprehensive reach.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Performance Tracking:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Detailed analytics including impressions, click-through rates, content engagement, regional performance breakdown, and conversion tracking for measurable campaign ROI.</span></p></li></ul><h2 dir=\"ltr\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How Much Does Daily Hunt Advertising Cost?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Daily Hunt advertising typically starts from \u20b93,00,000 for basic native content campaigns and can scale up to \u20b915,00,000+ for comprehensive multi-format campaigns including video ads on Josh platform. Pricing varies significantly based on target regions, languages, content categories, and campaign duration. Regional campaigns often offer better cost-effectiveness compared to metro-focused platforms.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What Factors Affect Daily Hunt Ad Costs?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Several strategic elements influence your Daily Hunt advertising investment:</span></p><ul><li dir=\"ltr\" style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><h3 dir=\"ltr\"><span style=\"background-color: transparent;font-size: 13pt;vertical-align: baseline;\"><b>Content Category Selection</b>: </span><span style=\"background-color: transparent;font-size: 12pt;vertical-align: baseline;\">Political news, cricket updates, and entertainment content typically have higher engagement and cost more than business or lifestyle categories.</span></h3></li><li dir=\"ltr\" style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Geographic Scope: </span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">State-wide campaigns in populous regions like Uttar Pradesh or Maharashtra cost more than focused city-level targeting in smaller markets.</span></h3></li><li dir=\"ltr\" style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Festival & Event Timing: </span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Advertising during major festivals (Diwali, Eid), elections, IPL season, or regional celebrations attracts premium pricing due to increased engagement.</span></h3></li><li dir=\"ltr\" style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ad Format Complexity: </span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Video ads on Josh platform or interactive sponsored content cost more than standard display banners or native text articles.</span></h3></li><li dir=\"ltr\" style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Campaign Performance: </span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Well-performing creatives with high engagement rates can reduce overall costs through improved campaign efficiency and platform algorithm favor.</span></h3></li></ul><h2 dir=\"ltr\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How to Advertise on Daily Hunt?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With The Media Ant's expertise, launching effective Daily Hunt campaigns becomes strategically simple and culturally intelligent.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 1: Audience & Language Strategy</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Define your target regions, preferred languages, demographic segments, and cultural nuances that will shape your campaign messaging and creative approach.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 2: Content Format Planning</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Select optimal ad formats\u2014native articles, display ads, video content, or integrated sponsorships\u2014based on your objectives, budget, and audience preferences.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 3: Creative Localization</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Develop culturally relevant creatives in appropriate regional languages, ensuring messaging resonates with local values, traditions, and communication styles.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 4: Campaign Deployment</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Execute seamless campaign launch across Daily Hunt and Josh platforms, with proper tracking implementation and real-time performance monitoring.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 5: Performance Analysis</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Receive comprehensive reports covering regional performance, language-wise engagement, content category effectiveness, and ROI metrics for data-driven optimization.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Why Partner with The Media Ant for Daily Hunt Advertising?</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Regional Market Expertise:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Deep understanding of India's diverse cultural and linguistic landscape</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Content Strategy Mastery:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Proven experience in creating engaging regional content that drives results</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Data-Driven Localization:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Advanced targeting strategies optimized for regional audiences and cultural preferences</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Trusted by Leading Brands:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Successfully managed campaigns for FMCG, fintech, e-commerce, and education brands across Tier 2/3 cities</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>End-to-End Campaign Management:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>From cultural insights to performance analysis, we handle every aspect</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Whether you're launching a product in Tamil Nadu, expanding financial services in Uttar Pradesh, or building brand awareness across multiple states, Daily Hunt advertising connects your brand with India's authentic, engaged, and growing digital audience. From breaking news moments to entertainment breaks\u2014place your brand where India actually lives, thinks, and decides.</span></p><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">From regional languages to national impact\u2014let's amplify your brand's voice across India's diverse digital landscape.</span></p><p dir=\"ltr\"><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact The Media Ant</span></a><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to launch your Daily Hunt advertising campaign and connect with Bharat's digital heartland.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Frequently Asked Questions</b></span></h2><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1) What is the minimum budget for Daily Hunt advertising?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The minimum budget for Daily Hunt advertising typically starts from \u20b93,00,000 for basic native content campaigns. However, smaller regional campaigns can sometimes be accommodated with budgets starting from \u20b91,50,000, especially for specific state or language targeting.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2) How much does it cost to advertise on Daily Hunt compared to Facebook or Google?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Daily Hunt advertising generally offers 30-40% better cost-per-engagement for regional audiences compared to Facebook or Google Ads. While Facebook might cost \u20b92-5 per click for regional targeting, Daily Hunt can deliver quality engagement at \u20b91.5-3 per click, especially in Tier 2/3 cities.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3) Which languages are available for Daily Hunt advertising?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Daily Hunt supports advertising in 15+ Indian languages including Hindi, English, Tamil, Telugu, Bengali, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Odia, Assamese, and several other regional languages. Content can be targeted to specific linguistic audiences for better engagement.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4) How effective is Daily Hunt advertising for reaching rural audiences?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Daily Hunt is highly effective for rural and semi-urban reach, with over 60% of its user base coming from Tier 2, Tier 3, and rural areas. The platform's vernacular content approach makes it particularly powerful for FMCG, agriculture, banking, and education brands targeting rural India.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5) What are the best performing ad formats on Daily Hunt?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Native sponsored articles typically perform best on Daily Hunt, followed by contextual banner ads within relevant news categories. Video ads on Josh platform show highest engagement rates for consumer brands, while push notifications work exceptionally well for time-sensitive offers and app downloads.</span></p>",
+              "_id": "62e8d06225ce9c4ba6c6cd3d",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "6082cf4f1a88fb50b7564e73",
+          "heading": ""
+        }
+      ],
+      "toolName": "digital",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 76,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 24,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "12-15",
+                  "value": 1
+                },
+                {
+                  "name": "16-19",
+                  "value": 16
+                },
+                {
+                  "name": "20-29",
+                  "value": 34
+                },
+                {
+                  "name": "30-39",
+                  "value": 15
+                },
+                {
+                  "name": "40-49",
+                  "value": 11
+                },
+                {
+                  "name": "50+",
+                  "value": 23
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Maharashtra",
+                  "value": 12
+                },
+                {
+                  "name": "Karnataka",
+                  "value": 8
+                },
+                {
+                  "name": "Tamil Nadu",
+                  "value": 8
+                },
+                {
+                  "name": "Gujarat",
+                  "value": 7
+                },
+                {
+                  "name": "Telangana",
+                  "value": 7
+                },
+                {
+                  "name": "West Bengal",
+                  "value": 6
+                },
+                {
+                  "name": "Kerala",
+                  "value": 4
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "State Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 19
+                },
+                {
+                  "name": "Mid",
+                  "value": 38
+                },
+                {
+                  "name": "Low",
+                  "value": 43
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Income Level Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "East",
+                  "value": 63
+                },
+                {
+                  "name": "West",
+                  "value": 47
+                },
+                {
+                  "name": "North",
+                  "value": 43
+                },
+                {
+                  "name": "South",
+                  "value": 39
+                }
+              ]
+            }
+          ],
+          "title": "User",
+          "subTitle": "Region Wise Distribution"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Bajaj Electronics",
+              "hyperLink": ""
+            },
+            {
+              "value": "Flipkart",
+              "hyperLink": ""
+            },
+            {
+              "value": "Oppo",
+              "hyperLink": ""
+            },
+            {
+              "value": "Myntra",
+              "hyperLink": ""
+            },
+            {
+              "value": "Amazon Prime",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Royal Enfield",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1710825035966-royal+enfield.pptx"
+            },
+            {
+              "value": "Asian Paints",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1710825111118-asian%20paints.pptx"
+            },
+            {
+              "value": "Gillette",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1710825178991-gillate.pptx"
+            },
+            {
+              "value": "Google",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1710825232046-google.pptx"
+            },
+            {
+              "value": "Kalyan Jewellers",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1710825299410-kalyan.pptx"
+            },
+            {
+              "value": "Sanofi",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1733373815259/Sanofi.png"
+            },
+            {
+              "value": "Nerolac",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1733373815470/Nerolac.png"
+            },
+            {
+              "value": "Amazon",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1733373815516/Amazon.png"
+            },
+            {
+              "value": "Betway",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1733373815562/Betway.png"
+            }
+          ],
+          "title": "Case Studies"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "States in %",
+              "stats": [
+                {
+                  "name": "Uttar Pradesh",
+                  "value": 9
+                },
+                {
+                  "name": "Bihar",
+                  "value": 7
+                },
+                {
+                  "name": "Madhya Pradesh",
+                  "value": 5
+                },
+                {
+                  "name": "Rajasthan",
+                  "value": 5
+                },
+                {
+                  "name": "Andhra Pradesh",
+                  "value": 3
+                },
+                {
+                  "name": "Punjab",
+                  "value": 2
+                },
+                {
+                  "name": "Haryana",
+                  "value": 2
+                },
+                {
+                  "name": "Odisha",
+                  "value": 2
+                },
+                {
+                  "name": "Himachal Pradesh",
+                  "value": 1
+                },
+                {
+                  "name": "Assam",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "User",
+          "subTitle": "Other Area Covered"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In Minutes",
+              "stats": [
+                {
+                  "name": "Per Day",
+                  "value": 50
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Average Time Spent"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Tier 1",
+                  "value": 30
+                },
+                {
+                  "name": "Tier 2",
+                  "value": 38
+                },
+                {
+                  "name": "Tier 3",
+                  "value": 22
+                },
+                {
+                  "name": "Tier 4",
+                  "value": 10
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Tier Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Hindi",
+                  "value": 28
+                },
+                {
+                  "name": "English",
+                  "value": 25
+                },
+                {
+                  "name": "Telugu",
+                  "value": 10
+                },
+                {
+                  "name": "Tamil",
+                  "value": 8
+                },
+                {
+                  "name": "Kannada",
+                  "value": 6
+                },
+                {
+                  "name": "Malayalam",
+                  "value": 5
+                },
+                {
+                  "name": "Bangla",
+                  "value": 5
+                },
+                {
+                  "name": "Marathi",
+                  "value": 5
+                },
+                {
+                  "name": "Gujarati",
+                  "value": 4
+                },
+                {
+                  "name": "Others",
+                  "value": 2
+                },
+                {
+                  "name": "Punjabi",
+                  "value": 1
+                },
+                {
+                  "name": "Odia",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Language Wise Distribution"
+        }
+      ],
+      "_mediaOptions": [],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/dailyhunt-advertising/media-kit-DailyHunt+Media+Deck_FY+2024+%281%29.pdf",
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "News",
+      "content": "<p>Dailyhunt curates content from various sources\u00a0and presents them in a personalized feed, based on interests and location. Available in 14 Indian languages and English, Dailyhunt is accessible to a wide audience and ads with them help with specific demographic and multiple languages targeting delivering high impact. Dailyhunt Ads improve credibility and brand awareness to an engaged user base.</p>",
+      "relatedMedias": [
+        {
+          "_id": "560489d38ead0ee770f60932",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f60932/1719985820886/Untitled%20design%20%2816%29_logo.png",
+          "name": "Times of India",
+          "urlSlug": "times-of-india-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "560489d38ead0ee770f608ee",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f608ee/1719999172720/Untitled%20design%20%2853%29_logo.png",
+          "name": "Hindustan Times",
+          "urlSlug": "hindustan-times-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "560489d38ead0ee770f6095b",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f6095b/1719996403804/Untitled%20design%20%2845%29_logo.png",
+          "name": "Economic Times",
+          "urlSlug": "economic-times-advertising",
+          "toolName": "digital"
+        }
+      ],
+      "title": "Dailyhunt Advertising Cost",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "Dailyhunt Advertising Cost | Dailyhunt Ads | Advertise On Dailyhunt",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Dailyhunt at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Dailyhunt ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

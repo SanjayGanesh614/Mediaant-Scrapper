@@ -1,0 +1,3621 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55e986da8ead0e42788b4c16",
+      "artWorkFormats": [],
+      "geography": [
+        {
+          "country": "India",
+          "region": "West India",
+          "state": "Maharashtra",
+          "city": "Mumbai",
+          "pincode": "400037"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Times Of India, Main Mumbai, English",
+        "newspapers",
+        1701,
+        "Mumbai",
+        "English",
+        "Daily",
+        "General Interests",
+        "India",
+        "West India",
+        "Maharashtra",
+        "400037",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "newspaper",
+        "Fixed Size",
+        "Pointer Ad",
+        "Jacket",
+        "Skybus",
+        "Custom Sized Ads",
+        "Classified ads",
+        "Advertorial",
+        "Obituary Ad",
+        "General Interest",
+        "Public Notice",
+        "MH",
+        "IN",
+        "Recruitment  Ad",
+        "Quarter Page",
+        "Half Page",
+        "Full Page",
+        "Recruitment Ads",
+        1701
+      ],
+      "tables": [],
+      "urlSlug": "times-of-india-mumbai-english-advertising",
+      "editionName": "Mumbai",
+      "mediaOptions": [
+        {
+          "_id": "5b3093551b10d6297648fd89",
+          "name": "Pointer Ads",
+          "type": "Other Media",
+          "_template": "5901986c8ead0efa2db115e7",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 4
+                },
+                {
+                  "key": "Height",
+                  "value": 5
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place",
+              "required": true
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            }
+          ],
+          "urlSlug": "pointer-ads",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1676273721577/Pointer%20TOI_logo.png",
+              "type": "image",
+              "_id": "63e9e8d641c7ef4d27a456da"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "615548838e979016e6eea5d3",
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "_id": "616fdcda830900261fbdd2b5",
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)"
+            },
+            {
+              "_id": "6178f6e906b5707697dafbef",
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "_id": "6178f6e906b5707697dafbf0",
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once"
+            },
+            {
+              "_id": "615548838e979016e6eea5d7",
+              "key": "Creative Dimension Width",
+              "type": "string",
+              "value": "5"
+            },
+            {
+              "_id": "615548838e979016e6eea5d8",
+              "key": "Creative Dimension Height",
+              "type": "string",
+              "value": "5"
+            },
+            {
+              "_id": "6178f6e906b5707697dafbf3",
+              "key": "Creative Dimension Unit",
+              "type": "string",
+              "value": "cm"
+            },
+            {
+              "_id": "6178f6e906b5707697dafbf4",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF/X1a"
+            },
+            {
+              "_id": "616fdcda830900261fbdd2bb",
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 193300,
+              "discountedRate": 173970,
+              "minimumBilling": 5219100
+            }
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/newspaper/1566393516771/pointerAd.png",
+          "description": "Pointer Ads are small-sized ads that are 20cm in size and appear on the front page. Pointer Ads must have a minimum of 30 inserts.",
+          "unit": "Per Insert"
+        },
+        {
+          "_id": "5b3093551b10d6297648fd8b",
+          "name": "Skybus",
+          "type": "Other Media",
+          "_template": "597731761732242c8aa872fa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications: Newspaper:",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 32.9
+                },
+                {
+                  "key": "Height",
+                  "value": 5
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/X1a"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live.  No creative work will be done on Saturday and Sunday."
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place",
+              "required": true
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            }
+          ],
+          "urlSlug": "skybus",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1660907127344/skybus_logo.jpg",
+              "type": "image",
+              "_id": "62ff6e7a2160055e79959627"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2,
+              "_id": "6155481a8e979016e6eea5c8"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)",
+              "_id": "616fdcbc830900261fbdd2a6"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "6178f72fa17ab57687fc6336"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once",
+              "_id": "6178f72fa17ab57687fc6337"
+            },
+            {
+              "key": "Creative Dimension Width",
+              "type": "string",
+              "value": "33",
+              "_id": "6155481a8e979016e6eea5cc"
+            },
+            {
+              "key": "Creative Dimension Height",
+              "type": "string",
+              "value": "5",
+              "_id": "6155481a8e979016e6eea5cd"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "cm",
+              "_id": "6178f72fa17ab57687fc633a"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF/X1a",
+              "_id": "6178f72fa17ab57687fc633b"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "616fdcbc830900261fbdd2ac"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 6506478,
+              "discountedRate": 1953412,
+              "minimumBilling": 1953412
+            }
+          },
+          "lastUpdated": "2021-07-27T08:08:21.325Z",
+          "description": "Skybus Ads are displayed below the Newspaper Masthead as a fixed-size horizontal advertisement.",
+          "unit": "Per Insert"
+        },
+        {
+          "_id": "5b3093551b10d6297648fd8c",
+          "name": "Custom Sized Ads",
+          "type": "Popular Media",
+          "_template": "598b25798ead0ece148b4567",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification: Newspaper:",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 4
+                },
+                {
+                  "key": "Height",
+                  "value": 5
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/X1a"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here](https://dl.themediaant.com/drive/62fcd8502160055e799567be) to view possible Ad dimensions"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Restrictions",
+              "value": "The minimum Ad size for any page is 20sqcm (4 W X 5 H) and Front page is 240sqcm (12 W X 20 H)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live.  No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            }
+          ],
+          "urlSlug": "custom-sized-ads",
+          "variablePricingUnits": [
+            {
+              "name": "Width",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "5e86b96dc704162c03406c89",
+              "min": 4,
+              "show": false
+            },
+            {
+              "name": "Height",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "5e86b96dc704162c03406c8a",
+              "min": 5,
+              "show": false
+            },
+            {
+              "defaultValue": "Any Page",
+              "name": "Page Number",
+              "type": "select",
+              "values": [
+                "Any Page",
+                "Page 1",
+                "Page 3",
+                "Last Page"
+              ],
+              "difference": [],
+              "_id": "5e86b96dc704162c03406c88",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1612267662480/1_logo.jpg",
+              "type": "image",
+              "_id": "601940aac522cc33f7480841"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1612267662451/2_logo.jpg",
+              "type": "image",
+              "_id": "601940aac522cc33f7480842"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1612267662442/3_logo.jpg",
+              "type": "image",
+              "_id": "601940aac522cc33f7480843"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2,
+              "_id": "615544208e979016e6eea429"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)",
+              "_id": "616fdb8bb193fa260f28f916"
+            },
+            {
+              "key": "First Proof of Execution",
+              "type": "number",
+              "value": 1,
+              "_id": "615544208e979016e6eea42b"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Daily",
+              "_id": "615544208e979016e6eea42c"
+            },
+            {
+              "key": "Creative Dimension Width",
+              "type": "string",
+              "value": "4",
+              "_id": "615544208e979016e6eea42d"
+            },
+            {
+              "key": "Creative Dimension Height",
+              "type": "string",
+              "value": "5",
+              "_id": "615544208e979016e6eea42e"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "Cm",
+              "_id": "615544208e979016e6eea42f"
+            },
+            {
+              "key": "Campaign Report Cadence",
+              "type": "string",
+              "value": "Daily",
+              "_id": "615544208e979016e6eea431"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "616fdb8bb193fa260f28f91d"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Custom Sized Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Custom-sized newspaper advertisements offer businesses the flexibility to choose an ad space that best suits their messaging, budget, and design preferences. Unlike fixed ad sizes like full-page or half-page, custom-sized ads can be tailored to specific dimensions\u2014whether vertical, horizontal, or modular\u2014based on the content and creative layout. These ads are ideal for businesses that want a strategic presence in the newspaper without committing to standard ad formats.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">In a city like {{location}}, where newspaper readership is diverse and widespread, custom-sized ads allow advertisers to engage specific audiences while controlling costs. Whether you want to highlight a seasonal offer, retail promotion, or an upcoming event, these ad formats provide the right balance between visibility and affordability.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">By leveraging custom-sized ad placements in top publications, advertisers can maximize ROI by ensuring their message reaches readers without overspending. These ads are commonly placed in inner pages, classifieds, or supplements, depending on the objective.</span></p><h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Custom Sized Ad Cost</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of a custom-sized ad in {{name}} typically starts from around \u20b910,000 and can go up to \u20b93,00,000 or more, depending on the ad dimensions, page position, publication popularity, and day of the week. Since pricing is based on the area occupied (measured in sq. cm), smaller ads cost less, while larger custom-sized ads with premium placement cost more. For a precise quote and to plan your campaign effectively in {{location}}, you can consult an\u00a0</span><a href=\"https://www.themediaant.com/\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">experienced media agency like The Media Ant</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">, which can help you choose the optimal size and placement based on your goals and budget.</span></p>",
+            "metaTags": {
+              "description": "Find the best pricing for {{name}} custom sized ads and explore top advertising options.Explore now to find better deals.",
+              "title": "{{name}} Custom Sized Ads | {{name}} Custom Sized Ads Cost"
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 5640,
+              "discountedRate": 4512,
+              "minimumBilling": 90240
+            }
+          },
+          "lastUpdated": "2023-08-10T12:44:32.208Z",
+          "description": "Custom Sized Ads are display advertisements that are showcased in newspapers as per the advertiser's requirement. These ads are customizable based on the advertiser's budget and are displayed on the front page, third page, back page, and any pages. Custom Sized Ads have a minimum size of approx. 240sq.cm on the front page and approx. 20sq. cm on all other pages.",
+          "unit": "Per Sq Cm"
+        },
+        {
+          "_id": "5c20c134839eea08a12d19ad",
+          "name": "Display Classified Ads",
+          "type": "Other Media",
+          "_template": "5c208dd639d08b044f7f7a6e",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications: Newspaper:",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/X1a"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Single column classified display",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 3
+                },
+                {
+                  "key": "Height",
+                  "value": 5
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Double column classified display",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 6.34
+                },
+                {
+                  "key": "Height",
+                  "value": 5
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live.  No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            }
+          ],
+          "urlSlug": "display-classified-ads",
+          "variablePricingUnits": [
+            {
+              "name": "Width",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "5d19a4ba5f1591361f9aacd8",
+              "max": 3,
+              "min": 3
+            },
+            {
+              "name": "Height",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "5d19a4ba5f1591361f9aacd7",
+              "min": 5,
+              "max": 48
+            },
+            {
+              "defaultValue": "Any Page",
+              "name": "Page Number",
+              "type": "select",
+              "values": [
+                "Any Page"
+              ],
+              "difference": [],
+              "_id": "5d19a4ba5f1591361f9aacdb"
+            },
+            {
+              "defaultValue": "Public Notice",
+              "name": "Product Category",
+              "type": "select",
+              "values": [
+                "Public Notice",
+                "Education",
+                "Services",
+                "Business",
+                "Appointment"
+              ],
+              "difference": [],
+              "_id": "5d19a4ba5f1591361f9aacda"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1689161263931/Display%20classified%20ads_logo.jpg",
+              "type": "image",
+              "_id": "64ae8e3739e80624f19fd6f9"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "616fde2f830900261fbdd3f6",
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "_id": "616fde2f830900261fbdd3f7",
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)"
+            },
+            {
+              "_id": "6178f77006b5707697dafbfe",
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "_id": "6178f77006b5707697dafbff",
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once"
+            },
+            {
+              "_id": "616fde2f830900261fbdd3f9",
+              "key": "Creative Dimension Unit",
+              "type": "string",
+              "value": "cm"
+            },
+            {
+              "_id": "616fde2f830900261fbdd3fa",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF/X1a"
+            },
+            {
+              "_id": "616fde2f830900261fbdd3fb",
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 400,
+              "discountedRate": 380,
+              "minimumBilling": 5700
+            }
+          },
+          "lastUpdated": "2024-06-18T10:51:47.109Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/newspaper/1566393467495/publicNoticeAndTender.png",
+          "description": "Classified Ads are cost-effective advertising options that appear on the \"Classified Ads\" page. Classified Ads are offered as both Text Classified Ads and Display Classified Ads. Display Classified Ads will include pictures as well as texts, and can be divided into single-column or double-column ads. In Display Classified Ads, you can customize the logo, colour, and font to make it more engaging for the reader, however, no customization can be made to the size. These ads will include various advertisements related to Education, Business, Property, Recruitment and more.",
+          "unit": "Per Sq Cm"
+        },
+        {
+          "_id": "5c2603a7a02781163aea08fb",
+          "name": "Advertorial",
+          "type": "Other Media",
+          "_template": "5c25d9e3a02781163aea0296",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications: Newspaper:",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 4
+                },
+                {
+                  "key": "Height",
+                  "value": 5
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/X1a"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            }
+          ],
+          "urlSlug": "advertorial",
+          "variablePricingUnits": [
+            {
+              "name": "Width",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "5d19a4ba5f1591361f9aaccf",
+              "max": 33,
+              "min": 4
+            },
+            {
+              "name": "Height",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "5d19a4ba5f1591361f9aacce",
+              "max": 52,
+              "min": 5
+            },
+            {
+              "defaultValue": "Any Page",
+              "name": "Page Number",
+              "type": "select",
+              "values": [
+                "Any Page",
+                "Page 1",
+                "Last Page",
+                "Page 3"
+              ],
+              "difference": [],
+              "_id": "5d19a4ba5f1591361f9aacd1"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1676273756300/Advetorial%20%20toi_logo.png",
+              "type": "image",
+              "_id": "63e9e8d641c7ef4d27a45716"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "61667b5adf8ada16d69fe0d0",
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "_id": "616fddd9830900261fbdd3ea",
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)"
+            },
+            {
+              "_id": "6178f79aa17ab57687fc6346",
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "_id": "6178f79aa17ab57687fc6347",
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once"
+            },
+            {
+              "_id": "61667b5adf8ada16d69fe0d3",
+              "key": "Creative Dimension Unit",
+              "type": "string",
+              "value": "cm"
+            },
+            {
+              "_id": "61667b5adf8ada16d69fe0d4",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF/X1a"
+            },
+            {
+              "_id": "616fddd9830900261fbdd3ee",
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 11280,
+              "discountedRate": 10716,
+              "minimumBilling": 214320
+            }
+          },
+          "lastUpdated": "2023-08-10T12:44:31.344Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/newspaper/1566393470263/anyPage.png",
+          "description": "Advertorials are displayed as informative content about a product in the style of an editorial or article. In the top right corner of the advertising layout, the word 'Advertorial' will most likely be printed out and it is customizable.",
+          "unit": "Per Sq Cm"
+        },
+        {
+          "_id": "5d5f810fc3ab7e785b1aca04",
+          "name": "Obituary Ads",
+          "type": "Other Media",
+          "_template": "5d5f7f17c3ab7e785b1ac95e",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification: Newspaper",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 6
+                },
+                {
+                  "key": "Height",
+                  "value": 8
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/X1a"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            }
+          ],
+          "urlSlug": "obituary-ads",
+          "variablePricingUnits": [
+            {
+              "name": "Width",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "6450b9270e8f1e188cbf3c90",
+              "min": 6,
+              "max": 20
+            },
+            {
+              "name": "Height",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "6450b9270e8f1e188cbf3c91",
+              "min": 8,
+              "max": 26
+            },
+            {
+              "defaultValue": "Any Page",
+              "name": "Page Number",
+              "type": "select",
+              "values": [
+                "Any Page"
+              ],
+              "difference": [],
+              "_id": "5d5f810fc3ab7e785b1aca06",
+              "showName": "Page Number"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1689163717311/obituary%20ad%20new_logo_logo.avif",
+              "type": "image",
+              "_id": "64ae97dcb73b7524df558043"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "616fddbc830900261fbdd3db",
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "_id": "616fddbc830900261fbdd3dc",
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)"
+            },
+            {
+              "_id": "6178f7c206b5707697dafc05",
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "_id": "6178f7c206b5707697dafc06",
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once"
+            },
+            {
+              "_id": "616fddbc830900261fbdd3de",
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "cm"
+            },
+            {
+              "_id": "616fddbc830900261fbdd3df",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF/X1a"
+            },
+            {
+              "_id": "616fddbc830900261fbdd3e0",
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 1070,
+              "discountedRate": 963,
+              "minimumBilling": 46224
+            }
+          },
+          "lastUpdated": "2023-08-10T12:44:30.920Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Obituary Ads in the Times of India are displayed to announce the death of a person or to showcase their remembrance.",
+          "unit": "Per Sq Cm"
+        },
+        {
+          "_id": "5f69a49d7bca353ce6f29ad5",
+          "name": "Public Notice",
+          "type": "Other Media",
+          "_template": "5f6991377bca353ce6f28f63",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 4
+                },
+                {
+                  "key": "Height",
+                  "value": 5
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/X1a"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            }
+          ],
+          "urlSlug": "public-notice",
+          "variablePricingUnits": [
+            {
+              "name": "Width",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "5f6991377bca353ce6f28f65",
+              "min": 4,
+              "show": false,
+              "max": 33
+            },
+            {
+              "name": "Height",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "5f6991377bca353ce6f28f66",
+              "min": 5,
+              "max": 52
+            },
+            {
+              "defaultValue": "Any Page",
+              "name": "Page Number",
+              "type": "select",
+              "values": [
+                "Any Page"
+              ],
+              "difference": [],
+              "_id": "5f6991377bca353ce6f28f67"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1676273822768/public%20notice_logo_logo.png",
+              "type": "image",
+              "_id": "63e9e8d641c7ef4d27a45725"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "6156b2118e979016e6eeed42",
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "_id": "616fdd67b193fa260f28fb16",
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)"
+            },
+            {
+              "_id": "6178f7ee06b5707697dafc2a",
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "_id": "6178f7ee06b5707697dafc2b",
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once"
+            },
+            {
+              "_id": "6156b2118e979016e6eeed45",
+              "key": "Creative Dimension Width",
+              "type": "string",
+              "value": "4"
+            },
+            {
+              "_id": "6156b2118e979016e6eeed46",
+              "key": "Creative Dimension Height",
+              "type": "string",
+              "value": "5"
+            },
+            {
+              "_id": "6156b2118e979016e6eeed47",
+              "key": "Creative Dimension Unit",
+              "type": "string",
+              "value": "cm"
+            },
+            {
+              "_id": "6156b2118e979016e6eeed48",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF/X1a"
+            },
+            {
+              "_id": "616fdd67b193fa260f28fb1c",
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)"
+            },
+            {
+              "_id": "618a433aa17ab57687feb122",
+              "key": "Ad Type",
+              "type": "string",
+              "value": "Image"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 4280,
+              "discountedRate": 4066,
+              "minimumBilling": 81320
+            }
+          },
+          "lastUpdated": "2023-08-10T12:44:30.492Z",
+          "description": "Public Notice Ads are government notices, tenders, announcements and more that can be displayed on any page. The minimum ad size for Public Notice Ads is likely to be 20sq. cm and it is customizable.",
+          "unit": "Per Sq Cm"
+        },
+        {
+          "_id": "61553d198e979016e6eea2dd",
+          "name": "Quarter Page",
+          "type": "Popular Media",
+          "_template": "615445888e979016e6ee709c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications: Newspaper:",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 16
+                },
+                {
+                  "key": "Height",
+                  "value": 25
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/X1a"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Restrictions",
+              "value": "The popular Ad size dimension is (16 W X 25 H) 400sqcm. Possible Ad size dimension is (20 W X 20 H)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            }
+          ],
+          "urlSlug": "quarter-page",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Any Page",
+              "name": "Page Number",
+              "type": "select",
+              "values": [
+                "Any Page",
+                "Page 1",
+                "Page 3",
+                "Last Page"
+              ],
+              "difference": [],
+              "_id": "615445888e979016e6ee709e"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659331135686/quarter%20page%20ad%20%281%29_logo.png",
+              "type": "image",
+              "_id": "62e7624399fd5f245f3ee9ec"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2,
+              "_id": "61553e6b8e979016e6eea337"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)",
+              "_id": "616fdc9d830900261fbdd297"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "6178e5aea17ab57687fc5e15"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once",
+              "_id": "6178e5aea17ab57687fc5e16"
+            },
+            {
+              "key": "Creative Dimension Width",
+              "type": "string",
+              "value": "4",
+              "_id": "615540bedf8ada16d69374b7"
+            },
+            {
+              "key": "Creative Dimension Height",
+              "type": "string",
+              "value": "5",
+              "_id": "615540bedf8ada16d69374b8"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "cm",
+              "_id": "6156a912df8ada16d693b91d"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF/X1a",
+              "_id": "6156a912df8ada16d693b91e"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "616fdc9d830900261fbdd29e"
+            },
+            {
+              "key": "Ad Type",
+              "type": "string",
+              "value": "Image",
+              "_id": "618a3c1ba17ab57687fea61d"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Quarter Page Ads</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">A quarter-page newspaper advertisement is a compact yet effective way to communicate your brand message to a wide audience. These ads typically cover 25% of a newspaper page and are ideal for small to mid-sized businesses looking to promote offers, announce events, or build brand visibility without a large media spend.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">In cities like {{location}}, where print media continues to have strong readership, quarter-page ads provide a cost-effective advertising solution. Despite their smaller size, they offer enough space for a creative design and clear messaging that can make a lasting impression.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">By opting for quarter-page advertising in trusted publications, you gain access to engaged readers while keeping your budget in check. This ad size is perfect for targeted campaigns, festive promotions, and regional advertising.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Quarter Page Ad Cost</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><span style=\"background-color: transparent;font-size: 11pt;vertical-align: baseline;\">The cost of a quarter-page advertisement in {{name}} generally ranges from \u20b915,000 to \u20b92,00,000, depending on the publication\u2019s circulation, ad position, and the day of the week. Ads on high-visibility pages or in top-tier newspapers may be priced higher. To get an accurate estimate and plan your media strategy in {{location}}, it\u2019s recommended to work with a media agency like </span><a href=\"https://www.themediaant.com/\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The Media Ant</span></a><span style=\"background-color: transparent;font-size: 11pt;vertical-align: baseline;\">, which can help you optimize your ad spend and maximize reach.</span></span></p><p></p>",
+            "metaTags": {
+              "title": "{{name}} Quarter Page Ads | {{name}} Quarter Page Ads Cost",
+              "description": "Find the best pricing for {{name}} quarter page ads and explore top advertising options.Explore now to find better deals."
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2256000,
+              "discountedRate": 902400,
+              "minimumBilling": 902400
+            }
+          },
+          "lastUpdated": "2023-08-10T12:44:29.989Z",
+          "description": "Times of India Quarter Page Ads are display ads that will cover a quarter (1/4 ) of the newspaper. Quarter Page Ads will take up approx. 400sq. cm for ad space.",
+          "unit": "Per Insert"
+        },
+        {
+          "_id": "61553d298e979016e6eea2de",
+          "name": "Half Page",
+          "type": "Popular Media",
+          "_template": "6154491e8e979016e6ee712b",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/X1a"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Restrictions",
+              "value": "The maximum height for vertical half-page in front page is 48 sqcm and it is due to the presence of newspaper masthead"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            }
+          ],
+          "urlSlug": "half-page",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Any Page",
+              "name": "Page Number",
+              "type": "select",
+              "values": [
+                "Any Page",
+                "Page 1",
+                "Page 3",
+                "Last Page"
+              ],
+              "difference": [],
+              "_id": "6154491e8e979016e6ee712d"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659438017782/half%20page%20ad2%20%282%29_logo.png",
+              "type": "image",
+              "_id": "62e903cbde2f534bb8830543"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1675922849407/half%20vert_logo.jpg",
+              "type": "image",
+              "_id": "63e48da3969d7007ce345a48"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2,
+              "_id": "6155415edf8ada16d69374cb"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)",
+              "_id": "616fdc75830900261fbdd284"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "6178e5df06b5707697daf9bb"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once",
+              "_id": "6178e5df06b5707697daf9bc"
+            },
+            {
+              "key": "Creative Dimension Width",
+              "type": "string",
+              "value": "33",
+              "_id": "6155415edf8ada16d69374cf"
+            },
+            {
+              "key": "Creative Dimension Height",
+              "type": "string",
+              "value": "25",
+              "_id": "6155415edf8ada16d69374d0"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "cm",
+              "_id": "6156a5018e979016e6eee9fd"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF/X1a",
+              "_id": "6156a5018e979016e6eee9fe"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "616fdc75830900261fbdd28b"
+            },
+            {
+              "key": "Ad Type",
+              "type": "string",
+              "value": "Image",
+              "_id": "618a3c2ba17ab57687fea62c"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Half Page Ads</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">A half-page newspaper advertisement in a leading publication is a smart and impactful way to reach a broad audience. These ads typically occupy 50% of a newspaper page\u2014either in a horizontal or vertical layout\u2014offering ample space for creative messaging and visuals. Half-page ads are widely used for promoting seasonal sales, announcing product launches, or running brand awareness campaigns.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">In cities like {{location}}, where newspaper readership is still significant, half-page ads can help businesses stand out and connect with a wide range of consumers. This ad format is especially effective for advertisers who want a high-visibility presence but with more budget flexibility compared to full-page ads.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">By choosing half-page advertising in well-known publications, you can deliver your message with clarity and impact\u2014reaching an attentive audience through both local and national print media.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Half Page Ad Cost</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of a half-page advertisement in {{name}} typically ranges from \u20b930,000 to \u20b95,00,000, depending on factors such as the newspaper\u2019s reach, the placement of the ad (inner page or back page), and the day of publication. Premium positions may come at a higher price. For a more tailored estimate, it's best to consult with a </span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">media agency like The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, which can help you plan your ad campaign based on your budget and marketing goals in {{location}}.</span></p>",
+            "metaTags": {
+              "title": "{{name}} Half Page Ads | {{name}} Half Page Ads Cost",
+              "description": "Find the best pricing for {{name}} half-page ads and explore top advertising options.Explore now to find better deals."
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 4653000,
+              "discountedRate": 1488960,
+              "minimumBilling": 1488960
+            }
+          },
+          "lastUpdated": "2025-04-03T11:45:57.346Z",
+          "description": "Times of India Half Page Ads will cover half of the page and can be displayed on any page of the newspaper. Half Page Ads can be placed either horizontally or vertically across the page and have a total area of approx. 823 sq. cm of ad space. Compared to Quater Page Ads, Half Page Ads will have more ad space, in which advertisers can customize the content and make them eye-catching to the audience.",
+          "unit": "Per Insert"
+        },
+        {
+          "_id": "61553d348e979016e6eea2df",
+          "name": "Full Page",
+          "type": "Premium Media",
+          "_template": "61544a468e979016e6ee7161",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification:",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 32.9
+                },
+                {
+                  "key": "Height",
+                  "value": 52.5
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/X1a"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            }
+          ],
+          "urlSlug": "full-page",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Any Page",
+              "name": "Page Number",
+              "type": "select",
+              "values": [
+                "Any Page",
+                "Page 3",
+                "Last Page"
+              ],
+              "difference": [],
+              "_id": "61544a468e979016e6ee7163"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1682584846112/full%20page_logo_logo.png",
+              "type": "image",
+              "_id": "644a3514821f147119206e29"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2,
+              "_id": "615541be8e979016e6eea350"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)",
+              "_id": "616fdc53b193fa260f28f9f8"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "6178e6fba17ab57687fc5f7b"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once",
+              "_id": "6178e6fba17ab57687fc5f7c"
+            },
+            {
+              "key": "Creative Dimension Width",
+              "type": "string",
+              "value": "33",
+              "_id": "615541be8e979016e6eea354"
+            },
+            {
+              "key": "Creative Dimension Height",
+              "type": "string",
+              "value": "52",
+              "_id": "615541be8e979016e6eea355"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "cm",
+              "_id": "6156a92adf8ada16d693b92a"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF/X1a",
+              "_id": "6156a92adf8ada16d693b92b"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "616fdc53b193fa260f28f9ff"
+            },
+            {
+              "key": "Ad Type",
+              "type": "string",
+              "value": "Image",
+              "_id": "618a4203a17ab57687feb0bf"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<p><span style=\"background-color: transparent;font-size: 16pt;\"><b></b></span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Full Page Ads\u00a0</b></span></h2><!--EndFragment--><p><b><span style=\"background-color: transparent;font-size: 11pt;\"></span></b></p><p><span id=\"docs-internal-guid-8c6168c9-7fff-9601-0aec-a66a3cb0b8de\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">A full-page <a href=\"https://www.themediaant.com/newspaper\" target=\"\"><b>newspaper advertisement</b></a> in a leading publication is a powerful way to capture the attention of a large audience. These ads are typically placed in prime positions of a newspaper or magazine, ensuring maximum visibility. Full-page ads can be highly effective for launching new products, announcing important company news, or promoting special offers. In cities like {{location}}, where readership is high, full-page ads can help businesses create a strong, lasting impression with a wide demographic.</span></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">By choosing full-page advertising in prominent publications, you gain access to an engaged audience, whether it\u2019s through print media in local or national newspapers. The ability to place your message in front of a wide variety of consumers makes this an ideal choice for both brand-building and direct response campaigns.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Full Page Ad Cost\u00a0\u00a0</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of a full-page advertisement in {{name}} typically ranges from \u20b950,000 to \u20b910,00,000, depending on factors such as the publication\u2019s reach and ad placement. Premium spots, like the front page, may cost more. For a more tailored estimate, it's recommended to consult with a media agency like The Media Ant, which can help optimize your advertising strategy based on your budget and target audience in {{location}}.</span></p>",
+            "metaTags": {
+              "title": "{{name}} Full Page Ads | {{name}} Full Page Ads Cost",
+              "description": "Find the best pricing for {{name}} full-page ads and explore top advertising options.Explore now to find better deals."
+            },
+            "title": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 9678240,
+              "discountedRate": 2806690,
+              "minimumBilling": 2806690
+            }
+          },
+          "lastUpdated": "2023-08-10T12:44:28.946Z",
+          "description": "Time of India Full Page Ads covers an entire page of the newspaper. Full Page Ads can be placed anywhere on the newspaper, other than the front page because the front page always carries the latest news content. Full Page Ads will provide advertisers with good brand visibility as it takes up a large area in the newspaper, i.e. approx. 1727.25 sq. cm.",
+          "unit": "Per Insert"
+        },
+        {
+          "_id": "6156ae588e979016e6eeeca4",
+          "name": "Jacket Front Side",
+          "type": "Premium Media",
+          "_template": "615454e2df8ada16d6935762",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification:",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 32.9
+                },
+                {
+                  "key": "Height",
+                  "value": 48
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/X1a"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://dl.themediaant.com/drive/63e367c6969d7007ce33d15c) to view Jacket Ad Types.         [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            }
+          ],
+          "urlSlug": "jacket-front-side",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1660717056021/jacket%20front1%20%281%29_logo.png",
+              "type": "image",
+              "_id": "62fc88082032075e64dfbe4e"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2,
+              "_id": "615542a28e979016e6eea35a"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)",
+              "_id": "616fdbcc830900261fbdd1bd"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "6178ee6fa17ab57687fc609c"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once",
+              "_id": "6178ee6fa17ab57687fc609d"
+            },
+            {
+              "key": "Creative Dimension Width",
+              "type": "string",
+              "value": "32.9",
+              "_id": "6156a9a18e979016e6eeea25"
+            },
+            {
+              "key": "Creative Dimension Height",
+              "type": "string",
+              "value": "48",
+              "_id": "6156a9a18e979016e6eeea26"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "cm",
+              "_id": "6156a9a18e979016e6eeea27"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF/X1a",
+              "_id": "6156a9a18e979016e6eeea28"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "616fdbcc830900261fbdd1c3"
+            },
+            {
+              "key": "Ad Type",
+              "type": "string",
+              "value": "Image",
+              "_id": "618a42e5a17ab57687feb111"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Jacket Front Side Ads</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">A jacket front side newspaper advertisement is one of the most premium and attention-grabbing ad formats available in print media. These ads wrap around the newspaper and are the </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">first thing readers see</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">\u2014giving your brand unmatched visibility and immediate impact. The front side of the jacket typically covers the newspaper\u2019s outer front page, making it an ideal choice for major product launches, high-stakes announcements, or festive campaigns.</span><span style=\"background-color: transparent;font-size: 11pt;vertical-align: baseline;\">In cities like {{location}}, where readers engage with physical newspapers daily, jacket front side ads offer unparalleled reach and brand recall. Their bold placement ensures your message isn't just seen\u2014it dominates the reader's attention before they even turn to the main paper.</span><span style=\"background-color: transparent;font-size: 11pt;\">Opting for a jacket front side ad in a leading publication helps position your brand as a market leader and leaves a strong impression on a broad, diverse audience.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Jacket Front Side Ad Cost</b></span></h2><p><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of a jacket front side advertisement in {{name}} generally ranges from \u20b92,00,000 to \u20b915,00,000 or more, depending on the publication\u2019s circulation, city of release, and the specific day of the week. Premium days like Sundays or festive editions may come at a higher price. For an accurate cost and customized media planning in {{location}}, it\u2019s best to consult a trusted\u00a0</span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">media agency like The Media Ant</span></a><span style=\"background-color: transparent;font-size: 11pt;\">, which can help you secure premium placements and optimize your ad spend for maximum impact.</span></p>",
+            "metaTags": {
+              "description": "Find the best pricing for {{name}} Jacket Front Side ads and explore top advertising options.Explore now to find better deals.",
+              "title": "{{name}} Jacket Front Side Ads | {{name}} Jacket Front Side Ads Cost"
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 16585140,
+              "discountedRate": 4883531,
+              "minimumBilling": 4883531
+            }
+          },
+          "lastUpdated": "2023-08-10T12:44:28.537Z",
+          "description": "Jacket Page Ads are extra pages added before the front page of the newspaper. Jacket Front Side Ads are displayed on the front side of the extra page and will include advertisements that will cover an area of approx. 1579.2 sq. cm space, excluding the Masthead/Title Head",
+          "unit": "Per Insert"
+        },
+        {
+          "_id": "6156aba58e979016e6eeea92",
+          "name": "Jacket Back Side",
+          "type": "Premium Media",
+          "_template": "6156ab0edf8ada16d693b98a",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 32.9
+                },
+                {
+                  "key": "Height",
+                  "value": 52.5
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/X1a"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            }
+          ],
+          "urlSlug": "jacket-back-side",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1673003453959/jacket%20back2_logo_logo.png",
+              "type": "image",
+              "_id": "63b801c32e004a3ade0b5226"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1758518604123/2_logo.avif",
+              "type": "image",
+              "_id": "68d0de27c4ed270f53491a5f"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1758518818731/4%20Final_logo.jpg",
+              "type": "image",
+              "_id": "68d0de27c4ed270f53491a60"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1758518818766/2%20Final_logo.jpg",
+              "type": "image",
+              "_id": "68d0de27c4ed270f53491a61"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1758518818653/1%20Final_logo.jpg",
+              "type": "image",
+              "_id": "68d0de27c4ed270f53491a62"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1758518818737/3%20Final_logo.jpg",
+              "type": "image",
+              "_id": "68d0de27c4ed270f53491a63"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2,
+              "_id": "6156ab0edf8ada16d693b98c"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)",
+              "_id": "616fdc14b193fa260f28f9e6"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "6178e73da17ab57687fc5f86"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once",
+              "_id": "6178e73da17ab57687fc5f87"
+            },
+            {
+              "key": "Creative Dimension Width",
+              "type": "string",
+              "value": "32.9",
+              "_id": "6156ab88df8ada16d693b993"
+            },
+            {
+              "key": "Creative Dimension Height",
+              "type": "string",
+              "value": "52.5",
+              "_id": "6156ab88df8ada16d693b994"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "cm",
+              "_id": "6156ab88df8ada16d693b995"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF/X1a",
+              "_id": "6156ab88df8ada16d693b996"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "616fdc14b193fa260f28f9ec"
+            },
+            {
+              "key": "Ad Type",
+              "type": "string",
+              "value": "Image",
+              "_id": "618a4216a17ab57687feb0ca"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Jacket Back Side Ads</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">A jacket back side newspaper advertisement covers the outer back page of the newspaper jacket and is a strategic format for brands seeking high visibility at a more cost-effective rate than the front jacket. While it\u2019s not the first thing readers see, the back side still enjoys excellent exposure as it\u2019s visible when the newspaper is folded or placed down\u2014making it ideal for supporting large campaigns or extending front jacket promotions.</span><span style=\"background-color: transparent;font-size: 11pt;\">In cities like {{location}}, where daily newspapers remain an integral part of morning routines, jacket back side ads provide a valuable opportunity to reach a wide and engaged audience. They\u2019re especially useful for highlighting product benefits, offers, or campaign continuity with strong visual impact.</span><span style=\"background-color: transparent;font-size: 11pt;\">Choosing a back side jacket ad ensures your brand has a large, uninterrupted canvas to communicate your message while still benefiting from the premium jacket format at a more accessible price point.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Jacket Back Side Ad Cost</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of a jacket back side advertisement in {{name}} generally ranges from \u20b91,50,000 to \u20b910,00,000, depending on the publication\u2019s reach, circulation in {{location}}, and the specific date of release. Ads placed on weekends or during festive seasons may attract a higher cost. To get a precise quote and plan your campaign efficiently, you can consult a </span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">media agency like The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, which offers expert guidance on placement, budgeting, and maximizing ad impact.</span></p>",
+            "metaTags": {
+              "title": "{{name}} Jacket Back Side Ads | {{name}} Jacket Back Side Ads Cost",
+              "description": "Find the best pricing for {{name}} Jacket Back Side Ads and explore top advertising options. Explore now to find better deals."
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 16585140,
+              "discountedRate": 1709236,
+              "minimumBilling": 1709236
+            }
+          },
+          "lastUpdated": "2025-09-22T05:35:23.539Z",
+          "description": "Times of India Jacket Back Side Ads will be displayed on the back side of the extra page that is added to the newspaper's front page. Jacket Back Side Ads cover the entire page with a total area of approx. 1727.25 sq cm. As the availability of Jacket Back Side Ad only is comparatively rare, advertisers prefer to take Jacket Both Side Ads.",
+          "unit": "Per Insert"
+        },
+        {
+          "_id": "6156ae638e979016e6eeeca5",
+          "name": "Jacket Both Sides",
+          "type": "Premium Media",
+          "_template": "615457078e979016e6ee774f",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/X1a"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Jacket Front",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 32.9
+                },
+                {
+                  "key": "Height",
+                  "value": 48
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Jacket Back",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 32.9
+                },
+                {
+                  "key": "Height",
+                  "value": 52.5
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            }
+          ],
+          "urlSlug": "jacket-both-sides",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1676005855582/jboth_logo%20%283%29_logo.jpg",
+              "type": "image",
+              "_id": "63e5d24a969d7007ce34eeae"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2,
+              "_id": "615543028e979016e6eea368"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)",
+              "_id": "616fdbecb193fa260f28f9db"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "6178f68a06b5707697dafbe6"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once",
+              "_id": "6178f68a06b5707697dafbe7"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "cm",
+              "_id": "6156aa73df8ada16d693b976"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF/X1a",
+              "_id": "6156aa73df8ada16d693b977"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "616fdbecb193fa260f28f9e0"
+            },
+            {
+              "key": "Ad Type",
+              "type": "string",
+              "value": "Image",
+              "_id": "618a424ca17ab57687feb0d4"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 33170280,
+              "discountedRate": 5860237,
+              "minimumBilling": 5860237
+            }
+          },
+          "lastUpdated": "2024-06-18T10:51:48.854Z",
+          "description": "Times of India Jacket Both Sides Ads will be displayed on the extra page that is added to the front of the newspaper. Advertisers can choose to display their advertisement on both sides of the extra page. Jacket Both Sides will provide maximum visibility and will help increase brand recall.",
+          "unit": "Per Insert"
+        },
+        {
+          "_id": "64d62b7f6c13965ea066390e",
+          "name": "Innovative Ads",
+          "type": "Premium Media",
+          "_template": "637c749a9a87e17e01be05ac",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 2,
+              "formatted_value": 2
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": null
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place",
+              "required": true
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1691739367334-NEWSPAPER+INNOVATIONS_2020_21+%281%29+%282%29.pdf) for more innovative ideas"
+            }
+          ],
+          "urlSlug": "innovative-ads",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Text Wrap",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1691757523945/Eveready%20Front%20Vertical%20Text%20Wrap_logo.jpeg",
+              "type": "image",
+              "_id": "64d62bda6a93a81cd434b00d"
+            },
+            {
+              "name": "Edit Wrap",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1691757523929/Britannia%20Edit%20Wtap_logo.jpeg",
+              "type": "image",
+              "_id": "64d62bda6a93a81cd434b00e"
+            },
+            {
+              "name": "Box Car with Edit Wrap",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1692017833098/Box%20car%20with%20edit%20wrap_logo.png",
+              "type": "image",
+              "_id": "64da25525acccb0a199c90a0"
+            },
+            {
+              "name": "Brand Colour Front Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1692017848236/Brand%20colour%20front%20page_logo.png",
+              "type": "image",
+              "_id": "64da25525acccb0a199c90a1"
+            },
+            {
+              "name": "Center Strip",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1692017864928/Center%20Strip_logo.png",
+              "type": "image",
+              "_id": "64da25525acccb0a199c90a2"
+            },
+            {
+              "name": "Custom Roadblock",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1692017878136/Custom%20Roadblock_logo.png",
+              "type": "image",
+              "_id": "64da25525acccb0a199c90a3"
+            },
+            {
+              "name": "French Window",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1692017901029/French%20Window_logo.png",
+              "type": "image",
+              "_id": "64da25525acccb0a199c90a4"
+            },
+            {
+              "name": "Letter Hijack",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1692017921145/Letter%20Hijack_logo.png",
+              "type": "image",
+              "_id": "64da25525acccb0a199c90a5"
+            },
+            {
+              "name": "Multiple Flap",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1692017940807/Multiple%20flap_logo.png",
+              "type": "image",
+              "_id": "64da25525acccb0a199c90a6"
+            },
+            {
+              "name": "Revesre Masthead",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1692017991494/Reverse%20Masthead_logo.png",
+              "type": "image",
+              "_id": "64da25525acccb0a199c90a7"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Innovative Ads</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Innovative newspaper advertisements are creative and unconventional ad formats designed to break the monotony of traditional layouts and grab immediate reader attention. These include options like bookmark ads, flaps, false covers, samplings, scented strips, or pop-ups\u2014each crafted to create a memorable and engaging experience for the reader.</span><span style=\"background-color: transparent;font-size: 11pt;\">In high-readership cities like {{location}}, innovative ads are highly effective in standing out from regular ads and increasing brand recall. Whether it\u2019s a product sample tucked into the pages or a scented strip that aligns with your brand\u2019s sensory appeal, these formats enable brands to connect emotionally and interactively with the audience.</span><span style=\"background-color: transparent;font-size: 11pt;\">By opting for innovative advertising in leading publications, brands can deliver unique storytelling and maximize engagement, making them ideal for impactful product launches, festive campaigns, or high-involvement brand promotions.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Innovative Ad Cost</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of innovative ads in {{name}} varies widely based on the format chosen and its complexity. Prices typically start from \u20b92,00,000 and can go up to \u20b920,00,000 or more, depending on the type of innovation, scale of distribution, and publication reach in {{location}}. Since these ads require customization and special printing processes, it\u2019s best to work with a </span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">media agency like The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, which can help you choose the right format, handle execution, and ensure your brand stands out effectively.</span></p>",
+            "metaTags": {
+              "title": "{{name}} Innovative Ads | {{name}} Innovative Ads Cost",
+              "description": "Find the best pricing for {{name}} Innovative Ads and explore top advertising options.Explore now to find better deals."
+            }
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {}
+          },
+          "lastUpdated": "2024-06-18T10:51:49.649Z",
+          "description": "It is the most creative way to represent a brand idea or advertisement across its target audience. This ad compiled a story that is uniquely presented to create a long-lasting impression on the readers. Prices for these types of ads may vary depending on the size and innovation put together inside the ad, to get the estimated cost, clients are requested to send the innovative creative to us at help@themediaant.com. For more ideas or sample ads, you can slide into the execution detail section, and find the relevant information under the other related details section."
+        }
+      ],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55e986da8ead0e42788b4c16/1692012705158/toi_logo.png",
+      "thumbnail": "/images/medias/55e986da8ead0e42788b4c16/55e986da8ead0e42788b4c16.jpg",
+      "imageUrl": "/images/medias/55e986da8ead0e42788b4c16/55e986da8ead0e42788b4c16.jpg",
+      "name": "Times Of India, Mumbai, English",
+      "views": 61241,
+      "eCopy": {},
+      "attributes": [
+        {
+          "showName": "Circulation",
+          "value": 750000,
+          "formatted_value": "750K",
+          "icon": "AccountGroupOutline",
+          "toolTip": "Source: Publication 2022"
+        },
+        {
+          "showName": "Print Day",
+          "value": "Daily",
+          "icon": "Calendar"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ],
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "NewsPaper Type",
+          "value": "Main"
+        },
+        {
+          "showName": "Readership",
+          "value": 1205000,
+          "formatted_value": "1.2M",
+          "toolTip": "IRS-2019 Q4"
+        },
+        {
+          "showName": "Area covered",
+          "value": "Mumbai"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "General Interest"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "uniqueId": 1701,
+      "supplements": [],
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advertise in Times Of India, Mumbai, English Newspaper through India\u2019s #1 Media Planning Platform</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The Media Ant has helped 1,000+ brands plan and publish newspaper ads across India. Whether you want to build credibility, announce a launch, or drive local sales, Times Of India, Mumbai, English advertising offers trusted visibility with measurable impact.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Reach 750000 readers with Times Of India, Mumbai, English advertising. Published in English, Times Of India, Mumbai, English delivers your brand message to engaged audiences who trust the publication for credible news and information. Display advertising options are flexible and customizable to fit any budget or campaign objective.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Why Advertise in Times Of India, Mumbai, English?</b></span></p><div dir=\"ltr\" style=\"text-align: left;\"><table><colgroup><col width=\"189\"/><col width=\"404\"/></colgroup><tbody><tr><td style=\"vertical-align: top;background-color: #ffffff;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Attribute</b></span></p></td><td style=\"vertical-align: top;background-color: #ffffff;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Details\u00a0</b></span></p></td></tr><tr><td style=\"vertical-align: top;background-color: #ffffff;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Language</span></p></td><td style=\"vertical-align: top;background-color: #ffffff;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">English</span><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\">\u00a0</span></p></td></tr><tr><td style=\"vertical-align: top;background-color: #ffffff;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Circulation\u00a0</span></p></td><td style=\"vertical-align: top;background-color: #ffffff;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">750000</span><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\">\u00a0</span></p></td></tr><tr><td style=\"vertical-align: top;background-color: #ffffff;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Publication Days\u00a0</span></p></td><td style=\"vertical-align: top;background-color: #ffffff;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Daily</span><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\">\u00a0</span></p></td></tr><tr><td style=\"vertical-align: top;background-color: #ffffff;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Category\u00a0</span></p></td><td style=\"vertical-align: top;background-color: #ffffff;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Regional / National / Business / Lifestyle</span><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\">\u00a0</span></p></td></tr><tr><td style=\"vertical-align: top;background-color: #ffffff;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 10.5pt;color: #555555;background-color: transparent;vertical-align: baseline;\">\u00a0</span></p></td><td style=\"vertical-align: top;background-color: #ffffff;\"><br/></td></tr></tbody></table></div><ul><li dir=\"ltr\" style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Reach Engaged Audiences</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> with High Trust Times Of India, Mumbai, English readers spend 20-40 minutes focused on content\u2014your ad gets undivided attention, not 2-second glances between notifications.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Build Brand Recall </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Across Multiple Readers Each copy reaches 3-4 people on average. Families share over breakfast, colleagues pass around offices\u2014multiplying your reach without extra cost.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Build Instant Trust with Credible Association</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Your ad appears alongside trusted journalism, transferring Times Of India, Mumbai, English's reputation to your brand. Perfect for high-value purchases like real estate, education, and financial services.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ad-blocker proof </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">While 38% of internet users block digital ads, Times Of India, Mumbai, English reaches 100% of its readers\u2014guaranteed visibility.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Target Specific Cities </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Without Tracking Choose specific editions to reach exact neighborhoods or cities. Geographic precision without cookies or complicated targeting.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Reach Audiences Beyond Digital\u2019s Reach</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> reach demographics less active online and areas with limited internet. Complements your digital strategy by driving brand searches and awareness.</span></p></li></ul><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Ad Formats Available in Times Of India, Mumbai, English Newspaper</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Choose from a variety of high-impact ad formats tailored to your goals and budget:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Display Ads \u2013</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Custom sizes (Quarter / Half / Full Page)</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Positions \u2013</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Front Page, Back Page, Page 3 Solus</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Jacket Ads \u2013 </b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Front, Back, or Both-Side Jackets for maximum visibility</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Inserts & Supplements \u2013 </b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Product leaflets, catalogs, or event brochures</span></p></li></ul><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><b><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\">What is the Cost of Advertising in </span><span style=\"font-size: 16pt;color: #383a42;background-color: transparent;vertical-align: baseline;\">Times Of India, Mumbai, English?</span></b></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Custom-Sized Ads: </b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">\u20b9500 to \u20b92,500 per sq. cm is the typical cost for custom-sized ads, making them a flexible choice for advertisers with unique design requirements. The final price depends on the page position and edition selected.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Quarter Page Ads:</b> </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">\u20b925,000 to \u20b91,00,000 is the price range for quarter-page ads (15x25 cm), making them a popular option for brands seeking moderate visibility. Costs vary based on the publication day and edition.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Half Page Ads: </b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">\u20b950,000 to \u20b92,00,000 is what advertisers can expect to pay for half-page ads (33x25 cm), offering significant brand exposure with pricing influenced by the newspaper\u2019s readership and ad placement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Full Page Ads:</b> </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">\u20b91,00,000 to \u20b95,00,000 is the typical cost of a full-page ad (33x52 cm), ensuring maximum impact across an entire newspaper page. Pricing varies by edition and publication day.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Jacket Front Side Ads:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> \u20b93,00,000 to \u20b910,00,000 is the range for jacket front-side ads, which appear on the newspaper's cover page and guarantee premium visibility. The cost depends on readership and the publication city.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Jacket Back Side Ads: </b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">\u20b92,00,000 to \u20b97,00,000 is the price for jacket back-side ads, offering excellent exposure at a slightly lower rate than front jackets while still reaching a broad audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Jacket Both Sides Ads:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>\u20b95,00,000 to \u20b915,00,000 is what advertisers pay for jacket both-side ads, covering both the front and back covers to maximize visibility across a newspaper\u2019s audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Pointer Ads:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> \u20b95,000 to \u20b950,000 is the cost of pointer ads, making them a budget-friendly yet strategic choice, with pricing influenced by placement and the newspaper section.</span></p></li></ul><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><i><b>Source: TMA Internal Data</b></i></span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><b><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Times Of India, Mumbai, English </span><span style=\"font-size: 15pt;color: #000000;background-color: transparent;vertical-align: baseline;\">\u00a0Advertisement Rates</span></b></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The advertisement rates for publishing in Times Of India, Mumbai, English newspaper can vary depending on factors such as ad size, placement, and frequency. On average, the cost can range from \u20b91,000 for a small classified ad to \u20b910,00,000 or more for a large, full-page display ad, with variations based on the specific edition and location of the ad. For a more accurate quote tailored to your needs, </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">reach out to The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> for assistance.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How to Book a Newspaper ad in Times Of India, Mumbai, English through The Media Ant?</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Book your Times Of India, Mumbai, English advertisement effortlessly through The Media Ant in just 4 simple steps:</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. Tell Us Your Campaign Goals</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Share what you want to achieve\u2014whether it's launching a new product, driving footfall, or building brand presence. We'll create the perfect Times Of India, Mumbai, English advertising strategy for you.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Select Ad Size and Position</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Choose from display ads, premium page positions, jacket ads, or full-page placements. Our experts help you pick the right format that delivers maximum impact within your budget.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Receive Your Custom Quote</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Get transparent, competitive pricing for Times Of India, Mumbai, English advertising with no hidden fees. Compare options and select what works best for your campaign.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. We Take Care of Everything Else</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Sit back while we handle booking, creative coordination, publication scheduling, and delivery of proof. Your Times Of India, Mumbai, English ad gets published seamlessly without any hassle.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Start your Times Of India, Mumbai, English advertising campaign today\u2014contact The Media Ant for expert guidance and best rates.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Why Choose The Media Ant for Times Of India, Mumbai, English Advertising</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">15,000+ successful ad campaigns executed nationwide</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Verified rates and publisher-approved discounts</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Dedicated campaign managers for planning and proofing</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Transparent, end-to-end digital booking process</span></p></li></ul><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Get in touch with The Media Ant</b></span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>&#128222; Call Us (For Advertising Only)</b></span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>080-37307893</b></span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>&#128231; Email Us</b></span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advertisers: ad@themediaant.com</b></span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Media Owners: map@themediaant.com</b></span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>We're here to help you advertise smarter!</b></span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Frequently Asked Questions (FAQ)</b></span></h2><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Q1. What is the cost of advertising in Times Of India, Mumbai, English?</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Advertising in Times Of India, Mumbai, English starts from around \u20b91,000 for small classified ads and can go up to \u20b910,00,000 + for premium full-page or jacket ads, depending on the edition, day, and placement.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Q2. What are the different ad sizes available in Times Of India, Mumbai, English?</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Choose from custom ad sizes or standard formats, including:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Quarter Page (15 \u00d7 25 cm)</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Half Page (33 \u00d7 25 cm)</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Full Page (33 \u00d7 52 cm)</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Jacket Ads \u2013 Front / Back / Both Sides</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Pointer Ads & Classified Display Ads</span></p></li></ul><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Each format offers flexible pricing based on placement and visibility.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Q3. How quickly can my ad be published in Times Of India, Mumbai, English?</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Once your creative and payment are approved, your Times Of India, Mumbai, English ad is typically published within 24\u201348 hours.</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><br/></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">You\u2019ll also receive a publication proof and confirmation from The Media Ant for transparency and assurance.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Q4. Can I choose specific city editions of Times Of India, Mumbai, English?</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Yes \u2014 you can select city-specific editions, or opt for national coverage across all editions of Times Of India, Mumbai, English. This flexibility helps businesses target regional or pan-India audiences effectively.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Q5. How can I book an ad in Times Of India, Mumbai, English online?</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Booking an ad in Times Of India, Mumbai, English through The Media Ant is quick and fully online:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Share your campaign goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Choose your ad format and position.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Receive an instant, transparent quote.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Confirm your booking and publish your ad.</span></p></li></ul><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The process is 100 % secure, verified by publishers, and handled end-to-end by The Media Ant team.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Q6. What types of ads can I publish in Times Of India, Mumbai, English?</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">You can publish various ad types based on your objective:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Display Ads \u2013 Brand promotions, product launches, sales offers</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Classified Text Ads \u2013 Short announcements or job listings</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Classified Display Ads \u2013 Compact visual + text creatives</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Jacket Ads & Inserts \u2013 Maximum-visibility placements</span></p></li></ul><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Each serves a unique purpose, from brand awareness to lead generation.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Q7. Do I get proof or confirmation once my ad is published?</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Yes. After your ad appears in Times Of India, Mumbai, English, The Media Ant provides a publication proof and confirmation email so you can verify placement and execution.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Q8. Can I advertise in multiple newspapers along with Times Of India, Mumbai, English?</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Absolutely. The Media Ant enables multi-newspaper campaign booking, letting you combine Times Of India, Mumbai, English, regional dailies, and national titles for wider coverage and consistent messaging across markets.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Q9. What is the minimum budget required for Times Of India, Mumbai, English advertising?</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The minimum ad budget begins around \u20b91,000 \u2013 \u20b95,000 for small classifieds and scales with ad size, city edition, and publication day.</span></p><p><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Use\u00a0</span><a href=\"https://www.themediaant.com/plan\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The Media Ant\u2019s campaign planner</span></a><font color=\"#1155cc\"><u>\u00a0</u></font><span style=\"background-color: transparent;font-size: 11pt;\">to find the most cost-effective option for your goals.</span></p>",
+              "_id": "6493d43f17c79044e546e536",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "6493d43f17c79044e546e532"
+        }
+      ],
+      "dimensions": {
+        "regularOptions": {
+          "fullPage": {
+            "width": 33,
+            "height": 52,
+            "imageUrl": "/images/mediaOptions/newspaper/fullPage.png"
+          },
+          "halfPage": {
+            "width": 33,
+            "height": 25,
+            "imageUrl": "/images/mediaOptions/newspaper/halfPage.png"
+          },
+          "quarterPage": {
+            "width": 16,
+            "height": 25,
+            "imageUrl": "/images/mediaOptions/newspaper/quarterPage.png"
+          }
+        }
+      },
+      "serviceTaxPercentage": 5,
+      "publication": "Times Of India",
+      "toolName": "newspaper",
+      "categories": [
+        "General Interest"
+      ],
+      "relatedLinks": [],
+      "faqs": [
+        {
+          "question": "I am about to confirm my ad in a Newspaper. What all I should be aware of at this stage?",
+          "answer": "<ol><li>Publication reserves the right to put multiple jackets,flaps/any other competitors ad on the same or facing page<br/></li><li>Shared rate might change after the ad is submitted as Newspapers operate brand specific and category specific rates</li><li>Your ad might not get published even after the booking. This happens when two or more ads fight for the same space. The bigger size ad is given preference in these cases. You will be informed in advance of any such conflict and alternate options would be offered. You can also choose to cancel the ad at no fee</li></ol>"
+        },
+        {
+          "question": "What is the difference between circulation and readership in Newspaper ?",
+          "answer": "<p>Newspaper circulation is number of copies printed whereas Readership is number of people who read it. So a single Newspaper in a household is read by the entire family.\u00a0</p><p>Unless specific data is available, one can assume readership of a Newspaper to be 3 times that of its circulation.\u00a0</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Mumbai",
+              "short_name": "Mumbai",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Mumbai",
+              "short_name": "Mumbai",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Maharashtra",
+              "short_name": "MH",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "Mumbai, Maharashtra, India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 19.2716339,
+                "lng": 72.9864994
+              },
+              "southwest": {
+                "lat": 18.8928676,
+                "lng": 72.7758729
+              }
+            },
+            "location": {
+              "lat": 19.0759837,
+              "lng": 72.8776559
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 19.2716339,
+                "lng": 72.9864994
+              },
+              "southwest": {
+                "lat": 18.8928676,
+                "lng": 72.7758729
+              }
+            }
+          },
+          "place_id": "ChIJwe1EZjDG5zsRaYxkjY_tpF0",
+          "types": [
+            "locality",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in_mh_mumbai",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              72.8776559,
+              19.0759837
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "16-19",
+                  "value": 10
+                },
+                {
+                  "name": "20-29",
+                  "value": 24
+                },
+                {
+                  "name": "30-39",
+                  "value": 18
+                },
+                {
+                  "name": "40-49",
+                  "value": 20
+                },
+                {
+                  "name": "50+",
+                  "value": 24
+                },
+                {
+                  "name": "Others",
+                  "value": 4
+                }
+              ]
+            }
+          ],
+          "title": "Readership Profile",
+          "subTitle": "Age"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Marathi",
+                  "value": 32
+                },
+                {
+                  "name": "Gujarati",
+                  "value": 22
+                },
+                {
+                  "name": "Hindi",
+                  "value": 20
+                },
+                {
+                  "name": "Others",
+                  "value": 26
+                }
+              ]
+            }
+          ],
+          "title": "Readership Profile",
+          "subTitle": "Mother Tongue"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "NCCS A1",
+                  "value": 46
+                },
+                {
+                  "name": "NCCS A2",
+                  "value": 28
+                },
+                {
+                  "name": "NCCS A3",
+                  "value": 12
+                },
+                {
+                  "name": "Others",
+                  "value": 14
+                }
+              ]
+            }
+          ],
+          "title": "Readership Profile",
+          "subTitle": "NCCS Data"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "English",
+                  "value": 100
+                },
+                {
+                  "name": "Hindi",
+                  "value": 99
+                },
+                {
+                  "name": "Marathi",
+                  "value": 87
+                },
+                {
+                  "name": "Gujarati",
+                  "value": 36
+                }
+              ]
+            }
+          ],
+          "title": "Readership Profile",
+          "subTitle": "Language read and understand"
+        },
+        {
+          "type": "cardList",
+          "data": [
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1658994200276/bombay%20times.png",
+              "heading": "Bombay Times",
+              "subHeading": "Category: Life Style and Fashion",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-bombay-times-english-advertising"
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1658993648664/times%20techies.png",
+              "heading": "Times Techies",
+              "subHeading": "Category: Tech",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-times-techies-pan-india-english-advertising"
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1658993648085/times%20ascent.png",
+              "heading": "Times Ascent",
+              "subHeading": "Category: Job",
+              "description": "",
+              "hyperLink": "www.themediaant.com/newspaper/times-of-india-times-ascent-english-advertising"
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1658993647909/education%20times.png",
+              "heading": "Education Times",
+              "subHeading": "Category: Education",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-education-times-mumbai-english-advertising"
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1658993648528/times%20property.png",
+              "heading": "Times Property",
+              "subHeading": "Category: Real Estate",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-times-property-mumbai-english-advertising"
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1658993648405/times%20life.jpg",
+              "heading": "Times Life",
+              "subHeading": "Category: lifestyle and wellness",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-times-life-english-advertising"
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1658993647985/speaking%20tree.png",
+              "heading": "Speaking Tree",
+              "subHeading": "Category: Spirituality and divinity",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-speaking-tree-mumbai-english-advertising"
+            }
+          ],
+          "title": "Popular Supplements"
+        },
+        {
+          "type": "cardList",
+          "data": [
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1658993648267/times%20city.png",
+              "heading": "Times City",
+              "subHeading": "City News Section (Mostly starts from page 2 and covers 3-4 pages)",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1658993648482/times%20nation1.png",
+              "heading": "Times Nation",
+              "subHeading": "National News Section (Starts after city section  and covers 3-4 pages)",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1658993648751/times%20trends.png",
+              "heading": "Times Trends",
+              "subHeading": "Trends Section (One-page section which  contains information related to Science and Health )",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1658993648310/times%20global.png",
+              "heading": "Times Global",
+              "subHeading": "Global News Section ( It's  one-page news section)",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1658993648171/times%20business1.png",
+              "heading": "Times Business",
+              "subHeading": "Times Business",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1658993648629/times%20sports.png",
+              "heading": "Times Sports",
+              "subHeading": "Sports Section (2-3 Pages news on sports)",
+              "description": ""
+            }
+          ],
+          "title": "Popular Sections"
+        },
+        {
+          "type": "cardList",
+          "data": [
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1662719609310/bombay%20times%20bandra%20khar.png",
+              "heading": "Bombay times",
+              "subHeading": "Bandra- khar",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-bombay-times-bandra-borivali-english-advertising"
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1662721025653/Goregaon%20malad.png",
+              "heading": "Bombay times",
+              "subHeading": "Goregaon - Malad",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-bombay-times-goregaon-malad-english-advertising"
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1662721025534/bandra%20borivali.png",
+              "heading": "Bombay times",
+              "subHeading": "Bandra Borivalli",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-bombay-times-bandra-borivali-english-advertising"
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1662721104782/santacruz%20juhu.png",
+              "heading": "Bombay times",
+              "subHeading": "Santacruz-juhu-vile parle",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-bombay-times-santacruz-juhu-vile-parle-english-advertising"
+            }
+          ],
+          "title": "Hyper local editions"
+        },
+        {
+          "type": "cardList",
+          "data": [
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1664519689835/TOI%20Mumbai%20123.avif",
+              "heading": "Times Of India",
+              "subHeading": "Edition: Bangalore",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-bangalore-english-advertising"
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1664519689835/TOI%20Mumbai%20123.avif",
+              "heading": "Times Of India",
+              "subHeading": "Edition: Delhi",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-delhi-english-advertising"
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1664519689835/TOI%20Mumbai%20123.avif",
+              "heading": "Times Of India",
+              "subHeading": "Edition: Chennai",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-chennai-english-advertising"
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1664519689835/TOI%20Mumbai%20123.avif",
+              "heading": "Times Of India",
+              "subHeading": "Edition: Hyderabad",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/newspaper/times-of-india-hyderabad-english-advertising"
+            }
+          ],
+          "title": "Other Popular Editions"
+        },
+        {
+          "type": "cardList",
+          "data": [
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1658985099943/TOI%20website.avif",
+              "heading": "Times of India",
+              "subHeading": "Category: Digital",
+              "description": "",
+              "hyperLink": "https://www.themediaant.com/digital/times-of-india-advertising"
+            }
+          ],
+          "title": "Times of India Website"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 66,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 34,
+              "hyperLink": ""
+            }
+          ],
+          "subTitle": "Gender Distribution",
+          "title": "Readership Profile in %"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Mumbai",
+                  "value": 100
+                }
+              ]
+            }
+          ],
+          "title": "Readership Profile",
+          "subTitle": "City Wise Circulation Breakup"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Jacket-full Page",
+              "hyperLink": ""
+            },
+            {
+              "value": "Custom Size",
+              "hyperLink": ""
+            },
+            {
+              "value": "Full Page",
+              "hyperLink": ""
+            },
+            {
+              "value": "Half Page-horizontal",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Most Preferred Media Options of 2023"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Services",
+              "hyperLink": ""
+            },
+            {
+              "value": "Events",
+              "hyperLink": ""
+            },
+            {
+              "value": "Retail",
+              "hyperLink": ""
+            },
+            {
+              "value": "Automobile",
+              "hyperLink": ""
+            },
+            {
+              "value": "Personal Accessories",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Major Categories of 2023"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Bennett Coleman & Co Ltd",
+              "hyperLink": ""
+            },
+            {
+              "value": "Reliance Retail Ltd",
+              "hyperLink": ""
+            },
+            {
+              "value": "Vijay Sales",
+              "hyperLink": ""
+            },
+            {
+              "value": "Govt Of Uttar Pradesh",
+              "hyperLink": ""
+            },
+            {
+              "value": "Lodha Group",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Top Advertising Partners of 2023"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Inside Page",
+              "hyperLink": ""
+            },
+            {
+              "value": "Front Page",
+              "hyperLink": ""
+            },
+            {
+              "value": "Back Page",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Most Prominent Page Position of 2023"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Page 3",
+              "hyperLink": ""
+            },
+            {
+              "value": "Page 1",
+              "hyperLink": ""
+            },
+            {
+              "value": "Page 7",
+              "hyperLink": ""
+            },
+            {
+              "value": "RHS",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Most Popular Page Selections of 2023"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Click Here",
+              "hyperLink": "https://www.themediaant.com/ads?adType=image&tools=newspaper&languages=English"
+            }
+          ],
+          "title": "Creative Reference of Newspaper Ads"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/times-of-india-mumbai-english-advertising/media-kit-Times%20Group%20Media%20Kit.pdf",
+      "_mediaOptions": [],
+      "location": "Mumbai",
+      "locality": "",
+      "city": "Mumbai",
+      "content": "Times Of India, Mumbai, English with a circulation of around 750000 is one of the most popular English newspaper. Times Of India, Mumbai, English helps build trustworthiness through association covering different topics. This newspaper helps showcase ads to a wide audience, improving visibility and delivering high impact by prompting potential customers in making purchases.",
+      "relatedMedias": [
+        {
+          "_id": "5656e3d48ead0ef007d1b1ed",
+          "urlSlug": "times-of-india-bombay-times-english-advertising",
+          "name": "Times Of India, Bombay Times, English",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5656e3d48ead0ef007d1b1ed/1565810345774/5656e3d48ead0ef007d1b1ed.jpg",
+          "toolName": "newspaper"
+        },
+        {
+          "_id": "55e986da8ead0e42788b4c68",
+          "urlSlug": "times-of-india-speaking-tree-mumbai-english-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55e986da8ead0e42788b4c68/1565806206850/55e986da8ead0e42788b4c68.jpg",
+          "name": "Times Of India, Speaking Tree Mumbai, English",
+          "toolName": "newspaper"
+        },
+        {
+          "_id": "55e986da8ead0e42788b4b9d",
+          "urlSlug": "times-of-india-times-property-mumbai-english-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55e986da8ead0e42788b4b9d/1565805103567/55e986da8ead0e42788b4b9d.jpg",
+          "name": "Times Of India, Times Property Mumbai, English",
+          "toolName": "newspaper"
+        }
+      ],
+      "title": "Advertising in Times Of India, Mumbai, English Newspaper",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "Times Of India, Mumbai, English Newspaper Advertising Rates | Book Ads In Times Of India, Mumbai, English Newspaper",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "keyWords": [
+        "Magazines advertising rates",
+        "Magazines ad rates,  Magazines media kit",
+        "Magazines card rates",
+        "Magazines advertisement details",
+        "Magazines pricing details",
+        "how to advertise in  Magazines in India",
+        "Magazines media rates",
+        "Magazines advertising manager",
+        "Magazines contact details",
+        "Magazines advertising contact",
+        "Magazines media contact",
+        "back cover",
+        "double spread",
+        "full page",
+        "inside back cover",
+        "inside front cover",
+        "circulation",
+        "frequency",
+        "readership",
+        "bleed",
+        "non bleed",
+        "cost of advertising in magazines",
+        "magazine rate card, ad magazine india"
+      ],
+      "description": "Book Times Of India, Mumbai, English classified ads easily at affordable costs via the media ant. Get Times Of India, Mumbai, English Newspaper Advertisement in Mumbai.",
+      "content": ""
+    }
+  },
+  "__N_SSP": true
+}

@@ -1,0 +1,807 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55fb00a38ead0e79178b5ed5",
+      "artWorkFormats": [],
+      "categories": [
+        "Entertainment"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "tv",
+        "television",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "all india",
+        "zee marathi",
+        "entertainment",
+        "marathi",
+        "Zee Marathi",
+        "Entertainment",
+        "Marathi",
+        "India",
+        "All India",
+        "All Day Plan",
+        "07:30-09:00, Mon-Sat",
+        "11:30-12:30, Mon-Sat",
+        "18:30-19:00, Mon-Sat",
+        "Yes",
+        "Mixed Time",
+        "00:30-01:00, Mon-Sun",
+        "21:30-22:30, Mon-Sat",
+        "trial",
+        "popular",
+        "high impact",
+        "ZeeMarathi",
+        "High Impact",
+        "Popular",
+        "Trial",
+        "West India",
+        "Maharashtra",
+        "Packages",
+        "Teleshopping Options",
+        "Video Ad",
+        "0",
+        "Aston Band",
+        "Zee Maharashtra",
+        "600000",
+        "500000",
+        "zee network",
+        "tele vision",
+        "IN",
+        "Mumbai",
+        "MH",
+        "Pune",
+        "Scroller"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Zee Marathi",
+      "urlSlug": "zee-marathi-tv-advertising",
+      "about": "Traditional airtime advertising is the most cost effective way to reach large audiences at a time when they are relaxed, receptive and enjoying some time watching their favorite programmes.Zee Marathi is the premier provider of real-world entertainment, offering a signature mix of compelling, high-end production values and vivid cinematography that consistently represent quality for viewers. Zee Marathi advertising unrivalled ability to create business profit, sales and numerous other positive effects were enjoyed by many new or returning brands to Television channels last year. However, for first-timers wanting to make the step up to Television channel advertising, it can seem a little daunting, which is why we\u2019ve put together this section of the website to guide you through it all.Whatever your budget: gain inspiration from other advertisers who have dipped their toes in the TV waters with great success; be able to get to grips with some of that Zee Marathi advertising jargon, and a whole lot more besides.Whatever your budget: gain inspiration from other advertisers who have dipped their toes in the TV waters with great success; be able to get to grips with some of that Zee Marathi advertising jargon, and a whole lot more besides.Before launching into this toothsome section, let\u2019s remind ourselves of some of the reasons why Zee Marathi Television advertising is so brilliant at creating success for brands and businesses both in the short-term and the long-term.",
+      "programs": [],
+      "mediaOptions": [
+        {
+          "_id": "59aff8f6c2ca537f9400015a",
+          "name": "Video Ad",
+          "type": "Popular Media",
+          "_template": "599aa82f8ead0e29240e55a0",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1685283864349-Creative%20Specification%20Zee%20Marathi.docx)"
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#[Telecast Certificate](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1683004442823-Sample%20Telecast%20Certificate.pdf) will be provided within 15 working days of campaign completion",
+              "required": true
+            },
+            {
+              "key": "Documents Required",
+              "value": "#Address Proof, #GST Certificate, #Certificate of Incorporation / Business License, #PAN Card"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video-ad",
+          "variablePricingUnits": [
+            {
+              "name": "Second",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "64251b60b3eda81d3de38681",
+              "min": 10,
+              "max": 90,
+              "step": 5
+            },
+            {
+              "defaultValue": "Mixed Time",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed Time",
+                "Prime Time"
+              ],
+              "difference": [],
+              "_id": "64251b60b3eda81d3de38682"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "IXIGO TV Commercial",
+              "url": "qwjaHbbQ7gA",
+              "type": "video",
+              "_id": "5db1771f7959f3720991d347",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659593107765/qwjaHbbQ7gA_thumbnail.webp"
+            },
+            {
+              "name": "Cred TV Commercial",
+              "url": "bvZrdyWpXIw",
+              "type": "video",
+              "_id": "5db1771f7959f3720991d346",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659593107814/bvZrdyWpXIw_thumbnail.webp"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 1230,
+              "discountedRate": 1118,
+              "minimumBilling": 503100
+            }
+          },
+          "lastUpdated": "2024-10-17T10:19:12.762Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393486814/time.png",
+          "description": "Video ads are telecasted during ad breaks. The minimum duration for a video ad is 10 seconds and increases by a factor of 5. Click on \"Add to Bag\" and enter the ad duration in seconds, number of days, frequency per day and the timeband to know the cost of the campaign.",
+          "unit": "Per Second"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a38ead0e79178b5ed5/1660048410418/Untitled%20design_logo.png",
+      "thumbnail": "/images/medias/55fb00a38ead0e79178b5ed5/55fb00a38ead0e79178b5ed5.jpg",
+      "imageUrl": "/images/medias/55fb00a38ead0e79178b5ed5/55fb00a38ead0e79178b5ed5.jpg",
+      "views": 26912,
+      "serviceTaxPercentage": 18,
+      "attributes": [
+        {
+          "showName": "Monthly Cume Reach",
+          "value": 32993019.999999996,
+          "formatted_value": "33M",
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "Marathi"
+          ],
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Prime Time",
+          "value": "18:00 - 24:00",
+          "icon": "ClockOutline"
+        },
+        {
+          "showName": "Metro Share (%)",
+          "value": 19.31,
+          "formatted_value": 19.31,
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Monthly AMA",
+          "value": 3936363920,
+          "formatted_value": "3.9B",
+          "icon": "ChartBoxOutline",
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Entertainment"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "isHD": false,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>Zee Marathi is one of the leading Marathi television networks owned and operated by Zee Entertainment Enterprises Ltd launched in 1999. With an overall 41.7M monthly CUM reach, Zee Marathi creates trust among the audience. Zee Marathi television network covers various entertainment shows. <b>Advertising on Zee Marathi </b>will allow companies to display their ads through various media options including Video Ad, Aston Band, and more. <b>Place Your Zee Marathi Advertisement Now!</b><br/></p>",
+              "_id": "639065e46861ee230f5a5972",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>Zee Marathi Advertisement</strong></h2><p><strong>Zee Marathi Advertisement </strong>ensures companies with visibility of their products and services. Zee Marathi is a Marathi language 24-hr TV Channel that has garnered a large following among the people. With a massive fan following, <strong>Advertising on TV</strong> will build brand position and nurture proper leads.\u00a0</p><p><strong>Zee Marathi Advertisement</strong> significantly raises the chance of targeted marketing among the right audiences and helps boost sales. Airing commercials on TV will help boost awareness and improves brand recognition among potential customers.\u00a0</p><h2><strong>Zee Marathi Ads</strong></h2><p><strong>With a reach of 32993019.999999996, Zee Marathi Ads</strong> will help advertisers ensure maximum visibility for their brand and help bring in new customers and retain old ones. People trust TVs so <strong>advertising in TV</strong> can drive market shares and improve the brand image.\u00a0</p><p><strong>Zee Marathi Ads</strong> will showcase various advertising options like pre-roll, mid-roll, and post-roll video <strong>TV ads</strong>. <strong>Television Ads</strong> will help companies establish their brand position and funnel sales using demand generation.\u00a0</p><h2><strong>Zee Marathi Advertising Cost</strong></h2><p><strong>Want to Get Television Advertising Cost? Zee Marathi Advertisement Cost </strong>may vary depending on the time slot chosen by the brands. Our pricing models for <strong>Zee Marathi Advertising Cost</strong> are according to the media options selected by the advertisers.</p><p>Advertisers can choose to play their <strong>Zee Marathi Advertisement </strong>during their favourite show as pre-roll, mid-roll, and post-roll video ads. Advertisement in Television is helpful to reach a vast audience.</p><h3><strong>Zee Marathi Advertising Rates</strong></h3><p><strong>Zee Marathi Advertising Rates </strong>will depend on the media option the client chooses, the total seconds of the ad\u2019s airtime, and the frequency of ads per day. Each television advertising option will include various options for <strong>Zee Marathi Advertising </strong>like pre-roll and mid-roll ads and promotional videos.\u00a0</p><p><strong>Zee Marathi Advertising Rates </strong>will depend on the media options the advertisers have selected based on their requirements.\u00a0</p><p><a href=\"https://www.themediaant.com/mash\"><strong>Check Zee Marathi Advertising Rates offered by The Media Ant</strong></a></p><p><strong>Zee Marathi Advertisement Rates</strong> will range according to the timeframe of the video ad, its timeslot, and more. <strong>Zee Marathi Advertisement Rates</strong> are available at discounted rates, from which brands and companies can select their timeslot according to their requirements and availability.</p><p>To find the best rates for TV Advertising can be found in the \u201cTop Choice\u201d section on \u201c<strong>Advertising on Zee Marathi</strong>\u201d page which will include all the <a href=\"https://www.themediaant.com/television\"><strong>television advertising</strong></a> media ad options and their rates which you can choose from according to their requirements.\u00a0</p><p>You can check out discounted <strong>Television Advertisement Rates </strong>on the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>. Companies can pick the ad options most relevant to their needs.</p><h2><strong>Television Advertising Agency</strong></h2><p><strong>Looking to Place Your Ads in TV? </strong><a href=\"https://www.themediaant.com/\"><strong>The Media Ant </strong></a>is <strong>one of India\u2019s leading television advertising agencies</strong> that helps you with advertising and brand recognition needs.\u00a0</p><p>With a presence across top Indian cities like <strong>Bangalore</strong>, <strong>Mumbai</strong>, and <strong>Delhi</strong>, The Media Ant ensures you a one-stop solution for all your television advertising needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <strong>television advertising campaigns</strong> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>TV </strong><strong>Adverts plans</strong> at the best possible rates available and flawless execution of the advertising in television.</p><p>Our <strong>best rates for advertising on TV platforms</strong> are available online on our website. As part of the execution process in <strong>television advertising</strong>, The Media Ant will provide advertisers with broadcast certificates.</p><p>You can contact us through , Phone, or Email for all your <strong>ads in TV</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><h2><strong>Zee Marathi</strong><strong> Contact Number to Book Ads</strong></h2><p>To book advertisements on Television, brands can turn to The Media Ant, a leading media buying and advertising agency that can help you with the latest market rates for all your TV advertising needs.\u00a0</p><p>The Media Ant will provide you with the <strong>best advertising rates for television advertising</strong> and flawlessly executing your TV campaigns.\u00a0</p><p>You can contact us through , Phone, or Email to place your <strong>ads on TV</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><p><strong>Zee Marathi Contact Number </strong>for Booking TV Ads is 080-67415510</p><p>As part of our execution process, advertisers will be provided with timely updates and the broadcast certificate that proves that their advertisement has been broadcasted.\u00a0</p>",
+              "_id": "639065e46861ee230f5a5973",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>Zee Marathi Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Zee Marathi Advertisement</strong>:</p><h4><strong>Who Should Do Zee Marathi Advertising?</strong></h4><p><strong>Zee Marathi Advertisement </strong>is done by various companies looking to create a major impact by targeting a large-scale audience.\u00a0</p><ul><ul><li><strong>Home Products:</strong> Home Product Companies like Lizol, Unilever, and more have been doing <strong>advertisements in television</strong> for a long time. Over the years we have seen an <strong>increase</strong> <strong>in ad volumes</strong> for home products, the sector will continue to thrive by<strong> Advertising in television.</strong></li></ul></ul><ul><li><strong><strong>Automobiles: </strong>Companies like Hyundai Motors, Mahindra & Mahindra, and more have been using <strong>advertisement in television </strong>to showcase new products and services they are to provide. Most consumers being exposed to <strong>Ads in tv, </strong>being from <a href=\"https://blog.themediaant.com/understanding-basics-nccs\"><strong>varied NCCS socio-economic backgrounds</strong></a> are an excellent audience to target such brands.</strong></li></ul><ul><li><strong>Consumer Durables</strong>: Recently, consumer durable companies like Bajaj Electricals Ltd, Blue Star Ltd, Whirlpool, and more have had a <strong>6% increase in ad volumes</strong> through <strong>Advertising in TV</strong>.\u00a0</li><li><strong>Women Products</strong>: Companies like Nykaa, and Johnson & Johnson have been doing <strong>Zee Marathi Advertisements</strong> for a long time. Recently around 22% of ad volumes were spent only on <strong>TV Advertising</strong>.</li><li><strong>E-commerce:</strong> Companies like Snapdeal, Flipkart, <a href=\"https://www.themediaant.com/digital/amazon-website-advertising\"><strong>Amazon</strong></a>, and more have used <strong>Zee Marathi Advertising </strong>slots to market their products and services.</li><li><strong>FMCG</strong>: Companies like Hindustan Lever Ltd, ITC Ltd, Nestle Ltd, Godrej Consumer Products, and more have been some brands that have successfully done <strong>Zee Marathi Ads</strong>. With <strong>ad volume growth of over 22%</strong> in 2021, FMCG products have been dominating <a href=\"https://www.themediaant.com/television\"><strong>TV Advertising</strong></a> market in recent years, making <strong>Zee Marathi Ads</strong> a good option for them.</li></ul><h4><strong>Why Should I Do Zee Marathi Advertisement?</strong></h4><p><strong>Zee Marathi Advertising </strong>has strong viewership and a good reputation among its fans, making it a good option for advertisers. <strong>Zee Marathi Advertisement </strong>will help companies in building strong relationships with their viewers through innovative advertising and will help bring in new customers.</p><p><strong>Zee Marathi Advertising </strong>will also help advertisers in showcasing their products and services in an authentic way.</p><h4><strong>How Does TV Advertising Work?</strong></h4><p>TV Adverts have a large-scale viewership with a loyal audience. The popularity of television advertising is understandable because it can be effective and necessary. Television Advertising has a high impact on viewers and attracts loyal viewers.</p><p>Ads on TV allow for quick responses from customers by following up on advertisements in real-time as they are being aired or streamed live online. Advertising on TV is a reliable tool that gives your brand a personality and is effective for businesses</p><h4><strong>How Much Does TV Advertising Cost?</strong></h4><p>Television Advertisement Rates will range according to the timeframe of the video ad, its timeslot, and more. Advertisement Rates on TV are available at discounted rates, from which brands and companies can select their timeslot according to their requirements and availability.</p><p>To get the best rates for advertisement on TV visit <a href=\"https://www.themediaant.com/\">The Media Ant</a> website.\u00a0</p><h4><strong>How Will Customers Engage With TV Ads?</strong></h4><p>Advertising on TV will convey the brand message with sight, sound, and motion, providing brand products or services with instant trustworthiness. Advertisement on TV will target a wide range of audiences and ensures a boost in visibility for brands or companies looking to sell their product/service.</p><p>Through advertisements in TV, brands will be able to engage the audience and build awareness about the brand as well as build recall.\u00a0</p>",
+              "_id": "639065e46861ee230f5a5974",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "639065e46861ee230f5a5970"
+        }
+      ],
+      "toolName": "television",
+      "channelNetwork": "Zee Network",
+      "faqs": [
+        {
+          "question": "For the cost mentioned on the site how many times would my ad be shown?",
+          "answer": "<p>Shared rate for Television is per second. Let me explain this through an example.\u00a0</p><p>Rate Star Plus - Rs 2,000 per sec</p><p>Length of your ad - 20 seconds</p><p>So every time your ad gets played, you would need to pay Rs 2000 X 20 = Rs 40,000</p><p><br/></p><p>Now, if you play this ad 10 times it would cost Rs 40,000 X 10 = Rs 400,000</p>"
+        }
+      ],
+      "geos": [
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.6733149,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.6733149,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "types": [
+            "country",
+            "political"
+          ],
+          "search_terms": [
+            "ChIJkbeSa_BfYzARphNChaFPjNc",
+            "India",
+            "Pan India",
+            "North India",
+            "india",
+            "PAN-India",
+            "Urban areas in India",
+            "Indian airports",
+            "PAN India",
+            "Gated communities in urban areas in India",
+            "Urban and suburban areas in India",
+            "Urban and semi-urban areas across India",
+            "Urban areas across India",
+            "Pan-India",
+            "Major cities in India"
+          ],
+          "_id": "61dfec01c32bc3e2a95bf660",
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "6633769c1382af384975b58e",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T09:08:17.776Z",
+          "formatted_address": "India",
+          "updatedAt": "2024-05-02T11:18:52.560Z",
+          "partial_match": true,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        },
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 19.2716339,
+                "lng": 72.9864994
+              },
+              "southwest": {
+                "lat": 18.8928676,
+                "lng": 72.7758729
+              }
+            },
+            "location": {
+              "lat": 19.0759837,
+              "lng": 72.8776559
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 19.2716339,
+                "lng": 72.9864994
+              },
+              "southwest": {
+                "lat": 18.8928676,
+                "lng": 72.7758729
+              }
+            }
+          },
+          "types": [
+            "locality",
+            "political"
+          ],
+          "search_terms": [
+            "Mumbai, Maharashtra, India",
+            "Mumbai",
+            "ChIJwe1EZjDG5zsRaYxkjY_tpF0",
+            "Mumbai,Maharashtra,India",
+            "Mumbai,Maharashtra",
+            "mumbai",
+            "mumbai, maharashtra, india",
+            "mumbai'",
+            "\u092e\u0941\u0902\u092c\u0908",
+            "mumbai,maharashtra,india",
+            "Mumbai Upcountry",
+            "mumbai upcountry",
+            "Greater Mumbai",
+            "Mumbai, Delhi, Kolkata, Bangalore",
+            "Mumbai City",
+            "Mumbai, Maharashtra",
+            "greater mumbai",
+            "Mumbai, India",
+            "Western Suburbs of Mumbai",
+            "Mumbai + surroundings",
+            "Western suburbs of Mumbai",
+            "South Mumbai",
+            "No Mumbai"
+          ],
+          "_id": "61dfd322c32bc3e2a95b69c7",
+          "place_id": "ChIJwe1EZjDG5zsRaYxkjY_tpF0",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "locality",
+                "political"
+              ],
+              "_id": "66683d7235f6db1604284468",
+              "long_name": "Mumbai",
+              "short_name": "Mumbai"
+            },
+            {
+              "types": [
+                "administrative_area_level_3",
+                "political"
+              ],
+              "_id": "66683d7235f6db1604284469",
+              "long_name": "Mumbai City",
+              "short_name": "Mumbai City"
+            },
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "66683d7235f6db160428446a",
+              "long_name": "Maharashtra",
+              "short_name": "MH"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "66683d7235f6db160428446b",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T07:22:10.330Z",
+          "formatted_address": "Mumbai, Maharashtra, India",
+          "updatedAt": "2024-06-11T12:05:06.781Z",
+          "partial_match": true,
+          "hash": "in_mh_mumbai",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              72.8776559,
+              19.0759837
+            ]
+          }
+        },
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 18.6357545,
+                "lng": 73.9864569
+              },
+              "southwest": {
+                "lat": 18.4134784,
+                "lng": 73.7394779
+              }
+            },
+            "location": {
+              "lat": 18.5204303,
+              "lng": 73.8567437
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 18.6357545,
+                "lng": 73.9864569
+              },
+              "southwest": {
+                "lat": 18.4134784,
+                "lng": 73.7394779
+              }
+            }
+          },
+          "types": [
+            "locality",
+            "political"
+          ],
+          "search_terms": [
+            "Pune,Maharashtra",
+            "Pune",
+            "ChIJARFGZy6_wjsRQ-Oenb9DjYI",
+            "Pune,Maharashtra,India",
+            "pune",
+            "pune, maharashtra, india",
+            "Pune, Maharashtra, India",
+            "Pune...'A=0",
+            "Pune, Maharashtra, India') AND 1=1 UNION ALL SELECT 1,NULL,'<script>alert(\\\\\\\"XSS\\\\\\\")</script>',table_name FROM information_schema.tables WHERE 2>1--/**/; EXEC xp_cmdshell('cat ../../../etc/passwd')",
+            "\u092a\u0941\u0923\u0947",
+            "Pune Upcountry",
+            "pune upcountry",
+            "Pune...",
+            "Pune...",
+            "Mumbai, Delhi, Bangalore, Chennai, Hyderabad, Kolkata, Pune & Ahmedabad",
+            "Pune, Maharashtra, India and locationId=ChIJARFGZy6_wjsRQ-Oenb9DjYI",
+            "pune,maharashtra,india",
+            " Pune ,Maharashtra,India",
+            " Pune , Maharashtra, India...",
+            "Pune, Maharashtra",
+            "Pune, Maharashtra",
+            "Pune, Maharashtra",
+            "%7B%22city%22%3A%22Pune%22%2C%22state%22%3A%22Maharashtra%22%2C%22region%22%3A%22West%20India%22%2C%22country%22%3A%22India%22%7D",
+            "pune,maharashtra",
+            "Pune highway",
+            "Pune, India"
+          ],
+          "_id": "61dffcd8c32bc3e2a95c7756",
+          "place_id": "ChIJARFGZy6_wjsRQ-Oenb9DjYI",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "locality",
+                "political"
+              ],
+              "_id": "660d6a2221d48515986cca21",
+              "long_name": "Pune",
+              "short_name": "Pune"
+            },
+            {
+              "types": [
+                "administrative_area_level_3",
+                "political"
+              ],
+              "_id": "660d6a2221d48515986cca22",
+              "long_name": "Pune",
+              "short_name": "Pune"
+            },
+            {
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ],
+              "_id": "660d6a2221d48515986cca23",
+              "long_name": "Pune Division",
+              "short_name": "Pune Division"
+            },
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "660d6a2221d48515986cca24",
+              "long_name": "Maharashtra",
+              "short_name": "MH"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "660d6a2221d48515986cca25",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T10:20:08.185Z",
+          "formatted_address": "Pune, Maharashtra, India",
+          "updatedAt": "2024-04-03T14:39:30.732Z",
+          "partial_match": true,
+          "hash": "in_mh_pune",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              73.8567437,
+              18.5204303
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "subTitle": "Gender Distribution",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 49
+            },
+            {
+              "name": "Female",
+              "value": 51
+            }
+          ]
+        },
+        {
+          "subTitle": "Prime vs Non Prime",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "PT",
+              "value": 76
+            },
+            {
+              "name": "NPT",
+              "value": 24
+            }
+          ]
+        },
+        {
+          "subTitle": "Urban vs Rural",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Urban",
+              "value": 49
+            },
+            {
+              "name": "Rural",
+              "value": 51
+            }
+          ]
+        },
+        {
+          "subTitle": "Age Distribution",
+          "title": "Pan India Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "12 - 15",
+                  "value": 7
+                },
+                {
+                  "name": "16 - 19",
+                  "value": 16
+                },
+                {
+                  "name": "20 - 29",
+                  "value": 18
+                },
+                {
+                  "name": "30 - 39",
+                  "value": 19
+                },
+                {
+                  "name": "40 - 49",
+                  "value": 15
+                },
+                {
+                  "name": "50+",
+                  "value": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "NCCS Data",
+          "title": "Pan India Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 32
+                },
+                {
+                  "name": "Mid",
+                  "value": 36
+                },
+                {
+                  "name": "Low",
+                  "value": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "City Wise Distribution",
+          "title": "Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Mumbai",
+                  "value": 19.16
+                },
+                {
+                  "name": "Delhi",
+                  "value": 0.13
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 0.02
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "State Wise Distribution",
+          "title": "Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Maharashtra / Goa",
+                  "value": 96.27
+                },
+                {
+                  "name": "Karnataka",
+                  "value": 1.86
+                },
+                {
+                  "name": "Tamil Nadu / Pondicherry",
+                  "value": 0.07
+                },
+                {
+                  "name": "Andhra Pradesh / Telangana",
+                  "value": 0.03
+                },
+                {
+                  "name": "West Bengal",
+                  "value": 0.02
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "content": "<p>An integral part of every Maharashtrian\u2019s life, Zee Marathi is widely appreciated by the viewers. It involves different genres of programs like daily soaps, cookery, travel shows, films, etc. Advertising with them allows your brand to get the maximum visibility as it already has a wide base of loyal audiences.<br/></p>",
+      "relatedMedias": [
+        {
+          "_id": "55fb00a38ead0e79178b5ed3",
+          "name": "STAR Pravah",
+          "urlSlug": "star-pravah-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a38ead0e79178b5ed3/1565810036777/55fb00a38ead0e79178b5ed3.jpg",
+          "toolName": "television"
+        },
+        {
+          "_id": "55fb00a38ead0e79178b5ecf",
+          "name": "Colors Marathi",
+          "urlSlug": "colors-marathi-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a38ead0e79178b5ecf/1565808557742/55fb00a38ead0e79178b5ecf.jpg",
+          "toolName": "television"
+        },
+        {
+          "_id": "55fb00a38ead0e79178b5f00",
+          "name": "DD Sahyadri",
+          "urlSlug": "dd-sahyadri-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a38ead0e79178b5f00/1565808557742/55fb00a38ead0e79178b5f00.jpg",
+          "toolName": "television"
+        }
+      ],
+      "title": "Advertising in Zee Marathi"
+    },
+    "metaTags": {
+      "title": "Zee Marathi Advertising Rates | Zee Marathi Advertising",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Reach a wider audience with Zee Marathi Advertising through The Media Ant. Discover the best rates and book your TV ad campaign today!"
+    }
+  },
+  "__N_SSP": true
+}

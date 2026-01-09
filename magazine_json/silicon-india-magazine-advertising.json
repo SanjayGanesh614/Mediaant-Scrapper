@@ -1,0 +1,966 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55b7e0bc8ead0e48288b473e",
+      "artWorkFormats": [
+        "PDF",
+        "TIFF",
+        "AI",
+        "PSD"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "All India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [
+        "3i infotech",
+        "Symantec"
+      ],
+      "rjList": [],
+      "searchKeyWords": [
+        "magazine",
+        "magazines",
+        "advertise",
+        "advertising",
+        "advertisement",
+        "rate",
+        "price",
+        "cost",
+        "silicon india",
+        "silicon india magazine",
+        "english",
+        "monthly",
+        "adult",
+        "all india",
+        "Silicon India",
+        "IT and Computer",
+        "Adult",
+        "English",
+        "Monthly",
+        "India",
+        "All India",
+        "full page",
+        "half page",
+        "inside front cover",
+        "inside back cover",
+        "back cover",
+        "double spread",
+        "B2B",
+        "_template",
+        "pricing units",
+        "rates",
+        "dimension",
+        "SiliconIndia",
+        "Full Page",
+        "Half Page",
+        "Cover Page",
+        "Double Spread",
+        610,
+        "IT, Computer And Animation",
+        "IN",
+        610
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7e0bc8ead0e48288b473e/1565801178948/74d802288037e7284b022d10b17dc577.jpg",
+      "thumbnail": "/images/medias/55b7e0bc8ead0e48288b473e/55b7e0bc8ead0e48288b473e_thumbnail.jpg",
+      "imageUrl": "/images/medias/55b7e0bc8ead0e48288b473e/55b7e0bc8ead0e48288b473e_main.jpg",
+      "views": 19527,
+      "name": "Silicon India",
+      "urlSlug": "silicon-india-magazine-advertising",
+      "attributes": [
+        {
+          "showName": "Circulation",
+          "value": 90000,
+          "formatted_value": "90K",
+          "icon": "AccountGroupOutline"
+        },
+        {
+          "showName": "Frequency",
+          "value": "Monthly",
+          "icon": "CalendarClock"
+        },
+        {
+          "showName": "Language",
+          "value": "English",
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Readership",
+          "value": 270000,
+          "formatted_value": "270K"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "IT, Computer And Animation"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "digital": "Yes",
+      "timeline": {
+        "artWorkSubmission": "1 Week Prior To The Publication Date",
+        "bookingDeadline": "2 Weeks Prior To The Publication Date",
+        "onShelfDate": "5th of every month"
+      },
+      "uniqueId": 610,
+      "mediaOptions": [
+        {
+          "_id": "5aaba40491a9de4b158e40a7",
+          "name": "Full Page",
+          "type": "Popular Media",
+          "_template": "5989506c8ead0ed1148b4568",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "full-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Regular",
+                "Editorial"
+              ],
+              "_id": "5d282071d6a58a401874b98e",
+              "difference": [],
+              "type": "select",
+              "name": "Position/Ad Type",
+              "defaultValue": "Regular"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "5ba0dd89832c8335ed260984",
+              "name": "Silicon India Magazine-Full Page Advertising",
+              "type": "image",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393486861/Full-Page.jpg"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5f7bf68b17749859072517e1",
+              "key": "Dimension",
+              "value": [
+                "Bleed - 21.3 x 26.9",
+                "Non Bleed - 19.3 x 24.9"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5f7bf68b17749859072517e2",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5f7bf68b17749859072517e3",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 33000,
+              "cardRate": 40000,
+              "minimumBilling": 33000
+            }
+          },
+          "lastUpdated": "2021-04-05T12:22:06.546Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393486860/fullPage.png",
+          "description": "Full Page covers the entire page of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Bleed - 21.3 x 26.9,Non Bleed - 19.3 x 24.9"
+        },
+        {
+          "_id": "5aaba40491a9de4b158e40a8",
+          "name": "Half Page",
+          "type": "Popular Media",
+          "_template": "5989506d8ead0ed1148b456c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "half-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Horizontal"
+              ],
+              "_id": "5d282071d6a58a401874b989",
+              "difference": [],
+              "type": "select",
+              "name": "Placement",
+              "defaultValue": "Horizontal"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "5ba0dd89832c8335ed260988",
+              "name": "Silicon India Magazine-Half Page Advertising",
+              "type": "image",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393480989/Half-Page.jpg"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5f7bf68b17749859072517e9",
+              "key": "Dimension",
+              "value": [
+                "Horizontal - Non Bleed - 19.3 x 12.5"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5f7bf68b17749859072517ea",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5f7bf68b17749859072517eb",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 22000,
+              "cardRate": 27000,
+              "minimumBilling": 22000
+            }
+          },
+          "lastUpdated": "2021-03-22T06:10:25.337Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393480989/halfPage.png",
+          "description": "It covers half page of the magazine",
+          "unit": "Per Insert",
+          "dimension": "Horizontal - Non Bleed - 19.3 x 12.5"
+        },
+        {
+          "_id": "5aaba40491a9de4b158e40a9",
+          "name": "Cover Page",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4567",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "cover-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Back Cover",
+                "Inside Back Cover",
+                "Inside Front Cover"
+              ],
+              "_id": "5d282071d6a58a401874b984",
+              "difference": [],
+              "type": "select",
+              "name": "Position",
+              "defaultValue": "Back Cover"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "5ba0dd89832c8335ed260983",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393483965/eb1e7e1b45faf0b5a6b60623799eea67.jpg",
+              "type": "image",
+              "name": "Silicon India Magazine-Cover Page Advertising"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5f7bf68b17749859072517f7",
+              "key": "Dimension",
+              "value": [
+                "Back Cover - Bleed - 21.3 x 26.9",
+                "Inside Back Cover - Bleed - 21.3 x 26.9",
+                "Inside Front Cover - Bleed - 21.3 x 26.9"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5f7bf68b17749859072517f8",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5f7bf68b17749859072517f9",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 55125,
+              "cardRate": 75000,
+              "minimumBilling": 55125
+            }
+          },
+          "description": "Ad is placed on the Inside Front Cover on the left hand side, Inside Back Cover on the right hand side and Back Cover of the Magazine.",
+          "unit": "Per Insert",
+          "dimension": "Back Cover - Bleed - 21.3 x 26.9,Inside Back Cover - Bleed - 21.3 x 26.9,Inside Front Cover - Bleed - 21.3 x 26.9"
+        },
+        {
+          "_id": "5aaba40491a9de4b158e40aa",
+          "name": "Double Spread",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4569",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "double-spread",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Regular"
+              ],
+              "_id": "5d282071d6a58a401874b979",
+              "difference": [],
+              "type": "select",
+              "name": "Position",
+              "defaultValue": "Regular"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "5ba0dd89832c8335ed260985",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393480995/eec7a373a6b03d9fd45f8727589461eb.jpg",
+              "type": "image",
+              "name": "Silicon India Magazine-Double Spread Advertising"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5f7bf68b17749859072517ff",
+              "key": "Dimension",
+              "value": [
+                "Regular - Bleed - 42.6 x 26.9",
+                "Regular - Non Bleed - 38.6 x 24.9",
+                "Center Page - Bleed - 42.6 x 26.9",
+                "Center Page - Non Bleed - 38.6 x 24.9"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5f7bf68b1774985907251800",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5f7bf68b1774985907251801",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 53550,
+              "cardRate": 75000,
+              "minimumBilling": 53550
+            }
+          },
+          "description": "A Double Spread Ad spreads on two pages of the magazine. A Central Double Spread Ad is placed in the two middle pages of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Regular - Bleed - 42.6 x 26.9,Regular - Non Bleed - 38.6 x 24.9,Center Page - Bleed - 42.6 x 26.9,Center Page - Non Bleed - 38.6 x 24.9"
+        }
+      ],
+      "about": "Silicon India Magazine advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to 270000 readers. Place your ad in the hands of the most valuable audience of Silicon India. With the circulation of over 90000 Silicon India Magazine offers a unique opportunity to advertise to its most frequent and valuable customers. As Silicon India Magazine carries limited advertisements, it ensures high visibility to all readers. Silicon India is a Monthly Magazine in the IT, Computer And Animation Segment. Silicon India advertising is utilized by a variety of brands to reach out to their target audience. Book Silicon India Magazine ads online today. You can explore Silicon India advertising rates, different types of media options and advertising costs in Media Options and Pricing tab.",
+      "sections": [
+        {
+          "_id": "601d2840554d3033e95b5972",
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>There are multiple advantages of advertising in Silicon India. Firstly, being a new media, advertising in Silicon India is clutter free and has a novelty associated with it. Secondly, as advertising in Silicon India requires a small budget for experiment you can start with a minium investment and scale up if it works for you.<br/></p>",
+              "heading": "Why Advertise in Silicon India"
+            },
+            {
+              "type": "text",
+              "content": "<p>The Media Ant is an authorized advertising agency which can help you to place ads in Silicon India. You can contact us to get discounted rates for advertising in Silicon India. You can contact The Media Ant either through email, chatbot, or our Customer Support. You can be assured of best rates and service for your advertising campaign in Silicon India<br/></p>",
+              "heading": "Advertising Agency for placing ads in Silicon India"
+            }
+          ],
+          "heading": "About Advertising in Silicon India",
+          "createdBy": {
+            "_id": "58216864520e910a38419a17",
+            "email": "anusha@themediaant.com",
+            "firstName": "anusha",
+            "lastName": "shetty",
+            "reportsTo": "56101493c0ed7a5c1875c2d5",
+            "role": "Manager - Partnerships",
+            "name": "anusha shetty"
+          },
+          "activity": [
+            {
+              "_id": "601d2883554d3033e95b59d8",
+              "_user": "58216864520e910a38419a17",
+              "timestamp": "2021-02-05T11:14:11.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "605042c400c2c956dbcfa28c",
+              "_user": "58216864520e910a38419a17",
+              "timestamp": "2021-03-16T05:31:48.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "60506fa8342fbb56eb32513f",
+              "_user": "58216864520e910a38419a17",
+              "timestamp": "2021-03-16T08:43:20.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2021-02-05T11:13:04.615Z",
+          "updatedAt": "2021-03-16T08:43:20.454Z",
+          "__v": 0
+        },
+        {
+          "_id": "6058366f3fc7b92d4c712723",
+          "heading": "Features Of  Silicon India",
+          "contents": [
+            {
+              "_id": "6058366f3fc7b92d4c712724",
+              "type": "text",
+              "content": "<p>On Request.</p>",
+              "heading": "Editorial Calendar"
+            },
+            {
+              "_id": "6058366f3fc7b92d4c712725",
+              "type": "text",
+              "content": "<p>eInfochips- Technology<br/>CtrlS: Technology<br/>Fossil Group: Technology<br/>C- Desk: Tech<br/>UST Global: Technology<br/>Nilkamal: Office Technology<br/>Frontier Biscuits: Food confectionery services<br/>Clinical Research: Healthcare<br/>ICFAI: Education<br/>Chisel: Startup<br/></p>",
+              "heading": "Past Advertisers"
+            }
+          ],
+          "modified": true
+        },
+        {
+          "_id": "6058366f3fc7b92d4c712726",
+          "heading": "Facts And Figures",
+          "contents": [
+            {
+              "_id": "6058366f3fc7b92d4c712727",
+              "type": "text",
+              "content": "<p>City wise breakdown along with readership profile of audiences:<br/><br/>1. Delhi / NCR: 12%<br/>2. Mumbai: 10%<br/>3. Chennai: 8%<br/>4. Bangalore: 14%<br/>5. Kolkata: 6%<br/>6. Hyderabad: 8%<br/>7. Pune: 8%<br/>8. Maharashtra: 7%<br/>9. Rajasthan: 6%<br/>10. Punjab: 6%<br/>11. Chandigarh: 5%<br/>12. Others: remaining 10%</p>",
+              "heading": "Reader's Profile"
+            }
+          ],
+          "modified": true
+        },
+        {
+          "_id": "6050747000c2c956dbd00805",
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p style=\"font-size: 14px;\"><b>Step 1:<u>Planning and Best Rate:</u>\u00a0</b>Select media option,\u00a0<span style=\"font-size: 14px;float: none;\">ad size,\u00a0</span>number of inserts and send the details to help@themediaant.com and we will share the final offer rate within 1 working day.</p><p style=\"font-size: 14px;\"><b>Step 2 :\u00a0<u>Artwork and Payment:</u></b>\u00a0Once the offer rate is confirmed then we will share Proforma Invoice and the brand needs to submit the artwork and also need to make the payment in advance.</p><p style=\"font-size: 14px;\"><b>Step 3:<u>\u00a0Execution:</u></b>\u00a0We will share the soft copy of the ad the same day the ad is published and share hardcopy by the next 15 working days.</p>",
+              "heading": "Steps"
+            }
+          ],
+          "heading": "Execution Process Flow",
+          "createdBy": {
+            "_id": "58216864520e910a38419a17",
+            "email": "anusha@themediaant.com",
+            "firstName": "anusha",
+            "lastName": "shetty",
+            "reportsTo": "56101493c0ed7a5c1875c2d5",
+            "role": "Manager - Partnerships",
+            "name": "anusha shetty"
+          },
+          "activity": [],
+          "createdAt": "2021-03-16T09:03:44.931Z",
+          "updatedAt": "2021-03-16T09:03:44.931Z",
+          "__v": 0
+        },
+        {
+          "_id": "60772e2eef78bb7af9109100",
+          "heading": "Silicon India Advertising Rates 2022",
+          "contents": [
+            {
+              "_id": "60772e2eef78bb7af9109101",
+              "type": "text",
+              "content": "<p><span style=\"font-size: 14px;float: none;\">The Media Ant is committed to getting the most accurate data for the users. Hence, we ensure the advertising rates are updated frequently. Silicon India Advertising is one of the most popular Magazine Advertising options hence advertisers need to know Silicon India Advertising Rates 2022. You can find the updated Silicon India\u00a0Advertising Rates 2022 under the tab \u201cMedia Options & Pricing\u201d To know the last updated date for Silicon India Media Kit 2022, please check the blue tick beside Silicon India advertising Rates under the Media Options tab.</span><br/></p>",
+              "heading": ""
+            },
+            {
+              "_id": "610e478382ade072fc835eca",
+              "type": "table",
+              "content": [
+                [
+                  "S. No.",
+                  "Category"
+                ],
+                [
+                  1,
+                  "Education"
+                ],
+                [
+                  2,
+                  "Automobile"
+                ],
+                [
+                  3,
+                  "Real Estate"
+                ],
+                [
+                  4,
+                  "FMCG"
+                ],
+                [
+                  5,
+                  "Electronics"
+                ]
+              ],
+              "heading": "Top 5  IT, Computer and Animation Magazine Advertising Sectors in Jan-March 2022"
+            }
+          ],
+          "modified": true
+        }
+      ],
+      "serviceTaxPercentage": 5,
+      "toolName": "magazine",
+      "categories": [
+        "IT, Computer And Animation"
+      ],
+      "relatedLinks": [],
+      "faqs": [
+        {
+          "question": "What is the difference between Bleed and Non Bleed ad?",
+          "answer": "<p>Bleed is an ad type where content is beyond the area which will get trimmed while binding the magazine.\u00a0 Non Bleed ad is one where all content is within the safe area.\u00a0</p><p><br/></p><p><img src=\"https://tma-live.s3.ap-south-1.amazonaws.com/users/56101493c0ed7a5c1875c2e0/Sat%20Jan%2011%202020%2004%3A57%3A29%20GMT%2B0000%20%28UTC%29Tue%20Oct%2030%202018%2018_31_13%20GMT%2B0530%20%28IST%29Difference%20between%20bleed%20and%20non%20bleed%20ad.jpg\"/><br/></p>"
+        },
+        {
+          "question": "I have just placed my first ad in a magazine. Anything that I should be aware of?",
+          "answer": "<ol><li>There is\u00a0 a delay of upto 7 days in printing of the ad and magazines hitting the shelf</li><li>You will receive hard copy of the magazine with ad within 15 days of the publication. Magazine come to us first and then we courier it to you.\u00a0</li></ol>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "IT, Computer And Animation",
+      "content": "<p>You can get the rate to advertise in Silicon India on the Media Option and Pricing section of the website. The cost of placing ad in Silicon India depends on the business size. Typically, you can expect a discount on the card rate of advertising on Silicon India at the time of campaign closure. To check any offer rate for advertising in Silicon India please add the media to your bag and look for the offer.<br/></p>",
+      "relatedMedias": [
+        {
+          "_id": "55b7d6da8ead0e48288b45ac",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7d6da8ead0e48288b45ac/1565801169817/31b4f2167d9b8a72d52cbd466ccef887.jpg",
+          "name": "Dataquest",
+          "urlSlug": "dataquest-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7d6cb8ead0e48288b45a8",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7d6cb8ead0e48288b45a8/1565801169842/55b7d6cb8ead0e48288b45a8_logo.jpg",
+          "name": "Digit",
+          "urlSlug": "digit-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7e1b98ead0e35288b4596",
+          "logo": "https://tma-live.s3.amazonaws.com/medias/55b7e1b98ead0e35288b4596/1565801748277/67d8dd4944ba5cc3a4c995ce8a3efb2b.png",
+          "name": "PC Quest",
+          "urlSlug": "pc-quest-magazine-advertising",
+          "toolName": "magazine"
+        }
+      ],
+      "title": "Advertising in Silicon India Magazine",
+      "description": "<h3>Why Advertise In Silicon India Magazine? </h3><p>Silicon India Magazine advertising provides a unique opportunity for brand owners. The Magazine itself is produced by quality publisher and is utilized by many prestigious, high-end brands to support their advertising campaigns. Silicon India Magazine advertising is a proven method to target decision-makers and opinion leaders with a high-income. Silicon India advertising offers multiple opportunities to target a captive audience in an uncluttered environment with inspiring advice, insights and host of fascinating features. Reach out to the decision makers and professionals across India by placing ads.</p><h3>Effectiveness Of Silicon India Magazine Advertising</h3><h4><b>Message Impact</b></h4><p>Full-page Silicon India Print Magazine ads rich with color and visual imagery can attract attention and enhance the visual presentation of your products. Magazines commonly use glossy finish and allow for full-color spreads. You can use bleed images or color backgrounds -- meaning have them extend all the way to the page edges, without a border -- to present a product image that really stands out.</p><h4><b>Audience Interest</b></h4><p>A major factor of Silicon India Magazine advertising effectiveness relative to many other media is the interest of the audience. Readers typically have strong interest in the theme or topic of Silicon India Magazine. Finding this close link between readers and your brand is critical to effectiveness.</p><h4><b>Repeated Exposure</b></h4><p>Also contributing to the effectiveness of Silicon India Magazine ads is the potential for ongoing, repeated exposure. Homeowners and businesses commonly have Magazine racks or other spaces where they keep Silicon India for other readers or repeat use. This gives you the potential to reach a large number of people with one copy and the same reader multiple times. Plus, since Silicon India Magazine are a static medium, readers can analyze or look at your message indefinitely.</p><p><h3>Ways In Which Silicon India Magazine Deliver Engagement</h3><ul><li> The strong positive brand values of the Silicon India Magazine can transfer onto the advertisements.</li><li>Because advertisements are relevant and valued, ad clutter is not a problem in Silicon India Magazine.</li><li>Readers take action as a result of seeing advertising in Silicon India Magazine.</li><li>Targeting with precision and without wastage is a key strength of Silicon India Magazine.</li><li>Creative formats such as gatefolds, textures, special papers, samples, sponsorship, advertisement features (\u2018advertorials\u2019), and so on can create additional impact and interaction.</li><li>Advertising in Silicon India Magazine is a great, cost-effective way to reach an exclusive group of affluent and highly educated managers, owners, professionals and executives.</li></p><h3>Tips For Silicon India Magazine Branding</h3><p><ul><li>Booking the ad space earlier helps with an optimum placement.</li><li>Silicon India Magazine is a product catalog and maintains a premium image. They have the right to reject creatives that don't abide by their aesthetic guidelines.</li></ul></p><p><h3>How The Media Ant Can Help You</h3>The Media Ant is uniquely positioned to help you grow your business with highly effective, targeted print media buying. We as an advertising agency provide advertisers with the opportunity to target key professionals. Magazine advertising can be an expensive business, and that's why we take time to study you and your market to ensure that your budget is well spent. We guarantee you the best rates for Magazine advertising.</p></p>"
+    },
+    "metaTags": {
+      "title": "Silicon India Magazine Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "keyWords": [
+        "Magazines advertising rates",
+        "Magazines ad rates,  Magazines media kit",
+        "Magazines card rates",
+        "Magazines advertisement details",
+        "Magazines pricing details",
+        "how to advertise in  Magazines in India",
+        "Magazines media rates",
+        "Magazines advertising manager",
+        "Magazines contact details",
+        "Magazines advertising contact",
+        "Magazines media contact",
+        "back cover",
+        "double spread",
+        "full page",
+        "inside back cover",
+        "inside front cover",
+        "circulation",
+        "frequency",
+        "readership",
+        "bleed",
+        "non bleed",
+        "cost of advertising in magazines",
+        "magazine rate card, ad magazine india"
+      ],
+      "description": "Silicon India Magazine Advertising is a proven way to increase your product's brand awareness. Find the Magazine Rate that fit your budget in just few clicks. Discover from the Best Silicon India Magazine Advertising Agency."
+    }
+  },
+  "__N_SSP": true
+}

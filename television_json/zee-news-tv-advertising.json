@@ -1,0 +1,2167 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55fb00a28ead0e79178b5cb7",
+      "artWorkFormats": [],
+      "categories": [
+        "News"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Zee News",
+        "tv",
+        "television",
+        "tele vision",
+        "televisions",
+        "Yes",
+        "Hindi",
+        "Current Affairs and News",
+        "India",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Video Ad",
+        "Aston Band",
+        "L-Band",
+        "Teleshopping Options",
+        "Logo Bug",
+        "Associate Sponsorship",
+        "IN",
+        "Delhi",
+        "DL",
+        "News",
+        "1800-2400",
+        "83162",
+        "182801",
+        "21",
+        "62",
+        "44",
+        "UP Assembly Election Result Day",
+        "18:00-24:00",
+        "UP",
+        "Uttar Pradesh",
+        "MP",
+        "Madhya Pradesh",
+        "GA",
+        "Goa",
+        "07:00 - 12:00, 18:00 - 24:00"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Zee News",
+      "urlSlug": "zee-news-tv-advertising",
+      "about": "Traditional airtime advertising is the most cost effective way to reach large audiences at a time when they are relaxed, receptive and enjoying some time watching their favorite programmes.Zee News is the premier provider of real-world entertainment, offering a signature mix of compelling, high-end production values and vivid cinematography that consistently represent quality for viewers. Zee News advertising unrivalled ability to create business profit, sales and numerous other positive effects were enjoyed by many new or returning brands to Television channels last year. However, for first-timers wanting to make the step up to Television channel advertising, it can seem a little daunting, which is why we\u2019ve put together this section of the website to guide you through it all.Whatever your budget: gain inspiration from other advertisers who have dipped their toes in the TV waters with great success; be able to get to grips with some of that Zee News advertising jargon, and a whole lot more besides.Whatever your budget: gain inspiration from other advertisers who have dipped their toes in the TV waters with great success; be able to get to grips with some of that Zee News advertising jargon, and a whole lot more besides.Before launching into this toothsome section, let\u2019s remind ourselves of some of the reasons why Zee News Television advertising is so brilliant at creating success for brands and businesses both in the short-term and the long-term.",
+      "programs": [],
+      "mediaOptions": [
+        {
+          "_id": "59a53c8b361a9e74f99f1f48",
+          "name": "Video Ad",
+          "type": "Popular Media",
+          "_template": "599aa82f8ead0e29240e55a0",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Specifications HD",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "1080 HD"
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#[Telecast Certificate](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1683004442823-Sample%20Telecast%20Certificate.pdf) will be provided within 15 working days of campaign completion",
+              "required": true
+            },
+            {
+              "key": "Documents Required",
+              "value": "#Address Proof, #GST Certificate, #Certificate of Incorporation / Business License, #PAN Card"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video-ad",
+          "variablePricingUnits": [
+            {
+              "name": "Second",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "64251b60b3eda81d3de38681",
+              "min": 10,
+              "max": 90,
+              "step": 5
+            },
+            {
+              "defaultValue": "Mixed Time",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed Time",
+                "Prime Time"
+              ],
+              "difference": [],
+              "_id": "64251b60b3eda81d3de38682"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "IXIGO TV Commercial",
+              "url": "qwjaHbbQ7gA",
+              "type": "video",
+              "_id": "5db1771f7959f3720991d347",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659593107765/qwjaHbbQ7gA_thumbnail.webp"
+            },
+            {
+              "name": "Cred TV Commercial",
+              "url": "bvZrdyWpXIw",
+              "type": "video",
+              "_id": "5db1771f7959f3720991d346",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659593107814/bvZrdyWpXIw_thumbnail.webp"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 316,
+              "discountedRate": 288,
+              "minimumBilling": 100800
+            }
+          },
+          "lastUpdated": "2021-10-19T05:09:36.006Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393486814/time.png",
+          "description": "Video ads are telecasted during ad breaks. The minimum duration for a video ad is 10 seconds and increases by a factor of 5. Click on \"Add to Bag\" and enter the ad duration in seconds, number of days, frequency per day and the timeband to know the cost of the campaign.",
+          "unit": "Per Second"
+        },
+        {
+          "_id": "59a53c8b361a9e74f99f1f47",
+          "name": "Aston Band",
+          "type": "Other Media",
+          "_template": "599aa82f8ead0e29240e55a2",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 1826
+                },
+                {
+                  "key": "Height",
+                  "value": 173
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1682485521995-ASTON_SPECIFICATION.jpg)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#[Telecast Certificate](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1683004442823-Sample%20Telecast%20Certificate.pdf) will be provided within 15 working days of campaign completion",
+              "required": true
+            },
+            {
+              "key": "Documents Required",
+              "value": "#Address Proof, #GST Certificate, #Certificate of Incorporation / Business License, #PAN Card"
+            }
+          ],
+          "urlSlug": "aston-band",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Mixed Time",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed Time",
+                "Prime Time"
+              ],
+              "difference": [],
+              "_id": "5d660a3f31f61035d4330f1d",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Aston Band",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393480990/Aston%20Band.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed2609b2"
+            },
+            {
+              "name": "Aston Band",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659610799308/Aston%20Band_logo.jpg",
+              "type": "image",
+              "_id": "62eba6bc5853b167b1eb9bc3"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 4111,
+              "discountedRate": 3738,
+              "minimumBilling": 100926
+            }
+          },
+          "lastUpdated": "2021-10-19T05:17:49.950Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393480990/Scroller.png",
+          "description": "Aston Bands are thin horizontal strips that appear during a program at the bottom of the screen. The Aston Band duration per exposure is 10 seconds.",
+          "unit": "Per Aston Band"
+        },
+        {
+          "_id": "59a53c8b361a9e74f99f1f46",
+          "name": "L Band",
+          "type": "Premium Media",
+          "_template": "599aa82f8ead0e29240e55a3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "851 x 287 (V) By 1826 x 173 (H)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "l-band",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Mixed Time",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed Time",
+                "Prime Time"
+              ],
+              "difference": [],
+              "_id": "5d660a3f31f61035d4330f18"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "L band",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1739177308266/L%20Band%20Ref%20Image_logo.jpg",
+              "type": "image",
+              "_id": "67a9bd674c9cc54ab5ca3d99"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 4428,
+              "discountedRate": 4025,
+              "minimumBilling": 100625
+            }
+          },
+          "lastUpdated": "2021-06-08T12:49:32.501Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393486817/Scroller.png",
+          "description": "L Band is one of the most preferred advertising medium in television advertising. L Shape ads helps to grab the attention of the viewers as it inevitably dominates the visual space on the screen",
+          "unit": "Per LBand"
+        },
+        {
+          "_id": "5a1cfcfb1179ca0cefb7fcc3",
+          "name": "Logo Bug",
+          "type": "Other Media",
+          "_template": "5a1cfb1b1179ca0cefb7fca2",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "Logo updated in open file format"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            }
+          ],
+          "urlSlug": "logo-bug",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Mixed Time",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed Time"
+              ],
+              "difference": [],
+              "_id": "5d7742191200ab6caa411774"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "5d83069ef10c7e5e93facda9",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1568867991323/Product-bugs_logo.jpg",
+              "type": "image",
+              "name": "Sample Image"
+            },
+            {
+              "_id": "62f22796969445679cb9c1ee",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1660037009844/Logo%20bug_logo.jpg",
+              "type": "image",
+              "name": "Logo Bug"
+            },
+            {
+              "_id": "62f38bc332603c4352c0e86f",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1660128183276/Logo%20Bug_logo.png",
+              "type": "image",
+              "name": "Logo Bug"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 800000,
+              "discountedRate": 600000,
+              "minimumBilling": 9000000
+            }
+          },
+          "lastUpdated": "2021-05-11T19:10:55.725Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393083954/Scroller.png",
+          "description": "Brand logo is displayed at the bottom of the screen for a period of 5 to 10 seconds for 50 to 100 times in  a day.",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "5d775fb11200ab6caa411d07",
+          "name": "Associate Sponsorship Package",
+          "type": "Other Media",
+          "_template": "5d7749921200ab6caa4119aa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "\"On Request\""
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            }
+          ],
+          "urlSlug": "associate-sponsorship-package",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Mixed Time",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed Time"
+              ],
+              "difference": [],
+              "_id": "5d775fb11200ab6caa411d09"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Associate sponsor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659949640815/associatesponsor_logo.jpg",
+              "type": "image",
+              "_id": "62f0d2535853b167b1ebd4ad"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 800000,
+              "discountedRate": 600000,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2021-05-11T19:10:23.465Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Associate Sponsorship are short 2.5 second tags played few times in a day at the end of each headline news, such as, this headline was brought to you by (brand name) or in association with (brand Name).",
+          "unit": "Per Package"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a28ead0e79178b5cb7/1565806472307/4b98a805e5f225fcf1fc6c3728b373c0.png",
+      "thumbnail": "/images/medias/55fb00a28ead0e79178b5cb7/55fb00a28ead0e79178b5cb7.jpg",
+      "imageUrl": "/images/medias/55fb00a28ead0e79178b5cb7/55fb00a28ead0e79178b5cb7.jpg",
+      "views": 25969,
+      "serviceTaxPercentage": 18,
+      "attributes": [
+        {
+          "showName": "Monthly Cume Reach",
+          "value": 102667010,
+          "formatted_value": "102.7M",
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "Hindi"
+          ],
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Prime Time",
+          "value": "07:00 - 12:00, 18:00 - 24:00",
+          "icon": "ClockOutline"
+        },
+        {
+          "showName": "Metro Share (%)",
+          "value": 11.17,
+          "formatted_value": 11.17,
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Monthly AMA",
+          "value": 383331560,
+          "formatted_value": "383.3M",
+          "icon": "ChartBoxOutline",
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "News"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "isHD": false,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>Zee News is one of the leading Hindi News channels that was launched in 1999. <strong>With\u00a0approx. 403.5M monthly AMA </strong>Zee News covers various news categories. <strong>Zee News Ads </strong>will help companies to place their ads in creative and innovative ways. <strong>Advertising on Zee News</strong> will help the companies showcase their brand through different media options including Video Ads, Aston Band, L Band, and more. <strong>Place Your Zee News Advertisement Now!</strong></p>",
+              "_id": "63917d4a187de922fa7c7ef3",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p><strong>Zee News Advertising</strong> is one of the most common and effective forms of marketing that offers a large reach during a short span of time. <strong>Television Advertising</strong> has a high impact on viewers and attracts loyal viewers. <strong>TV Advertising </strong>conveys the brand message with sight, sound, and motion, providing brand products or services with instant trustworthiness.</p><p>With <strong>over 383331560 monthly AMA</strong>, <strong>Zee News Advertising</strong> will target a wide range of audiences and ensures a boost in visibility.\u00a0<strong>Advertising on TV</strong> is a reliable tool that gives your brand a personality and is effective for businesses that rely on repeated advertising. <strong>Place Your TV Ads Now!</strong></p>",
+              "_id": "63917d4a187de922fa7c7ef4",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>Zee News Advertisement</strong></h2><p><strong>Zee News Advertisement </strong>ensures companies with visibility of their products and services. Zee News is a Hindi language 24-hr TV Channel that has garnered a large following among the people. With a massive fan following, <strong>Advertising on TV</strong> will build brand position and nurture proper leads.\u00a0</p><p><strong>Zee News Advertisement</strong> significantly raises the chance of targeted marketing among the right audiences and helps boost sales. Airing commercials on TV will help boost awareness and improves brand recognition among potential customers.\u00a0</p><h2><strong>Zee News Ads</strong></h2><p><strong>With a reach of 102667010, Zee News Ads</strong> will help advertisers ensure maximum visibility for their brand and help bring in new customers and retain old ones. People trust TVs so <strong>advertising in TV</strong> can drive market shares and improve the brand image.\u00a0</p><p><strong>Zee News Ads</strong> will showcase various advertising options like pre-roll, mid-roll, and post-roll video <strong>TV ads</strong>. <strong>Television Ads</strong> will help companies establish their brand position and funnel sales using demand generation.\u00a0</p><h2><strong>Zee News Advertising Cost</strong></h2><p><strong>Want to Get Television Advertising Cost? Zee News Advertisement Cost </strong>may vary depending on the time slot chosen by the brands. Our pricing models for <strong>Zee News Advertising Cost</strong> are according to the media options selected by the advertisers.</p><p>Advertisers can choose to play their <strong>Zee News Advertisement </strong>during their favourite show as pre-roll, mid-roll, and post-roll video ads. Advertisement in Television is helpful to reach a vast audience.</p><h3><strong>Zee News Advertising Rates</strong></h3><p><strong>Zee News Advertising Rates </strong>will depend on the media option the client chooses, the total seconds of the ad\u2019s airtime, and the frequency of ads per day. Each television advertising option will include various options for <strong>Zee News Advertising </strong>like pre-roll and mid-roll ads and promotional videos.\u00a0</p><p><strong>Zee News Advertising Rates </strong>will depend on the media options the advertisers have selected based on their requirements.\u00a0</p><p><a href=\"https://www.themediaant.com/mash\"><strong>Check Zee News Advertising Rates offered by The Media Ant</strong></a></p><p><strong>Zee News Advertisement Rates</strong> will range according to the timeframe of the video ad, its timeslot, and more. <strong>Zee News Advertisement Rates</strong> are available at discounted rates, from which brands and companies can select their timeslot according to their requirements and availability.</p><p>To find the best rates for TV Advertising can be found in the \u201cTop Choice\u201d section on \u201c<strong>Advertising on Zee News</strong>\u201d page which will include all the <a href=\"https://www.themediaant.com/television\"><strong>television advertising</strong></a> media ad options and their rates which you can choose from according to their requirements.\u00a0</p><p>You can check out discounted <strong>Television Advertisement Rates </strong>on the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>. Companies can pick the ad options most relevant to their needs.</p><h2><strong>Television Advertising Agency</strong></h2><p><strong>Looking to Place Your Ads in TV? </strong><a href=\"https://www.themediaant.com/\"><strong>The Media Ant </strong></a>is <strong>one of India\u2019s leading television advertising agencies</strong> that helps you with advertising and brand recognition needs.\u00a0</p><p>With a presence across top Indian cities like <strong>Bangalore</strong>, <strong>Mumbai</strong>, and <strong>Delhi</strong>, The Media Ant ensures you a one-stop solution for all your television advertising needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <strong>television advertising campaigns</strong> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>TV </strong><strong>Adverts plans</strong> at the best possible rates available and flawless execution of the advertising in television.</p><p>Our <strong>best rates for advertising on TV platforms</strong> are available online on our website. As part of the execution process in <strong>television advertising</strong>, The Media Ant will provide advertisers with broadcast certificates.</p><p>You can contact us through , Phone, or Email for all your <strong>ads in TV</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><h2><strong>Zee News</strong><strong> Contact Number to Book Ads</strong></h2><p>To book advertisements on Television, brands can turn to The Media Ant, a leading media buying and advertising agency that can help you with the latest market rates for all your TV advertising needs.\u00a0</p><p>The Media Ant will provide you with the <strong>best advertising rates for television advertising</strong> and flawlessly executing your TV campaigns.\u00a0</p><p>You can contact us through , Phone, or Email to place your <strong>ads on TV</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><p><strong>Zee News Contact Number </strong>for Booking TV Ads is 080-67415510</p><p>As part of our execution process, advertisers will be provided with timely updates and the broadcast certificate that proves that their advertisement has been broadcasted.\u00a0</p>",
+              "_id": "63917d4a187de922fa7c7ef5",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>Zee News Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Zee News Advertisement</strong>:</p><h4><strong>Who Should Do Zee News Advertising?</strong></h4><p><strong>Zee News Advertisement </strong>is done by various companies looking to create a major impact by targeting a large-scale audience.\u00a0</p><ul><ul><li><strong>Home Products:</strong> Home Product Companies like Lizol, Unilever, and more have been doing <strong>advertisements in television</strong> for a long time. Over the years we have seen an <strong>increase</strong> <strong>in ad volumes</strong> for home products, the sector will continue to thrive by<strong> Advertising in television.</strong></li></ul></ul><ul><li><strong><strong>Automobiles: </strong>Companies like Hyundai Motors, Mahindra & Mahindra, and more have been using <strong>advertisement in television </strong>to showcase new products and services they are to provide. Most consumers being exposed to <strong>Ads in tv, </strong>being from <a href=\"https://blog.themediaant.com/understanding-basics-nccs\"><strong>varied NCCS socio-economic backgrounds</strong></a> are an excellent audience to target such brands.</strong></li></ul><ul><li><strong>Consumer Durables</strong>: Recently, consumer durable companies like Bajaj Electricals Ltd, Blue Star Ltd, Whirlpool, and more have had a <strong>6% increase in ad volumes</strong> through <strong>Advertising in TV</strong>.\u00a0</li><li><strong>Women Products</strong>: Companies like Nykaa, and Johnson & Johnson have been doing <strong>Zee News Advertisements</strong> for a long time. Recently around 22% of ad volumes were spent only on <strong>TV Advertising</strong>.</li><li><strong>E-commerce:</strong> Companies like Snapdeal, Flipkart, <a href=\"https://www.themediaant.com/digital/amazon-website-advertising\"><strong>Amazon</strong></a>, and more have used <strong>Zee News Advertising </strong>slots to market their products and services.</li><li><strong>FMCG</strong>: Companies like Hindustan Lever Ltd, ITC Ltd, Nestle Ltd, Godrej Consumer Products, and more have been some brands that have successfully done <strong>Zee News Ads</strong>. With <strong>ad volume growth of over 22%</strong> in 2021, FMCG products have been dominating <a href=\"https://www.themediaant.com/television\"><strong>TV Advertising</strong></a> market in recent years, making <strong>Zee News Ads</strong> a good option for them.</li></ul><h4><strong>Why Should I Do Zee News Advertisement?</strong></h4><p><strong>Zee News Advertising </strong>has strong viewership and a good reputation among its fans, making it a good option for advertisers. <strong>Zee News Advertisement </strong>will help companies in building strong relationships with their viewers through innovative advertising and will help bring in new customers.</p><p><strong>Zee News Advertising </strong>will also help advertisers in showcasing their products and services in an authentic way.</p><h4><strong>How Does TV Advertising Work?</strong></h4><p>TV Adverts have a large-scale viewership with a loyal audience. The popularity of television advertising is understandable because it can be effective and necessary. Television Advertising has a high impact on viewers and attracts loyal viewers.</p><p>Ads on TV allow for quick responses from customers by following up on advertisements in real-time as they are being aired or streamed live online. Advertising on TV is a reliable tool that gives your brand a personality and is effective for businesses</p><h4><strong>How Much Does TV Advertising Cost?</strong></h4><p>Television Advertisement Rates will range according to the timeframe of the video ad, its timeslot, and more. Advertisement Rates on TV are available at discounted rates, from which brands and companies can select their timeslot according to their requirements and availability.</p><p>To get the best rates for advertisement on TV visit <a href=\"https://www.themediaant.com/\">The Media Ant</a> website.\u00a0</p><h4><strong>How Will Customers Engage With TV Ads?</strong></h4><p>Advertising on TV will convey the brand message with sight, sound, and motion, providing brand products or services with instant trustworthiness. Advertisement on TV will target a wide range of audiences and ensures a boost in visibility for brands or companies looking to sell their product/service.</p><p>Through advertisements in TV, brands will be able to engage the audience and build awareness about the brand as well as build recall.\u00a0</p>",
+              "_id": "63917d4a187de922fa7c7ef6",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "63917d4a187de922fa7c7ef1"
+        }
+      ],
+      "toolName": "television",
+      "channelNetwork": "Zee Network",
+      "faqs": [
+        {
+          "question": "For the cost mentioned on the site how many times would my ad be shown?",
+          "answer": "<p>Shared rate for Television is per second. Let me explain this through an example.\u00a0</p><p>Rate Star Plus - Rs 2,000 per sec</p><p>Length of your ad - 20 seconds</p><p>So every time your ad gets played, you would need to pay Rs 2000 X 20 = Rs 40,000</p><p><br/></p><p>Now, if you play this ad 10 times it would cost Rs 40,000 X 10 = Rs 400,000</p>"
+        }
+      ],
+      "geos": [
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.6733149,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.6733149,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "types": [
+            "country",
+            "political"
+          ],
+          "search_terms": [
+            "ChIJkbeSa_BfYzARphNChaFPjNc",
+            "India",
+            "Pan India",
+            "North India",
+            "india",
+            "PAN-India",
+            "Urban areas in India",
+            "Indian airports",
+            "PAN India",
+            "Gated communities in urban areas in India",
+            "Urban and suburban areas in India",
+            "Urban and semi-urban areas across India",
+            "Urban areas across India",
+            "Pan-India",
+            "Major cities in India"
+          ],
+          "_id": "61dfec01c32bc3e2a95bf660",
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "6633769c1382af384975b58e",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T09:08:17.776Z",
+          "formatted_address": "India",
+          "updatedAt": "2024-05-02T11:18:52.560Z",
+          "partial_match": true,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        },
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 28.8834997,
+                "lng": 77.3475704
+              },
+              "southwest": {
+                "lat": 28.4046675,
+                "lng": 76.8388921
+              }
+            },
+            "location": {
+              "lat": 28.7040592,
+              "lng": 77.10249019999999
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 28.8834997,
+                "lng": 77.3475704
+              },
+              "southwest": {
+                "lat": 28.4046675,
+                "lng": 76.8388921
+              }
+            }
+          },
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ],
+          "search_terms": [
+            "Delhi NCR,India",
+            "Delhi, India",
+            "delhi",
+            "delhi, india",
+            "Delhi",
+            "delhi,india",
+            "ChIJLbZ-NFv9DDkRQJY4FbcFcgM",
+            "delhi upcountry",
+            "Delhi, NCR",
+            "Delhi + surroundings",
+            "Delhi/NCR",
+            "56 bhog Delhi"
+          ],
+          "_id": "61dffe2fc32bc3e2a95c84d7",
+          "place_id": "ChIJLbZ-NFv9DDkRQJY4FbcFcgM",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "664ece5f4191a012b4a8a6e5",
+              "long_name": "Delhi",
+              "short_name": "DL"
+            },
+            {
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ],
+              "_id": "664ece5f4191a012b4a8a6e6",
+              "long_name": "Delhi Division",
+              "short_name": "Delhi Division"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "664ece5f4191a012b4a8a6e7",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T10:25:51.308Z",
+          "formatted_address": "Delhi, India",
+          "updatedAt": "2024-05-23T05:04:31.389Z",
+          "partial_match": true,
+          "hash": "in_dl",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              77.10249019999999,
+              28.7040592
+            ]
+          }
+        },
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 30.4062757,
+                "lng": 84.63466009999999
+              },
+              "southwest": {
+                "lat": 23.8701098,
+                "lng": 77.0839482
+              }
+            },
+            "location": {
+              "lat": 27.5705886,
+              "lng": 80.0981869
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 30.4062757,
+                "lng": 84.63466009999999
+              },
+              "southwest": {
+                "lat": 23.8701098,
+                "lng": 77.0839482
+              }
+            }
+          },
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ],
+          "search_terms": [
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "ChIJ0wlKe59OmTkRnSQXNm1HpfY",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "Uttar Pradesh",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "Uttar Pradesh,India",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Madhya Pradesh\",\"region\":\"Central India\",\"country\":\"India\"}",
+            "{\"state\":\"Chhattisgarh\",\"region\":\"Central India\",\"country\":\"India\"}",
+            "{\"state\":\"Bihar\",\"region\":\"East India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Madhya Pradesh\",\"region\":\"Central India\",\"country\":\"India\"}",
+            "{\"state\":\"Chhattisgarh\",\"region\":\"Central India\",\"country\":\"India\"}",
+            "{\"state\":\"Bihar\",\"region\":\"East India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "Uttar Pradesh, India",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttar Pradesh\",\"region\":\"North India\",\"country\":\"India\"}",
+            "{\"state\":\"Uttarakhand\",\"region\":\"North India\",\"country\":\"India\"}"
+          ],
+          "_id": "61dffc8dc32bc3e2a95c7538",
+          "place_id": "ChIJ0wlKe59OmTkRnSQXNm1HpfY",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "6539028796da775043b03170",
+              "long_name": "Uttar Pradesh",
+              "short_name": "UP"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "6539028796da775043b03171",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T10:18:53.378Z",
+          "formatted_address": "Uttar Pradesh, India",
+          "updatedAt": "2023-10-25T11:56:55.474Z",
+          "partial_match": true,
+          "hash": "in_up",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              80.0981869,
+              27.5705886
+            ]
+          }
+        },
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 26.8681089,
+                "lng": 82.809674
+              },
+              "southwest": {
+                "lat": 21.0799139,
+                "lng": 74.0362481
+              }
+            },
+            "location": {
+              "lat": 22.9734229,
+              "lng": 78.6568942
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 26.8681089,
+                "lng": 82.809674
+              },
+              "southwest": {
+                "lat": 21.0799139,
+                "lng": 74.0362481
+              }
+            }
+          },
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ],
+          "search_terms": [
+            "Madhya Pradesh,India",
+            "ChIJBepa04FzZjkRHhxwTg1rEOA",
+            "Madhya Pradesh"
+          ],
+          "_id": "61e18fefc32bc3e2a9641b74",
+          "place_id": "ChIJBepa04FzZjkRHhxwTg1rEOA",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "61f2fde810c87e29f90c6316",
+              "long_name": "Madhya Pradesh",
+              "short_name": "MP"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "61f2fde810c87e29f90c6317",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-14T14:59:59.426Z",
+          "formatted_address": "Madhya Pradesh, India",
+          "updatedAt": "2022-01-27T20:17:44.314Z",
+          "hash": "in_mp",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.6568942,
+              22.9734229
+            ]
+          }
+        },
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 15.8010166,
+                "lng": 74.3364371
+              },
+              "southwest": {
+                "lat": 14.8984403,
+                "lng": 73.6769517
+              }
+            },
+            "location": {
+              "lat": 15.2993265,
+              "lng": 74.12399599999999
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 15.8010166,
+                "lng": 74.3364371
+              },
+              "southwest": {
+                "lat": 14.8984403,
+                "lng": 73.6769517
+              }
+            }
+          },
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ],
+          "search_terms": [
+            "Goa,India",
+            "Goa",
+            "Goa, India",
+            "ChIJQbc2YxC6vzsRkkDzYv-H-Oo",
+            "goa"
+          ],
+          "_id": "61dffdcfc32bc3e2a95c7fe9",
+          "place_id": "ChIJQbc2YxC6vzsRkkDzYv-H-Oo",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "63e24458ca85761fda200250",
+              "long_name": "Goa",
+              "short_name": "GA"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "63e24458ca85761fda200251",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T10:24:15.721Z",
+          "formatted_address": "Goa, India",
+          "updatedAt": "2023-02-07T12:30:16.357Z",
+          "hash": "in_ga",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              74.12399599999999,
+              15.2993265
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "subTitle": "Gender Distribution",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 54
+            },
+            {
+              "name": "Female",
+              "value": 46
+            }
+          ]
+        },
+        {
+          "subTitle": "Prime vs Non Prime",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "PT",
+              "value": 70
+            },
+            {
+              "name": "NPT",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "subTitle": "Urban vs Rural",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Urban",
+              "value": 48
+            },
+            {
+              "name": "Rural",
+              "value": 52
+            }
+          ]
+        },
+        {
+          "subTitle": "Age Distribution",
+          "title": "Pan India Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "12 - 15",
+                  "value": 7
+                },
+                {
+                  "name": "16 - 19",
+                  "value": 15
+                },
+                {
+                  "name": "20 - 29",
+                  "value": 19
+                },
+                {
+                  "name": "30 - 39",
+                  "value": 20
+                },
+                {
+                  "name": "40 - 49",
+                  "value": 18
+                },
+                {
+                  "name": "50+",
+                  "value": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "NCCS Data",
+          "title": "Pan India Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 32
+                },
+                {
+                  "name": "Mid",
+                  "value": 30
+                },
+                {
+                  "name": "Low",
+                  "value": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "City Wise Distribution",
+          "title": "Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Delhi",
+                  "value": 7.06
+                },
+                {
+                  "name": "Mumbai",
+                  "value": 2.67
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 1.05
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 0.27
+                },
+                {
+                  "name": "Bangalore",
+                  "value": 0.11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "State Wise Distribution",
+          "title": "Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Maharashtra / Goa",
+                  "value": 11.29
+                },
+                {
+                  "name": "West Bengal",
+                  "value": 3.21
+                },
+                {
+                  "name": "Karnataka",
+                  "value": 0.93
+                },
+                {
+                  "name": "Andhra Pradesh / Telangana",
+                  "value": 0.54
+                },
+                {
+                  "name": "Tamil Nadu / Pondicherry",
+                  "value": 0.05
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "content": "<p>Touching the heart of millions of Indians with their unbiased and hardcore news, Zee News has a strong presence in the news world, covering news of every genre. It reaches the widest possible audience. Advertising with them ensures maximum visibility for your brand and improves sales.<br/></p>",
+      "relatedMedias": [
+        {
+          "_id": "55fb00a28ead0e79178b5caa",
+          "name": "Aaj Tak",
+          "urlSlug": "aaj-tak-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a28ead0e79178b5caa/1565806475713/55fb00a28ead0e79178b5caa.jpg",
+          "toolName": "television"
+        },
+        {
+          "_id": "55fb00a28ead0e79178b5ca9",
+          "name": "ABP News",
+          "urlSlug": "abp-news-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a28ead0e79178b5ca9/1660127694218/Untitled%20design%20%283%29_logo.png",
+          "toolName": "television"
+        },
+        {
+          "_id": "5c6274a1c2f6b239a713d0bb",
+          "urlSlug": "republic-bharat-tv-advertising",
+          "name": "Republic Bharat",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5c6274a1c2f6b239a713d0bb/1565809438973/8c2adfa4be2b4f25c4d604a9f47887fa.jpg",
+          "toolName": "television"
+        }
+      ],
+      "title": "Advertising in Zee News"
+    },
+    "metaTags": {
+      "title": "Zee News Advertising Rates | Zee News Advertising",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Reach a wider audience with Zee News Advertising through The Media Ant. Discover the best rates and book your TV ad campaign today!"
+    }
+  },
+  "__N_SSP": true
+}

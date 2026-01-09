@@ -1,0 +1,920 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "560489d38ead0ee770f6095d",
+      "artWorkFormats": [],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Book My Show",
+        "Entertainment",
+        "Website",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "English",
+        "20 Mn",
+        "Impressions/Month",
+        "128 Mn",
+        "Page Views/Month",
+        "Banner - App",
+        "Carousel - Website",
+        "Interstitial Banner - Website",
+        "Banner - Website",
+        "Banner - Mobile Site",
+        "Carousel - App",
+        "Innovation Banner - Website",
+        "Trailer Overlay - Website",
+        "Splash Screen - App",
+        "Fixed Banner - Website",
+        "Native Ad - App",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "bookmyshow",
+        "bms",
+        "Carousel",
+        "Interstitial Banner",
+        "Banner",
+        "Innovation Banner",
+        "Trailer Overlay",
+        "Splash Screen",
+        "Native Banner",
+        "Fixed Banner",
+        "Featured Banner - App",
+        "Featured Banner - Website",
+        "Regional Movie Package",
+        "Book My Show, Website",
+        "bookmyshow.com",
+        "bookmyshow.in",
+        "BMS",
+        "India",
+        "Others",
+        "Packages",
+        116,
+        "IN",
+        "ImpressionsMonth",
+        "Page ViewsMonth",
+        "CPM",
+        "Managed",
+        "Video",
+        "RoadBlock",
+        "Fixed",
+        116
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f6095d/1719988256630/Untitled%20design%20%2823%29_logo.png",
+      "thumbnail": "/images/medias/560489d38ead0ee770f6095d/560489d38ead0ee770f6095d.jpg",
+      "imageUrl": "/images/medias/560489d38ead0ee770f6095d/560489d38ead0ee770f6095d.jpg",
+      "views": 24000,
+      "uniqueId": 116,
+      "name": "Book My Show",
+      "website": "www.bookmyshow.com",
+      "urlSlug": "book-my-show-advertising",
+      "about": "",
+      "mediaOptions": [
+        {
+          "_id": "5bab5f8dd1c0362d8c425be8",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1733822925102/1682052695642-Book%20My%20show%20Banner%20Dimensions..%20%28.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "6830199f947a551c50ae48af"
+            },
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "68060f3a429e4d7450623186"
+            },
+            {
+              "defaultValue": "Mobile Website",
+              "name": "Platform",
+              "type": "select",
+              "values": [
+                "Mobile App",
+                "Mobile Website"
+              ],
+              "difference": [],
+              "_id": "63764e727df3fe49880ad081"
+            },
+            {
+              "defaultValue": "Movie Synopsis Page",
+              "name": "Ad Placement",
+              "type": "select",
+              "values": [
+                "Home Page Hero Widget",
+                "Movie Listing Page Carousel",
+                "Movie Synopsis Page",
+                "Home Page Carousel"
+              ],
+              "difference": [],
+              "_id": "63764e727df3fe49880ad080"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Gender",
+                "Geo",
+                "Age",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "63764e727df3fe49880ad082"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 2 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age",
+                "Gender",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "68060f3a429e4d745062318a"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730260247904/Movie%20listing%20page%20website%20banner_logo.png",
+              "type": "image",
+              "_id": "6721ad9228b97f58e88bb51b"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730260247728/Movie%20Synopis%20page%20website_logo.png",
+              "type": "image",
+              "_id": "6721ad9228b97f58e88bb51c"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730260299733/home%20page%20caroual%20weidgth%20website%20banner_logo.png",
+              "type": "image",
+              "_id": "6721ad9228b97f58e88bb51d"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730260300473/Home%20page%20carousal%20web_logo.png",
+              "type": "image",
+              "_id": "6721ad9228b97f58e88bb51e"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730260314548/Movie%20Synposis%20Page%20banner_logo.png",
+              "type": "image",
+              "_id": "6721ad9228b97f58e88bb51f"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730260336893/Home%20page%20hero%20widgth%20Banner_logo.png",
+              "type": "image",
+              "_id": "6721ad9228b97f58e88bb520"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730260342803/Home%20page%20Carousal%20Appp_logo.png",
+              "type": "image",
+              "_id": "6721ad9228b97f58e88bb521"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.134,
+              "discountedRate": 0.122,
+              "minimumBilling": 99999.984
+            }
+          },
+          "lastUpdated": "2025-07-14T10:06:31.518Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "On the BookMyShow platform, banner ads typically appear in high-visibility locations like the homepage, movie or event pages, and Movie synopsis pages on both the app and website. These ads can be displayed as static or dynamic banners, and they can link to external landing pages or promotional content",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "62b02264ed10062eeaea6264",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 630
+                },
+                {
+                  "key": "Height",
+                  "value": 315
+                },
+                {
+                  "key": "Format",
+                  "value": ".Mp4"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "<20 MB"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Estimated CTR",
+              "value": "0.10 - 0.20%"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "683019c8947a551c50ae4e0c"
+            },
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "68060f092866a29079963678"
+            },
+            {
+              "defaultValue": "Mobile Website",
+              "name": "Platform",
+              "type": "select",
+              "values": [
+                "Mobile App",
+                "Mobile Website"
+              ],
+              "difference": [],
+              "_id": "63764b84d0e444499e1b7fe7"
+            },
+            {
+              "defaultValue": "Home Page Hero Widget",
+              "name": "Ad Placement",
+              "type": "select",
+              "values": [
+                "Home Page Hero Widget"
+              ],
+              "difference": [],
+              "_id": "63764b84d0e444499e1b7fe6"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Gender",
+                "Geo",
+                "Age",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "63764b84d0e444499e1b7fe8",
+              "showName": "Level 1 Targeting"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 2 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age",
+                "Gender",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "68060f092866a2907996367c"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730260387769/home%20page%20caroual%20weidgth%20website%20Video_logo.png",
+              "type": "image",
+              "_id": "6721ae2106a3918bb7c48a93"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730260400448/Home%20page%20hero%20widgth%20Video_logo.png",
+              "type": "image",
+              "_id": "6721ae2106a3918bb7c48a94"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.402,
+              "discountedRate": 0.365,
+              "minimumBilling": 99999.78
+            }
+          },
+          "lastUpdated": "2025-07-14T10:06:32.835Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "A video ad on the BookMyShow platform promotes a product, service, or brand using engaging 15-20 second video content. This ad is prominently displayed in the homepage hero widget, visible on both the app and website. For more details on this ad option, please refer to the \"Reference Image\" section.",
+          "unit": "Per Impressions"
+        },
+        {
+          "_id": "637715add0e444499e1bb97a",
+          "name": "RoadBlock",
+          "type": "Premium Media",
+          "_template": "5d136a249094db71666ad9fa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1733823575147/Roadblock%20Dimensions.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            }
+          ],
+          "urlSlug": "roadblock",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Mobile App",
+              "name": "Platform",
+              "type": "select",
+              "values": [
+                "Mobile App"
+              ],
+              "difference": [],
+              "_id": "6721a02ae48bff8bc94a0f1a"
+            },
+            {
+              "defaultValue": "Post Transaction Mode",
+              "name": "Ad Placement",
+              "type": "select",
+              "values": [
+                "Home Page Slug",
+                "Movie Synopsis Page",
+                "Post Transaction Mode"
+              ],
+              "difference": [],
+              "_id": "637715add0e444499e1bb97b"
+            },
+            {
+              "defaultValue": "Monday to Thursday",
+              "name": "Days",
+              "type": "select",
+              "values": [
+                "Monday to Thursday",
+                "Friday to Sunday And National Holiday"
+              ],
+              "difference": [],
+              "_id": "637715add0e444499e1bb97c"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo"
+              ],
+              "difference": [],
+              "_id": "680610b82866a2907996445a"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730260430074/Roadblock%20post%20transcation%20mode_logo.png",
+              "type": "image",
+              "_id": "6721adee74ce3358d6f0bddf"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730260438218/Roadblock%20movie%20synopsis%20pag_logo.png",
+              "type": "image",
+              "_id": "6721adee74ce3358d6f0bde0"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730260451518/roadblock%20home%20page%20slug_logo.png",
+              "type": "image",
+              "_id": "6721adee74ce3358d6f0bde1"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Roadblock advertising is one of the most impactful ways to dominate a digital platform. With roadblock ads, your brand takes over an entire platform or its specific sections for a set duration, ensuring 100% share of voice. These ads are ideal for creating a powerful first impression, launching a product, or driving large-scale brand awareness. Whether on websites, apps, or OTT platforms, roadblock advertising guarantees maximum visibility and unmatched attention from your audience.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Roadblock Ads Cost\u00a0</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of {{name}} roadblock ads typically ranges from \u20b91.5 lakhs to \u20b950 lakhs or more. For smaller platforms or niche websites, the cost may start at \u20b91.5 lakhs for a 24-hour takeover. In contrast, premium platforms like high-traffic apps or OTT services may command rates as high as \u20b950 lakhs for the same duration, depending on their audience size and traffic volume\u200b</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">To get a tailored quote for your campaign, </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">contact The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where we ensure you get the best rates and maximize ROI for your roadblock ad campaigns.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Ads Benefits</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>100% Brand Visibility:</b> Roadblock ads give your brand exclusive attention, ensuring that no competing ads distract your audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> With total control over the platform, you can target a broad audience all at once, making it perfect for high-impact campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Boosted Brand Recall:</b> Roadblock ads create a lasting impression, especially during events, product launches, or seasonal sales.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Customizable Formats: </b>From homepage takeovers to app launch screens, roadblock ads offer creative flexibility to match your campaign goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High ROI:</b> With complete dominance of the platform, roadblock ads often yield excellent engagement and conversion rates.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Looking to dominate {{name}} with roadblock ads? Let The Media Ant help you craft and execute a campaign that stands out!</span></p>",
+            "metaTags": {
+              "title": "{{name}} Roadblock  Advertisement | {{name}} Roadblock  Ad Cost",
+              "description": "Advertise on {{name}} with affordable Roadblock  ads. Find the best {{name}} Roadblock  ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Roadblock Ads on {{name}}"
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 268290,
+              "discountedRate": 243900,
+              "minimumBilling": 243900
+            }
+          },
+          "lastUpdated": "2025-07-14T10:06:34.299Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "A roadblock ad on the BookMyShow app shows the same ad in several important sections, giving it full visibility. The ad appears on the Homepage, Movie Pages while users browse movies, and on the Post-Transaction Page after booking tickets. No other ads will be shown during this time, ensuring the brand gets all the attention. The ad usually runs for 24 hours, reaching everyone on the app, which boosts its exposure. This helps the brand get noticed and make a strong impact.",
+          "unit": "Per Day"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 70000000,
+          "formatted_value": "70M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: Publisher(October 2024) Data"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "Fixed"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Managed"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Entertainment"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>BookMyShow Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">BookMyShow isn\u2019t just a ticketing platform\u2014it\u2019s India\u2019s gateway to entertainment. Whether it's a blockbuster movie, live concert, cricket match, or stand-up comedy, millions of Indians rely on BookMyShow to plan their leisure time. This makes it a high-intent, entertainment-loving audience hub\u2014a goldmine for brands aiming to engage urban millennials, Gen Z, and young families during moments of excitement and anticipation.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">At </span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, we see BookMyShow as more than a booking engine\u2014it\u2019s a mood, a context, a mindset. When audiences are actively planning to spend time and money on experiences they enjoy, that\u2019s the perfect moment for your brand to show up\u2014relevant, timely, and memorable.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What are the Benefits of BookMyShow Ads?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">BookMyShow offers an exciting playground for brands to connect with consumers in an emotionally high-engagement moment\u2014right before they watch a movie or attend a major event. Here's why brands love BookMyShow:</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. High-Intent Entertainment Audience</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Users on BookMyShow are already in decision-making mode\u2014booking tickets, discovering events, or browsing upcoming releases. This is the perfect time to introduce your brand when they're most attentive and primed to act.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Premium Urban Reach</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">BookMyShow is extremely popular in Tier 1 and Tier 2 cities, reaching urban professionals, students, and digitally active families. Ideal for brands targeting tech-savvy, experience-driven audiences.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Multiple Touchpoints = Higher Recall</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">From homepage banners to ticket confirmation pages and emails, BookMyShow offers multi-stage branding opportunities\u2014before, during, and after ticket purchase.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Integrated Brand Experiences</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Beyond banners, brands can do branded ticket counters, co-branded screenings, coupon placements, or gamified contests\u2014giving users immersive brand interactions.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Event-Based Targeting</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Planning a youth campaign during an Arijit Singh concert or a blockbuster film release? With BookMyShow, you can ride the hype with event-specific targeting.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What Types of Ads Can I Run on BookMyShow?</b></span></h2><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. Homepage Banners</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Full-width display banners on the BookMyShow homepage\u2014excellent for mass visibility and brand recall.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Movie Listing Page Ads</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Place your brand right next to the movie users are about to book\u2014ideal for launches, food/beverage brands, OTTs, and gadgets.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Ticket Confirmation Page + Email</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">High-visibility ad placements post-purchase, on ticket confirmation screens and emails\u2014perfect for coupons, app installs, and cross-sell offers.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. In-App Popups & Interstitials</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Timed ads that appear during user interaction\u2014great for performance-driven actions like app installs or registrations.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Coupons & Brand Offers</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Brands can place custom offers or cashback deals on ticket confirmation pages or as push notifications\u2014boosting trial and conversion.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>6. Event Sponsorship & Integration</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">From headline sponsorships to co-branded microsites, BookMyShow offers custom event integrations for deeper brand storytelling.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How BookMyShow Ads Work?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">BookMyShow's advertising ecosystem is </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">highly contextual and behavior-led</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, leveraging user activity and entertainment interests.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Age, gender, city, booking history, genres of interest (movies, comedy, music, cricket, etc.).</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Intent-Based Delivery</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Ads shown during active planning, purchasing, or event discovery moments.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Multiple Platforms</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>BookMyShow app, website, email, SMS, and push notifications.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Performance & Branding</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>You can track impressions, CTRs, coupon redemptions, and app actions for measurable ROI.</span></p></li></ul><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How Much Does BookMyShow Ad Cost?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">BookMyShow advertising generally starts from \u20b92,50,000 for basic formats like confirmation page ads and can go up to \u20b910,00,000+ for high-impact formats like homepage banners or branded event integrations.These rates vary based on seasonality, targeting, and city tiers. Minimum spends start from \u20b92.5 lakhs, and high-traffic events or festivals can attract premium pricing.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What Factors Affect BookMyShow Ad Costs?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Several key elements influence how much you pay for your ad campaign on BookMyShow:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Ad Format & Placement</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> Prime placements like homepage banners are priced higher than confirmation page or email ads.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>City Tier & Audience Size</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Ads targeting top metro cities like Mumbai, Delhi, or Bengaluru will be costlier due to higher traffic and demand.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Event or Movie Popularity</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> Associating with high-demand movies or concerts can significantly increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Duration & Timing</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Ads during weekends, holidays, IPL, or festive seasons are usually more expensive.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Targeting Depth</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> More refined targeting (e.g., only cricket lovers in Hyderabad) can come at a premium due to narrowed inventory.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Creative CTR</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> High-performing creatives with better engagement can reduce overall cost by improving efficiency.</span></p></li></ul><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How to Advertise on BookMyShow?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With The Media Ant, booking BookMyShow ads is simple, strategic, and outcome-driven.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 1: Brief & Objective</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Share your campaign goals\u2014awareness, installs, sign-ups, trial\u2014and who you want to target.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 2: Ad Format Selection</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We help you choose from the best-suited ad formats (banners, coupons, integrations) and budget allocations across devices and cities.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 3: Creative Assistance</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We assist in building high-performing creatives aligned with BMS UI (images, GIFs, CTAs, etc.), ensuring your campaign fits naturally.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 4: Campaign Execution</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We handle all coordination with BookMyShow\u2019s media team, set up tracking links, and ensure flawless delivery across touchpoints.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 5: Reporting & Insights</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Get weekly and post-campaign reports with metrics like impressions, CTRs, redemptions, and engagement insights to measure ROI.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Why Partner with The Media Ant for BookMyShow Advertising?</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Direct Access to Premium Inventory</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Expertise in Entertainment-Based Targeting</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Data-Driven Planning & Real-Time Optimization</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Trusted by D2C, BFSI, OTT, Food, Auto & Tech Brands</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Full-Service Support \u2013 From Brief to Report</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Whether you want to launch during a blockbuster, promote an app during IPL, or associate with a live event, BookMyShow advertising gives your brand the spotlight it deserves.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">From ticket screens to mobile screens\u2014let\u2019s place your brand in India\u2019s entertainment journey.</span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Contact The Media Ant</span></a><span style=\"background-color: transparent;font-size: 11pt;vertical-align: baseline;\"> today to launch your BookMyShow ad campaign.</span></p>",
+              "_id": "6889c1a59a5b09692d47001e",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3 style=\"text-align: justify;\"><strong>FAQs Related to BookMyShow App Advertising</strong></h3><h4 style=\"text-align: justify;\"><strong>How can you advertise in BookMyShow?</strong></h4><p style=\"text-align: justify;\"><span>Wondering how to go about advertising an ad with </span><strong>BookMyShow app advertising</strong><span> with The Media Ant? Follow these 5 steps and make your ad booking breezy!</span></p><ol style=\"text-align: justify;\"><li><span> Select BookMyShow option from the list of apps on </span><a href=\"https://www.themediaant.com/digital\"><span>The Media Ant</span></a><span> website.</span></li><li><span> Scroll through and check the ad types you want to select for the ad campaign.</span></li><li><span> Select the ad option as per your preference and add to the bag so that we can reach you and help you to set up the campaign & costing as per your requirement.</span></li><li><span> The Media Ant will provide you with the best rates, you can select the ad type, the number of days you want your ad to run, etc.\u00a0</span></li><li><span> Optimize your campaign If required, make amends to your campaign for enhanced performance.</span></li></ol><h4 style=\"text-align: justify;\"><strong>Why should you advertise in BookMyShow?</strong></h4><p style=\"text-align: justify;\"><strong>BookMyShow app advertising</strong><span> is one of the most well-liked platforms because of its usability and capacity to help consumers avoid last-minute lines and confirmation requirements. Consequently, a marketer may decide to use this platform to advertise their goods and services and build their brand.</span></p><p style=\"text-align: justify;\"><span>Booking your </span><strong>Bookmyshow app advertising</strong><span> is simplified and made simple by The Media Ant. Another benefit of using The Media Ant for your BookMyShow advertising is that you can get real-time data on the performance of the advertisement and make quick adjustments to improve it.</span></p><h4 style=\"text-align: justify;\"><strong>What are the charges to advertise with BookMyShow?</strong></h4><p style=\"text-align: justify;\"><strong>BookMyShow website ads costs</strong><span> can vary depending on the ad option you choose. There are various ad options available in BookMyShow app advertising, you may choose any of them depending on your advertising budget and objectives.\u00a0</span></p><p style=\"text-align: justify;\"><strong>Pre-Roll Ads:</strong></p><p style=\"text-align: justify;\"><span>These are ads that are 5-6 Seconds Video Clickable, as well as Non-Skippable Ads, which will play before the show/Movie Plays</span></p><p style=\"text-align: justify;\"><strong>Mid-Roll Ads:</strong></p><p style=\"text-align: justify;\"><span>These are ads that are of 10 to 60 Seconds and are Video Clickable, or Non-Skippable Ads, which play during a Show/Movie/Live Sports Segment.</span></p><p style=\"text-align: justify;\"><strong>In-stream Display:</strong></p><p style=\"text-align: justify;\"><span>These are ads of 10 Seconds and are static slideshows playing just before the viewer enters the stream/ during streaming ad breaks.</span></p><p style=\"text-align: justify;\"><strong>Spotlight Frames:</strong></p><p style=\"text-align: justify;\"><span>These clickable banner ads are displayed as the Second Fold on the Sports and Entertainment pages.</span></p><h4 style=\"text-align: justify;\"><strong>Can I select my target audience with BookMyShow advertising?</strong></h4><p style=\"text-align: justify;\"><strong>Demographics:</strong><span> Target audience who are based on their gender and age.</span></p><p style=\"text-align: justify;\"><strong>Geography:</strong><span> Target audience who are based on a specific state or city.</span></p><p style=\"text-align: justify;\"><strong>Interest:</strong><span> Choosing the target audience based on their interests and preferences. Through interest-based targeting, the advertiser will be able to deliver highly relevant messages to their audience.</span></p><p style=\"text-align: justify;\"><strong>Language:</strong><span> Targeting based on different languages preferred by the advertiser\u2019s target audience.</span></p><p style=\"text-align: justify;\"><strong>Devices:</strong><span> Targeting based on the device that is being used by the audience, right from affordable to premium devices.</span></p><p style=\"text-align: justify;\"><strong>Mobile Carriers: </strong><span>Targeting based on the audience's preferred mobile carriers.</span></p><p style=\"text-align: justify;\"><strong>Custom Audience: </strong><span>If the advertiser has an existing audience group that they would like to reach out to on BookMyShow app, you can do that with the help of custom audiences. You can create your custom audience based on:</span></p><ul><li style=\"text-align: justify;\"><span>Advertising IDs</span></li><li style=\"text-align: justify;\"><span>Email IDs</span></li><li style=\"text-align: justify;\"><span>Phone numbers</span></li></ul>",
+              "heading": "",
+              "_id": "635fb96ca74d0415f0851bb2"
+            }
+          ],
+          "modified": true,
+          "_id": "635fb96ca74d0415f0851bad",
+          "heading": ""
+        }
+      ],
+      "businessNature": "Online Booking",
+      "toolName": "digital",
+      "categories": [
+        "Entertainment"
+      ],
+      "relatedLinks": [],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        }
+      ],
+      "demographics": [
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 70,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 30,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "18-24",
+                  "value": 28
+                },
+                {
+                  "name": "25-34",
+                  "value": 39
+                },
+                {
+                  "name": "35-44",
+                  "value": 15
+                },
+                {
+                  "name": "45-54",
+                  "value": 9
+                },
+                {
+                  "name": "55-64",
+                  "value": 5
+                },
+                {
+                  "name": "65+",
+                  "value": 4
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/book-my-show-advertising/media-kit-Media%20Kit%20book%20my%20show.pdf",
+      "locality": "",
+      "city": "",
+      "categoryName": "Entertainment",
+      "content": "Book My Show Ads help reach more people and target consumers using online channels at every sales funnel stage. Book My Show Ads are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales. With  70000000  monthly active users, Book My Show Ads target a large-scale audience using precision retargeting.",
+      "relatedMedias": [
+        {
+          "_id": "5666da978ead0e497d8b457b",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5666da978ead0e497d8b457b/1739876101088/logo_logo.png",
+          "name": "JioHotstar",
+          "urlSlug": "jiohotstar-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "58abc5d0c1bdeb016b218619",
+          "urlSlug": "youtube-advertising",
+          "name": "YouTube",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58abc5d0c1bdeb016b218619/1720163671135/youtube%204_logo.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "5885cb3a5197a524f693e085",
+          "urlSlug": "sonyliv-advertising",
+          "name": "SonyLIV",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5885cb3a5197a524f693e085/1659328665353/download%20%281%29_logo.jfif",
+          "toolName": "digital"
+        }
+      ],
+      "title": "Book My Show Advertising Cost"
+    },
+    "metaTags": {
+      "title": "Book My Show Advertising Cost | Book My Show Ads | Advertise On Book My Show",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Book My Show at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Book My Show ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

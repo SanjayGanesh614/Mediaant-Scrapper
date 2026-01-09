@@ -1,0 +1,1026 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55b7dd5b8ead0e4b288b45ca",
+      "artWorkFormats": [
+        "PDF",
+        "TIFF",
+        "AI",
+        "PSD"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "All India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "magazine",
+        "magazines",
+        "advertise",
+        "advertising",
+        "advertisement",
+        "rate",
+        "price",
+        "cost",
+        "fortune india",
+        "fortune india magazine",
+        "english",
+        "monthly",
+        "rs. 100",
+        "adult",
+        "all india",
+        "Fortune India",
+        "Business and Finance",
+        "Adult",
+        "English",
+        "Monthly",
+        "Rs. 100",
+        "India",
+        "All India",
+        "double spread",
+        "back cover",
+        "inside back cover",
+        "inside front cover",
+        "half page",
+        "full page",
+        "front reverse gatefold",
+        "B2B",
+        "_template",
+        "pricing units",
+        "rates",
+        "dimension",
+        "FortuneIndia",
+        "Full Page",
+        "Half Page",
+        "Cover Page",
+        "Double Spread",
+        "Gate Fold",
+        "Management",
+        "Decision Makers",
+        466,
+        "IN",
+        "100",
+        466
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7dd5b8ead0e4b288b45ca/1565801099566/f17315557f5cb4e0ae6f1df8bb45221f.jpg",
+      "thumbnail": "/images/medias/55b7dd5b8ead0e4b288b45ca/55b7dd5b8ead0e4b288b45ca_thumbnail.jpg",
+      "imageUrl": "/images/medias/55b7dd5b8ead0e4b288b45ca/55b7dd5b8ead0e4b288b45ca_main.jpg",
+      "views": 15505,
+      "name": "Fortune India",
+      "urlSlug": "fortune-india-magazine-advertising",
+      "attributes": [
+        {
+          "showName": "Circulation",
+          "value": 80000,
+          "formatted_value": "80K",
+          "icon": "AccountGroupOutline",
+          "toolTip": "Publications"
+        },
+        {
+          "showName": "Frequency",
+          "value": "Monthly",
+          "icon": "CalendarClock"
+        },
+        {
+          "showName": "Language",
+          "value": "English",
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Subscribers",
+          "value": 20000,
+          "formatted_value": "20K"
+        },
+        {
+          "showName": "Readership",
+          "value": 349000,
+          "formatted_value": "349K"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Business"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "digital": "No",
+      "timeline": {
+        "artWorkSubmission": "15th of previous month",
+        "bookingDeadline": "10th of previous month",
+        "onShelfDate": "last week of previous"
+      },
+      "uniqueId": 466,
+      "mediaOptions": [
+        {
+          "_id": "5a68481a168b28762bda78cc",
+          "name": "Full Page",
+          "type": "Popular Media",
+          "_template": "5989506c8ead0ed1148b4568",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Full Page - Bleed",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 20.3
+                },
+                {
+                  "key": "Height",
+                  "value": 26.7
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Full Page-Non Bleed",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 17.8
+                },
+                {
+                  "key": "Height",
+                  "value": 25.4
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "full-page",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Regular",
+              "name": "Position/Ad Type",
+              "type": "select",
+              "values": [
+                "Regular"
+              ],
+              "difference": [],
+              "_id": "5d22f023c4f774683db48a1c"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1679034206016/Full_logo.png",
+              "type": "image",
+              "_id": "64140a184d99061697c2d577"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi",
+              "_id": "5e33c6e95901527bb4316db7"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF",
+              "_id": "5e33c6e95901527bb4316db6"
+            },
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Bleed - 203 MM (W) X 267 MM (H),Non Bleed - 178 MM (W) x 254 MM (H)"
+              ],
+              "_id": "61e7fc15e63e4444c6e25b2e"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 200000,
+              "discountedRate": 178500,
+              "minimumBilling": -2
+            }
+          },
+          "lastUpdated": "2023-08-10T13:11:31.661Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393486860/fullPage.png",
+          "description": "Full Page Ads will cover an entire page of the magazine. There are two types of Full Page Ads, i.e., Bleed Ad and Non-Bleed Ads. In Bleed Ads, the brands creative artwork will extend up to the edge or border of the page with no margins. In Non-Bleed Ads, brand artwork will be covered with a border leaving a margin on all four sides and these ads will not extend to the edge of the page.",
+          "unit": "Per Insert",
+          "dimension": "Bleed - 203 MM (W) X 267 MM (H),Non Bleed - 178 MM (W) x 254 MM (H)"
+        },
+        {
+          "_id": "5a68481a168b28762bda78c9",
+          "name": "Half Page",
+          "type": "Popular Media",
+          "_template": "5989506d8ead0ed1148b456c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Half Page- Vertical-Bleed",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 10
+                },
+                {
+                  "key": "Height",
+                  "value": 26.7
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Half Page-Vertical-Non Bleed",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 9
+                },
+                {
+                  "key": "Height",
+                  "value": 25.4
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "half-page",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Horizontal",
+              "name": "Placement",
+              "type": "select",
+              "values": [
+                "Horizontal"
+              ],
+              "difference": [],
+              "_id": "5d22f023c4f774683db48a17"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1679034315465/Half%20ver_logo.png",
+              "type": "image",
+              "_id": "64140a184d99061697c2d57b"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 120000,
+              "discountedRate": 107100,
+              "minimumBilling": 107100
+            }
+          },
+          "lastUpdated": "2023-08-10T13:11:31.554Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393480989/halfPage.png",
+          "description": "Half Page Ads will cover half of the page and can be displayed on any page of the magazine. These ads will cover half the page, in which advertisers can customize the content and make them eye-catching to the audience.",
+          "unit": "Per Insert"
+        },
+        {
+          "_id": "5a68481a168b28762bda78bd",
+          "name": "Double Spread",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4569",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Double Spread-Bleed",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 40.1
+                },
+                {
+                  "key": "Height",
+                  "value": 26.7
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Double Spread-Non Bleed",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 37.8
+                },
+                {
+                  "key": "Height",
+                  "value": 25.4
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "double-spread",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Regular",
+              "name": "Position",
+              "type": "select",
+              "values": [
+                "Regular"
+              ],
+              "difference": [],
+              "_id": "5d22f023c4f774683db48a07"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1679034417080/Double%20Spredd_logo.png",
+              "type": "image",
+              "_id": "64140a184d99061697c2d582"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Regular - Bleed - 40.6 x 26.7",
+                "Regular - Non Bleed - 35.6 x 25.4",
+                "Center Page - Bleed - 40.6 x 26.7",
+                "Center Page - Non Bleed - 35.6 x 25.4"
+              ],
+              "_id": "5e33c6e95901527bb4316d9d"
+            },
+            {
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi",
+              "_id": "5e33c6e95901527bb4316d9c"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF",
+              "_id": "5e33c6e95901527bb4316d9b"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 400000,
+              "discountedRate": 357000,
+              "minimumBilling": 357000
+            }
+          },
+          "lastUpdated": "2023-08-10T13:11:31.425Z",
+          "description": "Double Spread Ads are displayed on two consecutive pages of the magazine, covering both pages of an open publication. Double Spread Ads are high-impact ads, and if they are displayed in the center of the magazine, they are called as Center Spread. There are two types of Double spread Ads, i.e., Bleed Ads and Non-Bleed Ads. In Bleed Ads, the brand's creative artwork will extend up to the edge or border of the page with no margins. In Non-Bleed Ads, brand artwork will be covered with a border leaving a margin on all four sides and these ads will not extend to the edge of the page.",
+          "unit": "Per Insert",
+          "dimension": "Regular - Bleed - 40.6 x 26.7,Regular - Non Bleed - 35.6 x 25.4,Center Page - Bleed - 40.6 x 26.7,Center Page - Non Bleed - 35.6 x 25.4"
+        },
+        {
+          "_id": "60a23e81115ad109eb2c4d23",
+          "name": "Cover Page",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4567",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Inside Back Cover And Inside Front Cover -Bleed",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 20.3
+                },
+                {
+                  "key": "Height",
+                  "value": 26.7
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Inside Back Cover And Inside Front Cover -Non Bleed",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 17.8
+                },
+                {
+                  "key": "Height",
+                  "value": 25.4
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Outside Back Cover-Bleed",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 20.3
+                },
+                {
+                  "key": "Height",
+                  "value": 26.7
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Outside Back Cover-Non Bleed",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 17.8
+                },
+                {
+                  "key": "Height",
+                  "value": 25.4
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "cover-page",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Outside Back Cover",
+              "name": "Position",
+              "type": "select",
+              "values": [
+                "Outside Back Cover",
+                "Inside Front Cover",
+                "Inside Back Cover"
+              ],
+              "difference": [],
+              "_id": "5d22f023c4f774683db48a01"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1679034658249/iNSIDE%20bACK_logo.png",
+              "type": "image",
+              "_id": "64140a184d99061697c2d58c"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1679034658230/iNSIDE%20fORNTTY_logo.png",
+              "type": "image",
+              "_id": "64140a184d99061697c2d58d"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Front Gate Fold - Bleed - 44 x 30"
+              ],
+              "_id": "5e33c6e95901527bb4316d94"
+            },
+            {
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi",
+              "_id": "5e33c6e95901527bb4316d93"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF",
+              "_id": "5e33c6e95901527bb4316d92"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 280000,
+              "discountedRate": 249900,
+              "minimumBilling": 249900
+            }
+          },
+          "lastUpdated": "2023-08-10T13:11:31.313Z",
+          "description": "Ad is placed on the Inside Front Cover on the left hand side, Inside Back Cover on the right hand side and Back Cover of the Magazine.",
+          "unit": "Per Insert",
+          "dimension": "Front Gate Fold - Bleed - 44 x 30"
+        }
+      ],
+      "about": "Fortune India Magazine advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to 349000 readers. Place your ad in the hands of the most valuable audience of Fortune India. With the circulation of over 80000 Fortune India Magazine offers a unique opportunity to advertise to its most frequent and valuable customers. As Fortune India Magazine carries limited advertisements, it ensures high visibility to all readers. Fortune India is a Monthly Magazine in the Business Segment. Fortune India advertising is utilized by a variety of brands to reach out to their target audience. Book Fortune India Magazine ads online today. You can explore Fortune India advertising rates, different types of media options and advertising costs in Media Options and Pricing tab.",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p><strong>Fortune India Advertisement </strong>affects consumers on a larger scale than other forms of advertising, specifically targeting different kinds of people who are impacted by this form of marketing making them so effective. Compared to newspaper ads, Magazine Advertisement is more cost-effective, offers credibility, and builds brand reputation.</p><p>The impact of <strong>Magazine Advertisement </strong>on the consumer is substantial, as it gives a conception of trustworthiness. Compared to newspapers, <strong>advertising in magazines</strong> has a more narrow audience by catering to more specific topics.\u00a0Though both newspapers and magazines are used as static advertising media, they use different techniques to execute campaigns.\u00a0</p><h2><strong>Fortune India Ads</strong></h2><p><strong>Fortune India Ads </strong>allows for more specific targeting than other forms of print media. Unlike newspapers, which are thrown out after reading one time, magazines have a longer shelf life. In contrast to newspapers, magazines are kept for several days as they offer a more limited edition.\u00a0</p><p>The costs of newspapers and magazines differ significantly. As magazines are likely to cost more, delivering a high impact using better visuals and boosting visibility. <strong>Magazine Ads</strong> offer brands from different categories like Education, Lifestyle, IT, Automobile, FMCG, and more a good opportunity to build awareness to their specific target audience.\u00a0</p><h2><strong>Fortune India Advertising Rates</strong></h2><p><strong>Fortune India Advertising Rates </strong>will depend on the media option the client chooses for their requirement. Each Magazine advertising option will include various options for <strong>Fortune India Advertising </strong>like Half Page Ad, Full Page Ad, Cover Page, and more.\u00a0<strong>Fortune India Advertising Rates </strong>will depend on the media options that the advertisers have selected based on their requirements. <strong>Ad rates of magazine </strong>can differ on the ad placement that is available.\u00a0</p><p>The Media Ant is committed to getting the most accurate data for the users. Hence, we ensure the advertising rates are updated on a frequent basis. <strong>Fortune India Advertising</strong> is one of the most <strong>popular Magazine Advertising options</strong> hence it is very important for advertisers to know Fortune India Advertising Rates.\u00a0</p><p>You can find the updated Fortune India Advertising Rates under the tab \u201cMedia Options & Pricing\u201d to know the last updated date for Fortune India Media Kit, please check the blue tick beside the Fortune India Advertising Rates under the Media Options tab.</p><p><a href=\"https://www.themediaant.com/mash\" target=\"_blank\"><strong>Check Fortune India Advertising Rates offered by The Media Ant</strong></a></p><p><strong>Fortune India Advertisement Rates</strong> will range according to the media, its dimension, and more. <strong>Fortune India Advertisement Rates</strong> are available at discounted rates, from which brands and companies can select the media options according to their requirements and availability.</p><p>To find the<strong> best rates for Print Advertising</strong>, check out the \u201cTop Choice\u201d section on \u201c<strong>Advertising on Fortune India</strong>\u201d page, which will include all the <strong>Magazine Advertising</strong> media ad options the companies can choose from according to their requirements.\u00a0You can check out discounted <strong>Magazine Advertisement Rates </strong>on the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>. Companies can pick the ad options most relevant to their needs.</p><h2><strong>Fortune India Advertising Cost</strong></h2><p><strong>Want to Get Magazine Advertising Cost? Fortune India Advertising Cost </strong>may vary on the popular media option chosen like Cover Page, Full Page Ads, Half Page Ads and more. Our pricing models for <strong>Fortune India Advertising Cost</strong> are according to the media options selected by the advertisers.\u00a0</p><p><strong>Fortune India</strong> <strong>Ads Cost </strong>will differ according to the ad placement that the advertiser chooses.\u00a0</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>Fortune India Advertising FAQs</strong></h3><p>Here are some frequently asked questions on Magazine Advertising:</p><h4><strong>Why Advertise In Fortune India Magazine?</strong></h4><p><strong>Fortune India advertising </strong>provides a unique opportunity for brand owners. The magazine itself is produced by a quality publisher and is utilized by many prestigious, high-end brands to support their advertising campaigns. <strong>Fortune India Magazine advertising</strong> is a proven method to target decision-makers and opinion leaders with a high income.\u00a0</p><p><strong>Fortune India advertising </strong>offers multiple opportunities to target a captive audience in an uncluttered environment with inspiring advice, insights, and a host of fascinating features. Reach out to the decision-makers and professionals across India by placing ads.</p><h4><strong>What Is The Effectiveness Of Fortune India Magazine Advertising?</strong></h4><p>Here are some reasons that showcase the effectiveness of advertising in a magazine:</p><ul><li><strong>Message Impact: Full-page Print Magazine ads </strong>are rich with colour and visual imagery can attract attention and enhance the visual presentation of your products. Magazines commonly use a glossy finish and allow for full-colour spreads. You can use bleed images or colour backgrounds, meaning have them extend all the way to the page edges, without a border to present a product image that really stands out.</li><li><strong>Audience Interest: </strong>A major factor of Fortune India Magazine advertising effectiveness relative to many other media is the interest of the audience. Readers typically have a strong interest in the theme or topic of Fortune India Magazine. Finding this close link between readers and your brand is critical to effectiveness.</li><li><strong>Repeated Exposure: </strong>Also contributing to the effectiveness of Fortune India ads is the potential for ongoing, repeated exposure. Homeowners and businesses commonly have Magazine racks or other spaces where they keep Fortune India for other readers or repeat use. This gives you the potential to reach a large number of people with one copy and the same reader multiple times. Plus, since Fortune India is a static medium, readers can analyze or look at your message indefinitely.</li></ul><h4><strong>Which Ways Does Fortune India Magazine Deliver Engagement?</strong></h4><p>Given below are some ways that Magazine Advertising can engage customers.</p><ul><li>The strong positive brand values of Fortune India can transfer onto the advertisements.</li><li>\u00a0Because advertisements are relevant and valued, ad clutter is not a problem in Fortune India.\u00a0</li><li>Readers take action as a result of seeing <strong>advertising in Fortune India Magazine</strong>.\u00a0</li><li>Targeting with precision and without wastage is a key strength of Fortune India Magazine.\u00a0</li><li>Creative formats such as gatefolds, textures, special papers, samples, sponsorship, advertisement features like \u2018advertorials\u2019, and so on can create additional impact and interaction.</li><li><strong>Advertising in Fortune India Magazine </strong>is a great, cost-effective way to reach an exclusive group of affluent and highly educated managers, owners, professionals and executives.</li></ul><h4><strong>Why Should I Advertise in Fortune India?</strong></h4><p>Here are some tips for advertising in magazines:</p><ul><li>Booking the ad space earlier helps with an optimum placement.</li><li>Fortune India is a product catalogue and maintains a premium image. They have the right to reject creatives that don't abide by their aesthetic guidelines.</li><li>Through Magazine Advertising you can also provide product samples that can help market your product soon.\u00a0</li></ul><h4><strong>How Can The Media Ant Help You?</strong></h4><p>The Media Ant is uniquely positioned to help you grow your business with highly effective, targeted print media buying. We as a print advertising agency provide advertisers with the opportunity to target key professionals.\u00a0</p><p><strong>Magazine advertising </strong>can be an expensive business, and that's why we take time to study you and your market to ensure that your budget is well spent. We guarantee you the best rates for Magazine advertising.</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "63a3eabe57a9fc5502d52202",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John",
+            "reportsTo": "58216864520e910a38419a17",
+            "role": "Category - Manager"
+          },
+          "activity": [
+            {
+              "_id": "63dcd0e0d7cf1214690b97df",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-03T09:16:16.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-12-22T05:27:26.774Z",
+          "updatedAt": "2023-02-03T09:16:16.361Z",
+          "__v": 0
+        }
+      ],
+      "serviceTaxPercentage": 5,
+      "toolName": "magazine",
+      "categories": [
+        "Business"
+      ],
+      "faqs": [
+        {
+          "question": "What is the difference between Bleed and Non Bleed ad?",
+          "answer": "<p>Bleed is an ad type where content is beyond the area which will get trimmed while binding the magazine.\u00a0 Non Bleed ad is one where all content is within the safe area.\u00a0</p><p><br/></p><p><img src=\"https://tma-live.s3.ap-south-1.amazonaws.com/users/56101493c0ed7a5c1875c2e0/Sat%20Jan%2011%202020%2004%3A57%3A29%20GMT%2B0000%20%28UTC%29Tue%20Oct%2030%202018%2018_31_13%20GMT%2B0530%20%28IST%29Difference%20between%20bleed%20and%20non%20bleed%20ad.jpg\"/><br/></p>"
+        },
+        {
+          "question": "I have just placed my first ad in a magazine. Anything that I should be aware of?",
+          "answer": "<ol><li>There is\u00a0 a delay of upto 7 days in printing of the ad and magazines hitting the shelf</li><li>You will receive hard copy of the magazine with ad within 15 days of the publication. Magazine come to us first and then we courier it to you.\u00a0</li></ol>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/fortune-india-magazine-advertising/media-kit-Fortune%20India%20Media%20Kit-2021%20%281%29.pdf",
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Business",
+      "content": "<p><strong>Fortune India</strong> is a English magazine that is distributed Monthly covering specialised topics, in which ads are\u00a0easily noticeable, provide a wide reach attracting attention.\u00a0Compared to newspapers, <b>Magazine Ads</b> are a more budgeted option way to engage audiences based on their interest. These ads help promote visibility and target a wide audience delivering a high impact.</p>",
+      "relatedMedias": [
+        {
+          "_id": "55b7d6668ead0e48288b4571",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7d6668ead0e48288b4571/1671530365313/forbes%20logo_logo.png",
+          "name": "Forbes India",
+          "urlSlug": "forbes-india-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7d6648ead0e48288b4570",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7d6648ead0e48288b4570/1671521945576/business%20today_logo.png",
+          "name": "Business Today",
+          "urlSlug": "business-today-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7d66d8ead0e48288b4575",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7d66d8ead0e48288b4575/1565801169816/f7f67677999807f9f668e71d6ef0d9f8.png",
+          "name": "Business World",
+          "urlSlug": "business-world-magazine-advertising",
+          "toolName": "magazine"
+        }
+      ],
+      "title": "Advertising in Fortune India Magazine",
+      "description": "<h3>Why Advertise In Fortune India Magazine? </h3><p>Fortune India Magazine advertising provides a unique opportunity for brand owners. The Magazine itself is produced by quality publisher and is utilized by many prestigious, high-end brands to support their advertising campaigns. Fortune India Magazine advertising is a proven method to target decision-makers and opinion leaders with a high-income. Fortune India advertising offers multiple opportunities to target a captive audience in an uncluttered environment with inspiring advice, insights and host of fascinating features. Reach out to the decision makers and professionals across India by placing ads.</p><h3>Effectiveness Of Fortune India Magazine Advertising</h3><h4><b>Message Impact</b></h4><p>Full-page Fortune India Print Magazine ads rich with color and visual imagery can attract attention and enhance the visual presentation of your products. Magazines commonly use glossy finish and allow for full-color spreads. You can use bleed images or color backgrounds -- meaning have them extend all the way to the page edges, without a border -- to present a product image that really stands out.</p><h4><b>Audience Interest</b></h4><p>A major factor of Fortune India Magazine advertising effectiveness relative to many other media is the interest of the audience. Readers typically have strong interest in the theme or topic of Fortune India Magazine. Finding this close link between readers and your brand is critical to effectiveness.</p><h4><b>Repeated Exposure</b></h4><p>Also contributing to the effectiveness of Fortune India Magazine ads is the potential for ongoing, repeated exposure. Homeowners and businesses commonly have Magazine racks or other spaces where they keep Fortune India for other readers or repeat use. This gives you the potential to reach a large number of people with one copy and the same reader multiple times. Plus, since Fortune India Magazine are a static medium, readers can analyze or look at your message indefinitely.</p><p><h3>Ways In Which Fortune India Magazine Deliver Engagement</h3><ul><li> The strong positive brand values of the Fortune India Magazine can transfer onto the advertisements.</li><li>Because advertisements are relevant and valued, ad clutter is not a problem in Fortune India Magazine.</li><li>Readers take action as a result of seeing advertising in Fortune India Magazine.</li><li>Targeting with precision and without wastage is a key strength of Fortune India Magazine.</li><li>Creative formats such as gatefolds, textures, special papers, samples, sponsorship, advertisement features (\u2018advertorials\u2019), and so on can create additional impact and interaction.</li><li>Advertising in Fortune India Magazine is a great, cost-effective way to reach an exclusive group of affluent and highly educated managers, owners, professionals and executives.</li></p><h3>Tips For Fortune India Magazine Branding</h3><p><ul><li>Booking the ad space earlier helps with an optimum placement.</li><li>Fortune India Magazine is a product catalog and maintains a premium image. They have the right to reject creatives that don't abide by their aesthetic guidelines.</li></ul></p><p><h3>How The Media Ant Can Help You</h3>The Media Ant is uniquely positioned to help you grow your business with highly effective, targeted print media buying. We as an advertising agency provide advertisers with the opportunity to target key professionals. Magazine advertising can be an expensive business, and that's why we take time to study you and your market to ensure that your budget is well spent. We guarantee you the best rates for Magazine advertising.</p></p>"
+    },
+    "metaTags": {
+      "title": "Fortune India Magazine Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "keyWords": [
+        "Magazines advertising rates",
+        "Magazines ad rates,  Magazines media kit",
+        "Magazines card rates",
+        "Magazines advertisement details",
+        "Magazines pricing details",
+        "how to advertise in  Magazines in India",
+        "Magazines media rates",
+        "Magazines advertising manager",
+        "Magazines contact details",
+        "Magazines advertising contact",
+        "Magazines media contact",
+        "back cover",
+        "double spread",
+        "full page",
+        "inside back cover",
+        "inside front cover",
+        "circulation",
+        "frequency",
+        "readership",
+        "bleed",
+        "non bleed",
+        "cost of advertising in magazines",
+        "magazine rate card, ad magazine india"
+      ],
+      "description": "Fortune India Magazine Advertising is a proven way to increase your product's brand awareness. Find the Magazine Rate that fit your budget in just few clicks. Discover from the Best Fortune India Magazine Advertising Agency."
+    }
+  },
+  "__N_SSP": true
+}

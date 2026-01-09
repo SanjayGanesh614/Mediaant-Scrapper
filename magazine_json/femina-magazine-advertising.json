@@ -1,0 +1,1062 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55b7e3508ead0e48288b48e1",
+      "artWorkFormats": [
+        "PDF",
+        "TIFF",
+        "AI",
+        "PSD"
+      ],
+      "categories": [
+        "Lifestyle"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "All India"
+        }
+      ],
+      "otherEditions": [
+        {
+          "_id": "56a8c06a8ead0e95698b4584",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/56a8c06a8ead0e95698b4584/1565806590986/56a8c06a8ead0e95698b4584_logo.jpg",
+          "name": "Femina North",
+          "urlSlug": "femina-north-magazine-advertising"
+        },
+        {
+          "_id": "55b7e34f8ead0e48288b47d5",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7e34f8ead0e48288b47d5/1565801187724/55b7e34f8ead0e48288b47d5_logo.jpg",
+          "name": "Femina South",
+          "urlSlug": "femina-south-magazine-advertising"
+        },
+        {
+          "_id": "56a8c06a8ead0e95698b4583",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/56a8c06a8ead0e95698b4583/1565808602360/56a8c06a8ead0e95698b4583_logo.jpg",
+          "name": "Femina West",
+          "urlSlug": "femina-west-magazine-advertising"
+        },
+        {
+          "_id": "56a8c06a8ead0e95698b4585",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/56a8c06a8ead0e95698b4585/1565808611717/56a8c06a8ead0e95698b4585_logo.jpg",
+          "name": "Femina East",
+          "urlSlug": "femina-east-magazine-advertising"
+        },
+        {
+          "_id": "55b7e34f8ead0e48288b47d4",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7e34f8ead0e48288b47d4/1565801197401/ad0d362b653efd89919598bc7311a941.jpg",
+          "name": "Femina Karnataka",
+          "urlSlug": "femina-karnataka-magazine-advertising"
+        },
+        {
+          "_id": "55b7d6538ead0e48288b4567",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7d6538ead0e48288b4567/1578551464670/kjnk_logo.jpg",
+          "name": "Femina Tamil",
+          "urlSlug": "femina-tamil-magazine-advertising"
+        },
+        {
+          "_id": "55b7d7128ead0e48288b45cd",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7d7128ead0e48288b45cd/1565801070342/55b7d7128ead0e48288b45cd_logo.jpg",
+          "name": "Femina Hindi",
+          "urlSlug": "femina-hindi-magazine-advertising"
+        }
+      ],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "magazine",
+        "magazines",
+        "advertise",
+        "advertising",
+        "advertisement",
+        "rate",
+        "price",
+        "cost",
+        "femina",
+        "femina magazine",
+        "english",
+        "fortnightly",
+        "rs. 40",
+        "all india",
+        "Women",
+        "Femina",
+        "English",
+        "Fortnightly",
+        "Rs. 40",
+        "India",
+        "All India",
+        "full page",
+        "half page",
+        "double spread",
+        "back cover",
+        "inside back cover",
+        "inside front cover",
+        "advertorial-full page",
+        "Female",
+        "Fashion and Lifestyle",
+        "B2C",
+        "Student",
+        "Adult",
+        "West India",
+        "Maharashtra",
+        "Mumbai",
+        "North India",
+        "Delhi NCR",
+        "Delhi",
+        "Inside Front Cover",
+        "Inside Back Cover",
+        "Back Cover",
+        "Half Page",
+        "Double Spread",
+        "Full Page",
+        "Advertorial- Full Page",
+        "Cover Page",
+        "femina wedding time",
+        "0",
+        "110001",
+        "Femina National",
+        "Femina English",
+        "fashion lifestyle and jewellery",
+        "entertainment fashion and lifestyle",
+        "Fashion, Lifestyle & Jewellery",
+        "IN",
+        "Lifestyle",
+        1306,
+        1306,
+        "Article"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7e3508ead0e48288b48e1/1671630710987/Femina123_logo.png",
+      "thumbnail": "/images/medias/55b7e3508ead0e48288b48e1/55b7e3508ead0e48288b48e1_thumbnail.jpg",
+      "imageUrl": "/images/medias/55b7e3508ead0e48288b48e1/55b7e3508ead0e48288b48e1_main.jpg",
+      "views": 29975,
+      "name": "Femina",
+      "urlSlug": "femina-magazine-advertising",
+      "attributes": [
+        {
+          "showName": "Circulation",
+          "value": 178000,
+          "formatted_value": "178K",
+          "icon": "AccountGroupOutline",
+          "toolTip": "Publication"
+        },
+        {
+          "showName": "Frequency",
+          "value": "Fortnightly",
+          "icon": "CalendarClock"
+        },
+        {
+          "showName": "Language",
+          "value": "English",
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Cover Price",
+          "value": 40,
+          "formatted_value": 40
+        },
+        {
+          "showName": "Readership",
+          "value": 710000,
+          "formatted_value": "710K",
+          "toolTip": "Publication"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Lifestyle"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "digital": "Yes",
+      "timeline": {
+        "onShelfDate": "Second Monday, Fourth Monday of every month",
+        "bookingDeadline": "2 Weeks Prior To The Publication Date",
+        "artWorkSubmission": "1 Week Prior To The Publication Date"
+      },
+      "uniqueId": 1306,
+      "mediaOptions": [
+        {
+          "_id": "5a1eb483f20fcd7b152d0502",
+          "name": "Full Page",
+          "type": "Popular Media",
+          "_template": "5989506c8ead0ed1148b4568",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 2,
+              "formatted_value": 2
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Media Option Type",
+                  "value": "Full Page - Bleed"
+                },
+                {
+                  "key": "Width",
+                  "value": 26.5
+                },
+                {
+                  "key": "Height",
+                  "value": 20.3
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Media Option Type",
+                  "value": "Full Page - Non Bleed"
+                },
+                {
+                  "key": "Width",
+                  "value": 19
+                },
+                {
+                  "key": "Height",
+                  "value": 25
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "full-page",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1670223462201/Full%20page%20femina_logo.png",
+              "type": "image",
+              "_id": "638d96904ff9187186882213"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Bleed - 20.3 x 26.5",
+                "Non Bleed - 19 x 25"
+              ],
+              "_id": "5e56098a296ed235975c374f"
+            },
+            {
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi",
+              "_id": "5e56098a296ed235975c3750"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF",
+              "_id": "5e56098a296ed235975c3751"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 179616,
+              "discountedRate": 156188,
+              "minimumBilling": 156188
+            }
+          },
+          "lastUpdated": "2023-08-10T13:11:30.024Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393486860/fullPage.png",
+          "description": "Full Page Ads will cover an entire page of the magazine. There are two types of Full Page Ads, i.e., Bleed Ad and Non-Bleed Ads. In Bleed Ads, the brands creative artwork will extend up to the edge or border of the page with no margins. In Non-Bleed Ads, brand artwork will be covered with a border leaving a margin on all four sides and these ads will not extend to the edge of the page.",
+          "unit": "Per Insert",
+          "dimension": "Bleed - 20.3 x 26.5,Non Bleed - 19 x 25"
+        },
+        {
+          "_id": "5cc7df6de8a64811c877ffc0",
+          "name": "Cover Page",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4567",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 2,
+              "formatted_value": 2
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Referance",
+              "fields": [
+                {
+                  "key": "Media Option Type",
+                  "value": "Cover Page/IBC"
+                },
+                {
+                  "key": "Width",
+                  "value": 20.3
+                },
+                {
+                  "key": "Height",
+                  "value": 26.5
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "cover-page",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "IFC/IBC",
+              "name": "Position",
+              "type": "select",
+              "values": [
+                "IFC/IBC"
+              ],
+              "difference": [],
+              "_id": "5d0786067dd24d5bb5b40a16",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1677565658317/femina%20cover%20page_logo.png",
+              "type": "image",
+              "_id": "63fd9f09fe4cb6643062b769"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1671518705489/cover%20forbes%20page_logo.png",
+              "type": "image",
+              "_id": "63a15a58ea98f626bc410ca5"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Back Cover - Bleed - 20.3 x 26.5",
+                "Back Cover - Non Bleed - 18.5 x 24.5",
+                "Inside Back Cover - Bleed - 20.3 x 26.5",
+                "Inside Back Cover - Non Bleed - 18.5 x 24.5",
+                "Inside Front Cover - Bleed - 20.3 x 26.5",
+                "Inside Front Cover - Non Bleed - 18.5 x 24.5"
+              ],
+              "_id": "5e56098a296ed235975c375d"
+            },
+            {
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi",
+              "_id": "5e56098a296ed235975c375e"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF",
+              "_id": "5e56098a296ed235975c375f"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 224520,
+              "discountedRate": 195234,
+              "minimumBilling": 195234
+            }
+          },
+          "lastUpdated": "2023-08-10T13:11:29.876Z",
+          "description": "Cover Page Ads are displayed on the cover page of a magazine. There are different types of Cover Page Ads, Back Cover Ads, Inside Back Cover Ads, and Inside Front Cover Ads. Back Cover Ads will be displayed on the outer part of the back cover page of the magazine. Inside Back Cover Ads will be displayed on the inside part of the back cover page of the magazine. Inside Front Cover Ads will be displayed on the inside part of the front cover page of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Back Cover - Bleed - 20.3 x 26.5,Back Cover - Non Bleed - 18.5 x 24.5,Inside Back Cover - Bleed - 20.3 x 26.5,Inside Back Cover - Non Bleed - 18.5 x 24.5,Inside Front Cover - Bleed - 20.3 x 26.5,Inside Front Cover - Non Bleed - 18.5 x 24.5"
+        },
+        {
+          "_id": "5cc7dfc1e8a64811c8780b07",
+          "name": "Double Spread",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4569",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 2,
+              "formatted_value": 2
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Referance",
+              "fields": [
+                {
+                  "key": "Media Option Type",
+                  "value": "Double Spread"
+                },
+                {
+                  "key": "Width",
+                  "value": 42
+                },
+                {
+                  "key": "Height",
+                  "value": 27
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "double-spread",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1670223493718/double%20spread_logo.png",
+              "type": "image",
+              "_id": "638d96904ff9187186882223"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Regular - Bleed - 41 x 27",
+                "Regular - Non Bleed - 38 x 25",
+                "Center Page - Bleed - 41 x 27",
+                "Center Page - Non Bleed - 38 x 25"
+              ],
+              "_id": "5e56098a296ed235975c3765"
+            },
+            {
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi",
+              "_id": "5e56098a296ed235975c3766"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF",
+              "_id": "5e56098a296ed235975c3767"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 359231,
+              "discountedRate": 312375,
+              "minimumBilling": 312375
+            }
+          },
+          "lastUpdated": "2023-08-10T13:11:29.747Z",
+          "description": "Double Spread Ads are displayed on two consecutive pages of the magazine, covering both pages of an open publication. Double Spread Ads are high-impact ads, and if they are displayed in the center of the magazine, they are called as Center Spread.",
+          "unit": "Per Insert",
+          "dimension": "Regular - Bleed - 41 x 27,Regular - Non Bleed - 38 x 25,Center Page - Bleed - 41 x 27,Center Page - Non Bleed - 38 x 25"
+        },
+        {
+          "_id": "6819e952bf338129a1374a32",
+          "name": "Article",
+          "type": "Popular Media",
+          "_template": "67ff84e0cdb2884bcdd9daf7",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 2,
+              "formatted_value": 2,
+              "unit": "Days"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 7
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "article",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746528590946/article_logo.jpg",
+              "type": "image",
+              "_id": "6819e952bf338129a1374a34"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 327750,
+              "discountedRate": 285000,
+              "minimumBilling": 285000
+            }
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "The article advertisement blends engaging content with subtle brand promotion, capturing readers' interest while showcasing the product\u2019s unique benefits. Designed for a magazine audience, it seamlessly integrates storytelling and marketing to create a lasting impression in just a few powerful lines",
+          "unit": "Per Insert"
+        }
+      ],
+      "about": "Femina Magazine advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to 710000 readers. Place your ad in the hands of the most valuable audience of Femina. With the circulation of over 178000 Femina Magazine offers a unique opportunity to advertise to its most frequent and valuable customers. As Femina Magazine carries limited advertisements, it ensures high visibility to all readers. Femina is a Fortnightly Magazine in the Lifestyle Segment. Femina advertising is utilized by a variety of brands to reach out to their target audience. Book Femina Magazine ads online today. You can explore Femina advertising rates, different types of media options and advertising costs in Media Options and Pricing tab.",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p><strong>Femina Advertisement </strong>affects consumers on a larger scale than other forms of advertising, specifically targeting different kinds of people who are impacted by this form of marketing making them so effective. Compared to newspaper ads, Magazine Advertisement is more cost-effective, offers credibility, and builds brand reputation.</p><p>The impact of <strong>Magazine Advertisement </strong>on the consumer is substantial, as it gives a conception of trustworthiness. Compared to newspapers, <strong>advertising in magazines</strong> has a more narrow audience by catering to more specific topics.\u00a0Though both newspapers and magazines are used as static advertising media, they use different techniques to execute campaigns.\u00a0</p><h2><strong>Femina Ads</strong></h2><p><strong>Femina Ads </strong>allows for more specific targeting than other forms of print media. Unlike newspapers, which are thrown out after reading one time, magazines have a longer shelf life. In contrast to newspapers, magazines are kept for several days as they offer a more limited edition.\u00a0</p><p>The costs of newspapers and magazines differ significantly. As magazines are likely to cost more, delivering a high impact using better visuals and boosting visibility. <strong>Magazine Ads</strong> offer brands from different categories like Education, Lifestyle, IT, Automobile, FMCG, and more a good opportunity to build awareness to their specific target audience.\u00a0</p><h2><strong>Femina Advertising Rates</strong></h2><p><strong>Femina Advertising Rates </strong>will depend on the media option the client chooses for their requirement. Each Magazine advertising option will include various options for <strong>Femina Advertising </strong>like Half Page Ad, Full Page Ad, Cover Page, and more.\u00a0<strong>Femina Advertising Rates </strong>will depend on the media options that the advertisers have selected based on their requirements. <strong>Ad rates of magazine </strong>can differ on the ad placement that is available.\u00a0</p><p>The Media Ant is committed to getting the most accurate data for the users. Hence, we ensure the advertising rates are updated on a frequent basis. <strong>Femina Advertising</strong> is one of the most <strong>popular Magazine Advertising options</strong> hence it is very important for advertisers to know Femina Advertising Rates.\u00a0</p><p>You can find the updated Femina Advertising Rates under the tab \u201cMedia Options & Pricing\u201d to know the last updated date for Femina Media Kit, please check the blue tick beside the Femina Advertising Rates under the Media Options tab.</p><p><a href=\"https://www.themediaant.com/mash\" target=\"_blank\"><strong>Check Femina Advertising Rates offered by The Media Ant</strong></a></p><p><strong>Femina Advertisement Rates</strong> will range according to the media, its dimension, and more. <strong>Femina Advertisement Rates</strong> are available at discounted rates, from which brands and companies can select the media options according to their requirements and availability.</p><p>To find the<strong> best rates for Print Advertising</strong>, check out the \u201cTop Choice\u201d section on \u201c<strong>Advertising on Femina</strong>\u201d page, which will include all the <strong>Magazine Advertising</strong> media ad options the companies can choose from according to their requirements.\u00a0You can check out discounted <strong>Magazine Advertisement Rates </strong>on the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>. Companies can pick the ad options most relevant to their needs.</p><h2><strong>Femina Advertising Cost</strong></h2><p><strong>Want to Get Magazine Advertising Cost? Femina Advertising Cost </strong>may vary on the popular media option chosen like Cover Page, Full Page Ads, Half Page Ads and more. Our pricing models for <strong>Femina Advertising Cost</strong> are according to the media options selected by the advertisers.\u00a0</p><p><strong>Femina</strong> <strong>Ads Cost </strong>will differ according to the ad placement that the advertiser chooses.\u00a0</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>Femina Advertising FAQs</strong></h3><p>Here are some frequently asked questions on Magazine Advertising:</p><h4><strong>Why Advertise In Femina Magazine?</strong></h4><p><strong>Femina advertising </strong>provides a unique opportunity for brand owners. The magazine itself is produced by a quality publisher and is utilized by many prestigious, high-end brands to support their advertising campaigns. <strong>Femina Magazine advertising</strong> is a proven method to target decision-makers and opinion leaders with a high income.\u00a0</p><p><strong>Femina advertising </strong>offers multiple opportunities to target a captive audience in an uncluttered environment with inspiring advice, insights, and a host of fascinating features. Reach out to the decision-makers and professionals across India by placing ads.</p><h4><strong>What Is The Effectiveness Of Femina Magazine Advertising?</strong></h4><p>Here are some reasons that showcase the effectiveness of advertising in a magazine:</p><ul><li><strong>Message Impact: Full-page Print Magazine ads </strong>are rich with colour and visual imagery can attract attention and enhance the visual presentation of your products. Magazines commonly use a glossy finish and allow for full-colour spreads. You can use bleed images or colour backgrounds, meaning have them extend all the way to the page edges, without a border to present a product image that really stands out.</li><li><strong>Audience Interest: </strong>A major factor of Femina Magazine advertising effectiveness relative to many other media is the interest of the audience. Readers typically have a strong interest in the theme or topic of Femina Magazine. Finding this close link between readers and your brand is critical to effectiveness.</li><li><strong>Repeated Exposure: </strong>Also contributing to the effectiveness of Femina ads is the potential for ongoing, repeated exposure. Homeowners and businesses commonly have Magazine racks or other spaces where they keep Femina for other readers or repeat use. This gives you the potential to reach a large number of people with one copy and the same reader multiple times. Plus, since Femina is a static medium, readers can analyze or look at your message indefinitely.</li></ul><h4><strong>Which Ways Does Femina Magazine Deliver Engagement?</strong></h4><p>Given below are some ways that Magazine Advertising can engage customers.</p><ul><li>The strong positive brand values of Femina can transfer onto the advertisements.</li><li>\u00a0Because advertisements are relevant and valued, ad clutter is not a problem in Femina.\u00a0</li><li>Readers take action as a result of seeing <strong>advertising in Femina Magazine</strong>.\u00a0</li><li>Targeting with precision and without wastage is a key strength of Femina Magazine.\u00a0</li><li>Creative formats such as gatefolds, textures, special papers, samples, sponsorship, advertisement features like \u2018advertorials\u2019, and so on can create additional impact and interaction.</li><li><strong>Advertising in Femina Magazine </strong>is a great, cost-effective way to reach an exclusive group of affluent and highly educated managers, owners, professionals and executives.</li></ul><h4><strong>Why Should I Advertise in Femina?</strong></h4><p>Here are some tips for advertising in magazines:</p><ul><li>Booking the ad space earlier helps with an optimum placement.</li><li>Femina is a product catalogue and maintains a premium image. They have the right to reject creatives that don't abide by their aesthetic guidelines.</li><li>Through Magazine Advertising you can also provide product samples that can help market your product soon.\u00a0</li></ul><h4><strong>How Can The Media Ant Help You?</strong></h4><p>The Media Ant is uniquely positioned to help you grow your business with highly effective, targeted print media buying. We as a print advertising agency provide advertisers with the opportunity to target key professionals.\u00a0</p><p><strong>Magazine advertising </strong>can be an expensive business, and that's why we take time to study you and your market to ensure that your budget is well spent. We guarantee you the best rates for Magazine advertising.</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "63a3eabe57a9fc5502d52202",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John",
+            "reportsTo": "58216864520e910a38419a17",
+            "role": "Category - Manager"
+          },
+          "activity": [
+            {
+              "_id": "63dcd0e0d7cf1214690b97df",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-03T09:16:16.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-12-22T05:27:26.774Z",
+          "updatedAt": "2023-02-03T09:16:16.361Z",
+          "__v": 0
+        }
+      ],
+      "serviceTaxPercentage": 5,
+      "toolName": "magazine",
+      "faqs": [
+        {
+          "question": "I have just placed my first ad in a magazine. Anything that I should be aware of?",
+          "answer": "<ol><li>There is\u00a0 a delay of upto 7 days in printing of the ad and magazines hitting the shelf</li><li>You will receive hard copy of the magazine with ad within 15 days of the publication. Magazine come to us first and then we courier it to you.\u00a0</li></ol>"
+        },
+        {
+          "question": "What is the difference between Bleed and Non Bleed ad?",
+          "answer": "<p>Bleed is an ad type where content is beyond the area which will get trimmed while binding the magazine.\u00a0 Non Bleed ad is one where all content is within the safe area.\u00a0</p><p><br/></p><p><img src=\"https://tma-live.s3.ap-south-1.amazonaws.com/users/56101493c0ed7a5c1875c2e0/Sat%20Jan%2011%202020%2004%3A57%3A29%20GMT%2B0000%20%28UTC%29Tue%20Oct%2030%202018%2018_31_13%20GMT%2B0530%20%28IST%29Difference%20between%20bleed%20and%20non%20bleed%20ad.jpg\"/><br/></p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/femina-magazine-advertising/media-kit-Femina%20MK.pdf",
+      "demographics": [
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Female",
+                  "value": 52
+                },
+                {
+                  "name": "Male",
+                  "value": 48
+                }
+              ]
+            }
+          ],
+          "title": "Readership Profile",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "20-29",
+                  "value": 40
+                },
+                {
+                  "name": "Others",
+                  "value": 60
+                }
+              ]
+            }
+          ],
+          "title": "Readership Profile",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Hindi",
+                  "value": 46
+                },
+                {
+                  "name": "Others",
+                  "value": 54
+                }
+              ]
+            }
+          ],
+          "title": "Readership Profile",
+          "subTitle": "Mother Tongue"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Hindi",
+                  "value": 100
+                },
+                {
+                  "name": "English",
+                  "value": 95
+                },
+                {
+                  "name": "Marathi",
+                  "value": 31
+                }
+              ]
+            }
+          ],
+          "title": "Readership Profile",
+          "subTitle": "Language read and understand"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "People go on abroad for holiday",
+                  "value": 77
+                },
+                {
+                  "name": "Holiday break once a year",
+                  "value": 70
+                },
+                {
+                  "name": "People  who shop a lot on holiday",
+                  "value": 65
+                }
+              ]
+            }
+          ],
+          "title": "Redaership Profile",
+          "subTitle": "Buying Behaviour"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Lifestyle",
+      "content": "<p><strong>Femina</strong> is a English magazine that is distributed Fortnightly covering specialised topics, in which ads are\u00a0easily noticeable, provide a wide reach attracting attention.\u00a0Compared to newspapers, <b>Magazine Ads</b> are a more budgeted option way to engage audiences based on their interest. These ads help promote visibility and target a wide audience delivering a high impact.</p>",
+      "relatedMedias": [
+        {
+          "_id": "55b7dd038ead0e4b288b459f",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7dd038ead0e4b288b459f/1565801070391/55b7dd038ead0e4b288b459f_logo.jpg",
+          "name": "Vogue",
+          "urlSlug": "vogue-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7d7658ead0e48288b45fe",
+          "logo": "https://tma-live.s3.amazonaws.com/medias/55b7d7658ead0e48288b45fe/1565800660699/1079a7d4dc70deae2d56801514358ccc.jpg",
+          "name": "Cosmopolitan",
+          "urlSlug": "cosmopolitan-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7d85b8ead0e48288b466c",
+          "logo": "https://tma-live.s3.amazonaws.com/medias/55b7d85b8ead0e48288b466c/1565800660712/b750e5012a8d9108240323ad29f0b6e7.png",
+          "name": "HT Brunch",
+          "urlSlug": "ht-brunch-magazine-advertising",
+          "toolName": "magazine"
+        }
+      ],
+      "title": "Advertising in Femina Magazine",
+      "description": "<h3>Why Advertise In Femina Magazine? </h3><p>Femina Magazine advertising provides a unique opportunity for brand owners. The Magazine itself is produced by quality publisher and is utilized by many prestigious, high-end brands to support their advertising campaigns. Femina Magazine advertising is a proven method to target decision-makers and opinion leaders with a high-income. Femina advertising offers multiple opportunities to target a captive audience in an uncluttered environment with inspiring advice, insights and host of fascinating features. Reach out to the decision makers and professionals across India by placing ads.</p><h3>Effectiveness Of Femina Magazine Advertising</h3><h4><b>Message Impact</b></h4><p>Full-page Femina Print Magazine ads rich with color and visual imagery can attract attention and enhance the visual presentation of your products. Magazines commonly use glossy finish and allow for full-color spreads. You can use bleed images or color backgrounds -- meaning have them extend all the way to the page edges, without a border -- to present a product image that really stands out.</p><h4><b>Audience Interest</b></h4><p>A major factor of Femina Magazine advertising effectiveness relative to many other media is the interest of the audience. Readers typically have strong interest in the theme or topic of Femina Magazine. Finding this close link between readers and your brand is critical to effectiveness.</p><h4><b>Repeated Exposure</b></h4><p>Also contributing to the effectiveness of Femina Magazine ads is the potential for ongoing, repeated exposure. Homeowners and businesses commonly have Magazine racks or other spaces where they keep Femina for other readers or repeat use. This gives you the potential to reach a large number of people with one copy and the same reader multiple times. Plus, since Femina Magazine are a static medium, readers can analyze or look at your message indefinitely.</p><p><h3>Ways In Which Femina Magazine Deliver Engagement</h3><ul><li> The strong positive brand values of the Femina Magazine can transfer onto the advertisements.</li><li>Because advertisements are relevant and valued, ad clutter is not a problem in Femina Magazine.</li><li>Readers take action as a result of seeing advertising in Femina Magazine.</li><li>Targeting with precision and without wastage is a key strength of Femina Magazine.</li><li>Creative formats such as gatefolds, textures, special papers, samples, sponsorship, advertisement features (\u2018advertorials\u2019), and so on can create additional impact and interaction.</li><li>Advertising in Femina Magazine is a great, cost-effective way to reach an exclusive group of affluent and highly educated managers, owners, professionals and executives.</li></p><h3>Tips For Femina Magazine Branding</h3><p><ul><li>Booking the ad space earlier helps with an optimum placement.</li><li>Femina Magazine is a product catalog and maintains a premium image. They have the right to reject creatives that don't abide by their aesthetic guidelines.</li></ul></p><p><h3>How The Media Ant Can Help You</h3>The Media Ant is uniquely positioned to help you grow your business with highly effective, targeted print media buying. We as an advertising agency provide advertisers with the opportunity to target key professionals. Magazine advertising can be an expensive business, and that's why we take time to study you and your market to ensure that your budget is well spent. We guarantee you the best rates for Magazine advertising.</p></p>"
+    },
+    "metaTags": {
+      "title": "Femina Magazine Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "keyWords": [
+        "Magazines advertising rates",
+        "Magazines ad rates,  Magazines media kit",
+        "Magazines card rates",
+        "Magazines advertisement details",
+        "Magazines pricing details",
+        "how to advertise in  Magazines in India",
+        "Magazines media rates",
+        "Magazines advertising manager",
+        "Magazines contact details",
+        "Magazines advertising contact",
+        "Magazines media contact",
+        "back cover",
+        "double spread",
+        "full page",
+        "inside back cover",
+        "inside front cover",
+        "circulation",
+        "frequency",
+        "readership",
+        "bleed",
+        "non bleed",
+        "cost of advertising in magazines",
+        "magazine rate card, ad magazine india"
+      ],
+      "description": "Femina Magazine Advertising is a proven way to increase your product's brand awareness. Find the Magazine Rate that fit your budget in just few clicks. Discover from the Best Femina Magazine Advertising Agency."
+    }
+  },
+  "__N_SSP": true
+}

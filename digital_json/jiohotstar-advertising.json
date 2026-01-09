@@ -1,0 +1,2182 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "5666da978ead0e497d8b457b",
+      "artWorkFormats": [],
+      "categories": [
+        "Entertainment",
+        "Top 5 Video Platforms",
+        "OTT"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "digital",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "cost",
+        "price",
+        "rate",
+        "entertainment",
+        "app",
+        "english",
+        "video banner - video",
+        "video banner - video 1",
+        "Entertainment",
+        "App",
+        "English",
+        "20 Mn",
+        "Monthly Unique Users",
+        "46 Mn",
+        "Downloads",
+        "All",
+        "Unique Users/Month",
+        "200 Mn",
+        "Impressions/Month",
+        "50 Mn",
+        "Active Users/Month",
+        "Hot Star",
+        "Overlay Banner",
+        "Overlay  Banner",
+        "Billboard Package - Republic TV",
+        "Video",
+        "Billboard Banner",
+        "156 Mn",
+        "24 Mn",
+        "85.4 Mn",
+        "100 Mn",
+        "30 Mn",
+        "IPL Package",
+        "Video ad",
+        "Banner",
+        "Asia Cup - Packages",
+        "202 Mn",
+        "Hotstar, App",
+        "Masthead Banner",
+        "Native Ad",
+        "India",
+        "235 Mn",
+        "App Installs",
+        "110 Mn",
+        "Monthly Active Users",
+        "IPL 2019",
+        "India vs New Zealand",
+        "India v Australia",
+        "CPI",
+        "Cost per install",
+        "App Install",
+        "150 Mn",
+        "300 Mn",
+        "IND VS SA",
+        "Lead Generation",
+        "Live Matches",
+        "Age",
+        "Gender",
+        "Custom Audience",
+        "Device",
+        "Retargeting",
+        "Interest Based Targeting",
+        "Language",
+        "App based",
+        "App Based",
+        "hotstar",
+        "Hotstar video ads",
+        "Disney+ Hotstar, App",
+        "disney",
+        "disney movies",
+        "hotsr",
+        "hotsra",
+        "OTT",
+        "Hottstar",
+        "Smart TV",
+        "Connected TV",
+        "hotstae",
+        "hotstra",
+        "hostar",
+        "Income",
+        "Fixed",
+        "CPM",
+        "CPC",
+        "IN",
+        "Masthead",
+        "Network Based",
+        "Catalogue Sale",
+        "Others",
+        "hotsta",
+        "hot",
+        "hots",
+        "TMA Maha Festive Offer",
+        "TMA Offer",
+        "Kolkata",
+        "Khattalwada",
+        "Wardha",
+        "Nagpur Division",
+        "West Bengal",
+        "700059",
+        "Hyperlocal",
+        "Audience",
+        "hotstar hyperlocal",
+        "Billboard",
+        "Pause Ads",
+        "Self Serve  Live Events",
+        "CPL",
+        "jio hotstar",
+        "CTV",
+        "JioCinema",
+        "Jio Cinema",
+        "RoadBlock"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5666da978ead0e497d8b457b/1739876101088/logo_logo.png",
+      "thumbnail": "/images/medias/5666da978ead0e497d8b457b/5666da978ead0e497d8b457b.jpg",
+      "imageUrl": "/images/medias/5666da978ead0e497d8b457b/5666da978ead0e497d8b457b.jpg",
+      "views": 113285,
+      "name": "JioHotstar",
+      "website": "",
+      "urlSlug": "jiohotstar-advertising",
+      "about": "",
+      "mediaOptions": [
+        {
+          "_id": "6331c9ca2cf92460749c2738",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Bit rate type",
+                  "value": "50 Mbit/s  CBR"
+                },
+                {
+                  "key": "Width",
+                  "value": 1920
+                },
+                {
+                  "key": "Height",
+                  "value": 1080
+                },
+                {
+                  "key": "Format",
+                  "value": ".Mp4"
+                },
+                {
+                  "key": "Video Codec",
+                  "value": "H.264"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1762159814599-ilovepdf_merged%20%281%29.pdf)"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "Video With CTA- 200 MB , Video ad Carousel - 400 MB"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM",
+                "CPCV(Cost Per Complete View)"
+              ],
+              "difference": [],
+              "_id": "6116204ce57d3e075f522c2e"
+            },
+            {
+              "defaultValue": "Non Skippable",
+              "name": "Type: Skippable/Non Skippable",
+              "type": "select",
+              "values": [
+                "Non Skippable",
+                "Skippable"
+              ],
+              "difference": [],
+              "_id": "686e18e7e64226f69074139e"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic",
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "670e146b26b74e166fd420e7"
+            },
+            {
+              "defaultValue": "6 Sec",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "6 Sec",
+                "10 Sec",
+                "15 Sec",
+                "20 Sec",
+                "25 Sec",
+                "30 Sec",
+                "45 Sec",
+                "60 Sec"
+              ],
+              "difference": [],
+              "_id": "6116204ce57d3e075f522c30"
+            },
+            {
+              "defaultValue": "Pre Roll/Mid Roll",
+              "name": "Video Type",
+              "type": "select",
+              "values": [
+                "Pre Roll/Mid Roll",
+                "Pre Roll",
+                "Mid Roll"
+              ],
+              "difference": [],
+              "_id": "6116204ce57d3e075f522c2f"
+            },
+            {
+              "defaultValue": "Anywhere",
+              "name": "Ad Placement",
+              "type": "select",
+              "values": [
+                "Anywhere",
+                "ROS(Run On Site)",
+                "Movies/Non-fiction/OTT exclusive series"
+              ],
+              "difference": [],
+              "_id": "686e18e7e64226f6907413a2"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age & Gender",
+                "Geo(City/State)",
+                "Language",
+                "Genre",
+                "Top 5 Shows",
+                "Top 10 Shows",
+                "Interest",
+                "Carrier/Data",
+                "Device Price (<10K, 10-20K, 15K+)",
+                "Custom Audience",
+                "Retargeting"
+              ],
+              "difference": [],
+              "_id": "6116204ce57d3e075f522c31"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "2 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age & Gender",
+                "Geo(City/State)",
+                "Language",
+                "Genre",
+                "Top 5 Shows",
+                "Top 10 Shows",
+                "Interest",
+                "Carrier/Data",
+                "Device Price (<10K, 10-20K, 15K+)",
+                "Custom Audience",
+                "Retargeting"
+              ],
+              "difference": [],
+              "_id": "6116204ce57d3e075f522c32"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "3 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age & Gender",
+                "Geo(City/State)",
+                "Language",
+                "Genre",
+                "Top 5 Shows",
+                "Top 10 Shows",
+                "Interest",
+                "Carrier/Data",
+                "Device Price (<10K, 10-20K, 15K+)",
+                "Custom Audience",
+                "Retargeting",
+                "Device Price(20K+)",
+                "Premium Subscriber",
+                "Specific Content"
+              ],
+              "difference": [],
+              "_id": "6116204ce57d3e075f522c33"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Pre-Roll Reference Video Ad",
+              "url": "meZvaKBb5Sg",
+              "type": "video",
+              "_id": "629a0284f75233431ce42bf9",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659521981179/meZvaKBb5Sg_thumbnail.webp"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1690432575958/A3_logo.jpg",
+              "type": "image",
+              "_id": "64c1fa9dde139bf093259a53"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1690432575980/A4_logo.jpg",
+              "type": "image",
+              "_id": "64c1fa9dde139bf093259a54"
+            },
+            {
+              "name": "Hotstar - Video Advertising - Lead generation",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1641300638910/IMG-6332_logo.jpg",
+              "type": "image",
+              "_id": "61d443539ba6fd47bb7ba261"
+            },
+            {
+              "name": "Hotstar - Video Advertising - Lead generation",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1641300488134/IMG-6333_logo.jpg",
+              "type": "image",
+              "_id": "61d443539ba6fd47bb7ba262"
+            },
+            {
+              "name": "Hotstar - Video Advertising 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1628843910670/Midrolls_logo_logo.jpg",
+              "type": "image",
+              "_id": "611671a26d2798137a727553"
+            },
+            {
+              "name": "Hotstar - Video Advertising - Lead generation",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1628843927620/Lead%20Gen_logo_logo.jpg",
+              "type": "image",
+              "_id": "611671a26d2798137a727555"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1687337265205/hotstar%20video1_logo.jpeg",
+              "type": "image",
+              "_id": "6492b9a217c79044e54637e1"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1687337265240/hotstar%20video_logo.jpeg",
+              "type": "image",
+              "_id": "6492b9a217c79044e54637e2"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1687337265202/hotstar%20video2_logo.jpeg",
+              "type": "image",
+              "_id": "6492b9a217c79044e54637e3"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.19184,
+              "discountedRate": 0.1744,
+              "minimumBilling": 99999.9136
+            }
+          },
+          "lastUpdated": "2025-07-14T10:06:54.687Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "Video ads offer a powerful way to connect with viewers by displaying your message right when they start watching content on the platform. This format supports videos ranging from 6 to 60 seconds and offers flexible placement options such as pre-roll (before content starts) and mid-roll (during content), with both skippable and non-skippable options available. You also have the flexibility to run shorter ads within your selected duration\u2014for example, if you book a 10-second slot, you can place a 7, 8, or 9-second ad based on your creative needs and this option is available in other duration as well. These ads appear across high-impact content like Movies, Non-Fiction Shows, and OTT Exclusive Series, ensuring broad visibility and strong brand recall. Advertisers can choose between two pricing models\u2014CPM (Cost Per 1,000 Impressions) for reach-based campaigns or CPCV (Cost Per Completed View) for performance-driven goals\u2014allowing you to align your media plan with your campaign objectives and budget.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "5bffb44c6dbf6b0d093745d7",
+          "name": "RoadBlock",
+          "type": "Premium Media",
+          "_template": "5d136a249094db71666ad9fa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "roadblock",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPD(Cost Per Day)",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPD(Cost Per Day)"
+              ],
+              "difference": [],
+              "_id": "66d976699b6c5698d7aad45f"
+            },
+            {
+              "defaultValue": "Standard Roadblock",
+              "name": "Roadblock Type",
+              "type": "select",
+              "values": [
+                "Standard Roadblock",
+                "3D Breakout(Innovative) Roadblock"
+              ],
+              "difference": [],
+              "_id": "686e37eee64226f69077781e"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Hotstar Advertising Mashthead Banner",
+              "url": "h5gi6IS3vnQ",
+              "type": "video",
+              "_id": "629a0284f75233431ce42b17",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659521980197/h5gi6IS3vnQ_thumbnail.webp"
+            },
+            {
+              "name": "Hotstar Advertising Mashthead Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659415450994/Hotstar%20Advertising%20Mashthead%20Banner%201_logo.jpg",
+              "type": "image",
+              "_id": "62e8abbfde2f534bb881de23"
+            },
+            {
+              "name": "Hotstar Advertising Mashthead Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659415462305/Hotstar%20Advertising%20Mashthead%20Banner%202_logo.jpg",
+              "type": "image",
+              "_id": "62e8abbfde2f534bb881de24"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time (in days)",
+              "type": "number",
+              "value": 2,
+              "_id": "61d2b5b560a1aa54c82e4015"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/16LurfSIwyEcXedS9hm6APZFXH2WuVPradDaEyUjpO6M/edit#gid=1080143528)",
+              "_id": "61d2b5b560a1aa54c82e4016"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61d2b5b560a1aa54c82e4017"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Daily",
+              "_id": "61d2b5b560a1aa54c82e4018"
+            },
+            {
+              "key": "Dimension Width X Height",
+              "type": "string",
+              "value": "MOBILE Dimensions: 1032px x 444px File type.JPG Max. file size: 150 KBTABLET Dimensions: 1752px * 450px File type: JPG Max. file size: 200 KBDESKTOP Dimensions: 1170px x 362px and 1170px x 430px File type: JPG Max. file size: 200 KBBRAND LOGO Dimensions 120px-120px File type: Transparent PNG Max file size: 50 KBBRAND NAME Max 20 characters (including spaces)CAMPAIGN TITLE Max 24 characters (including spaces)",
+              "_id": "61d2b5b560a1aa54c82e4019"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "Pixels",
+              "_id": "61d2b5b560a1aa54c82e401a"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": ".JPG",
+              "_id": "5e4d20d088aef56d2973dd20"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "61d2b5b560a1aa54c82e401c"
+            },
+            {
+              "key": "File Size",
+              "type": "string",
+              "value": "150 KB",
+              "_id": "61d2b5b560a1aa54c82e401d"
+            },
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Image",
+              "_id": "5e4d20d088aef56d2973dd1f"
+            },
+            {
+              "key": "Estimated Impressions",
+              "type": "string",
+              "value": "80 Mn",
+              "_id": "5fe862c87e2c3a6b5bba282f"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Roadblock advertising is one of the most impactful ways to dominate a digital platform. With roadblock ads, your brand takes over an entire platform or its specific sections for a set duration, ensuring 100% share of voice. These ads are ideal for creating a powerful first impression, launching a product, or driving large-scale brand awareness. Whether on websites, apps, or OTT platforms, roadblock advertising guarantees maximum visibility and unmatched attention from your audience.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Roadblock Ads Cost\u00a0</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of {{name}} roadblock ads typically ranges from \u20b91.5 lakhs to \u20b950 lakhs or more. For smaller platforms or niche websites, the cost may start at \u20b91.5 lakhs for a 24-hour takeover. In contrast, premium platforms like high-traffic apps or OTT services may command rates as high as \u20b950 lakhs for the same duration, depending on their audience size and traffic volume\u200b</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">To get a tailored quote for your campaign, </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">contact The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where we ensure you get the best rates and maximize ROI for your roadblock ad campaigns.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Ads Benefits</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>100% Brand Visibility:</b> Roadblock ads give your brand exclusive attention, ensuring that no competing ads distract your audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> With total control over the platform, you can target a broad audience all at once, making it perfect for high-impact campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Boosted Brand Recall:</b> Roadblock ads create a lasting impression, especially during events, product launches, or seasonal sales.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Customizable Formats: </b>From homepage takeovers to app launch screens, roadblock ads offer creative flexibility to match your campaign goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High ROI:</b> With complete dominance of the platform, roadblock ads often yield excellent engagement and conversion rates.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Looking to dominate {{name}} with roadblock ads? Let The Media Ant help you craft and execute a campaign that stands out!</span></p>",
+            "metaTags": {
+              "title": "{{name}} Roadblock  Advertisement | {{name}} Roadblock  Ad Cost",
+              "description": "Advertise on {{name}} with affordable Roadblock  ads. Find the best {{name}} Roadblock  ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Roadblock Ads on {{name}}"
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 4070000,
+              "discountedRate": 3700000,
+              "minimumBilling": 3700000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:06:58.011Z",
+          "description": "On JioHotstar, you can run Roadblock ads that take over the top section of the platform for 24 hours, giving your brand maximum visibility and impact. There are two types of Roadblock ad formats available: the Standard Roadblock, a mobile billboard that appears at the top of the screen to ensure high visibility, and the 3D Breakout Roadblock, an innovative and interactive format that also appears at the top but includes striking 3D visual effects to capture user attention in a more engaging way.",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "61c98702aefd4641fbb51b80",
+          "name": "Connected TV",
+          "type": "Popular Media",
+          "_template": "6731d6b20a7b81c5635ea49c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "connected-tv",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Video",
+              "name": "Ad Format",
+              "type": "select",
+              "values": [
+                "Video"
+              ],
+              "difference": [],
+              "_id": "6822f1f6544ee4c4966db8ec"
+            },
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM",
+                "CPCV(Cost Per Complete View)"
+              ],
+              "difference": [],
+              "_id": "61c98702aefd4641fbb51b87"
+            },
+            {
+              "defaultValue": "Non Skippable",
+              "name": "Type: Skippable/Non Skippable",
+              "type": "select",
+              "values": [
+                "Non Skippable",
+                "Skippable"
+              ],
+              "difference": [],
+              "_id": "6822f1f6544ee4c4966db8ee"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic",
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "6822f1f6544ee4c4966db8ef"
+            },
+            {
+              "defaultValue": "6 Sec",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "6 Sec",
+                "10 Sec",
+                "15 Sec",
+                "20 Sec",
+                "25 Sec",
+                "30 Sec",
+                "45 Sec",
+                "60 Sec"
+              ],
+              "difference": [],
+              "_id": "61c98702aefd4641fbb51b89"
+            },
+            {
+              "defaultValue": "Pre Roll/Mid Roll",
+              "name": "Video Type",
+              "type": "select",
+              "values": [
+                "Pre Roll/Mid Roll",
+                "Pre Roll",
+                "Mid Roll"
+              ],
+              "difference": [],
+              "_id": "686e5f36e64226f6907d38e4"
+            },
+            {
+              "defaultValue": "Anywhere",
+              "name": "Ad Placement",
+              "type": "select",
+              "values": [
+                "Anywhere",
+                "ROS(Run On Site)",
+                "Movies/Non-fiction/OTT exclusive series"
+              ],
+              "difference": [],
+              "_id": "6822f1f6544ee4c4966db8f1"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Top Shows"
+              ],
+              "difference": [],
+              "_id": "67178427600d7430cce00994"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1762341544634/logg_logo.png",
+              "type": "image",
+              "_id": "690b32c1cf0110e61df5d29b"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1640597199296/CTV%20Ads_logo_logo_logo.jfif",
+              "type": "image",
+              "_id": "61c98702aefd4641fbb51b8a"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1762341565727/logg1_logo.png",
+              "type": "image",
+              "_id": "690b32c1cf0110e61df5d29d"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Connected TV Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Connected TV (CTV) advertising is a game-changer for brands looking to engage with today\u2019s streaming-savvy audiences. People are moving away from traditional cable and flocking to OTT platforms like Netflix, Amazon Prime Video, Disney+, and more. This gives you an incredible opportunity to advertise directly on their screens, in an environment where viewers are already engaged and watching content they love. Whether you're looking to boost brand awareness or drive a specific call-to-action, Connected TV ads offer a unique way to reach your audience in a more dynamic and immersive way.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Connected TV Ads Cost\u00a0</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">So, how much does it cost to advertise on {{name}} Connected TV platforms? Well, the pricing can vary, but generally, it ranges from \u20b92 lakhs for smaller, niche streaming platforms to \u20b920 lakhs or more for premium services with massive reach, like Netflix or Amazon Prime. Of course, the cost depends on the platform's audience size, the duration of your campaign, and the type of ad format you're going for\u2014whether it's a full-screen video ad, interactive content, or something else.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">If you're wondering exactly how much your campaign would cost, don\u2019t worry! The Media Ant can work with you to create a custom quote tailored to your campaign goals, ensuring you get the best bang for your buck.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Connected TV Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">There are so many reasons why advertising on Connected TV is worth it. Here are some of the big ones:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With more people cutting the cord, streaming platforms now have a huge, diverse audience. So, you\u2019re not just getting eyeballs, you're getting relevant eyeballs!</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Engaged Viewers:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> People watching on CTV are really engaged\u2014after all, they\u2019re choosing what to watch, when to watch it, and often even watching ads. This makes them more receptive to your message.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Targeting Power:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> CTV offers fantastic targeting options, from demographics to viewing habits, so you can ensure your ads are being shown to the right people at the right time.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Immersive Experience:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Ads on large screens have a bigger impact, and with the interactive elements that CTV offers, your brand can engage the viewer in ways traditional TV just can't match.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Higher ROI:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Because the audience is highly engaged and your targeting is spot on, CTV ads typically offer higher conversion rates, which means you get more value for your investment.</span></p></li></ul><p><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">If you're ready to tap into the power of {{name}} Connected TV advertising,</span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The Media Ant</span></a><font color=\"#1155cc\"><u>\u00a0</u></font><span style=\"background-color: transparent;font-size: 11pt;\">is here to guide you through the process. We\u2019ll help you set up your campaign, choose the right platforms, and ensure you get the best possible results. Get in touch with us, and let\u2019s create something impactful together!</span></p>"
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.24299,
+              "discountedRate": 0.2209,
+              "minimumBilling": 99999.8837
+            }
+          },
+          "lastUpdated": "2025-07-14T10:07:01.583Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Video ads on Smart TVs offer a powerful way to engage viewers by appearing right when they start watching content on popular streaming platforms. These ads can be 6 to 60 seconds long and can be placed either before the content (pre-roll) or during the content (mid-roll). For example, if you select a 10-second slot, you can still run a shorter ad\u2014like 7, 8, or 9 seconds\u2014based on your creative needs, and this flexibility is available for other durations as well. These ads are shown across high-impact sections like Movies, Non-Fiction Shows, and OTT Exclusive Series, ensuring wide visibility and strong brand recall. You can choose between two pricing models: CPM (Cost per 1,000 impressions) for reach-focused campaigns or CPCV (Cost per completed view) for performance-driven goals, giving you the flexibility to align your ad strategy with your campaign objectives and budget.",
+          "unit": "Per Impressions"
+        },
+        {
+          "_id": "655c8cc44e703934ee4c811b",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM",
+                "CPC(Cost per Click)"
+              ],
+              "difference": [],
+              "_id": "655c8cc44e703934ee4c811e"
+            },
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "670e0353e0d3619cf3fde382"
+            },
+            {
+              "defaultValue": "Mobile Frames Banner",
+              "name": "Ad Placement",
+              "type": "select",
+              "values": [
+                "Mobile Frames Banner",
+                "Mobile Standard Banner"
+              ],
+              "difference": [],
+              "_id": "655c8cc44e703934ee4c811f"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age & Gender",
+                "Geo(City/State)",
+                "Language",
+                "Genre",
+                "Top 5 Shows",
+                "Top 10 Shows",
+                "Interest",
+                "Carrier/Data",
+                "Device Price (<10K, 10-20K, 15K+)",
+                "Custom Audience",
+                "Retargeting"
+              ],
+              "difference": [],
+              "_id": "655c8cc44e703934ee4c8120"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1754291816962/Fence_logo.png",
+              "type": "image",
+              "_id": "68905f3df2213da6623ff822"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1754291816941/Fence1_logo.png",
+              "type": "image",
+              "_id": "68905f3df2213da6623ff823"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1700564143998/hotstar%20stub_logo_logo.jpg",
+              "type": "image",
+              "_id": "655c8cc44e703934ee4c8123"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1700564144001/A1_logo_logo.jpg",
+              "type": "image",
+              "_id": "655c8cc44e703934ee4c8124"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1700564144081/A6_logo_logo.jpg",
+              "type": "image",
+              "_id": "655c8cc44e703934ee4c8125"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1700564144081/A5_logo_logo.jpg",
+              "type": "image",
+              "_id": "655c8cc44e703934ee4c8126"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1700564144036/A_logo_logo.jpg",
+              "type": "image",
+              "_id": "655c8cc44e703934ee4c8127"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1700564144080/instream%201_logo_logo.jpg",
+              "type": "image",
+              "_id": "655c8cc44e703934ee4c8128"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1700564144085/hotstar-ad-1-572x1024_logo_logo_logo.jpg",
+              "type": "image",
+              "_id": "655c8cc44e703934ee4c8129"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.05753,
+              "discountedRate": 0.0523,
+              "minimumBilling": 299999.9651
+            }
+          },
+          "lastUpdated": "2025-07-14T10:07:04.772Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "In JioHotstar\u2019s banner ad options, there are two types available: Mobile Frame Billboard Banner and Mobile Standard Banner. The Mobile Frame Billboard appears as a high-impact masthead banner at the top of the screen when users open the platform, ensuring maximum visibility. The Mobile Standard Banner is shown in regular ad placements within the content or across different sections of the platform. Both formats support targeting options like location, age, and interest, allowing you to reach the right audience. The pricing is based on either CPM (Cost per 1,000 impressions) or CPC (Cost per Click), depending on your campaign objective.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "6523ed24ba76a653bf582b79",
+          "name": "Homescreen Masthead",
+          "type": "Popular Media",
+          "_template": "67eb86317aa5360456c20e62",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Device",
+                  "value": "Any Type"
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": "JPEG"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "homescreen-masthead",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "670e0d5596e8a3165d9a1f51"
+            },
+            {
+              "defaultValue": "Standard Masthead Banner",
+              "name": "Masthead Type",
+              "type": "select",
+              "values": [
+                "Standard Masthead Banner",
+                "3D Breakout(Innovative Masthead Banner)"
+              ],
+              "difference": [],
+              "_id": "670e0d5596e8a3165d9a1f50"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age & Gender",
+                "Geo(City/State)",
+                "Language",
+                "Genre",
+                "Top 5 Shows",
+                "Top 10 Shows",
+                "Interest",
+                "Carrier/Data",
+                "Device Price (<10K, 10-20K, 15K+)",
+                "Custom Audience",
+                "Retargeting"
+              ],
+              "difference": [],
+              "_id": "6523ed24ba76a653bf582b81"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1696852957202/10_logo.jpeg",
+              "type": "image",
+              "_id": "6523ed24ba76a653bf582b82"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1696852957237/Bill%20board_logo.PNG",
+              "type": "image",
+              "_id": "6523ed24ba76a653bf582b83"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1696852957240/bill%20board%20mobile_logo.PNG",
+              "type": "image",
+              "_id": "6523ed24ba76a653bf582b84"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.05753,
+              "discountedRate": 0.0523,
+              "minimumBilling": 299999.9651
+            }
+          },
+          "lastUpdated": "2025-07-14T10:07:07.937Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "The Homescreen Masthead is one of the most premium and high-impact ad placements, appearing instantly when users open the app\u2014making it the first thing they see. This prime position ensures maximum visibility and strong brand recall. There are two format options: the Standard Masthead Banner, a mobile-friendly ad placed at the top of the screen, and the 3D Breakout Masthead Banner, which uses 3D visual effects to create a more dynamic and engaging user experience. Both formats are designed to capture immediate attention and are ideal for driving brand awareness. These ads run on a CPM (Cost per 1,000 impressions) pricing model and support targeting features like location, user interests, and more to effectively reach your desired audience.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "68f0b0e71bf2c2ef15864182",
+          "name": "App Install",
+          "type": "Other Media",
+          "_template": "5cecc839146fdf2855442d14",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "app-install",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1760604345440/okcredit%20%281%29%20%281%29%20%281%29_logo_logo.jpeg",
+              "type": "image",
+              "_id": "68f0b0e71bf2c2ef15864185"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1760604345476/app%20install_logo_logo.jpg",
+              "type": "image",
+              "_id": "68f0b0e71bf2c2ef15864186"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 75,
+              "discountedRate": 69,
+              "minimumBilling": 300012
+            }
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "The App Install Ad is displayed on the platform with a call-to-action (CTA) button that directs users to a landing page for downloading the app. The rates mentioned on the site are standard; however, they may vary depending on specific campaign requirements.",
+          "unit": "Per Install"
+        },
+        {
+          "_id": "6641b88ff24417e32c6c2893",
+          "name": "Pause Ads",
+          "type": "Other Media",
+          "_template": "6641b821f24417e32c6c2724",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 2,
+              "formatted_value": 2,
+              "unit": "weeks"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1742820012801-Sample%20Report.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "pause-ads",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Image",
+              "name": "Ad Type",
+              "type": "select",
+              "values": [
+                "Image"
+              ],
+              "difference": [],
+              "_id": "66d96e599b6c5698d7aaaeb2"
+            },
+            {
+              "defaultValue": "CTV",
+              "name": "Device",
+              "type": "select",
+              "values": [
+                "CTV"
+              ],
+              "difference": [],
+              "_id": "66556b7b8cddda31a064d331"
+            },
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "66556b7b8cddda31a064d332"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1715583060173/pause%20ads_logo.png",
+              "type": "image",
+              "_id": "6641b88ff24417e32c6c2896"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "cardRate": null,
+              "discountedRate": null
+            }
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "In JioHotstar, Pause Ads appear on the screen when a user pauses the content they are watching. Instead of showing a blank or still screen, your ad is displayed, making it highly visible without interrupting the viewing experience. These ads are ideal for branding, as they stay on the screen until the user resumes playback. The pricing for Pause Ads is based on CPM (Cost per 1,000 impressions), and you can apply various targeting options such as location, age, and interest to reach the right audience. The cost may vary depending on the targeting options you choose.",
+          "unit": "Per Impression"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 300000000,
+          "formatted_value": "300M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source- Publisher  Jan 2025 (This is the MAU hotstar generates for Non Marquee sporting months)"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPCV",
+            "CPM",
+            "Fixed",
+            "CPC",
+            "CPI"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Self and Managed"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Entertainment",
+            "Top 5 Video Platforms",
+            "OTT"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "genres": [
+        "Romance (52 Shows, 181 Movies)",
+        "Drama (77 Shows, 526 Movies)",
+        "Family (50 shows, 38 movies)",
+        "Reality (111 Shows)",
+        "Comedy (29 Shows, 194 Movies)",
+        "Mythology (17 Shows, 12 Movies)",
+        "Crime (10 Shows)",
+        "Action (221 Movies)",
+        "Talkshow (25 Shows)",
+        "Teen (17 Shows)",
+        "Awards (16 Shows)",
+        "Science (7 Shows)",
+        "Travel (16 Shows)",
+        "Wildlife (9 Shows)"
+      ],
+      "languages": [
+        "Hindi (128 Shows, 362 Movies)",
+        "English (83 Shows, 42 Movies)",
+        "Malayalam (51 Shows, 153 Movies)",
+        "Tamil (57 Shows, 93 Movies)",
+        "Bengali (35 Shows, 16 Movies)",
+        "Telugu (28 Shows, 288 Movies)",
+        "Marathi (20 Shows, 76 Movies)",
+        "Kannada (36 Shows, 142 Movies)"
+      ],
+      "channels": [
+        "Star Plus (55 Shows)",
+        "Asianet (35 Shows)",
+        "Star Vijay (58 Shows)",
+        "Life OK (32 Shows)",
+        "Hotstar Originals (7 Shows)",
+        "Star Jalsha (35 Shows)",
+        "Star World (16 Shows)",
+        "Maa (28 Shows)",
+        "Star Pravah (20 Shows)",
+        "Channel V (27 Shows)",
+        "Suvarna (36 Shows)",
+        "Asianet Plus (17 Shows)",
+        "Fox Life (15 Shows)",
+        "Star Utsav (9 Shows)",
+        "National Geographic (18 Shows)",
+        "Star Sports 1 (2 Shows)",
+        "Star Sports 2 (1 Show)",
+        "Star Sports 3 (1 Show)",
+        "Star Sports 4 (1 Show)",
+        "Baby TV (16 Shows)"
+      ],
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h1><strong>JioHotstar Advertising</strong></h1>",
+              "heading": "",
+              "_id": "620e318fc7d1dd7533346c11"
+            },
+            {
+              "type": "text",
+              "content": "<p>Everyone's favourite streaming platform, JioHotstar offers various content like\u00a0TV shows, movies, etc in different languages. Being one of the most popular OTT platforms in India, JioHotstar Ads target a diverse audience. as well as reach sports enthusiasts by advertising during live sports events. JioHotstar Ads can connect with consumers on the go and effectively build visibility delivering high impact.\u00a0</p>",
+              "_id": "6406c1d362fb4d6446eaf94c",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p>JioHotstar App is an Indian OTT Platform offering feature-length movies, web series, live-streaming sports and more. JioHotstar Ads target an actively engaged audience watching content on the app for approx. 55 mins. JioHotstar Ads help boost visibility and promote awareness using high-impact marketing tools. JioHotstar Ads will be played alongside curated content, reaching a wide audience.</p>",
+              "heading": "",
+              "_id": "62d654aef58a0f76149038fd"
+            },
+            {
+              "type": "text",
+              "content": "<p><strong>JioHotstar Advertisement </strong>has various media options for different needs like video ads, banners, etc., and offers different pricing models depending on these ad types. <strong>Want to Advertise on JioHotstar? Get the best rates for advertising on JioHotstar now!</strong></p><h2><strong></strong></h2><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>JioHotstar Advertisement: A Powerful Tool for Brand Visibility</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">JioHotstar Advertising allows brands to showcase their products and services through pre-roll ads, banner ads, and other ad formats at strategic moments in movies, shows, and live events. With over 300 million+ subscribers, JioHotstar offers a vast platform for building brand recognition and increasing visibility.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"background-color: transparent;font-size: 11pt;\">Brands can use JioHotstar Ads to improve awareness, boost traffic to their websites, and engage their target audience. The ads appear as video or banner ads, with options to play before or during content, making them more likely to be viewed by the audience. Hotstar Advertising is a powerful and cost-effective way to reach specific market segments in India, providing both brand exposure and meaningful engagement at competitive rates.</span><br/></p><!--EndFragment--><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 22pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>JioHotstar Advertising Cost</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">JioHotstar advertising costs can vary significantly based on the type of ad format chosen. For video ads, the cost is \u20b90.083 per impression, making it a cost-effective option for brands aiming to reach a large audience with engaging content. On the higher end, premium placements like the Masthead Banner, which provides maximum visibility on the platform, are priced at \u20b935,20,000 per day. This wide range of advertising options allows businesses to tailor their campaigns according to their budget and objectives, ensuring effective audience reach on one of India's leading streaming platforms.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 20pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>JioHotstar Advertisement Rates</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">JioHotstar Advertisement Rates can be easily found in the \u201cTop Choice\u201d section of the \u201cJioHotstar Advertising\u201d page, where all digital advertising media options are available for placing your Hotstar App Advertisement. Brands can browse the media options section to select the ad formats that best meet their needs. For discounted rates, visit The Media Ant website, where you can customize your media options as per your requirements.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">\u00a0The Media Ant is dedicated to providing the most accurate and frequently updated data on JioHotstar Advertising Rates. Given the popularity of JioHotstar as a digital advertising platform, it\u2019s essential for advertisers to stay informed about the latest rates. You can find the updated Hotstar Advertising Cost under the \u201cMedia Options & Pricing\u201d tab, and for the latest update, check the blue tick beside the rates in the Media Options tab.</span></p><!--EndFragment--><h2><b>JioHotstar Advertising Agency</b></h2><p>The Media Ant is a <strong>top digital advertising agency in India</strong>, with a huge presence in Bangalore, Mumbai, and Delhi. We will help you plan, buy and execute <a href=\"https://www.themediaant.com/ad-campaign-brief\"><strong>digital advertising campaigns</strong></a> nationwide. As <strong>India's top digital advertising agency</strong>, The Media Ant will provide you with recent trends in digital advertising and help you figure out the best approach for digital marketing campaigns.\u00a0</p><p>The Media Ant will help you in measuring your <strong>JioHotstar ad campaign</strong> and will provide you with the best possible rate in digital advertising. Check the <strong>best rates to advertise your brand on digital platforms </strong>in The Media Ant's digital advertising planning tools.\u00a0</p><p>You can contact us through , Phone, or Email. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>FREQUENTLY ASKED QUESTIONS</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What is the cost of advertising on JioHotstar?</b></span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The ads\u2019 cost on JioHotstar depends on the type of advertisement. The price of video ads amounts to \u20b90.083 per impression, establishing a cheap way to connect with a widespread audience. High-impact visibility remains attainable with Masthead Banners at the cost of \u20b935,20,000 per day. This capacity for pricing adaptability allows brands to tweak their campaigns to meet unique financial and strategic challenges on one of India's leading streaming services.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Who Advertises on JioHotstar?</b></span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Brands who rely on JioHotstar for visibility commonly use it to connect with a large number of audiences. Dominating over 75% of the OTT market share, JioHotstar attracts diverse sectors such as :</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Consumer Durables:</b> Enhances brand memory by drawing a large audience with interactive advertisement formats.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Telecom:</b> Well-established firms like Airtel take advantage of JioHotstar\u2019s imaginative advertising skills to build relationships with customers.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>E-Commerce:</b> Because JioHotstar\u2019s engagement rates are higher than those on Facebook and YouTube, it serves as a powerful means for e-commerce promotions.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Food and Beverage:</b> Brands including McDonald's, Subway, and Snickers use JioHotstar to reach their audience and experience benefits from its 286.6 million strong reach.</span></p></li></ul><p dir=\"ltr\" style=\"background-color: #ffffff;\"><b style=\"background-color: transparent;font-size: 12pt;\">How are Brands Advertising on JioHotstar?</b></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">JioHotstar serves as a comprehensive video destination across mobile and web platforms, featuring a vast catalog of TV shows, movies, live sports, and more. This broad spectrum of content accessibility gives advertisers opportunities to carry out focused ad campaigns. The Media Ant offers brands specialized advertising services at reasonable prices in order to enhance their reach.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><b><span style=\"background-color: transparent;font-size: 12pt;\">Who Are the Target Audiences for JioHotstar Advertising?</span><br/></b></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Age Groups:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> About 69% of the viewers fall within the 18-34 age group.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Socioeconomic Class:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>About 85% of the urban viewers are categorized as NCCS AB.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Gender Distribution: </b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ads on the JioHotstar app reveal a male audience of 80% and a female audience of 20%, while website ads show 60% male and 40% female viewership.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Language and Preferences:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> About 61% of the audience speaks mainly in Hindi, with 40 percent expressing preference for drama genres.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><b><span style=\"background-color: transparent;font-size: 12pt;\">Why Advertise on JioHotstar?</span><br/></b></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">According to projections, JioHotstar has around 286.6 million users, which makes it a distinct player in the OTT market where it delivers creative advertising solutions at less expensive rates. There is a heavy focus on millennials, with a large part of the audience situated in India's top metro areas. The ads on Hotstar help brands to target this demographic, with the end result of increasing brand awareness and user engagement across a range of different users.</span></p><!--EndFragment--><h3><strong>JioHotstar App Ads</strong></h3><p>JioHotstar offers the most compelling catalog ever offered on mobile and the web, making it a complete video destination for consumers. The platform has been designed and purpose-built for one reason \u2013 to provide the best video experience for TV Shows, Movies, and Sports, all in a single destination. <strong>JioHotstar App Ads </strong>will help companies in building brand recognition and boost visibility across platforms.</p><p>You can access full-length episodes of your favorite TV Shows, full-length Bollywood, English, Tamil, Kannada, Malayalam, Telugu, Marathi, and Bengali movies in addition to live sports streaming which includes Cricket, Pro Kabaddi, Badminton, etc.</p><h3><strong>JioHotstar App Ad Agency</strong></h3><p><strong>Looking for Placing Your JioHotstar Advertising? </strong>The Media Ant is India's one of the leading digital advertising agencies. With a presence across top cities like Mumbai, Delhi, and Bangalore, we are India's best digital advertising agency.\u00a0</p><p>We help advertisers plan, buy, execute, and monitor their <strong>JioHotstar Ad Campaigns</strong>. Our in-house performance team ensures that your <strong>JioHotstar App advertising campaigns</strong> are monitored to ensure the best performance.</p><p>In addition to this, we can also measure campaign engagement for relevant campaigns. As a leading digital ad agency, The Media Ant assures the best advertising rate and flawless execution of your <strong>JioHotstar Ad Campaigns</strong>.\u00a0</p><p><a href=\"https://www.themediaant.com/digital\"><strong>Get the best rates to place your ad on any digital platform of your choice</strong></a></p><p>Our best rates for <strong>advertising on JioHotstar </strong>app are available on our online monitoring dashboard which will help you to monitor the campaign from your phone.</p><p>You can check the best rates to advertise on various platforms in the digital advertising planning tool on The Media Ant. You can contact us over , Phone, or email to place your <strong>JioHotstar Advertisement</strong>. Contact details are mentioned in the Contact Us section of the website.</p>",
+              "heading": "",
+              "_id": "6205fd4cc7d1dd75333372cc"
+            }
+          ],
+          "modified": true,
+          "_id": "606d7cfd05dfb8515fda3468",
+          "heading": ""
+        }
+      ],
+      "businessNature": "Online Streaming",
+      "dimensions": {
+        "republicTVPackage": {
+          "mediaOption1": {
+            "value": "On Request",
+            "showName": "Billboard Package"
+          }
+        }
+      },
+      "toolName": "digital",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 70,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 30,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users In %",
+          "subTitle": "Gender Distribution",
+          "description": ""
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "12-15",
+                  "value": 1
+                },
+                {
+                  "name": "16-19",
+                  "value": 26
+                },
+                {
+                  "name": "20-29",
+                  "value": 37
+                },
+                {
+                  "name": "30-39",
+                  "value": 16
+                },
+                {
+                  "name": "40-49",
+                  "value": 10
+                },
+                {
+                  "name": "50+",
+                  "value": 10
+                }
+              ]
+            }
+          ],
+          "title": "User",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Delhi",
+                  "value": 11.3
+                },
+                {
+                  "name": "Mumbai",
+                  "value": 9.7
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 6.6
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 6.5
+                },
+                {
+                  "name": "Bangalore",
+                  "value": 4.9
+                },
+                {
+                  "name": "Ahmedabad",
+                  "value": 3.7
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "City Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Maharashtra",
+                  "value": 13.6
+                },
+                {
+                  "name": "Telangana",
+                  "value": 9.9
+                },
+                {
+                  "name": "Tamil Nadu",
+                  "value": 9.5
+                },
+                {
+                  "name": "Karnataka",
+                  "value": 6.1
+                },
+                {
+                  "name": "Gujarat",
+                  "value": 5.3
+                },
+                {
+                  "name": "Kerala",
+                  "value": 4.1
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "State Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 14
+                },
+                {
+                  "name": "Mid",
+                  "value": 31
+                },
+                {
+                  "name": "Low",
+                  "value": 55
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Income Level Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Hindi",
+                  "value": 61
+                },
+                {
+                  "name": "Tamil",
+                  "value": 13
+                },
+                {
+                  "name": "Telugu",
+                  "value": 13
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Language Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Mobile",
+                  "value": 95
+                },
+                {
+                  "name": "Web",
+                  "value": 5
+                }
+              ]
+            }
+          ],
+          "subTitle": "Device Distribution",
+          "title": "Users"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "<10K",
+                  "value": 26
+                },
+                {
+                  "name": "10-20K",
+                  "value": 51
+                },
+                {
+                  "name": "20K+",
+                  "value": 23
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Device Cost"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Online Shoppers",
+                  "value": 75
+                },
+                {
+                  "name": "E-Walleters",
+                  "value": 44
+                },
+                {
+                  "name": "Power Users",
+                  "value": 53
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Cross-App Usage"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Shopping Enthusiasts",
+                  "value": 83
+                },
+                {
+                  "name": "Beauty Enthusiasts",
+                  "value": 50
+                },
+                {
+                  "name": "Travel Enthusiasts",
+                  "value": 41
+                },
+                {
+                  "name": "20K+ Device Holders",
+                  "value": 30
+                },
+                {
+                  "name": "General Entertainment Channel viewers",
+                  "value": 65
+                },
+                {
+                  "name": "Regional Language Viewers",
+                  "value": 44
+                },
+                {
+                  "name": "English Content Viewers",
+                  "value": 18
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Other Profiling"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Drama",
+                  "value": 40
+                },
+                {
+                  "name": "Reality",
+                  "value": 19
+                },
+                {
+                  "name": "Romance",
+                  "value": 11
+                },
+                {
+                  "name": "Family",
+                  "value": 8
+                },
+                {
+                  "name": "Mythology",
+                  "value": 7
+                },
+                {
+                  "name": "Others",
+                  "value": 6
+                },
+                {
+                  "name": "Action",
+                  "value": 5
+                },
+                {
+                  "name": "Horror",
+                  "value": 4
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Content Genre"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In Minutes",
+              "stats": [
+                {
+                  "name": "Per Day",
+                  "value": 65
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Average Time Spent"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "Cities in%",
+              "stats": [
+                {
+                  "name": "Pune",
+                  "value": 4.6
+                },
+                {
+                  "name": "Chandigarh",
+                  "value": 1.5
+                }
+              ]
+            },
+            {
+              "heading": "States in%",
+              "stats": [
+                {
+                  "name": "Uttar Pradesh",
+                  "value": 8.7
+                },
+                {
+                  "name": "Bihar",
+                  "value": 8
+                },
+                {
+                  "name": "Madhya Pradesh",
+                  "value": 5.4
+                },
+                {
+                  "name": "Rajasthan",
+                  "value": 3.9
+                },
+                {
+                  "name": "Orissa",
+                  "value": 1.9
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Other Area Covered"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Yeh Rishta Kya Kehlata Hai",
+              "hyperLink": ""
+            },
+            {
+              "value": "Anupama",
+              "hyperLink": ""
+            },
+            {
+              "value": "Lagnanantar Hoilach Prem",
+              "hyperLink": ""
+            },
+            {
+              "value": "Gunde Ninda Gudi Gantalu",
+              "hyperLink": ""
+            },
+            {
+              "value": "Siragadikka Aasai",
+              "hyperLink": ""
+            },
+            {
+              "value": "Tharala Tar Mag",
+              "hyperLink": ""
+            },
+            {
+              "value": "Illu Illalu Pillalu",
+              "hyperLink": ""
+            },
+            {
+              "value": "Mannat - Har Khushi Paane Ki",
+              "hyperLink": ""
+            },
+            {
+              "value": "Brahma Mudi",
+              "hyperLink": ""
+            },
+            {
+              "value": "Mahanadhi",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Top Show List"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/jiohotstar-advertising/media-kit-JioHotstarDeck.pdf",
+      "locality": "",
+      "city": "",
+      "categoryName": "Entertainment",
+      "content": "JioHotstar Ads help reach more people and target consumers using online channels at every sales funnel stage. JioHotstar Ads are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales. With  300000000  monthly active users, JioHotstar Ads target a large-scale audience using precision retargeting.",
+      "relatedMedias": [
+        {
+          "_id": "58abc5d0c1bdeb016b218619",
+          "urlSlug": "youtube-advertising",
+          "name": "YouTube",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58abc5d0c1bdeb016b218619/1720163671135/youtube%204_logo.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "5885cb3a5197a524f693e085",
+          "urlSlug": "sonyliv-advertising",
+          "name": "SonyLIV",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5885cb3a5197a524f693e085/1659328665353/download%20%281%29_logo.jfif",
+          "toolName": "digital"
+        },
+        {
+          "_id": "560489d38ead0ee770f6095d",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f6095d/1719988256630/Untitled%20design%20%2823%29_logo.png",
+          "name": "Book My Show",
+          "urlSlug": "book-my-show-advertising",
+          "toolName": "digital"
+        }
+      ],
+      "title": "JioHotstar Advertising Cost"
+    },
+    "metaTags": {
+      "title": "JioHotstar Advertising Cost | JioHotstar Ads | Advertise On JioHotstar",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on JioHotstar at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted JioHotstar ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

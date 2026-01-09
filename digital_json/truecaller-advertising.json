@@ -1,0 +1,1080 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "58da3685badb710ff6441294",
+      "artWorkFormats": [],
+      "categories": [
+        "Performance Marketing"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Truecaller",
+        "Communication",
+        "App",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "English",
+        "100 Mn",
+        "Downloads",
+        "Pre Roll Video - Smartphones",
+        "Banner - Run On SIte - Smartphone",
+        "Native Banner & Text - Run On SIte - Smartphone",
+        "Interstitial Banner - Run On SIte - Smartphones",
+        "Banner - Run On SIte - Tablet",
+        "Native Banner & Text - Run On SIte - Tablet",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Pre Roll Video - Smartphone",
+        "Pre Roll Video - Tablet",
+        "Interstitial Banner - Run On SIte - Smartphone",
+        "Interstitial Banner - Run On SIte - Tablet",
+        "Banner - Run On Site - Smartphone",
+        "Native Banner & Text - Run On Site - Smartphone",
+        "Interstitial Banner - Run On Site - Smartphone",
+        "Banner - Run On Site - Tablet",
+        "Native Banner & Text - Run On Site - Tablet",
+        "Interstitial Banner - Run On Site - Tablet",
+        "Native - Call Log",
+        "Banner - Call Screen",
+        "Banner - Detail View",
+        "Banner - Search",
+        "Banner - Search History",
+        "Banner - Name Search",
+        "Banner - Notification",
+        "Banner - Call Log",
+        "Others",
+        "Native Ad - App",
+        "Banner - App",
+        "150 Mn",
+        "Roadblock Banner",
+        "Native Banner",
+        "Yes",
+        "Self-serve",
+        "Truecaller, App",
+        "Monthly Active Users",
+        "India",
+        "Banner",
+        "RoadBlock",
+        "Daily Active Users",
+        "60 Mn +",
+        "Reach",
+        "Lead Generation",
+        "True caller",
+        "true",
+        "Native Ad",
+        "Pincode",
+        "Age",
+        "Gender",
+        "Custom Audiece",
+        "Device",
+        "Income Level",
+        "Retargeting",
+        "Interest Based Targeting",
+        "Custom Audience",
+        "Income",
+        "Hyperlocal",
+        "0.2%",
+        "Avg CTR",
+        "CPM",
+        "CPI",
+        "Performance Marketing",
+        "IN",
+        "Easy Leads",
+        "trucaller",
+        "Native",
+        "Video",
+        "Self",
+        "Audience",
+        "CPC",
+        "CPL"
+      ],
+      "tables": [],
+      "urlSlug": "truecaller-advertising",
+      "name": "Truecaller",
+      "isActive": 1,
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 270000000,
+          "formatted_value": "270M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: Publisher(October 2024) Data"
+        },
+        {
+          "showName": "Medium",
+          "value": "App",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPC",
+            "CPM",
+            "CPL"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Self and Managed"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Performance Marketing"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5bffb3dc6dbf6b0d09373fcb",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1761719297592-Creative%20Specs%20Truecaller.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM",
+                "CPC(Cost Per Click)",
+                "Click to Innovation",
+                "Click to call",
+                "Click to whatsapp"
+              ],
+              "difference": [],
+              "_id": "66335d6cdf572a37c2a567a4"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic",
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "671f86cf167c1264376c7506"
+            },
+            {
+              "defaultValue": "Truecaller App Profile",
+              "name": "Ad Placement",
+              "type": "select",
+              "values": [
+                "After Call Screen Banner",
+                "Truecaller App Profile",
+                "Call Log Promo Screen"
+              ],
+              "difference": [],
+              "_id": "5d88b8be2e0e6a30fd6a0db2"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age",
+                "Geo",
+                "Device",
+                "Appography"
+              ],
+              "difference": [],
+              "_id": "671f8cfc19b8686443213f18"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 2 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age",
+                "Geo",
+                "Device",
+                "Appography"
+              ],
+              "difference": [],
+              "_id": "6800a088909f3d5d654eef7e"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730115038582/Truecaller%20Click%20to%20whatsapp_logo.png",
+              "type": "image",
+              "_id": "671f75f2167c1264376c43a2"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730115038577/Truecaller%20Click%20to%20call_logo.png",
+              "type": "image",
+              "_id": "671f75f2167c1264376c43a3"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730115038551/Truecaller%20Banner_logo.png",
+              "type": "image",
+              "_id": "671f75f2167c1264376c43a4"
+            },
+            {
+              "name": "Video",
+              "url": "QroaVWjY4rM",
+              "type": "video",
+              "_id": "671f75f2167c1264376c43a5",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730119374718/QroaVWjY4rM_thumbnail.webp"
+            },
+            {
+              "name": "Native",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1732278256426/Native%20Truecaller_logo.png",
+              "type": "image",
+              "_id": "674077fdbd0dc191cb2f2b38"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1761718893520/Call%20log_logo.png",
+              "type": "image",
+              "_id": "6901b4243abbb69a750ed3b1"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.07,
+              "discountedRate": 0.0625,
+              "minimumBilling": 10000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:09:12.621Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "Truecaller\u2019s banner ads are image-based and designed to suit different needs. They come in six types: Cost per Impression (CPM), where advertisers pay based on how many times their ad is shown, ideal for building awareness; Cost per Click (CPC), where payment happens only when someone clicks on the ad, often shown after a call; Click to Call, letting users tap to directly call a business; Click to WhatsApp, where a tap opens a chat with the business;Native ads where ad will display in the app when anyone is searching or scrolling through contact details and Click to Innovation, displaying creative ads after a call ends to catch attention. Notably, Click to Call and Click to WhatsApp are action-based campaigns, where units are calculated based on user interaction (e.g., clicking to call or opening WhatsApp) rather than collecting lead information. Most of the banners appear when a call is ended these are categorized as \"After call screen banners\" and a few ads appear on the app screen when someone is searching or scrolling through the app and these are categorized as \"Truecaller app profiles\".",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "62c3d9d296a28c5b0a12186c",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Container",
+                  "value": ".MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM",
+                "CPC(Cost Per Click)"
+              ],
+              "difference": [],
+              "_id": "66d971639b7f4398c5853334"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic",
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "671f8756167c1264376c79f6"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Appography",
+                "Age",
+                "Geo",
+                "Device"
+              ],
+              "difference": [],
+              "_id": "671f7656b7bcb717d75748a2"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 2 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age",
+                "Geo",
+                "Device",
+                "Appography"
+              ],
+              "difference": [],
+              "_id": "6800a43ae7bf8541e8b9c967"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Video",
+              "url": "KHxXOhQfXMQ",
+              "type": "video",
+              "_id": "671f7656b7bcb717d75748a3",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730119375128/KHxXOhQfXMQ_thumbnail.webp"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.0825,
+              "discountedRate": 0.075,
+              "minimumBilling": 9999.975
+            }
+          },
+          "lastUpdated": "2025-07-14T10:09:14.119Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "Video ads will be displayed on the Truecaller platform after the call screen. For a clearer understanding of how these ads appear in the app, please refer to the images in the reference section.",
+          "unit": "Per Impressions"
+        },
+        {
+          "_id": "67062a186a2c5858f8085143",
+          "name": "Lead Generation Banner",
+          "type": "Popular Media",
+          "_template": "65f189da7aa06ec1c23ccb50",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": "jpg"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "Headline (Text max 25 chars), Body Text (Max 50 chars), Call to Action (Max 10 Chars)"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "300x250 < 40kb jpg/png (gif <50kb) ,128x128 px logo (non transparent in jpg format under 20 KB)"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Creative Spec for lead gen form",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": "jpg"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "Headline (Text max 25 chars), Body Text (max 200 chars),Call to Action Button Text (example \u2018Submit\u2019),"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "1200x627 px image (Compressed jpg under 80 KB)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "lead-generation-banner",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1728456665226/Ad_logo.png",
+              "type": "image",
+              "_id": "67062a186a2c5858f8085146"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1728456665239/Lead%20Form_logo.png",
+              "type": "image",
+              "_id": "67062a186a2c5858f8085147"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 804,
+              "discountedRate": 731,
+              "minimumBilling": 200294
+            }
+          },
+          "lastUpdated": "2025-07-14T10:09:15.687Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "After a call disconnects on Truecaller, a banner ad will appear featuring a Book Now option. Clicking this button opens a form that automatically populates with the user's name, contact number, and email address. Users must select one option from the choices provided by the advertiser, as shown in the reference image on the left, once all fields are completed, a lead will be generated, This process helps advertisers capture high-quality leads efficiently, increasing engagement and driving conversions through a seamless user experience.",
+          "unit": "Per Lead"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "businessNature": "Online Services",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Truecaller Advertising</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Truecaller isn't just a caller ID app\u2014it's India's most trusted communication guardian that protects millions of users from spam calls and unknown numbers daily. As the country's leading phone security and caller identification platform, Truecaller has become an essential part of every smartphone user's daily communication routine. This creates unique opportunities for brands to connect with security-conscious audiences during their most personal communication moments\u2014making it an invaluable platform for communication app advertising targeting privacy-aware users, business professionals, and mobile-first consumers.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">At </span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, we understand Truecaller as more than just a call identification service\u2014it's a trust builder, a security enabler, a daily communication companion. When users are receiving important calls, checking business numbers, or protecting themselves from spam, that's the perfect moment for your brand to establish credibility and connect with audiences who value security, authenticity, and reliable communication.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What are the Benefits of Truecaller Communication Advertising?</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Truecaller provides brands access to India's most engaged mobile communication audience\u2014users who rely on the platform multiple times daily for essential phone security and caller identification. Here's why security-focused brands choose Truecaller for their communication platform advertising campaigns:</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. High-Frequency Daily Usage Moments</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Truecaller users interact with the app 15-20 times daily during incoming calls, number lookups, and spam protection activities. This creates consistent touchpoints for brand messaging through various caller ID advertising formats, from call screen placements to post-call advertisements during peak communication moments.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Security-Conscious Professional Demographics</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With 70% users comprising working professionals, business owners, and educated urban audiences, Truecaller offers direct access to decision-makers who prioritize security and authenticity. Perfect for financial services, cybersecurity solutions, business tools, premium brands, and professional services targeting trust-conscious consumers.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Business Verification and Discovery Platform</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Beyond personal use, Truecaller serves as a business directory where users verify company numbers and discover local services. This creates opportunities for business listing advertising, verified badge promotions, and local service discovery campaigns that build commercial credibility.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Mobile-First Communication Environment</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">As an essential smartphone app with over 300 million global users and 200+ million in India, Truecaller delivers unmatched mobile advertising reach among communication-focused audiences who depend on mobile connectivity for personal and professional communication.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Trust-Associated Security Context</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Advertising within Truecaller benefits from the platform's strong reputation for protecting users from fraud and spam. This trust association enhances brand credibility, making it ideal for financial institutions, insurance providers, healthcare services, and brands emphasizing security and reliability.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What Types of Communication Ads Can I Run on Truecaller?</b></span></h2><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. Call Screen Display Advertising</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Strategic banner placements that appear during incoming calls, offering high-visibility brand exposure during the most engaged user moments when attention is completely focused on the communication interface.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Post-Call Engagement Ads</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Advertisements that appear after call completion, capturing users during natural interaction breaks when they're most likely to engage with additional content or explore relevant services and offers.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Business Profile Sponsored Listings</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Enhanced business directory placements that help companies appear prominently in Truecaller's business search results, perfect for local services, professional firms, and businesses seeking verified presence in communication contexts.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. SMS and Message Filter Ads</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Strategic placements within Truecaller's SMS management interface, reaching users during text message organization and spam filtering activities when they're focused on communication management tasks.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Caller ID Verification Sponsored Content</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Custom branded content that appears during number verification processes, ideal for security-focused brands, business verification services, and companies emphasizing authenticity and trust.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>6. Communication Insights Banner Ads</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Targeted advertisements within call analytics and communication insights sections, reaching business users and professionals who track their communication patterns and value data-driven insights.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How Does Truecaller Communication Advertising Work?</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Truecaller's advertising ecosystem leverages sophisticated user communication patterns and security behavior to deliver contextually relevant brand messages during authentic engagement moments.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Communication Audience Targeting</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Demographics, call frequency patterns, business number searches, spam protection usage, and professional communication behaviors across personal and business contexts.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Context-Driven Ad Delivery</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Advertisements strategically placed based on communication behavior\u2014incoming calls, business lookups, number verification, and security feature usage patterns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Multi-Touch Communication Journey</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Consistent brand messaging across call screens, post-call moments, business directory, and SMS management for comprehensive communication experience coverage.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Security-Focused Performance Tracking</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> Detailed analytics covering call-moment impressions, post-communication engagement, business inquiry generation, and trust-building metrics for measurable communication advertising ROI.</span></p></li></ul><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Truecaller Advertising Cost</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Advertising on Truecaller starts at \u20b930,000 to \u20b960,000 for basic call screen banner campaigns, while comprehensive multi-format communication advertising campaigns can range up to \u20b95,00,000 or more. The cost varies based on factors like ad placement timing, user targeting specificity, campaign duration, and business verification features. For precise pricing and a customized communication advertising strategy, consult a specialized agency like The Media Ant, which has extensive experience managing Truecaller advertising campaigns.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What Factors Affect Truecaller Communication Ad Costs?</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Several critical elements determine your communication platform advertising investment on Truecaller:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement and Communication Timing</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> Premium call screen placements during peak communication hours (9-11 AM, 2-4 PM, 6-8 PM) command higher rates due to maximum user attention and engagement during active call moments.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Professional User Targeting</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> Campaigns targeting business users, verified professionals, and high-frequency callers attract premium pricing due to valuable audience composition and strong purchasing power among security-conscious demographics.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Geographic and Business Focus</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Metro city targeting and business directory placements in commercial hubs like Mumbai, Delhi, and Bengaluru increase costs due to higher professional user concentration and business verification demand.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Communication Context Integration</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Native advertising that integrates seamlessly with call flows and security features requires premium investment but delivers superior engagement and trust association benefits.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Verification and Trust Features</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Campaigns involving business verification badges, trusted caller promotions, or security-focused messaging may command higher rates due to enhanced credibility and platform integration requirements.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Campaign Performance and Security Alignment</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Well-performing creatives that align with Truecaller's security mission and achieve better engagement rates can reduce overall costs through improved efficiency and platform algorithm favorability.</span></p></li></ul><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How to Start Truecaller Communication Advertising?</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With The Media Ant, launching successful Truecaller advertising campaigns is security-focused, communication-optimized, and trust-building oriented.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 1: Communication Strategy & Security Analysis</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We analyze your target communication patterns, identify security-conscious audience segments, and develop trust-building messaging strategies that align with Truecaller users' privacy concerns and professional communication needs.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 2: Call Moment Ad Format Planning</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Our team recommends optimal combinations of call screen placements, post-call engagement ads, and business verification promotions based on your security-focused objectives and budget allocation across different communication touchpoints.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 3: Trust-Focused Creative Development</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We assist in creating compelling advertisements optimized for communication environments\u2014incorporating security themes, professional credibility signals, and trustworthy messaging that resonates with privacy-conscious audiences.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 4: Communication Platform Integration</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We coordinate with Truecaller's advertising team, implement comprehensive tracking systems, and ensure seamless delivery across all communication moments and security-focused user journeys.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 5: Security-Driven Performance Analytics</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Receive detailed weekly reports featuring communication-specific metrics: call moment impressions, post-communication engagement rates, business inquiry generation, and trust-building indicators to optimize your communication advertising ROI.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Best Truecaller Ad Agency in India</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Looking to connect with India's most security-conscious mobile audience through strategic communication advertising? Partner with The Media Ant, India's leading communication platform advertising specialist, to create trust-building campaigns that resonate with privacy-aware users.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">As experts in communication app advertising, we help businesses navigate the unique dynamics of call-moment marketing, from trust-building messaging and security-focused targeting to professional credibility establishment and communication pattern optimization. Whether you're planning financial services promotion, business tool advertising, or security solution marketing, The Media Ant ensures your brand builds authentic connections during essential communication moments.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Why Choose The Media Ant for Truecaller Communication Advertising?</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Deep Communication Platform Expertise</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Security-Focused Campaign Development</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Trust-Building Message Optimization</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Professional Audience Understanding</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Comprehensive Communication Marketing Support</span></p></li></ul><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Whether you're a financial institution seeking to reach security-conscious customers, a business service targeting professionals, or a brand wanting to build trust among India's most privacy-aware mobile users, Truecaller advertising delivers your message during moments of authentic communication, security awareness, and professional connectivity.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">From incoming calls to trusted connections\u2014let's position your brand within India's most essential communication security experience.\u00a0</span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Contact The Media Ant</span></a><span style=\"background-color: transparent;font-size: 11pt;vertical-align: baseline;\"> today to launch your Truecaller communication advertising campaign.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Frequently Asked Questions</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. What is Truecaller advertising?</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Truecaller advertising allows businesses to promote their products or services using ad formats like Caller ID Ads, Sponsored Messages, and Display Ads.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. How can I advertise on Truecaller?</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">You can advertise on Truecaller by directly contacting their advertising team or working with a specialized agency like The Media Ant, which handles everything from strategy to execution.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. What is the minimum cost for Truecaller advertising?</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The minimum cost for Truecaller ads starts at approximately \u20b920,000, depending on the ad format and targeting requirements.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. What are the ad formats available on Truecaller?</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Truecaller offers:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Caller ID Ads: Ads on the caller identification screen.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Sponsored Messages: Direct messages to users.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Display Ads: Banners on the app.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Branded Caller ID: Customized caller branding for businesses.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Why choose The Media Ant for Truecaller advertising?</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The Media Ant simplifies Truecaller advertising by offering:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Expert campaign management.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Advanced targeting strategies.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Data-driven optimizations to maximize ROI.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ready to launch your Truecaller ad campaign? Contact The Media Ant today to get started!</span></p>",
+              "_id": "65575edb11ac4ac08591cf62",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "65575edb11ac4ac08591cf5e"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58da3685badb710ff6441294/1719998923240/Untitled%20design%20%2852%29_logo.png",
+      "views": 19218,
+      "toolName": "digital",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 69,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 31,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "12-15",
+                  "value": 1
+                },
+                {
+                  "name": "16-19",
+                  "value": 23
+                },
+                {
+                  "name": "20-29",
+                  "value": 35
+                },
+                {
+                  "name": "30-39",
+                  "value": 14
+                },
+                {
+                  "name": "40-49",
+                  "value": 11
+                },
+                {
+                  "name": "50+",
+                  "value": 16
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Bangalore",
+                  "value": 7
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 7
+                },
+                {
+                  "name": "Delhi",
+                  "value": 5
+                },
+                {
+                  "name": "Ahmedabad",
+                  "value": 5
+                },
+                {
+                  "name": "Mumbai",
+                  "value": 4
+                },
+                {
+                  "name": "Chennai",
+                  "value": 3
+                },
+                {
+                  "name": "kolkata",
+                  "value": 2
+                },
+                {
+                  "name": "Kochi",
+                  "value": 2
+                }
+              ]
+            }
+          ],
+          "title": "User",
+          "subTitle": "City Wise Distrubution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Maharashtra",
+                  "value": 25
+                },
+                {
+                  "name": "Karnataka",
+                  "value": 11
+                },
+                {
+                  "name": "Gujarat",
+                  "value": 10
+                },
+                {
+                  "name": "Telangana",
+                  "value": 10
+                },
+                {
+                  "name": "Tamil Nadu",
+                  "value": 9
+                },
+                {
+                  "name": "West Bengal",
+                  "value": 8
+                },
+                {
+                  "name": "Kerala",
+                  "value": 4
+                }
+              ]
+            }
+          ],
+          "title": "User",
+          "subTitle": "State Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "Cities In %",
+              "stats": [
+                {
+                  "name": "Pune",
+                  "value": 6
+                },
+                {
+                  "name": "Indore",
+                  "value": 6
+                },
+                {
+                  "name": "Patna",
+                  "value": 6
+                },
+                {
+                  "name": "Jaipur",
+                  "value": 4
+                },
+                {
+                  "name": "Agra",
+                  "value": 3
+                },
+                {
+                  "name": "Bhubaneswar",
+                  "value": 2
+                },
+                {
+                  "name": "Coimbatore",
+                  "value": 2
+                },
+                {
+                  "name": "Guwahati",
+                  "value": 2
+                },
+                {
+                  "name": "Surat",
+                  "value": 1
+                },
+                {
+                  "name": "Bhopal",
+                  "value": 1
+                },
+                {
+                  "name": "Chandigarh",
+                  "value": 1
+                },
+                {
+                  "name": "Durgapur",
+                  "value": 1
+                },
+                {
+                  "name": "Jodhpur",
+                  "value": 1
+                },
+                {
+                  "name": "Ludhiana",
+                  "value": 1
+                },
+                {
+                  "name": "Nagpur",
+                  "value": 4
+                },
+                {
+                  "name": "Shimla",
+                  "value": 1
+                },
+                {
+                  "name": "Siliguri",
+                  "value": 1
+                },
+                {
+                  "name": "Visakhapatnam",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "heading": "States In %",
+              "stats": [
+                {
+                  "name": "Uttar Pradesh",
+                  "value": 22
+                },
+                {
+                  "name": "Madhya Pradesh",
+                  "value": 12
+                },
+                {
+                  "name": "Bihar",
+                  "value": 8
+                },
+                {
+                  "name": "Rajasthan",
+                  "value": 8
+                },
+                {
+                  "name": "Odisha",
+                  "value": 4
+                },
+                {
+                  "name": "Haryana",
+                  "value": 4
+                },
+                {
+                  "name": "Andhra Pradesh",
+                  "value": 3
+                },
+                {
+                  "name": "Assam",
+                  "value": 3
+                },
+                {
+                  "name": "Punjab",
+                  "value": 3
+                },
+                {
+                  "name": "Arunachal Pradesh",
+                  "value": 1
+                },
+                {
+                  "name": "Tripura",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "User",
+          "subTitle": "Other Area Covered"
+        }
+      ],
+      "_mediaOptions": [],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/truecaller-advertising/media-kit-Truecaller+Complete+Deck+2024.pptx",
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Performance Marketing",
+      "content": "Truecaller Ads help reach more people and target consumers using online channels at every sales funnel stage. Truecaller Ads are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales. With  270000000  monthly active users, Truecaller Ads target a large-scale audience using precision retargeting.",
+      "relatedMedias": [
+        {
+          "_id": "59632404a5feec10a3e0388a",
+          "urlSlug": "inmobi-advertising",
+          "name": "InMobi",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/59632404a5feec10a3e0388a/1565811571334/c0054941376f4cd9aafc8756d2b61f25.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "6749a9c8cde7517350ea18ff",
+          "toolName": "digital",
+          "name": "Apple Search Ads",
+          "urlSlug": "apple-search-ads-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/6749a9c8cde7517350ea18ff/1732881553908/Apple%20search%20ads_logo.jpg"
+        }
+      ],
+      "title": "Truecaller Advertising Cost",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "Truecaller Advertising Cost | Truecaller Ads | Advertise On Truecaller",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Truecaller at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Truecaller ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

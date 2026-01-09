@@ -1,0 +1,1043 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "5666da978ead0e497d8b4577",
+      "artWorkFormats": [],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "digital",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "cost",
+        "price",
+        "rate",
+        "vogue",
+        "fashion and lifestyle",
+        "website",
+        "english",
+        "leaderboard - banner",
+        "expandable leaderboard - banner",
+        "masthead - video , home page",
+        "Vogue",
+        "Fashion and Lifestyle",
+        "Website",
+        "English",
+        "400000",
+        "Monthly Impressions",
+        "Leaderboard - Banner",
+        "Expandable Leaderboard - Banner",
+        "Masthead - Video , Home Page",
+        "400,000",
+        "Banner Package",
+        "Banner Package - Expandable Banner",
+        "Banner Package - Video",
+        "Banner Package - Masthead Video",
+        "Video Banner - Home Page",
+        "Video Banner - Fashion Pages",
+        "Video Banner - Beauty Pages",
+        "Video Banner - People Pages",
+        "Video Banner - Culture & Living Pages",
+        "Native Banner & Text - Run On Site",
+        "Native Video & Text",
+        "Native Banner & Text - Home Page",
+        "Impressions/Month",
+        "Banner - Run On Site",
+        "Native Banner & Text",
+        "Banner, Top",
+        "Pre Roll Video",
+        "Fixed Native Ad - Website",
+        "Fixed Website Takeover Package - Website + Mobile Site",
+        "Native Banner",
+        "Site Takeover",
+        "Banner",
+        "Article",
+        "Video",
+        "Unique Visitors/Month",
+        "2.6 Mn",
+        "vouge",
+        "Microsite - Website",
+        "Homepage",
+        "Vogue, Website",
+        "vogue.com",
+        "vogue.in",
+        "India",
+        "Social Media Post",
+        "Monthly Active Users",
+        "RoadBlock",
+        "Others",
+        "6 Mn+",
+        "0.3%",
+        "Avg CTR",
+        "CPM",
+        "Fixed",
+        "Managed",
+        "Entertainment",
+        "IN",
+        "CPV"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5666da978ead0e497d8b4577/1667482694298/v%20f_logo.jpg",
+      "thumbnail": "/images/medias/5666da978ead0e497d8b4577/5666da978ead0e497d8b4577.jpg",
+      "imageUrl": "/images/medias/5666da978ead0e497d8b4577/5666da978ead0e497d8b4577.jpg",
+      "views": 12806,
+      "name": "Vogue",
+      "website": "",
+      "urlSlug": "vogue-advertising",
+      "about": "",
+      "serviceTaxPercentage": 18,
+      "dimensions": {
+        "popularOptions": {
+          "mediaOption1": {
+            "showName": "Banner - Run On Site",
+            "imageUrl": "/images/mediaOptions/digital/Banner.png",
+            "value": "On Request"
+          }
+        },
+        "costPerThousandImpressions": {
+          "mediaOption3": {
+            "showName": "Banner Package",
+            "value": "970 x 90, 300 x 250",
+            "imageUrl": "/images/mediaOptions/digital/Banner-Package.png"
+          },
+          "mediaOption2": {
+            "value": "970 x 90 expands to 970 x 415, 300 x 250 expands to 600 x 250",
+            "imageUrl": "/images/mediaOptions/digital/Banner-Package.png",
+            "showName": "Banner Package - Expandable Banner"
+          },
+          "mediaOption1": {
+            "value": "970 x 90 expands to 970 x 415, 300 x 250",
+            "imageUrl": "/images/mediaOptions/digital/Banner-Package.png",
+            "showName": "Banner Package - Video"
+          }
+        },
+        "fixed": {
+          "mediaOption1": {
+            "value": "970 x 90, 300 x 250",
+            "imageUrl": "/images/mediaOptions/digital/Banner-Package.png",
+            "showName": "Banner Package"
+          },
+          "mediaOption2": {
+            "value": "970 x 90 expands to 970 x 415, 300 x 250 expands to 600 x 250",
+            "imageUrl": "/images/mediaOptions/digital/Banner-Package.png",
+            "showName": "Banner Package - Expandable Banner"
+          },
+          "mediaOption3": {
+            "value": "970 x 90 expands to 970 x 415, 300 x 250",
+            "imageUrl": "/images/mediaOptions/digital/Banner-Package.png",
+            "showName": "Banner Package - Masthead Video"
+          },
+          "mediaOption4": {
+            "value": "970 x 90 expands to 970 x 415, 1424 x 70, 300 x 250",
+            "imageUrl": "/images/mediaOptions/digital/Video-Banner.png",
+            "showName": "Video Banner - Home Page"
+          },
+          "mediaOption5": {
+            "value": "970 x 90 expands to 970 x 415, 300 x 250",
+            "imageUrl": "/images/mediaOptions/digital/Video-Banner.png",
+            "showName": "Video Banner - Fashion Pages"
+          },
+          "mediaOption6": {
+            "value": "970 x 90 expands to 970 x 415, 300 x 250",
+            "imageUrl": "/images/mediaOptions/digital/Video-Banner.png",
+            "showName": "Video Banner - Beauty Pages"
+          },
+          "mediaOption7": {
+            "value": "970 x 90 expands to 970 x 415, 300 x 250",
+            "imageUrl": "/images/mediaOptions/digital/Video-Banner.png",
+            "showName": "Video Banner - People Pages"
+          },
+          "mediaOption8": {
+            "value": "970 x 90 expands to 970 x 415, 300 x 250",
+            "imageUrl": "/images/mediaOptions/digital/Video-Banner.png",
+            "showName": "Video Banner - Culture & Living Pages"
+          }
+        },
+        "costPerClick": {
+          "mediaOption1": {
+            "value": "On Request",
+            "imageUrl": "/images/mediaOptions/digital/Native-Banner-&-Text.png",
+            "showName": "Native Banner & Text"
+          }
+        }
+      },
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 590780,
+          "formatted_value": "590.8K",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: https://www.semrush.com/website/vogue.com/overview/"
+        },
+        {
+          "showName": "Medium",
+          "value": "Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "Fixed",
+            "CPV"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Managed"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Entertainment"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "businessNature": "Magazine",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p><strong>Vogue Ads </strong>help\u00a0reach more people and target consumers using online channels at every sales funnel stage. <strong>Vogue Ads\u00a0</strong>are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales.\u00a0With  590780  monthly active users, <b>Vogue Ads</b>\u00a0target a large-scale audience using precision retargeting.</p>",
+              "_id": "64ddbaa7ec692f4b1bfee176",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>Vogue Advertisement</strong></h2><p><strong>Looking to Place A Digital Advertisement? Vogue Advertising </strong>will help with a targeted, data-driven advertising strategy for reaching consumers in every stage of the buying funnel and moving them from one stage of the buying funnel to the next.\u00a0<strong>Vogue Advertising</strong> promotes business, products, and services to generate brand visibility, sales, and more among a large number of people.\u00a0</p><h2><strong>Vogue Ads</strong></h2><p><strong>Confused On Which Platform To Place Your Digital Ads? Vogue Ads </strong>will help companies with an impressive <a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Return On Investment</strong></a> for their marketing campaigns. The advertising sector is always changing and evolving, with <strong>Digital Advertising</strong> becoming a key player in the industry.\u00a0</p><p><strong>Vogue Ads</strong> will help companies increase their marketing performance and build traction in their target markets using minimal effort. <strong>Online Advertising in Vogue</strong>also comes with a massive amount of data. You can track the performance and target different audiences based on their preferences.\u00a0</p><h2><strong>Vogue Advertisement Cost</strong></h2><p><strong>Vogue Advertisement Cost</strong> will depend on the various media ad options chosen by the advertisers. Our pricing models for <strong>Vogue Advertisement Rates </strong>are as per the ad option chosen and customise accordingly.<br/></p><p><a href=\"https://www.themediaant.com/ad-campaign-brief\" target=\"_blank\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></p><h3><strong>Vogue Advertisement Rates</strong></h3><p><strong>Vogue Advertisement Rates </strong>can be found by visiting the \u201cTop Choice\u201d section on \u201c<strong>Advertise on Vogue</strong>\u201d will include all the <a href=\"https://www.themediaant.com/digital\"><strong>digital advertising ad options</strong></a> the companies can choose from according to their requirements. Various ad options like video ads, banner ads, and more are available for <strong>Vogue Advertisement</strong> at discounted rates, from which brands and companies can select according to their requirements.</p><h3><strong>Vogue Advertising Rates</strong></h3><p>Throug campaign execution proofs, advertisers will be able to monitor their <strong>digital ad campaigns</strong>. <a href=\"https://www.themediaant.com/mash\" target=\"_blank\"><strong>Check the best rates to advertise on digital platforms</strong></a> in The Media Ant's <strong>digital advertising planning tools</strong>.\u00a0</p><p>You can check out discounted <strong>Vogue Advertisement Cost</strong> on the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>. Companies can pick the ads option most relevant to their needs and requirements.</p><h2><strong>Vogue Advertisement Agency</strong></h2><p><strong>Looking to Advertise on Vogue App? </strong>The Media Ant is <strong>India\u2019s leading digital advertising agency</strong> that provides the <strong>best rates for all your digital advertising needs</strong>. Having a presence across India in major cities like Bangalore, Mumbai, and Delhi.</p><p><strong>Where Can I Get The Best Digital Advertising Prices? </strong>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/ad-campaign-brief\" target=\"_blank\"><strong>digital advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best advertising plans in India</strong> and monitors them to ensure flawless execution and the best performance. <a href=\"https://www.themediaant.com/ads?tools=digital\" target=\"_blank\"><strong>Check Out</strong> <strong>Our Previous Ads for Digital Platforms</strong></a></p><p><strong>Who Does Digital Advertising? </strong>The Media Ant also measures campaign engagement and provides you with the <strong>best rates for</strong> <strong>digital advertising campaigns</strong>. You can check the <strong>best rates to advertise your brand on various digital platforms</strong> in The Media Ant's <strong>digital advertising planning</strong> tools.\u00a0</p><p><a href=\"https://www.themediaant.com/digital\" target=\"_blank\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></p><p>You can contact us by Phone, or Email. <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "_id": "64ddbaa7ec692f4b1bfee177",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>FAQs for Advertising for Vogue</strong></h3><h4><strong>How Can I Book Slots For Vogue Advertisement?</strong></h4><p>Brands can book ad slots for <strong>Vogue Advertisement </strong>by visiting the official website of The Media Ant. Companies can pick and choose their media ad options by logging into the website, selecting their ad option, and customizing it in the bag.\u00a0</p><p>Having a solid fanbase, <strong>advertising on</strong> <strong>Vogue </strong>will provide brands and companies with a mass target audience. With a wide viewership, <strong>Vogue</strong> is suitable for most companies and brands looking to launch new products, revamp their brand image and increase their brand awareness.\u00a0</p><h4><strong>Why Should I Advertise Vogue Ads?</strong></h4><p>With a stronghold, <strong>Advertising for</strong> <strong>Vogue</strong> is suitable for companies and brands looking to target a mass audience. <strong>Vogue</strong> has big brand advertisers and sponsors from FMCG, E-Commerce, Wellness, Mobile Accessories, BFSI, Automobiles, and Service Provider backgrounds.\u00a0</p><p><strong>What Do You Get By Placing Vogue Ads? </strong>Sponsors can find media options that meet all their advertising requirements. <strong>Vogue Ad Rates</strong> and ad options offered by The Media Ant can help build brand awareness of your company.</p><h4><strong>Who Can Help Me With Vogue Advertisements?</strong></h4><p><strong>Want to Place Your Digital Advertisement? Advertising for Vogue </strong>can be advertised by visiting the official website of The Media Ant. Sponsors can select their <strong>Vogue</strong> <strong>Ads</strong>, add them to the bag, checkout, and pay on the website.\u00a0</p><p>Sponsors can reach out to our in-house digital advertising team for more information on <strong>Vogue Advertisement </strong><strong>rates</strong>.</p><h4><strong>What Happens After Vogue Advertisement Is Displayed?</strong></h4><p>After displaying <strong>Vogue</strong> <strong>Advertisement,</strong> sponsors will receive execution proof. Execution proofs will include screenshots of the ads and campaign reports of their progress over the duration of <strong>Vogue</strong> <strong>Advertisements</strong>.</p><h4><strong>What Is Vogue Ad Cost?</strong></h4><p><strong>Vogue Ad Cost </strong>differs from media option to media option, which the clients can pick and choose from on our official website of The Media Ant. The Media Ant is a leading ad-buying platform that helps you with all your advertising needs. We aim to provide you with the best-discounted rates and have a presence in Bengaluru, Mumbai, and Delhi.</p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What types of ads can I run on Vogue?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">You can run sponsored listings, display ads, video ads, carousel ads, and app install ads on Vogue. Each format caters to specific goals, like increasing brand visibility or driving sales. The Media Ant helps you pick the best type for your needs.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How much does advertising on Vogue cost?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ad costs depend on format, targeting, and budget. PPC ranges from \u20b95\u2013\u20b920 per click, while CPM is \u20b950\u2013\u20b9100 per 1,000 impressions. Daily budgets can start at \u20b9500\u2013\u20b91,000. The Media Ant helps optimize your spend for maximum ROI.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How do I start advertising on Vogue?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Create an account, choose your ad objectives (like boosting sales or website visits), and pick an ad format such as display or video ads. Set your audience and budget, then launch your campaign. The Media Ant offers expert guidance for seamless setup and management.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How to do ads on Vogue?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Choose an ad type (e.g., display, carousel), define your target audience, and create engaging ad creatives. Set your budget and monitor performance to optimize results. The Media Ant assists at every step for effective campaigns.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How do I advertise a new product on Vogue?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Use formats like sponsored listings or carousel ads, highlight your product\u2019s unique features, target the right audience, and track results. The Media Ant helps craft impactful campaigns to boost visibility.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What are the benefits of running ads on Vogue?</b></span></h3><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Increased brand visibility</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Advanced audience targeting options</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Customizable ad formats for specific goals</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Flexible budgeting and cost control</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Comprehensive performance tracking</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Maximized ROI with expert support from The Media Ant</span></p></li></ul>",
+              "_id": "64ddbaa7ec692f4b1bfee178",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "64ddbaa7ec692f4b1bfee173"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5a03e8626f659e144586cadd",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specs",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": "JPG / GIF / PNG"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "200KB"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1737545606562-1736495398872-Ad_Specifications%20%281%29.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "68a836456df82af070e22b7f"
+            },
+            {
+              "defaultValue": "Static Banner",
+              "name": "Banner Type",
+              "type": "select",
+              "values": [
+                "Static Banner",
+                "Interscroller Banner"
+              ],
+              "difference": [],
+              "_id": "68a836456df82af070e22b80"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo"
+              ],
+              "difference": [],
+              "_id": "68a836456df82af070e22b81"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Vogue, Website - Standard Banner",
+              "url": "Q5Di2XBPmrI",
+              "type": "video",
+              "_id": "6363bf72a83d9716037b6216",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1667481457616/Q5Di2XBPmrI_thumbnail.webp"
+            },
+            {
+              "name": "Video",
+              "url": "f5lMeVzLCpw",
+              "type": "video",
+              "_id": "68a836456df82af070e22b83"
+            },
+            {
+              "name": "Vogue, Website - Banner Leader board Advertising Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856353185/5c08cbada7b578c7f5003269648efca3.jpg",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85b6c0"
+            },
+            {
+              "name": "Vogue, Website - Banner  Mrec Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856353185/f5bd8aa358e01a7e9d9bfdee78f8df01.jpg",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85b6c1"
+            },
+            {
+              "name": "Vogue, Website - Rich Media Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1667479779343/970x250_logo.jpg",
+              "type": "image",
+              "_id": "6363bf72a83d9716037b6219"
+            },
+            {
+              "name": "Vogue, Website - Standard Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1667479779351/Vogue%20970x90_logo.jpg",
+              "type": "image",
+              "_id": "6363bf72a83d9716037b621a"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.511,
+              "discountedRate": 0.465,
+              "minimumBilling": 349999.92000000004
+            }
+          },
+          "lastUpdated": "2025-07-14T10:07:31.029Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "A Banner is an image-based ad format available in two types: Static Banner and Interscroller Banner. A Static Banner is a standard display ad that remains fixed on the webpage, ensuring consistent visibility. In contrast, an Interscroller Banner is a high-impact, mobile-only ad that appears seamlessly as users scroll, offering a full-screen, non-intrusive experience. Both formats enhance brand visibility, with Static Banners providing steady exposure and Interscrollers delivering immersive engagement while maintaining a smooth user experience. For more details about ad images, please refer to the Reference Image section",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "5bffb3ff6dbf6b0d0937420f",
+          "name": "Article",
+          "type": "Premium Media",
+          "_template": "590c4ef88ead0ea97af7c595",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Text"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "article",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Native Article",
+              "name": "Article Type",
+              "type": "select",
+              "values": [
+                "Native Article",
+                "Native Microsite Article"
+              ],
+              "difference": [],
+              "_id": "63ee1f45e890ab7a3869f979"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Vogue Article Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1676547606711/vogue_logo.jpg",
+              "type": "image",
+              "_id": "63ee1f45e890ab7a3869f97a"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 580800,
+              "discountedRate": 528000,
+              "minimumBilling": 528000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:07:32.517Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393526977/Sponsored-Content-Image-%26-Text.png",
+          "description": "This media option offers two types of articles: Native Article and Native Microsite Article. A Native Article is a single branded article that blends seamlessly with the platform\u2019s editorial content, this package including 1 article, 4 Facebook posts, and 50K page views. In contrast, a Native Microsite Article is a dedicated section or mini-website within the publisher\u2019s platform, created for brand campaigns where ads are also placed. This package includes 6 articles, 24 Facebook posts, 1 emailer inclusion, and 3 lakh page views.",
+          "unit": "Per Article"
+        },
+        {
+          "_id": "5a03ed886f659e144586cb0f",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative specs",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1741682572142/Video.xlsx)"
+                },
+                {
+                  "key": "Format",
+                  "value": ".Mp4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Vogue, Website - Video\u00a0 Advertising Option",
+              "url": "U1e8pVOZHZk",
+              "type": "video",
+              "_id": "6363bf72a83d9716037b6208",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1667481455054/U1e8pVOZHZk_thumbnail.webp"
+            },
+            {
+              "name": "Vogue, Website -  Video\u00a0 Advertising Option",
+              "url": "fqIxQmRgGms",
+              "type": "video",
+              "_id": "6363bf72a83d9716037b620b",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1667481456060/fqIxQmRgGms_thumbnail.webp"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 4,
+              "discountedRate": 3,
+              "minimumBilling": 350001
+            }
+          },
+          "lastUpdated": "2025-07-14T10:07:33.670Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "Branded Video Distribution (15-30 seconds) maximizes reach across websites and social platforms, ensuring targeted visibility. It drives engagement through premium placements and audience insights. Ideal for brand storytelling, it enhances awareness and recall with high-quality video content across key digital touchpoints.",
+          "unit": "Per View"
+        },
+        {
+          "_id": "5c1a1d554020af1876192940",
+          "name": "Social Media Post",
+          "type": "Other Media",
+          "_template": "5a11b8b34775d222ceb37be3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "social-media-post",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Instagram",
+              "name": "Platform",
+              "type": "select",
+              "values": [
+                "Instagram"
+              ],
+              "difference": [],
+              "_id": "5d22f16ec4f774683db48bae"
+            },
+            {
+              "defaultValue": "Post",
+              "name": "Post Type",
+              "type": "select",
+              "values": [
+                "Post",
+                "Story",
+                "Carousel Post"
+              ],
+              "difference": [],
+              "_id": "5d22f16ec4f774683db48bad"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Vogue, Website - Social Media Post Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856353186/959e2abc569cab445c350d59001e7f02.PNG",
+              "type": "image",
+              "_id": "5c1a1d554020af1876192941"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 216700,
+              "discountedRate": 197000,
+              "minimumBilling": 197000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:07:35.465Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "In this media option, you can place Posts, Stories, and Carousel Banners on the platform\u2019s Instagram page to enhance brand visibility. Instagram Posts stay on the feed, ensuring long-term exposure, while Instagram Stories (Photo/Video) offer immersive, time-sensitive engagement. Carousel Ads allow multiple images or videos in a swipeable format, making storytelling more interactive. These ad formats help brands connect with their audience in a highly engaging and impactful way.",
+          "unit": "Per Post"
+        }
+      ],
+      "toolName": "digital",
+      "categories": [
+        "Entertainment"
+      ],
+      "relatedLinks": [],
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 25,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 75,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "18-24",
+                  "value": 44
+                },
+                {
+                  "name": "25-34",
+                  "value": 31
+                },
+                {
+                  "name": "35-44",
+                  "value": 12
+                },
+                {
+                  "name": "45-54",
+                  "value": 5
+                },
+                {
+                  "name": "55-64",
+                  "value": 4
+                },
+                {
+                  "name": "65+",
+                  "value": 4
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Mumbai",
+                  "value": 13
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 10
+                },
+                {
+                  "name": "Delhi",
+                  "value": 7
+                },
+                {
+                  "name": "Bangalore",
+                  "value": 6
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 5
+                },
+                {
+                  "name": "Chennai",
+                  "value": 4
+                },
+                {
+                  "name": "Ahmedabad",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "City Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 15
+                },
+                {
+                  "name": "Mid",
+                  "value": 29
+                },
+                {
+                  "name": "Low",
+                  "value": 56
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Income Level Distribution"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Entertainment",
+      "content": "<p>Vogue is a trendsetter fashion website that features high-quality editorial content, catering to an affluent audience. By associating with the platform, brands will be able to reinforce their premium positioning and credibility. Ads in Vogue ensure exposure among luxury consumers and elevate brand image. These ads will also connect brands with the right target audience.</p>",
+      "relatedMedias": [
+        {
+          "_id": "5666da978ead0e497d8b4578",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5666da978ead0e497d8b4578/1720086609576/Untitled%20design%20%2880%29_logo.png",
+          "name": "GQ India",
+          "urlSlug": "gq-india-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "5ad9be4fd1f91d191ecbcea8",
+          "urlSlug": "idiva-advertising",
+          "name": "iDiva",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5ad9be4fd1f91d191ecbcea8/1565810573651/35d6e191403c9d890705f1b8ee77d164.png",
+          "toolName": "digital"
+        },
+        {
+          "_id": "5ab4b266262e4f100bbe5b10",
+          "urlSlug": "mad-over-marketing-advertising",
+          "name": "Mad Over Marketing",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5ab4b266262e4f100bbe5b10/1720091151369/822_logo.png",
+          "toolName": "digital"
+        }
+      ],
+      "title": "Vogue Advertising Cost"
+    },
+    "metaTags": {
+      "title": "Vogue Advertising Cost | Vogue Ads | Advertise On Vogue",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Vogue at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Vogue ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

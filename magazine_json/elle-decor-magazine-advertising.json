@@ -1,0 +1,852 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55b7e1078ead0e48288b4767",
+      "artWorkFormats": [
+        "PDF",
+        "TIFF",
+        "AI",
+        "PSD"
+      ],
+      "categories": [
+        "Interior Design And Architecture"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "All India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "magazine",
+        "magazines",
+        "advertise",
+        "advertising",
+        "advertisement",
+        "rate",
+        "price",
+        "cost",
+        "elle decor",
+        "elle decor magazine",
+        "english",
+        "bi-monthly",
+        "rs. 150",
+        "adult",
+        "all india",
+        "Elle Decor",
+        "Interior Design and Architecture",
+        "Adult",
+        "English",
+        "Bi-Monthly",
+        "Rs. 150",
+        "India",
+        "All India",
+        "full page",
+        "half page",
+        "inside front cover",
+        "inside back cover",
+        "back cover",
+        "double spread",
+        "B2C",
+        "Female",
+        "High Income",
+        "West India",
+        "Maharashtra",
+        "Mumbai",
+        "North India",
+        "Delhi NCR",
+        "Delhi",
+        "Inside Front Cover",
+        "Inside Back Cover",
+        "Back Cover",
+        "Full Page",
+        "Half Page",
+        "Double Spread",
+        "ElleDecor",
+        "0",
+        "Cover Page",
+        "Elle",
+        "Decor",
+        651,
+        "IN",
+        651,
+        651,
+        651,
+        651,
+        651
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7e1078ead0e48288b4767/1669629104203/elle%20decor%20logo_logo.png",
+      "thumbnail": "/images/medias/55b7e1078ead0e48288b4767/55b7e1078ead0e48288b4767_thumbnail.jpg",
+      "imageUrl": "/images/medias/55b7e1078ead0e48288b4767/55b7e1078ead0e48288b4767_main.jpg",
+      "views": 11799,
+      "name": "Elle Decor",
+      "urlSlug": "elle-decor-magazine-advertising",
+      "attributes": [
+        {
+          "showName": "Circulation",
+          "value": 74800,
+          "formatted_value": "74.8K",
+          "icon": "AccountGroupOutline",
+          "toolTip": "Publication"
+        },
+        {
+          "showName": "Frequency",
+          "value": "Bi-Monthly",
+          "icon": "CalendarClock"
+        },
+        {
+          "showName": "Language",
+          "value": "English",
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Cover Price",
+          "value": 150,
+          "formatted_value": 150,
+          "toolTip": "Based on 2022 Media kit"
+        },
+        {
+          "showName": "Readership",
+          "value": 224400,
+          "formatted_value": "224.4K",
+          "toolTip": "Publication"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Interior Design And Architecture"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "digital": "Yes",
+      "timeline": {
+        "artWorkSubmission": "1 Week Prior To The Publication Date",
+        "bookingDeadline": "2 Weeks Prior To The Publication Date",
+        "onShelfDate": "22nd January; 22nd March; 22nd May; 22nd July; 22nd September; 22nd November"
+      },
+      "uniqueId": 651,
+      "mediaOptions": [
+        {
+          "_id": "5a12b99a4775d222ceb37eeb",
+          "name": "Full Page",
+          "type": "Popular Media",
+          "_template": "5989506c8ead0ed1148b4568",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 2,
+              "formatted_value": 2
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Media Option Type",
+                  "value": "Full Page - Bleed"
+                },
+                {
+                  "key": "Width",
+                  "value": 19.6
+                },
+                {
+                  "key": "Height",
+                  "value": 27.3
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Creative specifications",
+              "fields": [
+                {
+                  "key": "Media Option Type",
+                  "value": "Full Page - Non Bleed"
+                },
+                {
+                  "key": "Width",
+                  "value": 17.5
+                },
+                {
+                  "key": "Height",
+                  "value": 25.5
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "full-page",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Regular",
+              "name": "Position/Ad Type",
+              "type": "select",
+              "values": [
+                "Regular"
+              ],
+              "difference": [],
+              "_id": "5d1c477f2d93317c31043d5a"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1669872944891/full%20page%20elle%20decor_logo.png",
+              "type": "image",
+              "_id": "63883dc0d1748a5d361c7cb9"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Bleed - 21 x 27.5"
+              ],
+              "_id": "5e4123ea3ab4f616aee475af"
+            },
+            {
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi",
+              "_id": "5e4123ea3ab4f616aee475b0"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF",
+              "_id": "5e4123ea3ab4f616aee475b1"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 172000,
+              "discountedRate": 153510,
+              "minimumBilling": 153510
+            }
+          },
+          "lastUpdated": "2023-08-10T13:11:32.612Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393486860/fullPage.png",
+          "description": "Full Page Ads will cover an entire page of the magazine. There are two types of Full Page Ads, i.e., Bleed Ad and Non-Bleed Ads. In Bleed Ads, the brands creative artwork will extend up to the edge or border of the page with no margins. In Non-Bleed Ads, brand artwork will be covered with a border leaving a margin on all four sides and these ads will not extend to the edge of the page.",
+          "unit": "Per Insert",
+          "dimension": "Bleed - 21 x 27.5"
+        },
+        {
+          "_id": "5a12b99a4775d222ceb37ee2",
+          "name": "Cover Page",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4567",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 2,
+              "formatted_value": 2
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Media Option Type",
+                  "value": "Cover Page/IBC/BC"
+                },
+                {
+                  "key": "Width",
+                  "value": 19.6
+                },
+                {
+                  "key": "Height",
+                  "value": 27.3
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "cover-page",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Inside Back Cover",
+              "name": "Position",
+              "type": "select",
+              "values": [
+                "Back Cover",
+                "Inside Back Cover",
+                "Cover Page"
+              ],
+              "difference": [],
+              "_id": "5d1c477f2d93317c31043d55"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Cover Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1677561381576/elite%20cover%20page_logo.png",
+              "type": "image",
+              "_id": "63fd8e6f62fb4d6446e54c21"
+            },
+            {
+              "name": "IBC/BC",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1669872233242/inside%20back%20cover%20elle%20decor_logo.png",
+              "type": "image",
+              "_id": "63883dc0d1748a5d361c7cc3"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Back Cover - Bleed - 21 x 27.5",
+                "Inside Back Cover - Bleed - 21 x 27.5",
+                "Inside Front Cover - Bleed - 21 x 27.5"
+              ],
+              "_id": "5e4123ea3ab4f616aee475b5"
+            },
+            {
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi",
+              "_id": "5e4123ea3ab4f616aee475b6"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF",
+              "_id": "5e4123ea3ab4f616aee475b7"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 350000,
+              "discountedRate": 312375,
+              "minimumBilling": 312375
+            }
+          },
+          "lastUpdated": "2023-08-10T13:11:32.520Z",
+          "description": "Cover Page Ads are displayed on the cover page of a magazine. There are different types of Cover Page Ads, Back Cover Ads, Inside Back Cover Ads, and Inside Front Cover Ads. Back Cover Ads will be displayed on the outer part of the back cover page of the magazine. Inside Back Cover Ads will be displayed on the inside part of the back cover page of the magazine. Inside Front Cover Ads will be displayed on the inside part of the front cover page of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Back Cover - Bleed - 21 x 27.5,Inside Back Cover - Bleed - 21 x 27.5,Inside Front Cover - Bleed - 21 x 27.5"
+        },
+        {
+          "_id": "5a12b99a4775d222ceb37edf",
+          "name": "Double Spread",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4569",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 2,
+              "formatted_value": 2
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Media Option Type",
+                  "value": "Double Spread"
+                },
+                {
+                  "key": "Width",
+                  "value": 39.2
+                },
+                {
+                  "key": "Height",
+                  "value": 27.3
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "double-spread",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Regular",
+              "name": "Position",
+              "type": "select",
+              "values": [
+                "Regular"
+              ],
+              "difference": [],
+              "_id": "5d1c477f2d93317c31043d4a"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1669872345279/double%20spread_logo.png",
+              "type": "image",
+              "_id": "63883dc0d1748a5d361c7ccb"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Regular - Bleed - 42 x 27.5",
+                "Center Page - Bleed - 42 x 27.5"
+              ],
+              "_id": "5e4123ea3ab4f616aee475bb"
+            },
+            {
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi",
+              "_id": "5e4123ea3ab4f616aee475bc"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF",
+              "_id": "5e4123ea3ab4f616aee475bd"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 344000,
+              "discountedRate": 307020,
+              "minimumBilling": 307020
+            }
+          },
+          "lastUpdated": "2023-08-10T13:11:32.427Z",
+          "description": "Double Spread Ads are displayed on two consecutive pages of the magazine, covering both pages of an open publication. Double Spread Ads are high-impact ads, and if they are displayed in the center of the magazine, they are called as Center Spread.",
+          "unit": "Per Insert",
+          "dimension": "Regular - Bleed - 42 x 27.5,Center Page - Bleed - 42 x 27.5"
+        }
+      ],
+      "about": "Elle Decor Magazine advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to 224400 readers. Place your ad in the hands of the most valuable audience of Elle Decor. With the circulation of over 74800 Elle Decor Magazine offers a unique opportunity to advertise to its most frequent and valuable customers. As Elle Decor Magazine carries limited advertisements, it ensures high visibility to all readers. Elle Decor is a Bi-Monthly Magazine in the Interior Design And Architecture Segment. Elle Decor advertising is utilized by a variety of brands to reach out to their target audience. Book Elle Decor Magazine ads online today. You can explore Elle Decor advertising rates, different types of media options and advertising costs in Media Options and Pricing tab.",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p><strong>Elle Decor Advertisement </strong>affects consumers on a larger scale than other forms of advertising, specifically targeting different kinds of people who are impacted by this form of marketing making them so effective. Compared to newspaper ads, Magazine Advertisement is more cost-effective, offers credibility, and builds brand reputation.</p><p>The impact of <strong>Magazine Advertisement </strong>on the consumer is substantial, as it gives a conception of trustworthiness. Compared to newspapers, <strong>advertising in magazines</strong> has a more narrow audience by catering to more specific topics.\u00a0Though both newspapers and magazines are used as static advertising media, they use different techniques to execute campaigns.\u00a0</p><h2><strong>Elle Decor Ads</strong></h2><p><strong>Elle Decor Ads </strong>allows for more specific targeting than other forms of print media. Unlike newspapers, which are thrown out after reading one time, magazines have a longer shelf life. In contrast to newspapers, magazines are kept for several days as they offer a more limited edition.\u00a0</p><p>The costs of newspapers and magazines differ significantly. As magazines are likely to cost more, delivering a high impact using better visuals and boosting visibility. <strong>Magazine Ads</strong> offer brands from different categories like Education, Lifestyle, IT, Automobile, FMCG, and more a good opportunity to build awareness to their specific target audience.\u00a0</p><h2><strong>Elle Decor Advertising Rates</strong></h2><p><strong>Elle Decor Advertising Rates </strong>will depend on the media option the client chooses for their requirement. Each Magazine advertising option will include various options for <strong>Elle Decor Advertising </strong>like Half Page Ad, Full Page Ad, Cover Page, and more.\u00a0<strong>Elle Decor Advertising Rates </strong>will depend on the media options that the advertisers have selected based on their requirements. <strong>Ad rates of magazine </strong>can differ on the ad placement that is available.\u00a0</p><p>The Media Ant is committed to getting the most accurate data for the users. Hence, we ensure the advertising rates are updated on a frequent basis. <strong>Elle Decor Advertising</strong> is one of the most <strong>popular Magazine Advertising options</strong> hence it is very important for advertisers to know Elle Decor Advertising Rates.\u00a0</p><p>You can find the updated Elle Decor Advertising Rates under the tab \u201cMedia Options & Pricing\u201d to know the last updated date for Elle Decor Media Kit, please check the blue tick beside the Elle Decor Advertising Rates under the Media Options tab.</p><p><a href=\"https://www.themediaant.com/mash\" target=\"_blank\"><strong>Check Elle Decor Advertising Rates offered by The Media Ant</strong></a></p><p><strong>Elle Decor Advertisement Rates</strong> will range according to the media, its dimension, and more. <strong>Elle Decor Advertisement Rates</strong> are available at discounted rates, from which brands and companies can select the media options according to their requirements and availability.</p><p>To find the<strong> best rates for Print Advertising</strong>, check out the \u201cTop Choice\u201d section on \u201c<strong>Advertising on Elle Decor</strong>\u201d page, which will include all the <strong>Magazine Advertising</strong> media ad options the companies can choose from according to their requirements.\u00a0You can check out discounted <strong>Magazine Advertisement Rates </strong>on the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>. Companies can pick the ad options most relevant to their needs.</p><h2><strong>Elle Decor Advertising Cost</strong></h2><p><strong>Want to Get Magazine Advertising Cost? Elle Decor Advertising Cost </strong>may vary on the popular media option chosen like Cover Page, Full Page Ads, Half Page Ads and more. Our pricing models for <strong>Elle Decor Advertising Cost</strong> are according to the media options selected by the advertisers.\u00a0</p><p><strong>Elle Decor</strong> <strong>Ads Cost </strong>will differ according to the ad placement that the advertiser chooses.\u00a0</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>Elle Decor Advertising FAQs</strong></h3><p>Here are some frequently asked questions on Magazine Advertising:</p><h4><strong>Why Advertise In Elle Decor Magazine?</strong></h4><p><strong>Elle Decor advertising </strong>provides a unique opportunity for brand owners. The magazine itself is produced by a quality publisher and is utilized by many prestigious, high-end brands to support their advertising campaigns. <strong>Elle Decor Magazine advertising</strong> is a proven method to target decision-makers and opinion leaders with a high income.\u00a0</p><p><strong>Elle Decor advertising </strong>offers multiple opportunities to target a captive audience in an uncluttered environment with inspiring advice, insights, and a host of fascinating features. Reach out to the decision-makers and professionals across India by placing ads.</p><h4><strong>What Is The Effectiveness Of Elle Decor Magazine Advertising?</strong></h4><p>Here are some reasons that showcase the effectiveness of advertising in a magazine:</p><ul><li><strong>Message Impact: Full-page Print Magazine ads </strong>are rich with colour and visual imagery can attract attention and enhance the visual presentation of your products. Magazines commonly use a glossy finish and allow for full-colour spreads. You can use bleed images or colour backgrounds, meaning have them extend all the way to the page edges, without a border to present a product image that really stands out.</li><li><strong>Audience Interest: </strong>A major factor of Elle Decor Magazine advertising effectiveness relative to many other media is the interest of the audience. Readers typically have a strong interest in the theme or topic of Elle Decor Magazine. Finding this close link between readers and your brand is critical to effectiveness.</li><li><strong>Repeated Exposure: </strong>Also contributing to the effectiveness of Elle Decor ads is the potential for ongoing, repeated exposure. Homeowners and businesses commonly have Magazine racks or other spaces where they keep Elle Decor for other readers or repeat use. This gives you the potential to reach a large number of people with one copy and the same reader multiple times. Plus, since Elle Decor is a static medium, readers can analyze or look at your message indefinitely.</li></ul><h4><strong>Which Ways Does Elle Decor Magazine Deliver Engagement?</strong></h4><p>Given below are some ways that Magazine Advertising can engage customers.</p><ul><li>The strong positive brand values of Elle Decor can transfer onto the advertisements.</li><li>\u00a0Because advertisements are relevant and valued, ad clutter is not a problem in Elle Decor.\u00a0</li><li>Readers take action as a result of seeing <strong>advertising in Elle Decor Magazine</strong>.\u00a0</li><li>Targeting with precision and without wastage is a key strength of Elle Decor Magazine.\u00a0</li><li>Creative formats such as gatefolds, textures, special papers, samples, sponsorship, advertisement features like \u2018advertorials\u2019, and so on can create additional impact and interaction.</li><li><strong>Advertising in Elle Decor Magazine </strong>is a great, cost-effective way to reach an exclusive group of affluent and highly educated managers, owners, professionals and executives.</li></ul><h4><strong>Why Should I Advertise in Elle Decor?</strong></h4><p>Here are some tips for advertising in magazines:</p><ul><li>Booking the ad space earlier helps with an optimum placement.</li><li>Elle Decor is a product catalogue and maintains a premium image. They have the right to reject creatives that don't abide by their aesthetic guidelines.</li><li>Through Magazine Advertising you can also provide product samples that can help market your product soon.\u00a0</li></ul><h4><strong>How Can The Media Ant Help You?</strong></h4><p>The Media Ant is uniquely positioned to help you grow your business with highly effective, targeted print media buying. We as a print advertising agency provide advertisers with the opportunity to target key professionals.\u00a0</p><p><strong>Magazine advertising </strong>can be an expensive business, and that's why we take time to study you and your market to ensure that your budget is well spent. We guarantee you the best rates for Magazine advertising.</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "63a3eabe57a9fc5502d52202",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John",
+            "reportsTo": "58216864520e910a38419a17",
+            "role": "Category - Manager"
+          },
+          "activity": [
+            {
+              "_id": "63dcd0e0d7cf1214690b97df",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-03T09:16:16.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-12-22T05:27:26.774Z",
+          "updatedAt": "2023-02-03T09:16:16.361Z",
+          "__v": 0
+        }
+      ],
+      "serviceTaxPercentage": 5,
+      "toolName": "magazine",
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "I have just placed my first ad in a magazine. Anything that I should be aware of?",
+          "answer": "<ol><li>There is\u00a0 a delay of upto 7 days in printing of the ad and magazines hitting the shelf</li><li>You will receive hard copy of the magazine with ad within 15 days of the publication. Magazine come to us first and then we courier it to you.\u00a0</li></ol>"
+        },
+        {
+          "question": "What is the difference between Bleed and Non Bleed ad?",
+          "answer": "<p>Bleed is an ad type where content is beyond the area which will get trimmed while binding the magazine.\u00a0 Non Bleed ad is one where all content is within the safe area.\u00a0</p><p><br/></p><p><img src=\"https://tma-live.s3.ap-south-1.amazonaws.com/users/56101493c0ed7a5c1875c2e0/Sat%20Jan%2011%202020%2004%3A57%3A29%20GMT%2B0000%20%28UTC%29Tue%20Oct%2030%202018%2018_31_13%20GMT%2B0530%20%28IST%29Difference%20between%20bleed%20and%20non%20bleed%20ad.jpg\"/><br/></p>"
+        }
+      ],
+      "demographics": [
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Female",
+                  "value": 55
+                },
+                {
+                  "name": "Male",
+                  "value": 45
+                }
+              ]
+            }
+          ],
+          "title": "Readership Profile",
+          "subTitle": "Gender Distribution"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/elle-decor-magazine-advertising/media-kit-ED%20Media%20Kit%202022.pdf",
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Interior Design And Architecture",
+      "content": "<p><strong>Elle Decor</strong> is a English magazine that is distributed Bi-Monthly covering specialised topics, in which ads are\u00a0easily noticeable, provide a wide reach attracting attention.\u00a0Compared to newspapers, <b>Magazine Ads</b> are a more budgeted option way to engage audiences based on their interest. These ads help promote visibility and target a wide audience delivering a high impact.</p>",
+      "relatedMedias": [
+        {
+          "_id": "55b7d81e8ead0e48288b464d",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7d81e8ead0e48288b464d/1565801169843/3d663ad412d39a50320474e41aa208e9.JPG",
+          "name": "Architect and Interiors India",
+          "urlSlug": "architect-and-interiors-india-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7dcea8ead0e4b288b4592",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7dcea8ead0e4b288b4592/1565801169837/4e3e5689bbe2bdf2df161eff1d0ec1b1.png",
+          "name": "Good Homes",
+          "urlSlug": "good-homes-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "5731aa233fae3fba6a9187e7",
+          "urlSlug": "architectural-digest-magazine-advertising",
+          "name": "Architectural Digest",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5731aa233fae3fba6a9187e7/1565810948724/76e45db14750ccb98b6474188fd53e1d.jpg",
+          "toolName": "magazine"
+        }
+      ],
+      "title": "Advertising in Elle Decor Magazine",
+      "description": "<h3>Why Advertise In Elle Decor Magazine? </h3><p>Elle Decor Magazine advertising provides a unique opportunity for brand owners. The Magazine itself is produced by quality publisher and is utilized by many prestigious, high-end brands to support their advertising campaigns. Elle Decor Magazine advertising is a proven method to target decision-makers and opinion leaders with a high-income. Elle Decor advertising offers multiple opportunities to target a captive audience in an uncluttered environment with inspiring advice, insights and host of fascinating features. Reach out to the decision makers and professionals across India by placing ads.</p><h3>Effectiveness Of Elle Decor Magazine Advertising</h3><h4><b>Message Impact</b></h4><p>Full-page Elle Decor Print Magazine ads rich with color and visual imagery can attract attention and enhance the visual presentation of your products. Magazines commonly use glossy finish and allow for full-color spreads. You can use bleed images or color backgrounds -- meaning have them extend all the way to the page edges, without a border -- to present a product image that really stands out.</p><h4><b>Audience Interest</b></h4><p>A major factor of Elle Decor Magazine advertising effectiveness relative to many other media is the interest of the audience. Readers typically have strong interest in the theme or topic of Elle Decor Magazine. Finding this close link between readers and your brand is critical to effectiveness.</p><h4><b>Repeated Exposure</b></h4><p>Also contributing to the effectiveness of Elle Decor Magazine ads is the potential for ongoing, repeated exposure. Homeowners and businesses commonly have Magazine racks or other spaces where they keep Elle Decor for other readers or repeat use. This gives you the potential to reach a large number of people with one copy and the same reader multiple times. Plus, since Elle Decor Magazine are a static medium, readers can analyze or look at your message indefinitely.</p><p><h3>Ways In Which Elle Decor Magazine Deliver Engagement</h3><ul><li> The strong positive brand values of the Elle Decor Magazine can transfer onto the advertisements.</li><li>Because advertisements are relevant and valued, ad clutter is not a problem in Elle Decor Magazine.</li><li>Readers take action as a result of seeing advertising in Elle Decor Magazine.</li><li>Targeting with precision and without wastage is a key strength of Elle Decor Magazine.</li><li>Creative formats such as gatefolds, textures, special papers, samples, sponsorship, advertisement features (\u2018advertorials\u2019), and so on can create additional impact and interaction.</li><li>Advertising in Elle Decor Magazine is a great, cost-effective way to reach an exclusive group of affluent and highly educated managers, owners, professionals and executives.</li></p><h3>Tips For Elle Decor Magazine Branding</h3><p><ul><li>Booking the ad space earlier helps with an optimum placement.</li><li>Elle Decor Magazine is a product catalog and maintains a premium image. They have the right to reject creatives that don't abide by their aesthetic guidelines.</li></ul></p><p><h3>How The Media Ant Can Help You</h3>The Media Ant is uniquely positioned to help you grow your business with highly effective, targeted print media buying. We as an advertising agency provide advertisers with the opportunity to target key professionals. Magazine advertising can be an expensive business, and that's why we take time to study you and your market to ensure that your budget is well spent. We guarantee you the best rates for Magazine advertising.</p></p>"
+    },
+    "metaTags": {
+      "title": "Elle Decor Magazine Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "keyWords": [
+        "Magazines advertising rates",
+        "Magazines ad rates,  Magazines media kit",
+        "Magazines card rates",
+        "Magazines advertisement details",
+        "Magazines pricing details",
+        "how to advertise in  Magazines in India",
+        "Magazines media rates",
+        "Magazines advertising manager",
+        "Magazines contact details",
+        "Magazines advertising contact",
+        "Magazines media contact",
+        "back cover",
+        "double spread",
+        "full page",
+        "inside back cover",
+        "inside front cover",
+        "circulation",
+        "frequency",
+        "readership",
+        "bleed",
+        "non bleed",
+        "cost of advertising in magazines",
+        "magazine rate card, ad magazine india"
+      ],
+      "description": "Elle Decor Magazine Advertising is a proven way to increase your product's brand awareness. Find the Magazine Rate that fit your budget in just few clicks. Discover from the Best Elle Decor Magazine Advertising Agency."
+    }
+  },
+  "__N_SSP": true
+}

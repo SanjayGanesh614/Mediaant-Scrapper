@@ -1,0 +1,1141 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "560489d38ead0ee770f60932",
+      "artWorkFormats": [],
+      "categories": [
+        "News"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "times of india",
+        "Times of India",
+        "TOI",
+        "timesofindia",
+        "digital",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "cost",
+        "price",
+        "rate",
+        "news",
+        "website",
+        "english",
+        "masthead innovation - video , home page",
+        "page push + gutter - banner & image",
+        "page push + gutter - banner & image 1",
+        "banner",
+        "m rec expandable - banner",
+        "banner 1",
+        "gutter - image ,",
+        "m rec - banner",
+        "Current Affairs and Updates",
+        "Website",
+        "English",
+        "2.5 Mn",
+        "Monthly Impressions",
+        "Masthead Innovation - Video , Home Page",
+        "Page Push + Gutter - Banner & Image",
+        "Page Push + Gutter - Banner & Image 1",
+        "Banner",
+        "M Rec Expandable - Banner",
+        "Banner 1",
+        "Gutter - Image ,",
+        "M Rec - Banner",
+        "Masthead Video, Top - Home Page",
+        "Page Push & Gutter Banner - Home Page",
+        "Page Push & Gutter Banner - Inside Pages",
+        "Page Push & Gutter Banner & Logo - Inside Pages",
+        "Medium Rectangle Expandable Banner - Inside Page",
+        "Half Page Banner - Inside Pages",
+        "Gutter Image - Inside Pages",
+        "Medium Rectangle Banner - Inside Pages",
+        "Interstitial Banner - Home Page",
+        "Innovative Banner - Home Page",
+        "Site Sync Banner - Home Page",
+        "80 Mn",
+        "93.2 Mn",
+        "21 Mn",
+        "Unique Visitors",
+        "Current Affairs and News",
+        "Unique Visitors/Month",
+        "Impressions/Month",
+        "Banner - Run On Site",
+        "Half Page Banner -  Run On Site",
+        "Banner, Top - Run On Site",
+        "Expandable Banner - Run On Site",
+        "Banner, Top - Home Page",
+        "Billboard Banner - Run On Site",
+        "Native Banner & Text",
+        "TimesofIndia",
+        "Timesof",
+        "Half Page Banner - Run On Site",
+        "News",
+        "Banner -  Website",
+        "Banner - Website",
+        "Expandable Banner - Website",
+        "Native Banner",
+        "Article",
+        "Video - App",
+        "Roadblock Banner",
+        "Site Takeover",
+        "Roadblock Banner - Website",
+        "Site Takeover - Website",
+        "Banner - App",
+        "Expandable Banner",
+        "Video",
+        "Masthead Video",
+        "Rich Media Banner",
+        "Rich Media",
+        "Banner Package",
+        "Native Article",
+        "Times of India, Website",
+        "timesofindia.com",
+        "timesofindia.in",
+        "1.8 Bn",
+        "153 Mn",
+        "India",
+        "Monthly Active Users",
+        "131 Mn",
+        "Interstitial Banner",
+        "RoadBlock",
+        "The Times of India Online",
+        "Age",
+        "Gender",
+        "Interest",
+        "Based Targeting",
+        "Language",
+        "Interest Based Targeting",
+        "73",
+        "times ofindia",
+        "CPCV",
+        "CPM",
+        "Fixed",
+        "IN",
+        "Native Ad",
+        "Native",
+        "Catalogue Sale",
+        "CPC",
+        73,
+        "Geo",
+        "Audience",
+        "Catalog Sale",
+        "CPV",
+        "Others",
+        73
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f60932/1719985820886/Untitled%20design%20%2816%29_logo.png",
+      "thumbnail": "/images/medias/560489d38ead0ee770f60932/560489d38ead0ee770f60932.jpg",
+      "imageUrl": "/images/medias/560489d38ead0ee770f60932/560489d38ead0ee770f60932.jpg",
+      "views": 41641,
+      "uniqueId": 73,
+      "name": "Times of India",
+      "website": "",
+      "urlSlug": "times-of-india-advertising",
+      "about": "",
+      "mediaOptions": [
+        {
+          "_id": "59894ac3420c3c1917b5fc17",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1737545606562-1736495398872-Ad_Specifications%20%281%29.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            },
+            {
+              "key": "Estimated CTR",
+              "value": "0.40%"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic",
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "631ec84c0871bd186faa7d75"
+            },
+            {
+              "defaultValue": "Standard Banner",
+              "name": "Banner Type",
+              "type": "select",
+              "values": [
+                "Standard Banner",
+                "Medium Rectangle Banner",
+                "Skinning Banner",
+                "Leaderboard banner",
+                "Bottom Overlay Banner",
+                "Page Push Down Banner"
+              ],
+              "difference": [],
+              "_id": "679c5eab6962130bd8703b6c"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Audience",
+                "Income",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "62bafdeb0fec1a3c50aa2313"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Times of India - Banner Advertising - Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1582183291297/Ref%20Images%20for%20MO%20%2820%29_logo.jpg",
+              "type": "image",
+              "_id": "5e4e4d63b038656d3798b026"
+            },
+            {
+              "name": "Times of India - Banner Advertising - Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1582117586865/33_logo.jpg",
+              "type": "image",
+              "_id": "5e4d32e9b038656d3798a607"
+            },
+            {
+              "name": "Times of India - Banner Advertising - Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1582117586872/34_logo.jpg",
+              "type": "image",
+              "_id": "5e4d32e9b038656d3798a606"
+            },
+            {
+              "name": "Times of India - Banner Advertising - Option 4",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1582182304084/Ref%20Images%20for%20MO%20%2816%29_logo.jpg",
+              "type": "image",
+              "_id": "5e4e4d63b038656d3798b029"
+            },
+            {
+              "name": "Standard Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1582183178922/Ref%20Images%20for%20MO%20%2819%29_logo.jpg",
+              "type": "image",
+              "_id": "5e4e4d63b038656d3798b02a"
+            },
+            {
+              "name": "Medium Rectangle Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1582183178956/Ref%20Images%20for%20MO%20%2817%29_logo.jpg",
+              "type": "image",
+              "_id": "5e4e4d63b038656d3798b02c"
+            },
+            {
+              "name": "Bottom Overlay",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1666089539348/Bottom%20overlay%20TOI_logo.png",
+              "type": "image",
+              "_id": "634e839ac4588a6408eb66ef"
+            },
+            {
+              "name": "Page Push Down",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1666089612988/PPD%20TOI%20Mweb_logo.png",
+              "type": "image",
+              "_id": "634e839ac4588a6408eb66f1"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.1031,
+              "discountedRate": 0.0937,
+              "minimumBilling": 9999.9451
+            }
+          },
+          "lastUpdated": "2025-07-14T10:05:58.594Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "Banners are image ads in different styles that appear on website and app. Some common types of banner are: Standard Banner, which is a simple rectangular ad; Medium Rectangle Banner which is a small box-shaped ad placed in sidebars or at the bottom of pages; Skinning Banner, which wraps the ad around the page\u2019s background or borders to blend with the content; Leaderboard Banner, a wide ad placed at the top of the page; Bottom Overlay Banner, which appears at the bottom of the screen without blocking the content; and Page Push Down Banner, which pushes the content down to create space for the ad. These ads can be booked directly through a sales team or using programmatic platforms, and the cost is usually based on CPM (Cost per impressions) basis. For more details, please check reference image section.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "59894ac3420c3c1917b5fc14",
+          "name": "RoadBlock",
+          "type": "Premium Media",
+          "_template": "5d136a249094db71666ad9fa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Deliverables](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1738318809946-Deliverables.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            },
+            {
+              "key": "Estimated CTR",
+              "value": "0.2- 0.4%"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "roadblock",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "1City(City Wise Rate Varies)",
+              "name": "Targeting",
+              "type": "select",
+              "values": [
+                "Pan India",
+                "1City(City Wise Rate Varies)",
+                "2-3Cities(City Selection Wise Rate Varies)"
+              ],
+              "difference": [],
+              "_id": "64772ac2ebc188068888a188"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1738317131364/Medium%20Rectangle%20banner_logo.jpg",
+              "type": "image",
+              "_id": "679ca45c2313260beb192bfe"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1738317131282/Skinning%20banner_logo.jpg",
+              "type": "image",
+              "_id": "679ca45c2313260beb192bff"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1738317131367/Leadrboard%20Banner_logo.jpg",
+              "type": "image",
+              "_id": "679ca45c2313260beb192c00"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1738317131324/Ref%20Images%20for%20MO%20%2817%29_logo_logo.jpg",
+              "type": "image",
+              "_id": "679ca45c2313260beb192c01"
+            },
+            {
+              "name": "Times of India - Roadblock Advertising - Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1582186933677/Ref%20Images%20for%20MO%20%2829%29_logo.jpg",
+              "type": "image",
+              "_id": "5e4e4d63b038656d3798b04f"
+            },
+            {
+              "name": "Times of India - Roadblock Advertising - Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1582186933697/Ref%20Images%20for%20MO%20%2828%29_logo.jpg",
+              "type": "image",
+              "_id": "5e4e4d63b038656d3798b050"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665384510340/TOI%20Roadblock_logo.png",
+              "type": "image",
+              "_id": "6343c05210e516666dde0db6"
+            },
+            {
+              "name": "Page Push Down",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1738317131285/page%20push%20down_logo.png",
+              "type": "image",
+              "_id": "679ca45c2313260beb192c05"
+            },
+            {
+              "name": "Bottom Overlay",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1738317173947/Bottom%20Overlay_logo.png",
+              "type": "image",
+              "_id": "679ca45c2313260beb192c06"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Roadblock advertising is one of the most impactful ways to dominate a digital platform. With roadblock ads, your brand takes over an entire platform or its specific sections for a set duration, ensuring 100% share of voice. These ads are ideal for creating a powerful first impression, launching a product, or driving large-scale brand awareness. Whether on websites, apps, or OTT platforms, roadblock advertising guarantees maximum visibility and unmatched attention from your audience.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Roadblock Ads Cost\u00a0</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of {{name}} roadblock ads typically ranges from \u20b91.5 lakhs to \u20b950 lakhs or more. For smaller platforms or niche websites, the cost may start at \u20b91.5 lakhs for a 24-hour takeover. In contrast, premium platforms like high-traffic apps or OTT services may command rates as high as \u20b950 lakhs for the same duration, depending on their audience size and traffic volume\u200b</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">To get a tailored quote for your campaign, </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">contact The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where we ensure you get the best rates and maximize ROI for your roadblock ad campaigns.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Ads Benefits</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>100% Brand Visibility:</b> Roadblock ads give your brand exclusive attention, ensuring that no competing ads distract your audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> With total control over the platform, you can target a broad audience all at once, making it perfect for high-impact campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Boosted Brand Recall:</b> Roadblock ads create a lasting impression, especially during events, product launches, or seasonal sales.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Customizable Formats: </b>From homepage takeovers to app launch screens, roadblock ads offer creative flexibility to match your campaign goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High ROI:</b> With complete dominance of the platform, roadblock ads often yield excellent engagement and conversion rates.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Looking to dominate {{name}} with roadblock ads? Let The Media Ant help you craft and execute a campaign that stands out!</span></p>",
+            "metaTags": {
+              "title": "{{name}} Roadblock  Advertisement | {{name}} Roadblock  Ad Cost",
+              "description": "Advertise on {{name}} with affordable Roadblock  ads. Find the best {{name}} Roadblock  ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Roadblock Ads on {{name}}"
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 255200,
+              "discountedRate": 232000,
+              "minimumBilling": 232000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:06:00.687Z",
+          "description": "A Roadblock Ad is an image-based ad format that appears across multiple locations on a website and app for one day, ensuring maximum visibility. The ad is displayed in different sections of the site, creating a strong presence. The pricing for a roadblock ad is typically fixed, but the rates listed on the site are estimated and may vary depending on the selected city.",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "674707c1b445f8ec978a362a",
+          "name": "Listicle",
+          "type": "Popular Media",
+          "_template": "67470443c39231eca92d4b38",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Text"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "Brands simply provide a product link from any e-commerce site, and TOI's editorial team crafts an article based on the product details for brand approval. Alternatively, TOI can integrate the product link into an existing article relevant to the brand's business category.A reference link to how the ad will look like:https://timesofindia.indiatimes.com/hot-picks/home-kitchen/best-15-litre-geysers-for-hot-showers-in-winters/articleshow/114257813.cms"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Other related details",
+              "value": "Times Internet Limited"
+            }
+          ],
+          "urlSlug": "listicle",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "20k",
+              "name": "Guranteed Clicks Per Article",
+              "type": "select",
+              "values": [
+                "20k"
+              ],
+              "difference": [],
+              "_id": "6747147a786cbaf19b5c20bc"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1732709652695/Screenshot%202024-11-27%20172848_logo.png",
+              "type": "image",
+              "_id": "67470e8c69a880f1ad194ea5"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 139700,
+              "discountedRate": 127000,
+              "minimumBilling": 127000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:06:03.444Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Times of India offers a unique advertising solution where articles feature a client\u2019s product within the first three positions, blending engaging content with direct purchase links. Brands can choose their preferred CTA\u2014whether it\u2019s their website, Amazon, or Flipkart\u2014ensuring a seamless path to purchase. Each article guarantees 20,000 clicks, providing measurable impact. Once the target clicks or views are achieved, the product links are replaced with ads for other brands, keeping the content dynamic and effective. The articles remain on the website for a lifetime, ensuring long-term visibility. Disclaimer: The brand has no involvement in creating these articles. They are organic, crafted by content specialists who maintain their authenticity through carefully chosen keywords, combining storytelling with actionable engagement for impactful advertising.",
+          "unit": "Per Article"
+        },
+        {
+          "_id": "6343c05210e516666dde0dcd",
+          "name": "Article",
+          "type": "Premium Media",
+          "_template": "590c4ef88ead0ea97af7c595",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Text"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "article",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "25 K",
+              "name": "Views",
+              "type": "select",
+              "values": [
+                "25 K",
+                "35 K",
+                "100 K",
+                "125 K",
+                "130 K",
+                "155 K"
+              ],
+              "difference": [],
+              "_id": "67f63ca628f1efd72a65eb8e"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665384146141/TOI%20Article_logo.png",
+              "type": "image",
+              "_id": "6343c05210e516666dde0dd1"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 178200,
+              "discountedRate": 162000,
+              "minimumBilling": 162000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:06:05.368Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393526977/Sponsored-Content-Image-%26-Text.png",
+          "description": "TOI offers six advertorial packages that differ based on where your article appears, how it\u2019s promoted, and the number of guaranteed views. Package 1 features your article on the TOI ETimes website under the Travel, Lifestyle, or Food section with 25,000 views. Package 2 includes the same category placement but also promotes your article on TOI\u2019s social media platforms, increasing visibility with 35,000 views. Package 3 gives your article a spot on the main Times of India website with good visibility and 100,000 views. Package 4 offers premium placement on the TOI homepage or key sections, ensuring 125,000 views. Package 5 is the Gold package with social push \u2014 your article appears in a well-placed spot on the TOI website and is promoted on TOI\u2019s social media, reaching 130,000 views. Package 6 is the Platinum package with social push \u2014 it gives your article top-level placement on the homepage or high-traffic sections, along with social media promotion, delivering maximum visibility and 155,000 views.",
+          "unit": "Per Article"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 145000000,
+          "formatted_value": "145M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: Publisher(January 2025) Data"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "Fixed",
+            "Others"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Self and Managed"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "News"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "businessNature": "Newspaper",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>With 117M+ monthly users, the Times of India Website is India's leading English news website offering national and international news. Being globally renowned,\u00a0placing ads in the\u00a0Times of India<strong> </strong>provides brands with a wide reach by targeting 2 out of 3 Indians. <strong>Times of India</strong> <strong>Ads</strong>\u00a0deliver a high impact by showcasing products/services to an affluent audience and boosting brand visibility.</p>",
+              "heading": "",
+              "_id": "62d657873a134976021c8f19"
+            },
+            {
+              "type": "text",
+              "content": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Times of India Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Times of India isn't just a newspaper\u2014it's India's most trusted morning ritual, digital companion, and decision-making influencer. With over 76 million readers across print and digital platforms, TOI reaches India's educated elite, business leaders, policy makers, and aspirational middle class who shape opinions and drive consumption. From boardroom discussions in Mumbai's Nariman Point to breakfast table conversations in Delhi's Greater Kailash, Times of India advertising places your brand at the center of India's most influential conversations.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">At </span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, we understand that Times of India represents more than readership\u2014it's credibility, trust, and thought leadership. When readers engage with TOI content during their morning routine or throughout their digital day, that's the perfect moment for your brand to establish authority\u2014contextually relevant, editorially aligned, and strategically impactful.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What are the Benefits of Times of India Advertising?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Times of India offers brands unparalleled access to India's most educated and influential audience segments during their most attentive content consumption moments. Here's why premium brands consistently choose TOI advertising:</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. India's Largest English Daily Circulation</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With over 3.14 million daily print circulation and 50+ million monthly digital users, TOI provides unmatched reach among English-speaking, educated audiences across India's major metropolitan areas and emerging cities.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Premium Audience Demographics</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">TOI readers typically have higher disposable incomes, educational qualifications, and decision-making authority. Over 68% of readers are college graduates, 45% earn above \u20b95 lakhs annually, and 72% influence major household purchase decisions.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Multi-Platform Brand Presence</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">From print newspaper ads to TOI website banners, mobile app placements, and social media integrations\u2014your brand gets comprehensive visibility across traditional and digital touchpoints where readers engage throughout their day.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Editorial Credibility Transfer</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Advertising in TOI benefits from the newspaper's 185+ years of editorial credibility and trust. Your brand message appears alongside respected journalism, enhancing brand authority and consumer confidence.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Geographic Flexibility</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">TOI offers city-specific editions and regional targeting, allowing brands to customize messages for Delhi, Mumbai, Bangalore, Chennai, Kolkata, Hyderabad, and 25+ other cities while maintaining national campaign coherence.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What Types of Ads Can I Run in Times of India?</b></span></h2><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. Print Display Advertisements</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Full-page, half-page, quarter-page, and custom-sized display ads in print editions\u2014ideal for brand awareness, product launches, and establishing market presence among educated readers.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Classified & Matrimonial Ads</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Traditional classified advertising for recruitment, real estate, matrimonial, and business services\u2014particularly effective for targeting specific demographic segments with direct response objectives.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Digital Banner Advertisements</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Website homepage banners, section-specific placements, and mobile app advertising across TOI's digital ecosystem\u2014perfect for driving website traffic and online conversions.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Sponsored Content & Advertorials</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Branded articles and native content that blend with editorial style while promoting your brand story\u2014excellent for thought leadership, product education, and trust building.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Front Page & Premium Placements</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">High-visibility front page ads, back page placements, and editorial page adjacencies\u2014premium positions for maximum impact and brand recall among daily readers.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>6. Special Supplements & Inserts</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Custom supplements for festivals, business events, or product categories, plus newspaper inserts and flyers\u2014comprehensive solutions for detailed brand storytelling and promotional campaigns.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How Does Times of India Advertising Work?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Times of India's advertising ecosystem combines traditional print excellence with sophisticated digital targeting capabilities, ensuring optimal brand visibility across multiple reader touchpoints.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Audience Segmentation:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Demographics, income levels, education, professional categories, geographic location, reading habits, and digital behavior patterns for precise targeting.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Content Context Alignment:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Ads are strategically placed alongside relevant editorial content\u2014business ads near financial news, lifestyle brands near entertainment sections, maximizing contextual relevance.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cross-Platform Integration:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Print campaigns seamlessly extend to digital platforms including TOI website, mobile app, newsletters, and social media channels for comprehensive brand exposure.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Performance Analytics:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Detailed reporting covering print circulation verification, digital impressions, click-through rates, engagement metrics, and brand recall studies for measurable campaign effectiveness.</span></p></li></ul><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How Much Does Times of India Advertising Cost?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Times of India advertising costs vary significantly based on format and placement, typically ranging from \u20b950,000 for small classified ads to \u20b925,00,000+ for full-page front page advertisements. Digital advertising starts from \u20b92,00,000 for basic banner campaigns and scales up to \u20b915,00,000+ for comprehensive multi-format digital strategies. Premium placements and metropolitan city editions command higher rates due to superior readership quality and engagement levels.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What Factors Affect Times of India Ad Costs?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Several strategic elements determine your Times of India advertising investment:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>City Edition & Circulation:</b> Mumbai and Delhi editions are priced higher due to maximum circulation and premium readership demographics. Bangalore, Chennai, and Kolkata editions offer balanced reach at competitive rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Ad Size & Placement Position: </b>Front page ads command premium pricing, while inside page placements vary by section popularity. Business and editorial page adjacencies cost more than sports or entertainment section placements.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Print vs Digital Selection: </b>Print advertising typically requires higher minimum spends but offers superior brand credibility, while digital campaigns provide better targeting flexibility and performance tracking at lower entry costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Seasonal Demand & News Cycles: </b>Advertising during major news events, festivals, budget announcements, or election periods attracts premium pricing due to increased readership attention and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration & Frequency: </b>Long-term campaigns (3+ months) and higher frequency placements often receive volume discounts, while one-time or short-duration campaigns are priced at standard rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Creative Specifications & Color:</b> Full-color advertisements cost 40-60% more than black-and-white placements, while special creative requirements like die-cuts, inserts, or premium paper quality add to overall costs.</span></p></li></ul><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How to Advertise in Times of India?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With The Media Ant's newspaper advertising expertise, launching effective TOI campaigns becomes strategically streamlined and editorially intelligent.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 1: Audience & Objective Analysis</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Define target demographics, geographic focus, campaign objectives (awareness, leads, sales), and optimal media mix between print and digital platforms for maximum impact.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 2: Edition & Placement Strategy</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Select appropriate city editions, optimal ad sizes, preferred sections, and placement positions based on target audience reading habits and competitive landscape analysis.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 3: Creative Development & Approval</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Design compelling advertisements meeting TOI's technical specifications, editorial guidelines, and brand safety requirements while ensuring message clarity and visual impact.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 4: Campaign Scheduling & Execution</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Coordinate publication dates, digital campaign launches, and cross-platform integrations with TOI's media planning team for seamless execution and optimal timing.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 5: Performance Monitoring & Optimization</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Track campaign performance through circulation reports, digital analytics, brand recall studies, and lead generation metrics for continuous optimization and ROI measurement.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Why Partner with The Media Ant for Times of India Advertising?</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Newspaper Advertising Expertise:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> 15+ years of experience managing print and digital campaigns across leading publications</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Placement Access:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Direct relationships ensuring availability of prime ad positions during high-demand periods</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cross-Platform Campaign Integration:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Seamlessly coordinate print, digital, and social media elements for comprehensive brand presence</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Trusted by Enterprise Brands:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Successfully executed campaigns for banking, automotive, real estate, education, and technology leaders</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Data-Driven Media Planning:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Advanced analytics and market research ensuring optimal budget allocation and audience targeting</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Whether you're launching a premium product, establishing thought leadership, expanding into new markets, or building brand credibility, Times of India advertising connects your brand with India's most influential and educated audience segments. From morning newspaper reading to digital content consumption throughout the day\u2014position your brand where India's decision-makers start their day and form their opinions.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">From front page impact to digital engagement\u2014let's establish your brand's authority alongside India's most trusted editorial voice.</span></p><p dir=\"ltr\"><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to launch your Times of India advertising campaign and connect with India's most influential readership.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Frequently Asked Questions</b></span></h2><h2 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1) What is the minimum budget required for Times of India advertising?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Print advertising in Times of India typically requires a minimum budget of \u20b91,00,000 for small display ads, while comprehensive campaigns start from \u20b95,00,000. Digital advertising can begin with budgets as low as \u20b92,00,000 for basic banner campaigns.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2) Which Times of India edition offers the best value for advertising?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Delhi and Mumbai editions offer maximum reach but at premium pricing. Bangalore and Chennai editions provide excellent value with growing readership among tech professionals and educated middle class. Regional editions like Pune and Ahmedabad offer cost-effective targeting for specific markets.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3) How far in advance should I book Times of India advertisements?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">For regular inside page placements, booking 7-10 days in advance is sufficient. However, premium positions like front page, back page, or editorial page adjacencies should be booked 2-4 weeks ahead, especially during festive seasons or major events.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4) Can I target specific professions or income groups through TOI advertising?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">While print advertising offers broad demographic targeting through edition selection, TOI's digital platforms provide precise targeting based on profession, income, interests, and online behavior. Combination campaigns can effectively reach specific professional segments.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5) Can I advertise in TOI without using an advertising agency?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">While direct advertising is possible, working with experienced media agencies like The Media Ant provides significant advantages including better rates, optimal placement strategies, creative expertise, and comprehensive campaign management that typically delivers superior ROI.</span></p>",
+              "_id": "62e76a2ab0f7f02471390240",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "60814419d92652400e48edc0",
+          "heading": ""
+        }
+      ],
+      "toolName": "digital",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "SATNAM MEDICAL AGENCIES PRIVATE LIMITED",
+              "hyperLink": ""
+            },
+            {
+              "value": "Daoned Pte. Ltd.",
+              "hyperLink": ""
+            },
+            {
+              "value": "PlotX",
+              "hyperLink": ""
+            },
+            {
+              "value": "Future Generali",
+              "hyperLink": ""
+            },
+            {
+              "value": "Busy Accounting",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 71,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 29,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "12-15",
+                  "value": 1
+                },
+                {
+                  "name": "16-19",
+                  "value": 20
+                },
+                {
+                  "name": "20-29",
+                  "value": 38
+                },
+                {
+                  "name": "30-39",
+                  "value": 16
+                },
+                {
+                  "name": "40-49",
+                  "value": 11
+                },
+                {
+                  "name": "50+",
+                  "value": 14
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Mumbai",
+                  "value": 6
+                },
+                {
+                  "name": "Bangalore",
+                  "value": 5
+                },
+                {
+                  "name": "Delhi",
+                  "value": 5
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 4
+                },
+                {
+                  "name": "Chennai",
+                  "value": 2
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 2
+                },
+                {
+                  "name": "Ahmedabad",
+                  "value": 2
+                },
+                {
+                  "name": "Kochi",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "City Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "Cities in%",
+              "stats": [
+                {
+                  "name": "Gurgaon",
+                  "value": 2
+                },
+                {
+                  "name": "Indore",
+                  "value": 2
+                },
+                {
+                  "name": "Lucknow",
+                  "value": 2
+                },
+                {
+                  "name": "Patna",
+                  "value": 2
+                },
+                {
+                  "name": "Pune",
+                  "value": 2
+                },
+                {
+                  "name": "Jaipur",
+                  "value": 1
+                },
+                {
+                  "name": "Ludhiana",
+                  "value": 1
+                },
+                {
+                  "name": "Nagpur",
+                  "value": 1
+                },
+                {
+                  "name": "Visakhapatnam",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Other Area Covered"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 18
+                },
+                {
+                  "name": "Mid",
+                  "value": 34
+                },
+                {
+                  "name": "Low",
+                  "value": 48
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Income Level Distribution"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Chaayos IPL(View)",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684307336277-Chaayos%20March%202022%20%20%281%29.pdf"
+            },
+            {
+              "value": "Society Tea(View)",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684307355038-175326%20-%20Society%20Tea_Wap%20App%20Interstitial%20Report%20%281%29.pdf"
+            },
+            {
+              "value": "Baskin Robbins North Phase 2(View)",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684307370241-Baskin+Robin+Sep+2021+Campaign+Final+Report.pdf"
+            }
+          ],
+          "title": "Case Studies"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/times-of-india-advertising/media-kit-TILDeck.pdf",
+      "locality": "",
+      "city": "",
+      "categoryName": "News",
+      "content": "<p>Rated as one of the most trusted English news platforms, Times of India is a well-established brand in India with many awards under its belt for credible and informative news. Brands will be able to benefit from association with the Times of India and can target the users who come in for engaging content and builds trustworthiness among a specific audience group.</p>",
+      "relatedMedias": [
+        {
+          "_id": "5aa1342189dd073a8c8f9eb4",
+          "urlSlug": "dailyhunt-advertising",
+          "name": "Dailyhunt",
+          "logo": "https://tma-live.s3.amazonaws.com/medias/5aa1342189dd073a8c8f9eb4/1666004266184/Dailyhunt_logo.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "560489d38ead0ee770f608ee",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f608ee/1719999172720/Untitled%20design%20%2853%29_logo.png",
+          "name": "Hindustan Times",
+          "urlSlug": "hindustan-times-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "560489d38ead0ee770f6095b",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f6095b/1719996403804/Untitled%20design%20%2845%29_logo.png",
+          "name": "Economic Times",
+          "urlSlug": "economic-times-advertising",
+          "toolName": "digital"
+        }
+      ],
+      "title": "Times of India Advertising Cost"
+    },
+    "metaTags": {
+      "title": "Times of India Advertising Cost | Times of India Ads | Advertise On Times of India",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Times of India at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Times of India ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

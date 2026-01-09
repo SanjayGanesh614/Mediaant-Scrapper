@@ -1,0 +1,2341 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "5aa66e295ef0eb320b8f5261",
+      "artWorkFormats": [],
+      "categories": [
+        "OTT",
+        "Entertainment",
+        "Performance Marketing",
+        "Top 5 Video Platforms"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Zee5, App",
+        "App",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "Age",
+        "Gender",
+        "Device",
+        "Section",
+        "Language",
+        "English",
+        "41.3 Mn",
+        "Monthly Active Users",
+        "Entertainment, Fashion and Lifestyle",
+        "OTT",
+        "India",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Video",
+        "Banner",
+        "zee",
+        "entertainment",
+        "76.4 Mn",
+        "11.43 Mn",
+        "Peak Daily Active Users",
+        "Smart TV",
+        "Zee 5",
+        "Connected TV",
+        "Interest Based Targeting",
+        "Fixed",
+        "CPM",
+        "CPI",
+        "IN",
+        "RoadBlock",
+        "CPC",
+        "zee5",
+        "Geo",
+        "CTV"
+      ],
+      "tables": [],
+      "urlSlug": "zee5-advertising",
+      "name": "Zee5",
+      "isActive": 1,
+      "mediaOptions": [
+        {
+          "_id": "5bebafc73e70e779cd04fbf9",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec 1",
+              "fields": [
+                {
+                  "key": "Device",
+                  "value": "Desktop"
+                },
+                {
+                  "key": "Width",
+                  "value": 300
+                },
+                {
+                  "key": "Height",
+                  "value": 250
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "below 100kb"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Creative Spec 2",
+              "fields": [
+                {
+                  "key": "Device",
+                  "value": "Mobile"
+                },
+                {
+                  "key": "Width",
+                  "value": 320
+                },
+                {
+                  "key": "Height",
+                  "value": 50
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".jpg"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "below 50 kb"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "68301a6b3377635bbba2be4e"
+            },
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "671f59c0b7bcb717d756e4fd"
+            },
+            {
+              "defaultValue": "Standard Banner",
+              "name": "Banner Type",
+              "type": "select",
+              "values": [
+                "Standard Banner"
+              ],
+              "difference": [],
+              "_id": "611ba10b0d462e680290cb3b"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Gender",
+                "Age",
+                "Device",
+                "Interest",
+                "Top Shows",
+                "Carrier",
+                "Language",
+                "Retargeting"
+              ],
+              "difference": [],
+              "_id": "671f59c0b7bcb717d756e4ff",
+              "showName": ""
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 2 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Gender",
+                "Age",
+                "Device",
+                "Interest",
+                "Top Shows",
+                "Carrier",
+                "Language",
+                "Retargeting"
+              ],
+              "difference": [],
+              "_id": "68062a52429e4d745062aea0"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Zee5 App - Banner Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565860818866/001cd96754c89bc9fc6ef82f105611a2.jpg",
+              "type": "image",
+              "_id": "5bebafc73e70e779cd04fbfa"
+            },
+            {
+              "name": "Zee5 App - Banner Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659953622264/image001%20%2812%29_logo.jpg",
+              "type": "image",
+              "_id": "62f0e6335853b167b1ebd99d"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time (in days)",
+              "type": "number",
+              "value": 2,
+              "_id": "61d5374357fc4d47a99f174f"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/16LurfSIwyEcXedS9hm6APZFXH2WuVPradDaEyUjpO6M/edit#gid=1080143528)",
+              "_id": "61d5374357fc4d47a99f1750"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61d5374357fc4d47a99f1751"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Daily",
+              "_id": "61d5374357fc4d47a99f1752"
+            },
+            {
+              "key": "Dimension Width X Height",
+              "type": "string",
+              "value": "[\"Mobile-320x50, 298x156(Native) Desktop- 728x90 or 970x90, 300x250\"] , [\"For Native Banners of size (298x156) & (265X149) please provide\",\"Headline: 30 characters\",\"CTA text: 20 characters\",\"Description: 20 characters\"]",
+              "_id": "61d5374357fc4d47a99f1753"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "Pixels",
+              "_id": "61d5374357fc4d47a99f1754"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "JPG",
+              "_id": "61d5374357fc4d47a99f1755"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "61d5374357fc4d47a99f1756"
+            },
+            {
+              "key": "Estimated CTR",
+              "type": "string",
+              "value": "0.3%",
+              "_id": "60c9bce6dca0aa45272dbe6b"
+            },
+            {
+              "key": "File Size",
+              "type": "string",
+              "value": "150 KB",
+              "_id": "61d5374357fc4d47a99f1758"
+            },
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Image",
+              "_id": "61d5374357fc4d47a99f1759"
+            },
+            {
+              "key": "Estimated Impressions",
+              "type": "string",
+              "value": "Interstital- 5-6Mn",
+              "_id": "5f1eddb0c3452f59532d0707"
+            },
+            {
+              "key": "Placement",
+              "type": "string",
+              "value": "App & Mobile Web",
+              "_id": "5e675baffe48896686f90765"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.127,
+              "discountedRate": 0.116,
+              "minimumBilling": 119999.91200000001
+            }
+          },
+          "lastUpdated": "2025-07-14T10:11:41.000Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "Banners Ads in Zee5 App are displayed on the homepage and will run on site as rectangular image ads in various dimensions and are shown in JPEG format.",
+          "unit": "Per Impressions"
+        },
+        {
+          "_id": "611ba10b0d462e680290cb5a",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Aspect Ratio",
+                  "value": "16:9"
+                },
+                {
+                  "key": "Container",
+                  "value": ".MP4/.mov"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "File type: H264 ,Size: PAL 640 x 480,Total bit rate (Video + Audio): 4,0 Mbit/s,Video codec: H264 High Profile ,Video frame rate: 25 fps."
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "10 MB"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Estimated CTR",
+              "value": "0.25%"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "Avoid Brand logo on top of RHS of the Video"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM",
+                "CPCV(Cost Per Complete View)"
+              ],
+              "difference": [],
+              "_id": "6116204ce57d3e075f522c2e"
+            },
+            {
+              "defaultValue": "Non Skippable",
+              "name": "Type: Skippable/Non Skippable",
+              "type": "select",
+              "values": [
+                "Non Skippable",
+                "Skippable"
+              ],
+              "difference": [],
+              "_id": "682d7326947a551c50aac9cf"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic",
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "671f41b819b868644320670b"
+            },
+            {
+              "defaultValue": "6 sec",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "6 sec",
+                "10 sec",
+                "15 sec",
+                "20 sec",
+                "30 sec",
+                "45 sec",
+                "31-60 sec",
+                "60 sec"
+              ],
+              "difference": [],
+              "_id": "6116204ce57d3e075f522c30"
+            },
+            {
+              "defaultValue": "Pre Roll/ Mid Roll",
+              "name": "Ad Placement",
+              "type": "select",
+              "values": [
+                "Pre Roll/ Mid Roll",
+                "Pre Roll",
+                "Mid Roll"
+              ],
+              "difference": [],
+              "_id": "611b5899831ec9138a1bcdab"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Gender",
+                "Age",
+                "Language",
+                "Interest",
+                "Device",
+                "Retargeting",
+                "Top Shows",
+                "Carrier",
+                "Income"
+              ],
+              "difference": [],
+              "_id": "6116204ce57d3e075f522c31"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "2 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Gender",
+                "Age",
+                "Language",
+                "Interest",
+                "Device",
+                "Top Shows",
+                "Carrier",
+                "Retargeting",
+                "Income"
+              ],
+              "difference": [],
+              "_id": "6116204ce57d3e075f522c32"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "3 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Gender",
+                "Age",
+                "Language",
+                "Interest",
+                "Device",
+                "Top Shows",
+                "Carrier",
+                "Retargeting",
+                "Income"
+              ],
+              "difference": [],
+              "_id": "6116204ce57d3e075f522c33"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Pre-Roll Video Ad",
+              "url": "9NccUAXOr8U",
+              "type": "video",
+              "_id": "631192af4f75182494bddd2c",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1662096046709/9NccUAXOr8U_thumbnail.webp"
+            },
+            {
+              "name": "Mid-Roll Video Ad",
+              "url": "0kREMcALRo8",
+              "type": "video",
+              "_id": "631192af4f75182494bddd2d",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1662096047657/0kREMcALRo8_thumbnail.webp"
+            },
+            {
+              "name": "Zee5, App - Video Advertising Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1629201053592/39b5738d4f627ec94a5dbef7b64ffbdf_logo.jpg",
+              "type": "image",
+              "_id": "611ba528a0c78a6816a9de9f"
+            },
+            {
+              "name": "Zee5, App - Video Advertising Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1629201058535/099db7bf651dbce830a4e2d893ba4eb6_logo.jpg",
+              "type": "image",
+              "_id": "611ba528a0c78a6816a9dea0"
+            },
+            {
+              "name": "Zee5, App - Video Advertising Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1629201063217/b19fa3e140e81f74d454151b3102629e_logo.jpg",
+              "type": "image",
+              "_id": "611ba528a0c78a6816a9dea1"
+            },
+            {
+              "name": "Zee5, App - Video Advertising Option 4",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1629201066551/29511f55d2de5d7f34fc46ac2310eab8_logo.jpg",
+              "type": "image",
+              "_id": "611ba528a0c78a6816a9dea2"
+            },
+            {
+              "name": "Zee5, App - Video Advertising Option 5",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1629201070649/27eb75b6c5fb250ce231f550fc3e4a3c_logo.jpg",
+              "type": "image",
+              "_id": "611ba528a0c78a6816a9dea3"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time (in days)",
+              "type": "number",
+              "value": 2,
+              "_id": "61d5374357fc4d47a99f1879"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "2 working days after campaign is live",
+              "_id": "611671a26d2798137a727550"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61d5374357fc4d47a99f187b"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Daily",
+              "_id": "61d5374357fc4d47a99f187c"
+            },
+            {
+              "key": "Dimension Width X Height",
+              "type": "string",
+              "value": "[\"File extension: .mp4 / .mov\",\"File type: H264\",\"Size: PAL 640 x 480 (16:9)\",\"Total bit rate (Video + Audio): 4,0 Mbit/s\",\"Video codec: H264 High Profile\",\"Video frame rate: 25 fps\",\"Video File Size upto 10 MB\"]",
+              "_id": "61d68cc3f7e11963b0976039"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "Aspect Ratio",
+              "_id": "61d68cc3f7e11963b097603a"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "VIideo, .mp4 format",
+              "_id": "61d5374357fc4d47a99f187e"
+            },
+            {
+              "key": "Estimated CTR",
+              "type": "string",
+              "value": "0.3%",
+              "_id": "611b5899831ec9138a1bcdc5"
+            },
+            {
+              "key": "Placement",
+              "type": "string",
+              "value": "Carousel of images will appear below the video.",
+              "_id": "61d5374357fc4d47a99f1880"
+            },
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Video",
+              "_id": "61d5374357fc4d47a99f1881"
+            },
+            {
+              "key": "Turn Around Time",
+              "type": "string",
+              "value": "2 working days",
+              "_id": "611671a26d2798137a72754f"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "61d6a84af7e11963b0976abc"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.124,
+              "discountedRate": 0.113,
+              "minimumBilling": 50000.014
+            }
+          },
+          "lastUpdated": "2025-07-14T10:11:42.793Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "Video Ads are displayed as both pre-roll video ads and mid-roll video ads on both the app and website. Pre-roll Video Ads are shown before the site content is played and have a minimum duration of 6 seconds and a maximum duration of 10 seconds. Mid-roll Video Ads are displayed within the content while it is being played and have a minimum duration of 10 seconds.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "62f0e16c5853b167b1ebd85a",
+          "name": "RoadBlock",
+          "type": "Premium Media",
+          "_template": "5d136a249094db71666ad9fa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".Jpg"
+                },
+                {
+                  "key": "Min File Size",
+                  "value": "50Kb"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "100Kb"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Estimated Views",
+              "value": "Impression - 18-20 Million"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "roadblock",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "18-20 Mn",
+              "name": "Impression",
+              "type": "select",
+              "values": [
+                "18-20 Mn"
+              ],
+              "difference": [],
+              "_id": "63d8e256e3b7561454e41b09"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo"
+              ],
+              "difference": [],
+              "_id": "68062e3e429e4d745062c83f"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Zee5 App - Roadblock Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659944432162/ZEE5%20Roadblock%201_logo.jpg",
+              "type": "image",
+              "_id": "62f0e16c5853b167b1ebd85c"
+            },
+            {
+              "name": "Zee5 App - Roadblock Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659944443743/ZEE5%20Roadblock%202_logo.jpg",
+              "type": "image",
+              "_id": "62f0e16c5853b167b1ebd85d"
+            },
+            {
+              "name": "Zee5 App - Roadblock Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659944452567/Roadblock%203_logo.jpg",
+              "type": "image",
+              "_id": "62f0e16c5853b167b1ebd85e"
+            },
+            {
+              "name": "Zee5 App - Roadblock Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659944460861/Roadblock%204_logo.jpg",
+              "type": "image",
+              "_id": "62f0e16c5853b167b1ebd85f"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Roadblock advertising is one of the most impactful ways to dominate a digital platform. With roadblock ads, your brand takes over an entire platform or its specific sections for a set duration, ensuring 100% share of voice. These ads are ideal for creating a powerful first impression, launching a product, or driving large-scale brand awareness. Whether on websites, apps, or OTT platforms, roadblock advertising guarantees maximum visibility and unmatched attention from your audience.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Roadblock Ads Cost\u00a0</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of {{name}} roadblock ads typically ranges from \u20b91.5 lakhs to \u20b950 lakhs or more. For smaller platforms or niche websites, the cost may start at \u20b91.5 lakhs for a 24-hour takeover. In contrast, premium platforms like high-traffic apps or OTT services may command rates as high as \u20b950 lakhs for the same duration, depending on their audience size and traffic volume\u200b</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">To get a tailored quote for your campaign, </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">contact The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where we ensure you get the best rates and maximize ROI for your roadblock ad campaigns.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Ads Benefits</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>100% Brand Visibility:</b> Roadblock ads give your brand exclusive attention, ensuring that no competing ads distract your audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> With total control over the platform, you can target a broad audience all at once, making it perfect for high-impact campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Boosted Brand Recall:</b> Roadblock ads create a lasting impression, especially during events, product launches, or seasonal sales.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Customizable Formats: </b>From homepage takeovers to app launch screens, roadblock ads offer creative flexibility to match your campaign goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High ROI:</b> With complete dominance of the platform, roadblock ads often yield excellent engagement and conversion rates.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Looking to dominate {{name}} with roadblock ads? Let The Media Ant help you craft and execute a campaign that stands out!</span></p>",
+            "metaTags": {
+              "title": "{{name}} Roadblock  Advertisement | {{name}} Roadblock  Ad Cost",
+              "description": "Advertise on {{name}} with affordable Roadblock  ads. Find the best {{name}} Roadblock  ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Roadblock Ads on {{name}}"
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 1918400,
+              "discountedRate": 1744000,
+              "minimumBilling": 1744000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:11:44.852Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Roadblock Ads are high-impact ads that will block all ad placements on the platforms for 24 hours. Roadblock Banner Ads will include Masthead Banners and Standard Banners. Masthead Banner Ads will run on the homepage as an Image Banner Ad or Image + Video Banner Ad having various dimensions in JPEG Format. Standard Banner Ads are image ads having various dimensions, will be displayed on the homepage, and will also run on the site in JPEG Format.",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "61c990a8c39c3141eb5b05d0",
+          "name": "Agency fee",
+          "type": "Other Media",
+          "_template": "66700b84aeb49e45d6dadc90",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1742820012801-Sample%20Report.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "agency-fee",
+          "variablePricingUnits": [],
+          "referenceArtworks": [],
+          "executionDetails": [
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "61c98a2bc39c3141eb5b025f"
+            },
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Video",
+              "_id": "61d5374357fc4d47a99f18a6"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "cardRate": null,
+              "discountedRate": null,
+              "minimumBilling": null
+            }
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          }
+        },
+        {
+          "_id": "5f1eddb0c3452f59532d070a",
+          "name": "Masthead Banner",
+          "type": "Premium Media",
+          "_template": "5a7046525f23a7106983d09e",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec 1",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "100Kb"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://dl.themediaant.com/drive/63d8db04e3b7561454e41270)"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "name": "Creative Spec 2",
+              "fields": [
+                {
+                  "key": "Container",
+                  "value": ".MP4"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "5Mb"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Restrictions",
+              "value": "#avoid any brand logo placement on the top left side of Masthead creatives"
+            },
+            {
+              "key": "Estimated Views",
+              "value": "Impression - 3.5 -4 Mn"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "masthead-banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "3.5-4 Mn",
+              "name": "Impression",
+              "type": "select",
+              "values": [
+                "3.5-4 Mn"
+              ],
+              "difference": [],
+              "_id": "63d8e256e3b7561454e41b2f"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Zee5 App - Masthead Banner Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1595858275183/42%20PM_logo.png",
+              "type": "image",
+              "_id": "5f1eddb0c3452f59532d070f"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time (in days)",
+              "type": "number",
+              "value": 2,
+              "_id": "61d5374357fc4d47a99f1777"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/16LurfSIwyEcXedS9hm6APZFXH2WuVPradDaEyUjpO6M/edit#gid=1080143528)",
+              "_id": "61d5374357fc4d47a99f1778"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61d5374357fc4d47a99f1779"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Daily",
+              "_id": "61d5374357fc4d47a99f177a"
+            },
+            {
+              "key": "Dimension Width X Height",
+              "type": "string",
+              "value": "[\"APP & M-WEB: 320px X 120px\",\"DESKTOP: 970px X 140px\"]",
+              "_id": "61d5374357fc4d47a99f177b"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "Pixels",
+              "_id": "61d5374357fc4d47a99f177c"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": ".JPG",
+              "_id": "61d5374357fc4d47a99f177d"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "61d5374357fc4d47a99f177e"
+            },
+            {
+              "key": "File Size",
+              "type": "string",
+              "value": "150 KB",
+              "_id": "61d5374357fc4d47a99f177f"
+            },
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Image",
+              "_id": "61d5374357fc4d47a99f1780"
+            },
+            {
+              "key": "Estimated Impressions",
+              "type": "string",
+              "value": "4-5Mn",
+              "_id": "5f1eddb0c3452f59532d070c"
+            },
+            {
+              "key": "Placement",
+              "type": "string",
+              "value": "App, M-web, Desktop",
+              "_id": "5f1eddb0c3452f59532d070d"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<p dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Masthead-Banner Advertising</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Masthead-banner advertising is one of the most eye-catching and high-impact ad formats available. These banners typically appear at the top of a webpage, instantly grabbing the user\u2019s attention when they visit a site. They\u2019re large, visually striking, and perfect for creating immediate brand awareness. Whether you\u2019re launching a new product, promoting a special offer, or simply aiming to boost your brand\u2019s visibility, a masthead-banner ad can help you reach your target audience in a bold and impactful way. With this prime real estate on the page, your ad is hard to miss and ensures that your message stands out.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Masthead-Banner Ads Cost</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">When it comes to masthead-banner ads, the cost can vary quite a bit based on the platform, how long you want the campaign to run, and the specific audience you're aiming to target. On average, you might be looking at anywhere between \u20b91 lakh to \u20b910 lakhs for a 24-hour campaign. For smaller websites or niche platforms, you might find the rates starting around \u20b91 lakh, but if you're advertising on popular, high-traffic sites, especially those catering to a larger, more diverse audience, the price can easily go up to \u20b910 lakhs or more. This is part of the broader world of </span><a href=\"https://www.themediaant.com/digital\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">online advertising in India</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where factors like ad placement, design, and your targeted demographic can influence the final cost. If you're unsure about the best approach or need something that fits your brand\u2019s specific needs, The Media Ant is here to provide you with a personalized quote, ensuring you get the best value and reach for your campaign.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Masthead-Banner Ads Benefits</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Masthead-banner ads come with several powerful benefits:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Maximum Visibility:</b> </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Positioned at the top of a page, masthead ads have prime visibility. They\u2019re impossible to ignore, making them perfect for big announcements or brand awareness campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>These large, prominent ads tend to attract more attention, leading to higher engagement rates. Users are more likely to notice and interact with your brand.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Creative Flexibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Masthead banners offer great creative freedom. Whether you choose an image, video, or animation, the format allows for vibrant, interactive, and engaging visuals that align with your campaign\u2019s goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Brand Recognition:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> The striking position and format of masthead ads help build strong brand recall. Users who see your ad regularly will start associating your brand with quality and visibility.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Wide Reach:</b> </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Masthead-banner ads on popular platforms can help you reach a broad audience, increasing your brand\u2019s exposure to new potential customers.<span id=\"selectionBoundary_1732698955532_9807324802298873\" class=\"rangySelectionBoundary\">&#65279;</span></span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">If you're looking to take your advertising game to the next level, Masthead-banner ads on high-traffic websites are an excellent option. </span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> is here to help you create and manage a campaign that\u2019s tailored to your brand\u2019s needs and delivers the best results. Get in touch with us today, and let\u2019s get started!</span></p>"
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 639100,
+              "discountedRate": 581000,
+              "minimumBilling": 581000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:11:46.994Z",
+          "description": "Masthead Banners are displayed on the top of the platform's homepage for a total of 24 hours. Masthead Banners can be showcased on both the app and website of the platform in different dimensions and can be shown as either fullscreen video ads or image ads in JPEG Format.",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "68230f4565c8f5f7fb418db1",
+          "name": "Connected TV",
+          "type": "Popular Media",
+          "_template": "6731d6b20a7b81c5635ea49c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "connected-tv",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Video",
+              "name": "Ad Format",
+              "type": "select",
+              "values": [
+                "Video"
+              ],
+              "difference": [],
+              "_id": "682313c065c8f5f7fb41abc4"
+            },
+            {
+              "defaultValue": "CPM(Cost Per Impression)",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM(Cost Per Impression)"
+              ],
+              "difference": [],
+              "_id": "682313c065c8f5f7fb41abc5"
+            },
+            {
+              "defaultValue": "Non Skippable",
+              "name": "Type: Skippable/Non Skippable",
+              "type": "select",
+              "values": [
+                "Non Skippable",
+                "Skippable"
+              ],
+              "difference": [],
+              "_id": "682313c065c8f5f7fb41abc6"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic",
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "682313c065c8f5f7fb41abc7"
+            },
+            {
+              "defaultValue": "6 Sec",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "6 Sec",
+                "10 Sec",
+                "15 Sec",
+                "20 Sec",
+                "30 Sec",
+                "45 Sec",
+                "60 Sec",
+                "31-60 Sec"
+              ],
+              "difference": [],
+              "_id": "682313c065c8f5f7fb41abc8"
+            },
+            {
+              "defaultValue": "Pre Roll/ Mid Roll",
+              "name": "Ad Placement",
+              "type": "select",
+              "values": [
+                "Pre Roll/ Mid Roll",
+                "Pre Roll",
+                "Mid Roll"
+              ],
+              "difference": [],
+              "_id": "682313c065c8f5f7fb41abc9"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo"
+              ],
+              "difference": [],
+              "_id": "682313c065c8f5f7fb41abca"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1747128051472/RI_logo.jpg",
+              "type": "image",
+              "_id": "682313c065c8f5f7fb41abcb"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Connected TV Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Connected TV (CTV) advertising is a game-changer for brands looking to engage with today\u2019s streaming-savvy audiences. People are moving away from traditional cable and flocking to OTT platforms like Netflix, Amazon Prime Video, Disney+, and more. This gives you an incredible opportunity to advertise directly on their screens, in an environment where viewers are already engaged and watching content they love. Whether you're looking to boost brand awareness or drive a specific call-to-action, Connected TV ads offer a unique way to reach your audience in a more dynamic and immersive way.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Connected TV Ads Cost\u00a0</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">So, how much does it cost to advertise on {{name}} Connected TV platforms? Well, the pricing can vary, but generally, it ranges from \u20b92 lakhs for smaller, niche streaming platforms to \u20b920 lakhs or more for premium services with massive reach, like Netflix or Amazon Prime. Of course, the cost depends on the platform's audience size, the duration of your campaign, and the type of ad format you're going for\u2014whether it's a full-screen video ad, interactive content, or something else.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">If you're wondering exactly how much your campaign would cost, don\u2019t worry! The Media Ant can work with you to create a custom quote tailored to your campaign goals, ensuring you get the best bang for your buck.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Connected TV Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">There are so many reasons why advertising on Connected TV is worth it. Here are some of the big ones:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With more people cutting the cord, streaming platforms now have a huge, diverse audience. So, you\u2019re not just getting eyeballs, you're getting relevant eyeballs!</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Engaged Viewers:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> People watching on CTV are really engaged\u2014after all, they\u2019re choosing what to watch, when to watch it, and often even watching ads. This makes them more receptive to your message.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Targeting Power:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> CTV offers fantastic targeting options, from demographics to viewing habits, so you can ensure your ads are being shown to the right people at the right time.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Immersive Experience:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Ads on large screens have a bigger impact, and with the interactive elements that CTV offers, your brand can engage the viewer in ways traditional TV just can't match.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Higher ROI:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Because the audience is highly engaged and your targeting is spot on, CTV ads typically offer higher conversion rates, which means you get more value for your investment.</span></p></li></ul><p><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">If you're ready to tap into the power of {{name}} Connected TV advertising,</span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The Media Ant</span></a><font color=\"#1155cc\"><u>\u00a0</u></font><span style=\"background-color: transparent;font-size: 11pt;\">is here to guide you through the process. We\u2019ll help you set up your campaign, choose the right platforms, and ensure you get the best possible results. Get in touch with us, and let\u2019s create something impactful together!</span></p>"
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.351,
+              "discountedRate": 0.319,
+              "minimumBilling": 49999.741
+            }
+          },
+          "lastUpdated": "2025-07-14T10:11:48.731Z",
+          "description": "Connected TV advertising, or CTV advertising, allows brands to reach their audience on smart TVs and OTT devices.",
+          "unit": "Per Impression"
+        }
+      ],
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 100000000,
+          "formatted_value": "100M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: https://zee5adworld.com/"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "CPCV",
+            "Fixed"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Self and Managed"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "OTT",
+            "Entertainment",
+            "Performance Marketing",
+            "Top 5 Video Platforms"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>Zee5 App is an on-demand video streaming app that Zee Entertainment Enterprise runs. Being an OTT platform watched by a large crowd, Zee5 App boosts visibility and improves brand awareness. Zee5 Ads engage potential customers driving sales and targeting people who are watching the programs on the app. Zee Ads displays ads along with their content to deliver a high impact.</p>",
+              "_id": "6361f53ba74d0415f0852581",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p>Zee5 features content in over 12 languages and some popular shows include Kumkum Bhagya, Kundali Bhagya, Meet, and more.\u00a0<strong>Zee5 Advertising</strong> is a great way to reach your target audience and grow your customer base. Zee5 Advertisement options include video ads, banner ads, masthead banner ads, and more.\u00a0</p><p>Through <strong>Zee5 Advertising</strong>, companies can grow their customer base and up their advertising game.\u00a0<strong>Looking to advertise on Zee5? </strong><a href=\"https://www.themediaant.com/digital/zee5-app-advertising\" target=\"_blank\"><strong>Get the Best Rates to Advertise on Zee5 App</strong></a></p><h2><strong>Zee5 Ads Options</strong></h2><p>There are two types of Zee5 ads options available to advertise on the Zee5 app:</p><p><strong>Display Ads</strong></p><p>Display ads are a type of visual advertisement that uses images, video, animations, and music. Display ads are banner ads that come in a variety of sizes. The most often used sizes are 300*250 and 728*90.</p><p>Display advertising is an excellent technique for building brand recognition through generic messages. It is also an excellent method for firms wishing to reconnect with previous website visitors via retargeting.</p><p><strong>Video Ads</strong></p><p>Video ads with their visual and audio features are an excellent medium to educate and enlighten the audience about your company. It also provides businesses with the potential to tell a story in a short length of time. People are claimed to recall 95% of a message when watching a video and 10% when reading text.</p><p>ZEE5 Advertisement campaigns are displayed on both the website and app of the popular video streaming platform, Zee5. Some available Zee5 Advertisement options include video ads, banner ads, masthead banner ads, and more.\u00a0</p><p>Being run by Zee Entertainment Enterprises, Zee5 offers targeted advertising to reach the right audience. Companies looking to increase their brand awareness and improve their consumer reach through Zee5 Advertisement.</p>",
+              "_id": "6360f796a83d9716037ab02f",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>Zee5 App Advertisement Rates</strong></h2><p><span>We aim to provide you with the </span><strong>best rates for digital advertising on Zee5</strong><span>. You can check out discounted </span><strong>Zee5 app Advertisement Rates</strong> <span>on the official website of The Media Ant. With various options for advertisements, including video ads, banner ads, and masthead banner ads, there are many ways you can take advantage of this service.</span></p><h3><strong>Cost to Advertise on Zee5\u00a0</strong></h3><p><strong>The cost to advertise on Zee5 </strong><strong>\u00a0</strong><span>may vary depending on the media ad option the advertiser chooses. Each Zee5 Ads option will include various options like banner ads, video ads, masthead banner ads, CTV ads, and more. </span><span>If you are looking for the </span><span>best agency to advertise</span><span> on Zee5, </span><a href=\"https://www.themediaant.com/\"><span>The Media Ant</span></a><span> is the right choice.</span></p><p><strong>Do you want to know more about </strong><strong>Zee5 app Advertisement Rates</strong><strong>? Check out The Media Ant for their latest rates!</strong></p>",
+              "_id": "6360f796a83d9716037ab030",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>Zee5 Advertising Agency</strong></h2><p><span>With a presence across top Indian cities like Bangalore, Mumbai, and Delhi, </span><a href=\"https://themediaant.com/\"><span>The Media Ant</span></a><span> ensures you a one-stop solution for all your digital advertising needs. The Media Ant is one of India\u2019s leading digital advertising agencies that help you with Zee5 Ads.</span></p><p><span>Our in-house team ensures to provide you with the best advertising plans in India and monitors them to ensure flawless execution and the best performance. We help you plan, buy, execute and monitor all your </span><a href=\"https://www.themediaant.com/ad-campaign-brief\"><span>digital advertising campaigns</span></a><span> across the country.\u00a0</span></p><p><span>Our best rates for advertising on the digital platform are available online on our website. The Media Ant also measures campaign engagement and provides you with the best rates possible in digital advertising. Get the best rates to place your </span><a href=\"https://www.themediaant.com/digital\"><span>ad on any digital platform</span></a><span> on The Media Ant.</span></p><p><span>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the best rates to advertise your brand on various digital platforms in The Media Ant's digital advertising planning tools.\u00a0</span></p>",
+              "_id": "6360f796a83d9716037ab031",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>FAQs on Zee5 Advertising</strong></h3><h4><strong>1) Why should you Advertise in Zee5?</strong></h4><p>Zee5 has over 31.1M monthly active users as a sought-after OTT platform, making it one of India\u2019s leading digital video destinations. Catering to a large-scale audience Zee5 Advertising will target people from various backgrounds, ages, sex, and languages.</p><p>Through ad targeting, Zee5 Ads creates user-friendly advertisements that will help reach the right audiences. Through ad creation, innovative ads, interactive ads, and more Zee5 Advertising plays advertisements along with good quality content.\u00a0</p><p>Being a go-to OTT platform, Zee5 ads will reach the target audience demographics and holds substantial precedence in advertising. Some top past advertisers for Zee5 include Vivo, Colgate, Flipkart, Dabur, Fortune, and more.</p><h4><strong>2) Who is the target audience for Zee5 advertising?</strong></h4><p>Most of <strong>Zee5 Ads' </strong>target audience includes people looking for easy access to entertainment, and who do not have the leisure time to follow traditional TV.</p><p>The target audience for Zee5 Ads includes a varied group of people, some include:</p><ul><li>Zee5 App Advertisement will have 76% of males and 24% of females.\u00a0</li><li>Zee5 Website Advertisements will have 64% males and 36% females.\u00a0</li><li>With 47% of the audience being aged 25 - 34 for Zee5 App Advertisement and 40.46% audience in Zee5 Website Advertisements ing aged 18 - 24 years.\u00a0</li></ul><h4><strong>3) How you can Advertise in Zee5?</strong></h4><p>Brands can complete Zee5 Advertising by visiting the official website of The Media Ant. Companies can choose their media ad options by logging into the website, selecting their required ad option, and customizing it in the bag.\u00a0</p><p>Having a solid fanbase, advertising on Zee5 will provide brands and companies with a mass target audience. With a wide viewership, Zee5 Ads is suitable for most companies and brands looking to launch new products, revamp their brand image and increase their brand awareness.</p><h4><strong>4) How do I run ads on Zee5 app?</strong></h4><p>The Media Ant is one of India\u2019s leading digital advertising agencies that help you with Zee5 Ads. With a presence across top Indian cities like Bangalore, Mumbai, and Delhi, <a href=\"https://themediaant.com/\">The Media Ant</a> ensures you a one-stop solution for all your digital advertising needs.\u00a0</p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the best rates to advertise your brand on various digital platforms in The Media Ant's digital advertising planning tools.\u00a0</p><p>You can contact us through , Phone, or Email to advertise on Zee5. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\">Contact Us</a> section of our website.</p>",
+              "_id": "6360f796a83d9716037ab032",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "620dea60b3c03675203368c5",
+          "heading": ""
+        }
+      ],
+      "website": "",
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5aa66e295ef0eb320b8f5261/1751006663241/logo_logo.png",
+      "views": 18560,
+      "toolName": "digital",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Giva",
+              "hyperLink": ""
+            },
+            {
+              "value": "Clovia",
+              "hyperLink": ""
+            },
+            {
+              "value": "Orange Health",
+              "hyperLink": ""
+            },
+            {
+              "value": "OctaFX",
+              "hyperLink": ""
+            },
+            {
+              "value": "View All",
+              "hyperLink": "https://dl.themediaant.com/drive/62ecfe35969445679cb98de6"
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Wazirx(View)",
+              "hyperLink": "https://dl.themediaant.com/drive/62ed043f5853b167b1ebb360"
+            },
+            {
+              "value": "Maybelline NewYork(View)",
+              "hyperLink": "https://dl.themediaant.com/drive/62f496af793a5347d377a5ad"
+            },
+            {
+              "value": "Fresh To Home(View)",
+              "hyperLink": "https://dl.themediaant.com/drive/62f496c4915f5947be7c491d"
+            },
+            {
+              "value": "Swiggy(View)",
+              "hyperLink": "https://dl.themediaant.com/drive/62f496a5915f5947be7c491c"
+            },
+            {
+              "value": "View All",
+              "hyperLink": "https://dl.themediaant.com/drive/6322cef7dcacb938a9060969"
+            }
+          ],
+          "title": "Case Studies"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "MOAT(View)",
+              "hyperLink": "https://www.moat.com/"
+            },
+            {
+              "value": "Nielsen(View)",
+              "hyperLink": "https://global.nielsen.com/global/en/"
+            },
+            {
+              "value": "Sizmek(View)",
+              "hyperLink": "https://www.sizmek.com/privacy-policy/"
+            },
+            {
+              "value": "AppsFlyer(View)",
+              "hyperLink": "https://www.appsflyer.com/"
+            }
+          ],
+          "title": "Third Party Trackers"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Lakshmi Nivasan",
+              "hyperLink": ""
+            },
+            {
+              "value": "Ninaithen Vandhai",
+              "hyperLink": ""
+            },
+            {
+              "value": "Navri Mile Hitleria",
+              "hyperLink": ""
+            },
+            {
+              "value": "Punha Kartavya Ahe",
+              "hyperLink": ""
+            },
+            {
+              "value": "Valsalyam",
+              "hyperLink": ""
+            },
+            {
+              "value": "Jogomaya",
+              "hyperLink": ""
+            },
+            {
+              "value": "Main Hoon Sath Tere",
+              "hyperLink": ""
+            },
+            {
+              "value": "Heer Tey Tedhi Kheer",
+              "hyperLink": ""
+            },
+            {
+              "value": "Shivika",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Top and New Shows"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 52,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 48,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "18-24",
+                  "value": 44
+                },
+                {
+                  "name": "25-34",
+                  "value": 37
+                },
+                {
+                  "name": "35+",
+                  "value": 19
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in%",
+              "stats": [
+                {
+                  "name": "Bangalore",
+                  "value": 9
+                },
+                {
+                  "name": "Delhi",
+                  "value": 6
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 6
+                },
+                {
+                  "name": "Chennai",
+                  "value": 4
+                },
+                {
+                  "name": "Mumbai",
+                  "value": 4
+                },
+                {
+                  "name": "Ahmedabad",
+                  "value": 2
+                },
+                {
+                  "name": "Kochi",
+                  "value": 2
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 2
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "City Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Maharashtra",
+                  "value": 14
+                },
+                {
+                  "name": "Karnataka",
+                  "value": 13
+                },
+                {
+                  "name": "Telangana",
+                  "value": 12
+                },
+                {
+                  "name": "Tamil Nadu",
+                  "value": 8
+                },
+                {
+                  "name": "West Bengal",
+                  "value": 7
+                },
+                {
+                  "name": "Gujarat",
+                  "value": 4
+                },
+                {
+                  "name": "Kerala",
+                  "value": 4
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "State Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "States in%",
+              "stats": [
+                {
+                  "name": "Andhra Pradesh",
+                  "value": 12
+                },
+                {
+                  "name": "Uttar Pradesh",
+                  "value": 10
+                },
+                {
+                  "name": "Bihar",
+                  "value": 4
+                },
+                {
+                  "name": "Madhya Pradesh",
+                  "value": 3
+                },
+                {
+                  "name": "Rajasthan",
+                  "value": 3
+                },
+                {
+                  "name": "Haryana",
+                  "value": 3
+                },
+                {
+                  "name": "Odisha",
+                  "value": 2
+                },
+                {
+                  "name": "Punjab",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "heading": "Cities in%",
+              "stats": [
+                {
+                  "name": "Pune",
+                  "value": 4
+                },
+                {
+                  "name": "Lucknow",
+                  "value": 3
+                },
+                {
+                  "name": "Coimbatore",
+                  "value": 3
+                },
+                {
+                  "name": "Nagpur",
+                  "value": 3
+                },
+                {
+                  "name": "Patna",
+                  "value": 3
+                },
+                {
+                  "name": "Indore",
+                  "value": 2
+                },
+                {
+                  "name": "Jaipur",
+                  "value": 2
+                },
+                {
+                  "name": "Agra",
+                  "value": 2
+                },
+                {
+                  "name": "Bhubaneswar",
+                  "value": 1
+                },
+                {
+                  "name": "Chandigarh",
+                  "value": 1
+                },
+                {
+                  "name": "Durgapur",
+                  "value": 1
+                },
+                {
+                  "name": "Guwahati",
+                  "value": 1
+                },
+                {
+                  "name": "Ludhiana",
+                  "value": 1
+                },
+                {
+                  "name": "Madurai",
+                  "value": 1
+                },
+                {
+                  "name": "Mysuru",
+                  "value": 1
+                },
+                {
+                  "name": "Panipat",
+                  "value": 1
+                },
+                {
+                  "name": "Siliguri",
+                  "value": 1
+                },
+                {
+                  "name": "Sonipat",
+                  "value": 1
+                },
+                {
+                  "name": "Surat",
+                  "value": 1
+                },
+                {
+                  "name": "Tiruchirappalli",
+                  "value": 1
+                },
+                {
+                  "name": "Visakhapatnam",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Other Area Covered"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 15
+                },
+                {
+                  "name": "Mid",
+                  "value": 30
+                },
+                {
+                  "name": "Low",
+                  "value": 55
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Income Level Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Hindi",
+                  "value": 55
+                },
+                {
+                  "name": "Telugu",
+                  "value": 11
+                },
+                {
+                  "name": "Marathi",
+                  "value": 9
+                },
+                {
+                  "name": "Kannada",
+                  "value": 8
+                },
+                {
+                  "name": "Tamil",
+                  "value": 7
+                },
+                {
+                  "name": "Bengali",
+                  "value": 5
+                },
+                {
+                  "name": "Malayalam",
+                  "value": 4
+                },
+                {
+                  "name": "Others",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Language Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "0-10K",
+                  "value": 39
+                },
+                {
+                  "name": "10-25K",
+                  "value": 40
+                },
+                {
+                  "name": "25K+",
+                  "value": 21
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Device Cost"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "App+Web",
+                  "value": 81
+                },
+                {
+                  "name": "CTV",
+                  "value": 12
+                },
+                {
+                  "name": "Kaios",
+                  "value": 7
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Device Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "News",
+                  "value": 11
+                },
+                {
+                  "name": "Non-Fiction",
+                  "value": 9
+                },
+                {
+                  "name": "News",
+                  "value": 5
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Content Genre - Male"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Fiction",
+                  "value": 28
+                },
+                {
+                  "name": "Comedy",
+                  "value": 7
+                },
+                {
+                  "name": "Lifestyle & Kids",
+                  "value": 4
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Content Genre - Female"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Shoppers",
+                  "value": 77
+                },
+                {
+                  "name": "News Junkies",
+                  "value": 76
+                },
+                {
+                  "name": "Learning & Education",
+                  "value": 73
+                },
+                {
+                  "name": "E- Wallets",
+                  "value": 69
+                },
+                {
+                  "name": "Food/Grocery/Fresh Produce",
+                  "value": 40
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Online Behaviour"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Consumer Durables",
+                  "value": 86
+                },
+                {
+                  "name": "Gaming Enthusiasts",
+                  "value": 71
+                },
+                {
+                  "name": "Avid Investors (Finance)",
+                  "value": 67
+                },
+                {
+                  "name": "Sports & Fitness Lovers",
+                  "value": 49
+                },
+                {
+                  "name": "Auto Enthusiasts",
+                  "value": 37
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Online Behaviour - Male"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Fashion & Beauty Lovers",
+                  "value": 59
+                },
+                {
+                  "name": "Food & Beverages",
+                  "value": 53
+                },
+                {
+                  "name": "Health & Wellness",
+                  "value": 43
+                },
+                {
+                  "name": "Home Furnishing",
+                  "value": 38
+                },
+                {
+                  "name": "Family & Celebrating Life",
+                  "value": 31
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Online Behaviour - Female"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Online Groceries",
+                  "value": 51
+                },
+                {
+                  "name": "News",
+                  "value": 46
+                },
+                {
+                  "name": "Finance/ Investing",
+                  "value": 42
+                },
+                {
+                  "name": "Gaming",
+                  "value": 41
+                },
+                {
+                  "name": "Music Apps",
+                  "value": 36
+                },
+                {
+                  "name": "Fitness Apps",
+                  "value": 34
+                },
+                {
+                  "name": "Food Delivery Apps",
+                  "value": 27
+                },
+                {
+                  "name": "Travel Enthusiasts",
+                  "value": 26
+                },
+                {
+                  "name": "Fashion Apps",
+                  "value": 25
+                },
+                {
+                  "name": "Job Apps",
+                  "value": 24
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Other Profiling"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "4G Network",
+                  "value": 56
+                },
+                {
+                  "name": "Wi-Fi Network",
+                  "value": 42
+                },
+                {
+                  "name": "2G/3G Network",
+                  "value": 2
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Connectivity"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in Hours",
+              "stats": [
+                {
+                  "name": "Per Month",
+                  "value": 15
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Time Spent - CTV"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/zee5-advertising/media-kit-zee5+media+kit.pdf",
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "OTT",
+      "content": "<p>Offering a variety of Indian TV shows and movies, Zee5 is a popular video streaming platform that is famous for a wide range of content in approx 12 languages. Zee5 uses engaging content to capture the attention of majorly Hindi-speaking users and improve visibility and awareness among them. With a Zee5 association, brands will be able to reach a larger user base through targeted ads.\u00a0</p>",
+      "relatedMedias": [
+        {
+          "_id": "5666da978ead0e497d8b457b",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5666da978ead0e497d8b457b/1739876101088/logo_logo.png",
+          "name": "JioHotstar",
+          "urlSlug": "jiohotstar-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "58abc5d0c1bdeb016b218619",
+          "urlSlug": "youtube-advertising",
+          "name": "YouTube",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58abc5d0c1bdeb016b218619/1720163671135/youtube%204_logo.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "58aabb1dc1bdeb016b217dbf",
+          "urlSlug": "facebook-advertising",
+          "name": "Facebook",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58aabb1dc1bdeb016b217dbf/1719989131998/Untitled%20design%20%2826%29_logo.png",
+          "toolName": "digital"
+        }
+      ],
+      "title": "Zee5 Advertising Cost",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "Zee5 Advertising Cost | Zee5 Ads | Advertise On Zee5",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Zee5 at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Zee5 ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

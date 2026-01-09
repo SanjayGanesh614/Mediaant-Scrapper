@@ -1,0 +1,1224 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55b7d85b8ead0e48288b466c",
+      "artWorkFormats": [
+        "PDF",
+        "TIFF",
+        "AI",
+        "PSD"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "North India",
+          "state": "Delhi NCR",
+          "city": "Delhi"
+        },
+        {
+          "country": "India",
+          "region": "North India",
+          "state": "Punjab",
+          "city": "Chandigarh"
+        },
+        {
+          "country": "India",
+          "region": "North India",
+          "state": "Punjab",
+          "city": "Ludhiana"
+        },
+        {
+          "country": "India",
+          "region": "West India",
+          "state": "Maharashtra",
+          "city": "Mumbai"
+        },
+        {
+          "country": "India",
+          "region": "West India",
+          "state": "Maharashtra",
+          "city": "Pune"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "magazine",
+        "magazines",
+        "advertise",
+        "advertising",
+        "advertisement",
+        "rate",
+        "price",
+        "cost",
+        "brunch",
+        "brunch magazine",
+        "english",
+        "weekly",
+        "rs. 100",
+        "adult",
+        "b2c",
+        "all india",
+        "Fashion and Lifestyle",
+        "Adult",
+        "B2C",
+        "Brunch",
+        "English",
+        "Weekly",
+        "Rs. 100",
+        "India",
+        "All India",
+        "full page",
+        "half page",
+        "inside front cover",
+        "inside back cover",
+        "back cover",
+        "double spread",
+        "vertical strip",
+        "horizontal strip",
+        "false cover",
+        "HT Brunch",
+        "Hindustan Times Brunch",
+        "HT Brunch Delhi",
+        "North India",
+        "Delhi NCR",
+        "West India",
+        "Maharashtra",
+        "Mumbai",
+        "East India",
+        "West Bengal",
+        "Kolkata",
+        "Back Cover",
+        "Inside Back Cover",
+        "Inside Front Cover",
+        "False Cover",
+        "Double Spread",
+        "Half Page",
+        "Full Page",
+        "Vertical Strip",
+        "Horizontal Strip",
+        "0",
+        "Cover Page",
+        "Quarter Page",
+        "HINDUSTAN TIMES HT BRUNCH CHANDIGARH",
+        "west India",
+        "HTbrunch",
+        "HT",
+        "Delhi",
+        "Punjab",
+        "Chandigarh",
+        "Ludhiana",
+        "Pune",
+        "entertainment fashion and lifestyle",
+        262,
+        "Lifestyle",
+        "DL",
+        "IN",
+        262
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.amazonaws.com/medias/55b7d85b8ead0e48288b466c/1565800660712/b750e5012a8d9108240323ad29f0b6e7.png",
+      "thumbnail": "/images/medias/55b7d85b8ead0e48288b466c/55b7d85b8ead0e48288b466c_thumbnail.jpg",
+      "imageUrl": "/images/medias/55b7d85b8ead0e48288b466c/55b7d85b8ead0e48288b466c_main.jpg",
+      "views": 21497,
+      "name": "HT Brunch",
+      "urlSlug": "ht-brunch-magazine-advertising",
+      "attributes": [
+        {
+          "showName": "Circulation",
+          "value": 1750000,
+          "formatted_value": "1.8M",
+          "icon": "AccountGroupOutline"
+        },
+        {
+          "showName": "Frequency",
+          "value": "Weekly",
+          "icon": "CalendarClock"
+        },
+        {
+          "showName": "Language",
+          "value": "English",
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Cover Price",
+          "value": 100,
+          "formatted_value": 100
+        },
+        {
+          "showName": "Readership",
+          "value": 5250000,
+          "formatted_value": "5.3M"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Lifestyle"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "digital": "Yes",
+      "timeline": {
+        "onShelfDate": "Every Sunday",
+        "bookingDeadline": "2 Weeks Prior To The Publication Date",
+        "artWorkSubmission": "1 Week Prior To The Publication Date"
+      },
+      "uniqueId": 262,
+      "mediaOptions": [
+        {
+          "_id": "5a784b618adcdb682d04d6ad",
+          "name": "Full Page",
+          "type": "Popular Media",
+          "_template": "5989506c8ead0ed1148b4568",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "full-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Regular"
+              ],
+              "_id": "5d1c47162d93317c31043cbc",
+              "difference": [],
+              "type": "select",
+              "name": "Position/Ad Type",
+              "defaultValue": "Regular"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Full Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393486861/Full-Page.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260984"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5f7e905f1774985907257e47",
+              "key": "Dimension",
+              "value": [
+                "Bleed - 23.1 x 30.7"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5f7e905f1774985907257e48",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5f7e905f1774985907257e49",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 1500000,
+              "discountedRate": 450000,
+              "minimumBilling": 450000
+            }
+          },
+          "lastUpdated": "2021-03-03T06:50:56.414Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393486860/fullPage.png",
+          "description": "Full Page covers the entire page of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Bleed - 23.1 x 30.7"
+        },
+        {
+          "_id": "5a784b618adcdb682d04d6a1",
+          "name": "Cover Page",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4567",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "cover-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Back Cover",
+                "Inside Back Cover",
+                "Inside Front Cover",
+                "False Cover"
+              ],
+              "_id": "5d1c47162d93317c31043cb7",
+              "difference": [],
+              "type": "select",
+              "name": "Position",
+              "defaultValue": "Back Cover"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Cover Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393483965/eb1e7e1b45faf0b5a6b60623799eea67.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260983"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5f7e905f1774985907257e58",
+              "key": "Dimension",
+              "value": [
+                "Back Cover - Bleed - 23.1 x 30.7",
+                "Inside Back Cover - Bleed - 23.1 x 30.7",
+                "Inside Front Cover - Bleed - 23.1 x 30.7",
+                "False Cover - Bleed - 22.6 x 29.7"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5f7e905f1774985907257e59",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5f7e905f1774985907257e5a",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2000000,
+              "discountedRate": 750000,
+              "minimumBilling": 750000
+            }
+          },
+          "lastUpdated": "2021-03-03T06:50:56.414Z",
+          "description": "Ad is placed on the Inside Front Cover on the left hand side, Inside Back Cover on the right hand side and Back Cover of the Magazine.",
+          "unit": "Per Insert",
+          "dimension": "Back Cover - Bleed - 23.1 x 30.7,Inside Back Cover - Bleed - 23.1 x 30.7,Inside Front Cover - Bleed - 23.1 x 30.7,False Cover - Bleed - 22.6 x 29.7"
+        },
+        {
+          "_id": "5a784b618adcdb682d04d69e",
+          "name": "Double Spread",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4569",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "double-spread",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Regular"
+              ],
+              "_id": "5d1c47162d93317c31043ca9",
+              "difference": [],
+              "type": "select",
+              "name": "Position",
+              "defaultValue": "Regular"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Double Spread",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393480995/eec7a373a6b03d9fd45f8727589461eb.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260985"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5f7e905f1774985907257e60",
+              "key": "Dimension",
+              "value": [
+                "Regular - Bleed - 46.2 x 30.7",
+                "Center Page - Bleed - 46.2 x 30.7"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5f7e905f1774985907257e61",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5f7e905f1774985907257e62",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2760000,
+              "discountedRate": 850000,
+              "minimumBilling": 850000
+            }
+          },
+          "lastUpdated": "2021-03-03T06:50:56.414Z",
+          "description": "A Double Spread Ad spreads on two pages of the magazine. A Central Double Spread Ad is placed in the two middle pages of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Regular - Bleed - 46.2 x 30.7,Center Page - Bleed - 46.2 x 30.7"
+        },
+        {
+          "_id": "5a784b618adcdb682d04d698",
+          "name": "Quarter Page",
+          "type": "Other Media",
+          "_template": "5989506d8ead0ed1148b456d",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "quarter-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Horizontal",
+                "Vertical"
+              ],
+              "_id": "5d1c47162d93317c31043ca4",
+              "difference": [],
+              "type": "select",
+              "name": "Placement",
+              "defaultValue": "Horizontal"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Quarter Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393478390/Quarter-Page.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260989"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 560000,
+              "discountedRate": 230000,
+              "minimumBilling": 230000
+            }
+          },
+          "lastUpdated": "2021-03-03T06:50:56.414Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393478390/quarterPage.png",
+          "description": "It covers quarter page of the magazine.",
+          "unit": "Per Insert"
+        },
+        {
+          "_id": "5f7e90e9cf04b65917a412a5",
+          "name": "Half Page",
+          "type": "Popular Media",
+          "_template": "5989506d8ead0ed1148b456c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "half-page",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Half Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393480989/Half-Page.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260988"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 600000,
+              "discountedRate": 280000,
+              "minimumBilling": 280000
+            }
+          },
+          "lastUpdated": "2021-03-03T06:50:56.414Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393480989/halfPage.png",
+          "description": "It covers half page of the magazine",
+          "unit": "Per Insert"
+        }
+      ],
+      "about": "HT Brunch Magazine advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to 5250000 readers. Place your ad in the hands of the most valuable audience of HT Brunch. With the circulation of over 1750000 HT Brunch Magazine offers a unique opportunity to advertise to its most frequent and valuable customers. As HT Brunch Magazine carries limited advertisements, it ensures high visibility to all readers. HT Brunch is a Weekly Magazine in the Lifestyle Segment. HT Brunch advertising is utilized by a variety of brands to reach out to their target audience. Book HT Brunch Magazine ads online today. You can explore HT Brunch advertising rates, different types of media options and advertising costs in Media Options and Pricing tab.",
+      "sections": [
+        {
+          "_id": "5d1c47162d93317c31043cc1",
+          "contents": [
+            {
+              "_id": "5d4d0afc76767b09ea0bcc5d",
+              "type": "table",
+              "content": [
+                [
+                  "Regions",
+                  "Circulation"
+                ],
+                [
+                  "Delhi NCR",
+                  "8,60,000"
+                ],
+                [
+                  "Mumbai",
+                  "6,00,000"
+                ],
+                [
+                  "Punjab (Chandigarh, Mohali and Ludhiana)",
+                  "150000"
+                ],
+                [
+                  "Pune",
+                  "100000"
+                ]
+              ],
+              "heading": "Circulation Breakup"
+            },
+            {
+              "_id": "5d4d0afc76767b09ea0bcc5c",
+              "type": "table",
+              "content": [
+                [
+                  "Facts",
+                  "Description"
+                ],
+                [
+                  "Affluent",
+                  "Well educated audience from SEC A households."
+                ],
+                [
+                  "Urban",
+                  "Tied up on weekdays. Weekends are an\r\n opportunity to de-stress & relax, creating an impact on reading habits."
+                ],
+                [
+                  "Well traveled",
+                  "Higher % of Brunch readers have visited abroad in past 3 years. Domestic traveling is also frequent.  "
+                ],
+                [
+                  "Art & Culture Aficionados",
+                  "Culturally inclined & visit art galleries/exhibitions\r\n2-3 times a month."
+                ],
+                [
+                  "Fashion & Lifestyle Savvy",
+                  "Frequency of shopping from malls & branded stores is higher for Brunch readers."
+                ],
+                [
+                  "Monthly Hosuehold Income",
+                  "MHI of Brunch reader is 20% higher than that of a Brunch non reader."
+                ],
+                [
+                  "Readership ",
+                  "Brunch enjoys higher readership on weekends with reader spending an average of 25 minutes over the weekend. Healthy weekday readership observed with reader spending 16 minutes."
+                ],
+                [
+                  "Magazine Format",
+                  "The Magazine format appreciated by readers, forms one of the prominent reasons for increased readership."
+                ]
+              ],
+              "heading": "Readership Profile"
+            },
+            {
+              "_id": "5d4d0afc76767b09ea0bcc5b",
+              "type": "text",
+              "content": "<p>Brunch Magazine largely covers the below mentioned sections in each edition:</p><p></p><ul><li>\u200bFood</li><li>Life</li><li>Technology\u00a0</li><li>Beauty</li><li>Wellness</li><li>Interview</li><li>Travel</li></ul><div style=\"font-size: 14px;\">These are indicative and are subjected to change.<br/></div><p></p>",
+              "heading": "Sections in Brunch Magazine"
+            },
+            {
+              "_id": "5d4d0afc76767b09ea0bcc5a",
+              "type": "table",
+              "content": [
+                [
+                  "Brunch Issues",
+                  "Specials"
+                ],
+                [
+                  "10th February 2019",
+                  "Valentine's Day Special"
+                ],
+                [
+                  "23rd February 2019",
+                  "Brunch 15th Anniversary Special"
+                ],
+                [
+                  "3rd March 2019",
+                  "Women's Day Special"
+                ],
+                [
+                  "17th March 2019",
+                  "Feature on Holi"
+                ],
+                [
+                  "7th April 2019",
+                  "Health & Wellness Special"
+                ],
+                [
+                  "14th April 2019",
+                  "Food special"
+                ],
+                [
+                  "21st April 2019",
+                  "Summer Special"
+                ]
+              ],
+              "heading": "Editorial Calendar"
+            }
+          ],
+          "heading": "Facts and Figures of Brunch Magazine"
+        },
+        {
+          "_id": "5d1c47162d93317c31043cc0",
+          "contents": [
+            {
+              "_id": "5d4d0afc76767b09ea0bcc58",
+              "type": "text",
+              "content": "<p>Brunch Magazine has carried advertisement of various brands covering multiple categories. Some of the brands who have advertised earlier are shown below:<br/></p>",
+              "heading": ""
+            },
+            {
+              "_id": "5d4d0afc76767b09ea0bcc57",
+              "type": "table",
+              "content": [
+                [
+                  "Client Name",
+                  "Category"
+                ],
+                [
+                  "Toyota",
+                  "Automobile"
+                ],
+                [
+                  "HDFC Life",
+                  "Banking"
+                ],
+                [
+                  "GRT",
+                  "Jewelry"
+                ],
+                [
+                  "Woodland",
+                  "Shoes"
+                ],
+                [
+                  "Veeba",
+                  "Retail Products"
+                ]
+              ],
+              "heading": "Past Advertisers"
+            }
+          ],
+          "heading": "Who should advertise ?"
+        },
+        {
+          "_id": "5d1c47162d93317c31043cbf",
+          "contents": [
+            {
+              "_id": "5d4d0afc76767b09ea0bcc55",
+              "type": "text",
+              "content": "<p><b>Step 1: </b>Select Variables: Media Option, Ad Position, Number of Insertions and Magazine Issue Dates.&#160;<br><span>In case you need any help with planning, please write to <b>help@TheMediaAnt.com</b></span></p>",
+              "heading": "Steps in Execution"
+            },
+            {
+              "_id": "5d4d0afc76767b09ea0bcc54",
+              "type": "table",
+              "content": [
+                [
+                  "Variables",
+                  "Sample Variable Selections"
+                ],
+                [
+                  "Media Option",
+                  "Full Page/ Back Cover/ Gatefold"
+                ],
+                [
+                  "Ad Position",
+                  "Regular/ Premium/ Innovative"
+                ],
+                [
+                  "Number of Insertions",
+                  "1/ 3 / 7"
+                ],
+                [
+                  "Magazine Issue Dates",
+                  "January/ February/ May"
+                ]
+              ],
+              "heading": ""
+            },
+            {
+              "_id": "5d4d0afc76767b09ea0bcc53",
+              "type": "text",
+              "content": "<p><b>Step 2: </b>Email the filled table to<b> help@TheMediaAnt.com</b> or<b> Create Package</b> online at <b>The Media Ant.</b></p><p><b>Step 3: </b>We will check the ad space availability and prevailing discount at the time of booking.</p><p><b>Step 4:</b> Upon confirmation of availability from our end, you need to submit the artwork and make the payment.</p>",
+              "heading": ""
+            },
+            {
+              "_id": "5d4d0afc76767b09ea0bcc52",
+              "type": "text",
+              "content": "<p></p><p>Post release of your ad in Brunch Magazine, TheMediaAnt would deliver a hard copy of the magazine to the address shared during booking. In addition, a picture of the ad in Brunch magazine's respective edition to be shared via email.</p>",
+              "heading": "Proof of Execution"
+            }
+          ],
+          "heading": "Execution Process"
+        },
+        {
+          "_id": "5d1c47162d93317c31043cbe",
+          "contents": [
+            {
+              "_id": "5d4d0afc76767b09ea0bcc50",
+              "type": "text",
+              "content": "<p>In addition to Brunch magazine advertising, one can explore more similar options and they are provided below.\u00a0Similar Magazines in Fashion and Lifestyle Category</p><div><ul><li><a href=\"https://www.themediaant.com/magazine/meri-saheli-magazine-advertising\" target=\"_blank\">Meri Saheli</a></li><li><a href=\"https://www.themediaant.com/magazine/india-today-spice-magazine-advertising\" target=\"_blank\">India Today Spice</a></li><li><a href=\"https://www.themediaant.com/magazine/india-today-women-magazine-advertising\" target=\"_blank\">India Today - Woma</a>n<span id=\"selectionBoundary_1661245716459_27592806380187795\" class=\"rangySelectionBoundary\">&#65279;</span></li></ul></div>",
+              "heading": "Other options in Fashion and Lifestyle Category"
+            }
+          ],
+          "heading": "Similar Media",
+          "modified": true
+        },
+        {
+          "_id": "5d1c47162d93317c31043cbd",
+          "contents": [
+            {
+              "_id": "5d4d0afc76767b09ea0bcc4e",
+              "type": "text",
+              "content": "<p>Once the advertisement is printed in Brunch Magazine, copies of Brunch  Magazine are sent to the client within one working week.<br/></p>",
+              "heading": "How do I know my ad has been placed?"
+            },
+            {
+              "_id": "5d4d0afc76767b09ea0bcc4d",
+              "type": "text",
+              "content": "<p>With in 10-12 days of publishing Brunch Magazine you will likely to get the Hard Copy.<br/></p>",
+              "heading": "When do I get the Hard copy of Brunch Magazine?"
+            }
+          ],
+          "heading": "FAQs"
+        }
+      ],
+      "serviceTaxPercentage": 5,
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/brunch-magazine-advertising/media-kit-Brunch+Media+Kit+2018.pptx",
+      "toolName": "magazine",
+      "categories": [
+        "Lifestyle"
+      ],
+      "relatedLinks": [],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Delhi",
+              "short_name": "Delhi",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Delhi",
+              "short_name": "DL",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "hash": "in_dl_delhi",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              77.2217831,
+              28.6862738
+            ]
+          },
+          "formatted_address": "Delhi, India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 28.88284,
+                "lng": 77.34488
+              },
+              "southwest": {
+                "lat": 28.50197,
+                "lng": 76.8378199
+              }
+            },
+            "location": {
+              "lat": 28.6862738,
+              "lng": 77.2217831
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 28.88284,
+                "lng": 77.34488
+              },
+              "southwest": {
+                "lat": 28.50197,
+                "lng": 76.8378199
+              }
+            }
+          },
+          "place_id": "ChIJL_P_CXMEDTkRw0ZdG-0GVvw",
+          "types": [
+            "locality",
+            "political"
+          ]
+        }
+      ],
+      "demographics": [],
+      "faqs": [
+        {
+          "question": "I have just placed my first ad in a magazine. Anything that I should be aware of?",
+          "answer": "<ol><li>There is\u00a0 a delay of upto 7 days in printing of the ad and magazines hitting the shelf</li><li>You will receive hard copy of the magazine with ad within 15 days of the publication. Magazine come to us first and then we courier it to you.\u00a0</li></ol>"
+        },
+        {
+          "question": "What is the difference between Bleed and Non Bleed ad?",
+          "answer": "<p>Bleed is an ad type where content is beyond the area which will get trimmed while binding the magazine.\u00a0 Non Bleed ad is one where all content is within the safe area.\u00a0</p><p><br/></p><p><img src=\"https://tma-live.s3.ap-south-1.amazonaws.com/users/56101493c0ed7a5c1875c2e0/Sat%20Jan%2011%202020%2004%3A57%3A29%20GMT%2B0000%20%28UTC%29Tue%20Oct%2030%202018%2018_31_13%20GMT%2B0530%20%28IST%29Difference%20between%20bleed%20and%20non%20bleed%20ad.jpg\"/><br/></p>"
+        }
+      ],
+      "location": "Delhi",
+      "locality": "",
+      "city": "Delhi",
+      "categoryName": "Lifestyle",
+      "content": "<p></p><p>To view Brunch magazine online, please click on the link provided below: </p><p><br/></p><p><br/></p><p><a href=\"https://drive.google.com/file/d/13rH3zlaE41BCVJ0MOIYMGwDpuvrwwkp4/view\" target=\"_blank\">Link to Brunch Magazine E-Copy</a></p><p><a href=\"https://drive.google.com/file/d/13rH3zlaE41BCVJ0MOIYMGwDpuvrwwkp4/view?usp=sharing\" target=\"\"></a></p>",
+      "relatedMedias": [
+        {
+          "_id": "55b7dd038ead0e4b288b459f",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7dd038ead0e4b288b459f/1565801070391/55b7dd038ead0e4b288b459f_logo.jpg",
+          "name": "Vogue",
+          "urlSlug": "vogue-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7e3508ead0e48288b48e1",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7e3508ead0e48288b48e1/1671630710987/Femina123_logo.png",
+          "name": "Femina",
+          "urlSlug": "femina-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7d7658ead0e48288b45fe",
+          "logo": "https://tma-live.s3.amazonaws.com/medias/55b7d7658ead0e48288b45fe/1565800660699/1079a7d4dc70deae2d56801514358ccc.jpg",
+          "name": "Cosmopolitan",
+          "urlSlug": "cosmopolitan-magazine-advertising",
+          "toolName": "magazine"
+        }
+      ],
+      "title": "Advertising in HT Brunch Magazine",
+      "description": "<h3>Why Advertise In HT Brunch Magazine? </h3><p>HT Brunch Magazine advertising provides a unique opportunity for brand owners. The Magazine itself is produced by quality publisher and is utilized by many prestigious, high-end brands to support their advertising campaigns. HT Brunch Magazine advertising is a proven method to target decision-makers and opinion leaders with a high-income. HT Brunch advertising offers multiple opportunities to target a captive audience in an uncluttered environment with inspiring advice, insights and host of fascinating features. Reach out to the decision makers and professionals across India by placing ads.</p><h3>Effectiveness Of HT Brunch Magazine Advertising</h3><h4><b>Message Impact</b></h4><p>Full-page HT Brunch Print Magazine ads rich with color and visual imagery can attract attention and enhance the visual presentation of your products. Magazines commonly use glossy finish and allow for full-color spreads. You can use bleed images or color backgrounds -- meaning have them extend all the way to the page edges, without a border -- to present a product image that really stands out.</p><h4><b>Audience Interest</b></h4><p>A major factor of HT Brunch Magazine advertising effectiveness relative to many other media is the interest of the audience. Readers typically have strong interest in the theme or topic of HT Brunch Magazine. Finding this close link between readers and your brand is critical to effectiveness.</p><h4><b>Repeated Exposure</b></h4><p>Also contributing to the effectiveness of HT Brunch Magazine ads is the potential for ongoing, repeated exposure. Homeowners and businesses commonly have Magazine racks or other spaces where they keep HT Brunch for other readers or repeat use. This gives you the potential to reach a large number of people with one copy and the same reader multiple times. Plus, since HT Brunch Magazine are a static medium, readers can analyze or look at your message indefinitely.</p><p><h3>Ways In Which HT Brunch Magazine Deliver Engagement</h3><ul><li> The strong positive brand values of the HT Brunch Magazine can transfer onto the advertisements.</li><li>Because advertisements are relevant and valued, ad clutter is not a problem in HT Brunch Magazine.</li><li>Readers take action as a result of seeing advertising in HT Brunch Magazine.</li><li>Targeting with precision and without wastage is a key strength of HT Brunch Magazine.</li><li>Creative formats such as gatefolds, textures, special papers, samples, sponsorship, advertisement features (\u2018advertorials\u2019), and so on can create additional impact and interaction.</li><li>Advertising in HT Brunch Magazine is a great, cost-effective way to reach an exclusive group of affluent and highly educated managers, owners, professionals and executives.</li></p><h3>Tips For HT Brunch Magazine Branding</h3><p><ul><li>Booking the ad space earlier helps with an optimum placement.</li><li>HT Brunch Magazine is a product catalog and maintains a premium image. They have the right to reject creatives that don't abide by their aesthetic guidelines.</li></ul></p><p><h3>How The Media Ant Can Help You</h3>The Media Ant is uniquely positioned to help you grow your business with highly effective, targeted print media buying. We as an advertising agency provide advertisers with the opportunity to target key professionals. Magazine advertising can be an expensive business, and that's why we take time to study you and your market to ensure that your budget is well spent. We guarantee you the best rates for Magazine advertising.</p></p>"
+    },
+    "metaTags": {
+      "title": "HT Brunch Magazine Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "keyWords": [
+        "Magazines advertising rates",
+        "Magazines ad rates,  Magazines media kit",
+        "Magazines card rates",
+        "Magazines advertisement details",
+        "Magazines pricing details",
+        "how to advertise in  Magazines in India",
+        "Magazines media rates",
+        "Magazines advertising manager",
+        "Magazines contact details",
+        "Magazines advertising contact",
+        "Magazines media contact",
+        "back cover",
+        "double spread",
+        "full page",
+        "inside back cover",
+        "inside front cover",
+        "circulation",
+        "frequency",
+        "readership",
+        "bleed",
+        "non bleed",
+        "cost of advertising in magazines",
+        "magazine rate card, ad magazine india"
+      ],
+      "description": "HT Brunch Magazine Advertising is a proven way to increase your product's brand awareness. Find the Magazine Rate that fit your budget in just few clicks. Discover from the Best HT Brunch Magazine Advertising Agency."
+    }
+  },
+  "__N_SSP": true
+}

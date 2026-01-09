@@ -1,0 +1,2203 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45a8",
+      "artWorkFormats": [],
+      "categories": [
+        "Airline"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [
+        {
+          "heading": "Magazine Options",
+          "urls": [
+            {
+              "name": "Travel 360 Magazine",
+              "hyperlink": "/magazine/air-asia-shopping-catalogue-advertising"
+            }
+          ]
+        }
+      ],
+      "rjList": [],
+      "searchKeyWords": [
+        "inflight",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "advertise",
+        "advertising",
+        "advertisement",
+        "airline",
+        "airline - air asia, india",
+        "all india",
+        "luggage tag",
+        "aircraft wrap",
+        "boarding pass",
+        "overhead luggage bin",
+        "tray table",
+        "inflight announcement",
+        "inflight sampling",
+        "menu card",
+        "bulk head",
+        "baggage tag",
+        "Airline - Air Asia, India",
+        "6",
+        "Yes",
+        "41",
+        "1216",
+        "7",
+        "176",
+        "82.70%",
+        "0.00%",
+        "1.4",
+        "1726",
+        "2.40%",
+        "167,422",
+        "India",
+        "Luggage Tag",
+        "Aircraft Wrap",
+        "Boarding Pass",
+        "Overhead Luggage Bin",
+        "Tray Table",
+        "Inflight Announcement",
+        "Inflight Sampling",
+        "Menu Card",
+        "Bulk Head",
+        "37",
+        "1110",
+        "84.80%",
+        "1,67,422",
+        "190,300",
+        "1,218",
+        "86.80%",
+        "1.14%",
+        "173,192",
+        "35",
+        "1,080",
+        "90.20%",
+        "10%",
+        "Luggage",
+        "Tag",
+        "Tags",
+        "Head Rest",
+        "Hot Beverage Glass",
+        "Food Packaging Branding",
+        "Boarding Passes",
+        "190,509",
+        "1,232",
+        "40",
+        "85.70%",
+        "0.65%",
+        "Food Packaging",
+        "187,620",
+        "1,236",
+        "83.30%",
+        "0.32%",
+        "Seat Back",
+        "2,35,607",
+        "54",
+        "1,666",
+        "9",
+        "78.30%",
+        "0.60%",
+        "251,322",
+        "53",
+        "1,634",
+        "86.90%",
+        "0%",
+        "277,261",
+        "59",
+        "1,816",
+        "86.30%",
+        "10",
+        "0.11%",
+        "2,86,465",
+        "8",
+        "1,843",
+        "87.40%",
+        "0.91%",
+        "2,38,032",
+        "49",
+        "1,513",
+        "88.10%",
+        "Airasia airlines\tAir asia airlines\tair asia flight\tAirasia flight",
+        "2,98,224",
+        "60",
+        "1,868",
+        "90.10%",
+        "0.43%",
+        "0.19%",
+        "89.40%",
+        "2,092",
+        "67",
+        "3,30,252",
+        "3,40,894",
+        "73",
+        "2,258",
+        "89.60%",
+        "0.09%",
+        "3,42,543",
+        "71",
+        "2,213",
+        "88.40%",
+        "3,94,372",
+        "85",
+        "2,634",
+        "11",
+        "81.60%",
+        "83.00%",
+        "13",
+        "3,116",
+        "101",
+        "4,51,680",
+        "4,93,070",
+        "103",
+        "3,190",
+        "Seat Back Branding",
+        "Over Head Luggage Bin",
+        "17",
+        "4.50%",
+        "0.06%",
+        "5,23,568",
+        "117",
+        "3,625",
+        "82.00%",
+        "87.5%",
+        "0.21%",
+        "6,47,586",
+        "4,078",
+        "132",
+        "89.70%",
+        "6,00,731",
+        "3,849",
+        "124",
+        "74%",
+        "0.31%",
+        "557,633",
+        "3,885",
+        "125",
+        "80.40%",
+        "0.26%",
+        "643,348",
+        "4,315",
+        "139",
+        "0.66%",
+        "83.70%",
+        "618,000",
+        "86.50%",
+        "5.30%",
+        "654,724",
+        "4,213",
+        "136",
+        "666971",
+        "4190",
+        "135",
+        "0.12%",
+        "20",
+        "5.1%",
+        "583216",
+        "3,528",
+        "114",
+        "92.90%",
+        "2.46%",
+        "686,701",
+        "141",
+        "4,358",
+        "88.50%",
+        "0.64%",
+        "5.90%",
+        "Global Destination Explorer",
+        "IN",
+        "Right Hand Partition",
+        "Air Aisa",
+        "AIX Connect",
+        "Air India Express",
+        "Aircraft Spot Wrap"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Air India Express",
+      "urlSlug": "air-india-express-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 16000000,
+          "formatted_value": "16M",
+          "icon": "SeatPassenger",
+          "toolTip": "Source - AIX, 2025"
+        },
+        {
+          "showName": "Total Operating Destinations",
+          "value": 50,
+          "formatted_value": 50,
+          "toolTip": "Source - AIX, 2025"
+        },
+        {
+          "showName": "Avg Seats in a Flight",
+          "value": 180,
+          "formatted_value": 180,
+          "toolTip": "Source - AIX, 2025"
+        },
+        {
+          "showName": "Occupancy Rate",
+          "value": 92,
+          "formatted_value": 92,
+          "toolTip": "In % (Source - AIX, 2025)"
+        },
+        {
+          "showName": "Fleet Size",
+          "value": 100,
+          "formatted_value": 100,
+          "toolTip": "Source - AIX, 2025"
+        },
+        {
+          "showName": "Avg Journey Time (Hrs)",
+          "value": 1,
+          "formatted_value": 1,
+          "toolTip": "Source - AIX, 2025"
+        },
+        {
+          "showName": "Market Share",
+          "value": 17.2,
+          "formatted_value": 17.2,
+          "toolTip": "Source - AIX, 2025"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airline"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "624bf3581eae9d19bc4030d6",
+          "name": "Cabin Bulk Head",
+          "type": "Popular Media",
+          "_template": "5ac457f2a4914a36aced8f63",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 28,
+              "formatted_value": 28
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 46.4
+                },
+                {
+                  "key": "Height",
+                  "value": 23.03
+                },
+                {
+                  "key": "Unit",
+                  "value": "in"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs. 15,000 Per Aircraft"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "cabin-bulk-head",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "4 Per Aircraft",
+              "name": "Quanity (Cabin Bulk Head)",
+              "type": "select",
+              "values": [
+                "4 Per Aircraft"
+              ],
+              "difference": [],
+              "_id": "681de9ecdd6ec1b15c4315bb"
+            },
+            {
+              "defaultValue": null,
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "6373421fa2fee933678e36eb"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Cabin Bulk Head",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746790854326/Screenshot%202025-05-09%20171041_logo.png",
+              "type": "image",
+              "_id": "681de9ecdd6ec1b15c4315b7"
+            },
+            {
+              "name": "Cabin",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1649141363209/3_logo.jpg",
+              "type": "image",
+              "_id": "624bf3581eae9d19bc4030d7"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 181500,
+              "discountedRate": 165000,
+              "minimumBilling": 165000
+            }
+          },
+          "lastUpdated": "2025-05-09T11:41:28.912Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393472975/Aircraft%20Wrap.png",
+          "description": "Advertisements will be displayed on the Cabin Bulk Head which is placed in various locations inside the aircraft.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "681dd01f4cb4d7aca3643154",
+          "name": "Head Rest Cover",
+          "type": "Popular Media",
+          "_template": "5ac452aca4914a36aced8f2b",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 20,
+              "formatted_value": 20
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Demo-Click here to view](https://youtu.be/ek8uzJxU4Zs)"
+            },
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs 30,000 Per Aircraft"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "Photographs"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "head-rest-cover",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "160-180 Per Aircraft",
+              "name": "Quantity (Head Rest Cover)",
+              "type": "select",
+              "values": [
+                "160-180 Per Aircraft"
+              ],
+              "difference": [],
+              "_id": "681ddf6be6d911aae94832ab"
+            },
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "681dcfb79ebbdaa471a03dd9"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Headrest Covers",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746783342750/Screenshot%202025-05-09%20150155_logo.png",
+              "type": "image",
+              "_id": "681dcfb79ebbdaa471a03dd8"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 253000,
+              "discountedRate": 230000,
+              "minimumBilling": 230000
+            }
+          },
+          "lastUpdated": "2025-05-09T09:54:48.944Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393472942/Headrest.png",
+          "description": "Advertisement will be displayed on Head Rest Cover which is placed on the seat head rest. The client needs to take the entire fleet. One aircraft contains average of 160-180 seats.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "62eca8d75853b167b1eba95c",
+          "name": "Seat Back Branding",
+          "type": "Popular Media",
+          "_template": "5ac38173a4914a36aced89a9",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 10,
+              "formatted_value": 10
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 21.75
+                },
+                {
+                  "key": "Height",
+                  "value": 5.35
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "CDR/AI/PDF"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs. 12,500 Per Aircraft"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Demo-Click here to view](https://youtu.be/ek8uzJxU4Zs)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "seat-back-branding",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "160-180 Per Aircraft",
+              "name": "Quantity (Seat Back)",
+              "type": "select",
+              "values": [
+                "160-180 Per Aircraft"
+              ],
+              "difference": [],
+              "_id": "681ddf1f9b4b4fb2a930dcb8"
+            },
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "62eca8d75853b167b1eba95f"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746786889436/Screenshot%202025-05-09%20152727_logo.png",
+              "type": "image",
+              "_id": "681ddf1f9b4b4fb2a930dcba"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659676149782/airasia%20seatback_logo.png",
+              "type": "image",
+              "_id": "62eca8d75853b167b1eba961"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 221000,
+              "discountedRate": 210000,
+              "minimumBilling": 210000
+            }
+          },
+          "lastUpdated": "2025-05-09T10:38:31.934Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393472974/Seat.png",
+          "description": "Seat Back Branding is displayed on the meal tray installed behind the seats. Branding will be done in approx 160-180 seats available.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "681de178e6d911aae9483907",
+          "name": "Meal Tray Branding",
+          "type": "Popular Media",
+          "_template": "5ac37259a4914a36aced87cc",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Demo-Click here to view](https://youtu.be/ek8uzJxU4Zs)"
+            },
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs. 1,50,000 Per Aircraft"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "Photographs"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "meal-tray-branding",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Meal Tray Backside",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Meal Tray Backside",
+                "Meal Tray Upside"
+              ],
+              "difference": [],
+              "_id": "685a5140260229ebe80155ca"
+            },
+            {
+              "defaultValue": "160-180 Per Aircraft",
+              "name": "Quantity (Meal Tray)",
+              "type": "select",
+              "values": [
+                "160-180 Per Aircraft"
+              ],
+              "difference": [],
+              "_id": "681de178e6d911aae948390c"
+            },
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "681de178e6d911aae948390d"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Meal Tray",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746788582262/Screenshot%202025-05-09%20163129_logo.png",
+              "type": "image",
+              "_id": "681de0f4e6d911aae94836f7"
+            },
+            {
+              "name": "Meal Tray",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746788582116/Screenshot%202025-05-09%20163143_logo.png",
+              "type": "image",
+              "_id": "681de0f4e6d911aae94836f8"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 291500,
+              "discountedRate": 265000,
+              "minimumBilling": 265000
+            }
+          },
+          "lastUpdated": "2025-05-09T11:05:33.799Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393470280/Meal%20Tray.png",
+          "description": "There are two types of meal tray branding: one on the back of the tray (available only on Boeing 737 MAX aircraft), and another on the surface of the tray (available on 4 aircraft models). Up to 3 different creatives can be used per row, with around 160 graphics installed per aircraft. These ads face passengers directly and remain visible throughout the flight.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "681db4f821857e74b72134e6",
+          "name": "Aircraft Spot Wrap",
+          "type": "Popular Media",
+          "_template": "681db46021857e74b721347b",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 50,
+              "formatted_value": 50
+            },
+            {
+              "showName": "Span",
+              "value": 3,
+              "formatted_value": 3,
+              "unit": "months"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Demo-Click here to view](https://youtu.be/ek8uzJxU4Zs)"
+            },
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs 1,00,000 Per Aircraft"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "Photographs"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "aircraft-spot-wrap",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "681db4f821857e74b72134ec"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "681db46021857e74b721347e",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746777070895/Screenshot%202025-05-09%20132102_logo.png",
+              "type": "image",
+              "name": "Aircraft Spot Wrap"
+            },
+            {
+              "_id": "681dc3329ebbdaa471a01696",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746780953404/Screenshot%202025-05-09%20142347_logo.png",
+              "type": "image",
+              "name": "Aircraft Spot Wrap"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 440000,
+              "discountedRate": 400000,
+              "minimumBilling": 1200000
+            }
+          },
+          "lastUpdated": "2025-05-09T08:02:03.217Z",
+          "description": "This innovative Aircraft Spot Wrap ad is strategically placed at the aircraft boarding entrance, ensuring maximum visibility as passengers enter the plane. This placement guarantees high recall value among a premium, captive audience.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "624bf3581eae9d19bc4030db",
+          "name": "Inflight Food & Beverage Menu Card",
+          "type": "Popular Media",
+          "_template": "624be05b1eae9d19bc402664",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 28,
+              "formatted_value": 28
+            },
+            {
+              "showName": "Span",
+              "value": 2,
+              "formatted_value": 2,
+              "unit": "months"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Other related details",
+              "value": "[Demo- Click here to view](https://youtu.be/8ZPG39S0V2g)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "inflight-food-and-beverage-menu-card",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Inner Page",
+              "name": "Page",
+              "type": "select",
+              "values": [
+                "Inner Page",
+                "Back Inner Cover",
+                "Back Outer Cover"
+              ],
+              "difference": [],
+              "_id": "624bf3581eae9d19bc4030df",
+              "showName": ""
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Inflight Food & Beverage Menu Card",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746793006889/Screenshot%202025-05-09%20174637_logo.png",
+              "type": "image",
+              "_id": "681df25393ea13b8dc8fa990"
+            },
+            {
+              "name": "Inflight Food & Beverage Menu Card",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1649150051605/4_logo.jpg",
+              "type": "image",
+              "_id": "624c0bb31eae9d19bc4037d5"
+            },
+            {
+              "name": "Inflight Food & Beverage Menu Card",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1652691574863/1_logo.jpg",
+              "type": "image",
+              "_id": "6282500b8404c765a5d9d1db"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 660000,
+              "discountedRate": 600000,
+              "minimumBilling": 1200000
+            }
+          },
+          "lastUpdated": "2025-05-09T12:17:09.716Z",
+          "description": "Inflight Food & Beverage Menu Card includes an ad which will be displayed on the inner page, Back Inner Cover, and Back Outer Cover of the menu card which are placed on the seat pockets facing toward the passengers.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "681df0bddd6ec1b15c432696",
+          "name": "E-Boarding Pass & E-Ticket",
+          "type": "Premium Media",
+          "_template": "681df39e93ea13b8dc8fb26c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 10,
+              "formatted_value": 10
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications - E-Boarding Pass",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 2034
+                },
+                {
+                  "key": "Height",
+                  "value": 450
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Creative Specifications - E-Ticket",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 600
+                },
+                {
+                  "key": "Height",
+                  "value": 413
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photographs"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "eboarding-pass-and-eticket",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "E-Boarding Pass",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "E-Boarding Pass",
+                "E-Ticket",
+                "Combo"
+              ],
+              "difference": [],
+              "_id": "628247e78404c765a5d9d0b7"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "E-Boarding Pass & E-Ticket",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746792554737/Screenshot%202025-05-09%20173614_logo.png",
+              "type": "image",
+              "_id": "681df0bddd6ec1b15c43269e"
+            },
+            {
+              "name": "E-Boarding Pass & E-Ticket",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746792554760/Screenshot%202025-05-09%20173625_logo.png",
+              "type": "image",
+              "_id": "681df0bddd6ec1b15c43269f"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 4,
+              "discountedRate": 3,
+              "minimumBilling": 5700000
+            }
+          },
+          "lastUpdated": "2025-05-09T12:10:52.680Z",
+          "description": "E-Boarding Pass: Depending on the  check-in platform used (Mobile/Desktop Browser or App), your advertisement would appear on the E- boarding pass, In addition, an email is also sent to the passenger which contains the e-boarding pass in the form a PDF attachment with the advertisement banner displayed prominently.The branded banner will be clickable re-directing passengers to your company\u2019s website.\n\nE-Ticket: Once the ticket is booked, the passenger receives a confirmation email where your advertisement is displayed prominently on the body of the email. The branded banner is clickable re-directing passengers to your company\u2019s website.",
+          "unit": "Per Unit"
+        },
+        {
+          "_id": "66f530e7e42af28fb5924f6d",
+          "name": "Boarding Pass",
+          "type": "Premium Media",
+          "_template": "681df396dd6ec1b15c4332fc",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 20,
+              "formatted_value": 20
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 18.73
+                },
+                {
+                  "key": "Height",
+                  "value": 8.25
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1727411904907/Air%20Asia%20Boarding%20Pass%20template%20%281%29.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Detail shared by Airline Authority"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the start of the campaign only"
+            }
+          ],
+          "urlSlug": "boarding-pass",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Boarding Pass",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1727344824228/Airport%20refrance%20Image_logo.png",
+              "type": "image",
+              "_id": "66f530e7e42af28fb5924f72"
+            },
+            {
+              "name": "Boarding Pass",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1727412033476/_logo.png",
+              "type": "image",
+              "_id": "66f637fda710a57b121c31af"
+            },
+            {
+              "name": "",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746792164907/Screenshot%202025-05-09%20173231_logo.png",
+              "type": "image",
+              "_id": "681def9b93ea13b8dc8fa173"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 5,
+              "discountedRate": 4,
+              "minimumBilling": 4000000
+            }
+          },
+          "lastUpdated": "2025-05-09T12:05:32.799Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393486803/Boarding%20Pass.png",
+          "description": "Ads can be placed on the back side of the boarding pass.",
+          "unit": "Per Boarding Pass"
+        },
+        {
+          "_id": "624bf3581eae9d19bc4030e0",
+          "name": "Inflight Sampling",
+          "type": "Premium Media",
+          "_template": "5ac37657a4914a36aced8830",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 14,
+              "formatted_value": 14
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "Weight should be less than 30 Grams"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Other related details",
+              "value": "[Need to Know](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1665149157313-Inflight%20Sample%20info.docx)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            },
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs. 1 Operational Cost (for Catering Storage, Transport, Upliftment, etc)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Detail shared by Airline Authority"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "inflight-sampling",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Inflight Sampling",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746791189131/Screenshot%202025-05-09%20171604_logo.png",
+              "type": "image",
+              "_id": "681deb3a93ea13b8dc8f9481"
+            },
+            {
+              "name": "Inflight Sampling",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746791213777/Screenshot%202025-05-09%20171644_logo.png",
+              "type": "image",
+              "_id": "681deb3a93ea13b8dc8f9482"
+            },
+            {
+              "name": "Inflight Sampling",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1681373628739/sample_logo.jpg",
+              "type": "image",
+              "_id": "6437b9d568086b0611057a87"
+            },
+            {
+              "name": "Inflight Sampling",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1649149787554/5_logo.jpg",
+              "type": "image",
+              "_id": "624c0bb31eae9d19bc4037da"
+            },
+            {
+              "name": "Inflight Sampling",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1652432128553/1_logo.jpg",
+              "type": "image",
+              "_id": "627e3c054f7aed3828901655"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 6,
+              "discountedRate": 5,
+              "minimumBilling": 2500000
+            }
+          },
+          "lastUpdated": "2025-05-09T11:45:55.383Z",
+          "description": "Various product samples are distributed to the passengers inside the aircraft.",
+          "unit": "Per Sample"
+        },
+        {
+          "_id": "5ac38cdca4914a36aced8ab0",
+          "name": "Overhead Bin Panel",
+          "type": "Premium Media",
+          "_template": "681df37593ea13b8dc8fb248",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 28,
+              "formatted_value": 28
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs. 2,50,000 Per Aircraft"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Demo-Click here to view](https://youtu.be/ek8uzJxU4Zs)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "overhead-bin-panel",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "62eca8d75853b167b1eba93c"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Overhead Bin Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746789453503/Screenshot%202025-05-09%20164710_logo.png",
+              "type": "image",
+              "_id": "681de88393ea13b8dc8f8c92"
+            },
+            {
+              "name": "Overhead Bin Panel",
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1746789453503/Screenshot%202025-05-09%20164718_logo.png",
+              "type": "image",
+              "_id": "681de88393ea13b8dc8f8c93"
+            },
+            {
+              "name": "Overhead Bin Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1649154732275/6_logo.jpg",
+              "type": "image",
+              "_id": "624c1ad41eae9d19bc403e3a"
+            },
+            {
+              "name": "Overhead Bin Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1652426892597/1_logo.jpg",
+              "type": "image",
+              "_id": "627e18d34f7aed382890128d"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 660000,
+              "discountedRate": 600000,
+              "minimumBilling": 600000
+            }
+          },
+          "lastUpdated": "2025-05-09T11:35:27.132Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393467509/Aircraft%20Wrap.png",
+          "description": "Advertisements will be displayed on the Overhead Bin Panel of the aircraft. Extra printing and mounting charges will be applicable.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "5db9239835a3a534454ca821",
+          "name": "Inflight Announcement",
+          "type": "Premium Media",
+          "_template": "5db9224f35a3a534454ca7d3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Audio"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 14,
+              "formatted_value": 14
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "audio",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "Audio File/ Words"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Other related details",
+              "value": "[Demo- Click here to view](https://youtu.be/VroTLB_UZCA)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Video"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "inflight-announcement",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "2 Flights For a Day",
+              "name": "Aircraft Per Day",
+              "type": "select",
+              "values": [
+                "2 Flights For a Day"
+              ],
+              "difference": [],
+              "_id": "685a56a3260229ebe8016d7d"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Air Asia India Airlines-Inflight Announcement Branding-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1572414027168/Picture1_logo.jpg",
+              "type": "image",
+              "_id": "5db9224f35a3a534454ca7d5"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1652434079130/1_logo.jpg",
+              "type": "image",
+              "_id": "627e3c054f7aed3828901640"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2750000,
+              "discountedRate": 2500000,
+              "minimumBilling": 2500000
+            }
+          },
+          "lastUpdated": "2025-05-09T12:28:46.938Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "The airline flight crew members will deliver customized announcements about your brand/product to passengers through the inflight PA system for all domestic flights. These announcements can be pre-recorded announcement which is played one time per flight.",
+          "unit": "Per Month"
+        },
+        {
+          "_id": "624bf3581eae9d19bc4030d0",
+          "name": "Aircraft Exterior Branding",
+          "type": "Premium Media",
+          "_template": "624bdde11eae9d19bc402660",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 50,
+              "formatted_value": 50
+            },
+            {
+              "showName": "Span",
+              "value": 3,
+              "formatted_value": 3,
+              "unit": "months"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Other related details",
+              "value": "[Demo-Click here to view](https://youtu.be/ek8uzJxU4Zs)"
+            },
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs 36,00,000 Per Aircraft"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "aircraft-exterior-branding",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "62eca8d75853b167b1eba947"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Exterior Wrap",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746776440562/Screenshot%202025-05-09%20130516_logo.png",
+              "type": "image",
+              "_id": "681db3d46813e5a2cd3d1dad"
+            },
+            {
+              "name": "Exterior Wrap",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1746776489324/Screenshot%202025-05-09%20131116_logo.png",
+              "type": "image",
+              "_id": "681db3d46813e5a2cd3d1dae"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 7260000,
+              "discountedRate": 6600000,
+              "minimumBilling": 19800000
+            }
+          },
+          "lastUpdated": "2025-05-09T07:44:50.695Z",
+          "description": "Aircraft Exterior Branding will be displayed on the exterior of the aircraft. These ads will be displayed as a wrap covering the entire aircraft giving 360-degree coverage for the brands.",
+          "unit": "Per Aircraft Per Month"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a8/1743507066166/Air%20India%20Express%20Logo_logo.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45a8/55f09bbf8ead0ec50c8b45a8.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45a8/55f09bbf8ead0ec50c8b45a8.jpg",
+      "views": 13711,
+      "serviceTaxPercentage": 18,
+      "note": "",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p><strong>AirAsia India</strong> is a budgeted airline covering 17 domestic locations, providing wide brand reach to travellers who spend high dwell time.\u00a0<strong>AirAsia India Advertising</strong>\u00a0targets affluent audiences to improve brand visibility and reach premium potential customers.\u00a0</p><p>Carrying <strong>over 1M monthly passengers, Air Asia Advertising</strong> delivers high impact and creates awareness about new products and services using\u00a0interactive marketing strategies.</p>",
+              "_id": "6347e5165471c338f0f455a1",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p><strong>Air India Express Advertising</strong> is a marketing strategy is an overall business plan that aims to reach prospective consumers and turn them into customers. <strong>Airline Branding</strong> can promote companies using their brand logo or message on various advertising options. AirAsia India has 4 hubs around India, based out of Bengaluru, Delhi, Kolkata, and Mumbai covering a large area.</p><p>Through interactive means, <strong>Air India Express Advertising</strong> targets a wide audience who travel on air and engages them using innovative methods. <strong>Place Your Airline Branding Now!</strong></p>",
+              "heading": "Advertise in Air Asia India",
+              "_id": "6347e5165471c338f0f455a2"
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>Air India Express Advertisement</strong></h2><p><strong>Air India Express Advertisement </strong>help companies in increasing customer loyalty and boosting sales by advertising to travellers across the demographic. By targeting travellers, <strong>Airline Advertisement</strong> focuses on boosting brand recall and helps promote new products and services.</p><p><strong>Air India Express Advertisement </strong>is a relatively new mode of advertising that is a part of large-scale marketing options.</p><h2><strong>Air India Express Ads</strong></h2><p><strong>Air India Express Ads</strong> enables companies to attract more customers in a competitive market. India is one of the fastest growing aviation markets with its domestic passenger traffic forecast to grow by more than 10% annually over the next 20 years. Through <strong>Airline Branding</strong>, companies will be able to increase their consumers\u2019 trust and brand loyalty.\u00a0</p><p><strong>Air India Express Ads</strong> use the right branding tactics to get better scope for customer engagement.\u00a0</p><h2><strong>Air India Express Advertising Rates</strong></h2><p><strong>Looking for Airline Advertising Rates</strong>? <strong>Air India Express Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Air India Express Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Air India Express Advertisement Rates</strong></h3><p>Each <strong>Air India Express Advertising </strong>media option will have various<strong> Air India Express Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><a href=\"https://www.themediaant.com/roas-calculator\"><strong>Get the best rates to place your Airline Advertising from The Media Ant</strong></a></p><p><strong>Air India Express</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Air India Express Advertising</strong> placement options are available at discounted <strong>Air India Express Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Air India Express Advertising Cost</strong></h3><p><strong>Air India Express Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Air India Express Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airline Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airline Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Air India Express Advertising</strong>\u201d page which will include all the media options and <strong>Air India Express Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Air India Express Advertising Agency</strong></h2><p><strong>Want to do Advertising in Air India Express? </strong>The Media Ant is <strong>one of India\u2019s leading airline advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airline advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airline advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airline </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your airline advertisement.</p><p><a href=\"https://www.themediaant.com/airport?categories=Airline\"><strong>Our best rates for advertising in airlines are available online on our website.\u00a0</strong></a></p><p>As part of the execution process in <strong>airline advertising</strong>, The Media Ant will provide advertisers with images of the airline advertisement.</p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airline in India </strong>through The Media Ant's <strong>airline advertising planning tools</strong>.\u00a0</p><p>You can contact us through , Phone, or Email to place your <strong>Airline Branding</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><h3><strong>Air India Express Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airline Advertising</strong>:</p><h4><strong>Can you advertise on a plane?</strong></h4><p><strong>Advertising in Airlines</strong> is possible in most airlines that allow it. <strong>Airline Advertising</strong> offers companies an advantage over their competitors by targeting a wide range of audiences from different demographics.\u00a0</p><p>Through <strong>advertising on Airlines</strong>, companies can captivate their audience and engage them in areas they are likely to spend more time in.\u00a0</p><h4><strong>What are some Airline Advertising options available?</strong></h4><p><strong>Airline Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airline Branding </strong>can engage audiences.\u00a0</p><p><br/>Some media options available for <strong>Airline Advertising</strong> include in-flight sampling, overhead bin panels, cabin ads, and more.</p>",
+              "_id": "6347e5165471c338f0f455a3",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "6347e5165471c338f0f4559f",
+          "heading": ""
+        }
+      ],
+      "toolName": "airport",
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "WD",
+              "hyperLink": ""
+            },
+            {
+              "value": "Spinny Cars",
+              "hyperLink": ""
+            },
+            {
+              "value": "Airbnb",
+              "hyperLink": ""
+            },
+            {
+              "value": "ABB",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 66,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 34,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": ">20",
+                  "value": 10
+                },
+                {
+                  "name": "21-35",
+                  "value": 25
+                },
+                {
+                  "name": "36-45",
+                  "value": 40
+                },
+                {
+                  "name": "46-59",
+                  "value": 20
+                },
+                {
+                  "name": "60+",
+                  "value": 5
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Business",
+              "value": 60,
+              "hyperLink": ""
+            },
+            {
+              "name": "Leisure",
+              "value": 40,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger in %",
+          "subTitle": "Travel purpose"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": ">5 lacs",
+                  "value": 9
+                },
+                {
+                  "name": "5-12 lacs",
+                  "value": 45
+                },
+                {
+                  "name": "12-20 lacs",
+                  "value": 24
+                },
+                {
+                  "name": "20-28 lacs",
+                  "value": 16
+                },
+                {
+                  "name": "<28 lacs",
+                  "value": 6
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "NCCS - Income"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "SME",
+                  "value": 31
+                },
+                {
+                  "name": "Corporate",
+                  "value": 20
+                },
+                {
+                  "name": "PSU",
+                  "value": 12
+                },
+                {
+                  "name": "Govt",
+                  "value": 9
+                },
+                {
+                  "name": "Others",
+                  "value": 28
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Other Profiling"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/air-asia-india-advertising/media-kit-Air+Aisa+Media+Kit.pptx",
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "content": "<p>As its tagline suggests, Air Asia is an airline that operates across the world with everyone, promoting the brand message\u00a0to diverse passengers, from business travellers to budget-conscious holidaymakers.\u00a0Targeting passengers spending several hours on board, AirAsia Ads provides brands with an opportunity to build recall by repeatedly showing their message to travellers.</p>",
+      "relatedMedias": [
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a3",
+          "name": "IndiGo Airlines",
+          "urlSlug": "indigo-airlines-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a3/1565806230600/a449046fdfa4256443afaa79c3167c8d.jpg",
+          "toolName": "airport"
+        },
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a9",
+          "name": "SpiceJet Airlines",
+          "urlSlug": "spicejet-airlines-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a9/1659614464059/logo_logo.png",
+          "toolName": "airport"
+        },
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a7",
+          "name": "Air India",
+          "urlSlug": "air-india-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a7/1565806213812/7b6941d142a84f60443ae33cf8c5e507.jpg",
+          "toolName": "airport"
+        }
+      ],
+      "title": "Advertising in Air India Express",
+      "description": "<p>Air India Express advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to  monthly travelers. Using Air India Express digital and print platforms you can engage and interact with passengers, from trip planning to touch down and beyond.</p><p>Travelling inspires people and removes them from the distractions of their everyday routine. This is the perfect moment for brands to reach and engage with a real audience when they have the time, focus and mind-set to respond.  passengers tend to spend money and make decisions in their local community.  A high level of this highly desirable captive audience are the business decision makers because corporate executives often fly out regardless of the ticket cost \u2013 it is a matter of convenience because time is money!</p><h3>Benefits For Advertisers And Partners</h3><p></p><ul><li>The opportunity to communicate directly with this captive audience: make them taste your product, highlight your special offer and generate direct response.</li><li>Use a premium environment for your campaign: the airline, with no distractions from home life/work. </li><li>Highest brand recall and most effective impact of your advertising campaign without significant stray.</li></ul><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Air India Express Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Air India Express  Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best Air India Express Advertising Agency here."
+    }
+  },
+  "__N_SSP": true
+}

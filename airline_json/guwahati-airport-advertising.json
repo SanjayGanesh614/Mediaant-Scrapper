@@ -1,0 +1,1095 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45ac",
+      "artWorkFormats": [],
+      "categories": [
+        "Airport"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "East India",
+          "state": "Assam",
+          "city": "Guwahati"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Airport - Guwahati",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "433335",
+        "Airport",
+        "India",
+        "East India",
+        "Assam",
+        "Guwahati",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Tarmac Coach - Interior",
+        "Luggage Trolley",
+        "Arrival Area",
+        "Departure Area",
+        "Outside Area",
+        "475000",
+        "Kamrup",
+        "AS",
+        "IN",
+        "193246000",
+        "10",
+        "386492000",
+        "24",
+        "2",
+        "8",
+        "Domestic"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Guwahati Airport",
+      "urlSlug": "guwahati-airport-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 491255,
+          "formatted_value": "491.3K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Domestic Travellers",
+          "value": 485576,
+          "formatted_value": "485.6K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "International Travellers",
+          "value": 5679,
+          "formatted_value": "5.7K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Number of Terminals",
+          "value": 2,
+          "formatted_value": 2
+        },
+        {
+          "showName": "Airport Type",
+          "value": "International"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airport"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5a6ebb60168b28762bdacdbd",
+          "name": "Tarmac Coach - Interior",
+          "type": "Other Media",
+          "_template": "5a5c56720255ef13a35b6642",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "tarmac-coach-interior",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Grab Handles and Static Panels",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188308/14eb3fb2b6c34ddaa28f32540378b10b.PNG",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bbe7"
+            },
+            {
+              "name": "Static Panels",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188308/a434a0391b27bce990c92fee6a947354.PNG",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bbe8"
+            },
+            {
+              "name": "Grab Handles and Static Panels",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188308/4d89861ee21830380dcb656d57f53b1e.PNG",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bbe9"
+            },
+            {
+              "name": "Static Panels",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188308/e4b7516e0f854f4994b0ffe77a51723d.PNG",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bbea"
+            },
+            {
+              "name": "Static Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188308/ec507ba0ef6d069cbbef03e1ded663b7.jpg",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bbeb"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions will be given at the time of confirmation",
+                "Printing and Mounting charges - Rs 8,000 extra"
+              ],
+              "_id": "5eb91629921d050e0a00321e"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb91629921d050e0a00321f"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR",
+              "_id": "5eb91629921d050e0a003220"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photograph of the Ad",
+              "_id": "5eb91629921d050e0a003221"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 72222,
+              "discountedRate": 65000,
+              "minimumBilling": 65000
+            }
+          },
+          "lastUpdated": "2020-05-11T09:08:15.913Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393083958/bus.png",
+          "description": "Advertisement will be displayed on 25 - 30  grab handles and 8 static panels inside the tarmac coaches.",
+          "unit": "Per Coach Per Month"
+        },
+        {
+          "_id": "5aa8cb065ef0eb320b8f5efe",
+          "name": "Luggage Trolley",
+          "type": "Other Media",
+          "_template": "5ce540afdc63a71f3b0a60b3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "luggage-trolley",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "With Printing",
+              "name": "Printing",
+              "type": "select",
+              "values": [
+                "With Printing"
+              ],
+              "difference": [],
+              "_id": "5d2c82a28a63170423772ded",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643350717578/4_logo.jpg",
+              "type": "image",
+              "_id": "61f38ca010c87e29f90c683e"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643350717657/2_logo.jpg",
+              "type": "image",
+              "_id": "61f38ca010c87e29f90c683f"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643350717571/1_logo.jpg",
+              "type": "image",
+              "_id": "61f38ca010c87e29f90c6840"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643350717586/6_logo.jpg",
+              "type": "image",
+              "_id": "61f38ca010c87e29f90c6841"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643350717564/8_logo.jpg",
+              "type": "image",
+              "_id": "61f38ca010c87e29f90c6842"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643350717570/7_logo.jpg",
+              "type": "image",
+              "_id": "61f38ca010c87e29f90c6843"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643350717563/5_logo.jpg",
+              "type": "image",
+              "_id": "61f38ca010c87e29f90c6844"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643350717559/3_logo.jpg",
+              "type": "image",
+              "_id": "61f38ca010c87e29f90c6845"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643350664021/9_logo.jpg",
+              "type": "image",
+              "_id": "61f38ca010c87e29f90c6846"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188308/7f9dcc47d21b6c9468c510448b4de88a.jpg",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bbf6"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188308/015691daaf26457e98f72f5fe5c3ee7c.jpg",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bbf4"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188308/a49b139ac8d05d176489d02fa5ba9cf6.jpg",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bbf7"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188308/147bc8be223853c127be1245cfd84518.jpg",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bbf3"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188308/4e55b12d9ecd5f0f288e16820ec79946.jpg",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bbf5"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188308/5a64214c5a407b08a87ac6a7e7ed4294.jpg",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bbf8"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188308/a8ef6a8e695964b9c5f842be42be10cb.jpg",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bbf9"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "[\"On Request\"]"
+              ],
+              "_id": "61fcb9522e8a2529e862be92"
+            },
+            {
+              "key": "Creative Lead Time In Days",
+              "type": "string",
+              "value": "2",
+              "_id": "61fcb9522e8a2529e862be93"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)",
+              "_id": "61fcb9522e8a2529e862be94"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61fcb9522e8a2529e862be95"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Twice",
+              "_id": "61fcb9522e8a2529e862be96"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "CDR/AI/PDF",
+              "_id": "61fcb9522e8a2529e862be97"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit?usp=sharing)",
+              "_id": "61fcb9522e8a2529e862be98"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "All Inclusive",
+              "_id": "61fcb9522e8a2529e862be99"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 1200,
+              "discountedRate": 675,
+              "minimumBilling": 67500
+            }
+          },
+          "lastUpdated": "2020-05-11T09:08:26.409Z",
+          "description": "Ad will be displayed on the trolley.",
+          "unit": "Per Trolley Per Month"
+        },
+        {
+          "_id": "5d2c82a28a63170423772dd0",
+          "name": "Arrival Area",
+          "type": "Popular Media",
+          "_template": "5bea8cbc3e70e779cd04f79d",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "arrival-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Backlit Panel",
+              "name": "Media Option",
+              "type": "select",
+              "values": [
+                "Backlit Panel",
+                "Pylon"
+              ],
+              "difference": [],
+              "_id": "5d2c82a28a63170423772dd5",
+              "show": true
+            },
+            {
+              "defaultValue": "15 x 5 Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "15 x 5 Ft",
+                "6 x 6 Ft",
+                "20 x 4 Ft",
+                "5 x 12 Ft",
+                "5 x 15 Ft",
+                "20 x 5 Ft",
+                "10 x 7 Ft",
+                "5 x 4 Ft",
+                "13.8 x 4.2",
+                "55 Inch"
+              ],
+              "difference": [],
+              "_id": "5d2c82a28a63170423772dd4",
+              "show": true
+            },
+            {
+              "defaultValue": "Arrival Area",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Arrival Area"
+              ],
+              "difference": [],
+              "_id": "5d2c82a28a63170423772dd3",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Back Lit Panel - 15 W x 5 H Ft - Arrival Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563192643538/1_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772de8"
+            },
+            {
+              "name": "Back Lit Panel - 6 W x 6 H Ft - Arrival Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563192650937/2_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772de7"
+            },
+            {
+              "name": "Back Lit Panel - 20 W x 4 H Ft - Arrival Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563192653618/3_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772de6"
+            },
+            {
+              "name": "Pylon - 5 W x 12 H Ft - Arrival Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563192658686/4_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772de5"
+            },
+            {
+              "name": "Pylon - 5 W x 15 H Ft - Arrival Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563192661881/5_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772de4"
+            },
+            {
+              "name": "Back Lit Panel - 20 W x 5 H Ft - Arrival Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563192665216/6_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772de3"
+            },
+            {
+              "name": "Back Lit Panel - 10 W x 7 H Ft - Arrival Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563192673003/7_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772de2"
+            },
+            {
+              "name": "Back Lit Panel - 5 W x 4 H Ft - Conveyor Belt Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563192676886/8_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772de1"
+            },
+            {
+              "name": "Back Lit Panel - 5 W x 4 H Ft - Conveyor Belt Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563192681256/9_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772de0"
+            },
+            {
+              "name": "Back Lit Panel - 13.8 W x 4.2 H Ft - Conveyor Belt Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563192684259/10_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772ddf"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions are mentioned in advanced pricing"
+              ],
+              "_id": "5eb91629921d050e0a003244"
+            },
+            {
+              "key": "Filter Possible",
+              "type": "string",
+              "value": "Mentioned in About Section",
+              "_id": "5eb91629921d050e0a003245"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb91629921d050e0a003246"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR format",
+              "_id": "5eb91629921d050e0a003247"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5eb91629921d050e0a003248"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 453000,
+              "discountedRate": 385000,
+              "minimumBilling": 385000
+            }
+          },
+          "lastUpdated": "2020-05-11T09:08:34.427Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Ad will be displayed on the media options like Backlit Panel, Pylon and Digital Screen at the airport.",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5d2c82a28a63170423772dc3",
+          "name": "Departure Area",
+          "type": "Popular Media",
+          "_template": "5b7a9a80160df0175524db74",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "departure-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Backlit Panel",
+              "name": "Media Option",
+              "type": "select",
+              "values": [
+                "Backlit Panel"
+              ],
+              "difference": [],
+              "_id": "5d2c82a28a63170423772dc8",
+              "show": true
+            },
+            {
+              "defaultValue": "30 x 6.8 Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "18.6 x 6.4 Ft",
+                "25 x 6.8 Ft",
+                "30 x 6.8 Ft",
+                "10 x 4 Ft",
+                "10 x 5 Ft",
+                "15 x 5 Ft"
+              ],
+              "difference": [],
+              "_id": "5d2c82a28a63170423772dc7",
+              "show": true
+            },
+            {
+              "defaultValue": "Departure Area",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Departure Area",
+                "SHA",
+                "Waiting Area"
+              ],
+              "difference": [],
+              "_id": "5d2c82a28a63170423772dc6",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Departure Area - 18.6 W x 6.4 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563193288262/11_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772dcc"
+            },
+            {
+              "name": "Departure Area - - 30 W x 6.8 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563193301773/12_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772dcb"
+            },
+            {
+              "name": "Departure Area- 25 W x 6.8 H Ft - Departure Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563193307058/14_logo.jpg",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772dc9"
+            },
+            {
+              "name": "SHA - 10 x 4 Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589187770719/314_logo.jpg",
+              "type": "image",
+              "_id": "5eb91629921d050e0a00326b"
+            },
+            {
+              "name": "Waiting Area - 10 x 5 Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589187918947/314_logo.jpg",
+              "type": "image",
+              "_id": "5eb91629921d050e0a00326c"
+            },
+            {
+              "name": "SHA - 15 x 5 Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589188005629/314_logo.jpg",
+              "type": "image",
+              "_id": "5eb91629921d050e0a00326d"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Filter Possible",
+              "type": "string",
+              "value": "Mentioned in About Section",
+              "_id": "5eb91629921d050e0a00325f"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb91629921d050e0a003260"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR format",
+              "_id": "5eb91629921d050e0a003261"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5eb91629921d050e0a003262"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 441000,
+              "discountedRate": 375000,
+              "minimumBilling": 375000
+            }
+          },
+          "lastUpdated": "2020-05-11T09:08:42.544Z",
+          "description": "Ad will be displayed on the Media options like Back Lit Panel and Digital Screen placed at Departure Area.",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5d2c82a28a63170423772da1",
+          "name": "Hoarding",
+          "type": "Popular Media",
+          "_template": "622f34b4eb302050bbfed9e5",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "CDR/AI/PDF"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Inclusive"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)"
+            }
+          ],
+          "urlSlug": "hoarding",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Entry & Exit Road",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Entry & Exit Road",
+                "Arrival Car Parking",
+                "Exit Road"
+              ],
+              "difference": [],
+              "_id": "6272797918fad21de8a2844d"
+            },
+            {
+              "defaultValue": "Outside Airport",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Outside Airport",
+                "Airport Exit",
+                "Approach Road (Departure + Arrival)"
+              ],
+              "difference": [],
+              "_id": "5d2c82a28a63170423772da4",
+              "show": true
+            },
+            {
+              "defaultValue": "28 W x 26 H Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "28 W x 26 H Ft",
+                "50 W x 15 H Ft",
+                "83 W x 15 H Ft",
+                "80 W x 20 H Ft",
+                "8 W x 11 H Ft",
+                "8 W x 18 H Ft"
+              ],
+              "difference": [],
+              "_id": "5d2c82a28a63170423772da5",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Hoarding - Entry & Exit Road- Airport Exit- 80 W x 20 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651667198544/1_logo.jpg",
+              "type": "image",
+              "_id": "6272797918fad21de8a28450"
+            },
+            {
+              "name": "Hoarding - Entry & Exit Road- Airport Exit- 83 W x 15 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563196413621/2_logo.jpg",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772db3"
+            },
+            {
+              "name": "Hoarding - Arrival Car Parking- Airport Exit- 50 W x 15 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563196413765/3_logo.jpg",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772db2"
+            },
+            {
+              "name": "Hoarding - Entry & Exit Road- Outside Airport- 28 W x 26 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563196413754/Untitled_logo.jpg",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772db1"
+            },
+            {
+              "name": "MUPI - Exit Road- Outside Airport- 8 W x 11 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563197834669/11_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772db0"
+            },
+            {
+              "name": "Unipole - Exit Road- Outside Airport- 8 W x 18 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563197834746/13_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772daf"
+            },
+            {
+              "name": "MUPI - Exit Road- Outside Airport- 8 W x 11 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563197834736/10_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772dae"
+            },
+            {
+              "name": "Unipole - Exit Road- Outside Airport- 8 W x 18 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1563197834727/12_logo.JPG",
+              "type": "image",
+              "_id": "5d2c82a28a63170423772dad"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions are mentioned in advanced pricing"
+              ],
+              "_id": "5eb91629921d050e0a003275"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb91629921d050e0a003276"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR format",
+              "_id": "5eb91629921d050e0a003277"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5eb91629921d050e0a003278"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 165000,
+              "discountedRate": 140000,
+              "minimumBilling": 140000
+            }
+          },
+          "lastUpdated": "2020-05-11T09:07:59.836Z",
+          "description": "Ad will be displayed on hoardings of different sizes placed at various locations within the airport premises.",
+          "unit": "Per Unit Per Month"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45ac/1565805282281/4fd72fab060bc5eb41eb0578c6fb4798.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45ac/55f09bbf8ead0ec50c8b45ac.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45ac/55f09bbf8ead0ec50c8b45ac.jpg",
+      "views": 7525,
+      "serviceTaxPercentage": 18,
+      "note": "The above prices are exclusive of Printing and Mounting charges, if applicable",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>The rate for advertising in Guwahati Airport is available in the Media Option and Pricing tab of this page. Pricing for different advertising options at Guwahati airport can be found there. Do note that the ad cost at Guwahati airport is updated periodically and one should check for the latest price before planning the campaign. <br/></p>",
+              "heading": "Rate for advertising in Guwahati Airport",
+              "_id": "5ef1ab72adc37f2e1fb7a619"
+            },
+            {
+              "type": "text",
+              "content": "<p>Following are a few reasons why Guwahati Airport advertising would work the best for your brand:</p><div><u><b>1. Advertise to a captive audience:\u00a0</b></u>An average air traveler spends about 3 hours following a fixed path for checking-in, security check, and boarding. The majority of this time is spent waiting in a queue. The only engagement for passengers during this time is to watch advertisements</div><div><b><u>2. Advertise to a young, urban audience with high purchasing power: </u></b>About 95% of air travelers in India belong to NCCS A and 70% of the passengers are millennials with high purchasing power. Hence, targeting air travelers in Guwahati Airport can increase your chances of conversion.</div>",
+              "heading": "Why should You Advertise In Guwahati Airport?",
+              "_id": "5eb245bdce9e3a728d32ab15"
+            }
+          ],
+          "heading": "About Advertising In Guwahati Airport",
+          "modified": true,
+          "_id": "5eafac8d27f2f9494de17737"
+        }
+      ],
+      "toolName": "airport",
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Guwahati",
+              "short_name": "Guwahati",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Kamrup",
+              "short_name": "Kamrup",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Assam",
+              "short_name": "AS",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "Guwahati, Assam, India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 26.2172862,
+                "lng": 91.87591959999999
+              },
+              "southwest": {
+                "lat": 26.068811,
+                "lng": 91.5298462
+              }
+            },
+            "location": {
+              "lat": 26.1445169,
+              "lng": 91.7362365
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 26.2172862,
+                "lng": 91.87591959999999
+              },
+              "southwest": {
+                "lat": 26.068811,
+                "lng": 91.5298462
+              }
+            }
+          },
+          "place_id": "ChIJ_zORfyhaWjcRMt5rQzITvSs",
+          "types": [
+            "locality",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in_as_guwahati",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              91.7362365,
+              26.1445169
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "LIC",
+              "hyperLink": ""
+            },
+            {
+              "value": "State Bank Of India",
+              "hyperLink": ""
+            },
+            {
+              "value": "Bank Of India",
+              "hyperLink": ""
+            },
+            {
+              "value": "Air Asia",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "Guwahati",
+      "locality": "",
+      "city": "Guwahati",
+      "content": "<p>We are a one-stop airport ad agency for all advertising requirements at Guwahati Airport. There are multiple agencies with rights to one or more media at the Guwahati Airport. The Media Ant is a specialist agency in Airport Advertising and works across multiple vendors to ensure a one-stop solution for all your advertising requirements at the Guwahati airport. <br/>The Media Ant provides a data research-backed plan and ensures that you get the best rates for advertising at the Guwahati airport. In case you need any help with planning, please contact Help@TheMediaAnt.com.<br/></p>",
+      "relatedMedias": [],
+      "title": "Advertising in Guwahati Airport",
+      "description": "<p>When it comes to getting people to see your product, service or promotion, there\u2019s no better place to advertise than  Airport. With thousands of flights, thousands of employees passing through  Airport terminals, your message is sure to make an impression. With airline travel remaining remarkably consistent throughout the year, passengers are a captive audience as they have to pass through significant holding areas of the airport such as ticketing, security and baggage claim. \u00a0With all passengers following common paths through the terminal, this allows you to target your preferred audience.</p>                            <p> Airport is a haven of style and taste. A place to relax. This is a chance to reach an exclusive audience of premium travellers in a relaxed and receptive mood. Regardless of trip purpose, over 80% of all passengers spend up to 30 minutes in each: ticketing, security and baggage claim. About 90% of all travelers arrive to the airport 1+ hours prior to departure.</p>                            <p>Airport advertising in  delivers your message to business and leisure travelers. Whether you\u2019re trying to raise awareness about your brand, product or service, or encourage point-of-sale, Airport ads are the way to go. Choose from a variety of traditional and experiential displays and locations that are best suited for your campaign.</p>                            <p>There is also a wide variety of innovative advertising opportunities aimed at helping you deliver your marketing objectives. We work with you to design a range of fully integrated campaigns, from the subtlest brochures to interactive digital posters and bespoke experiential opportunities.</p><p></p><h3>Advantages of Guwahati Airport Advertising:</h3><ol>            <li>Targeted reach to corporate professionals, decision makers and household bread winners</li><li>Direct Access to SEC A-B consumers </li><li>Target age group of 25 - 55 years</li><li>High dwell time and uncluttered environment ( According to AC Neilsen Survey, atleast 73% passengers view Airport advertisements ) </li><li>Scope for innovating marketing activities</li></ol><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Guwahati Airport  Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Guwahati Airport Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best  Advertising Agency in ."
+    }
+  },
+  "__N_SSP": true
+}

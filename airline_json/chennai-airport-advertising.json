@@ -1,0 +1,1297 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45b8",
+      "artWorkFormats": [],
+      "categories": [
+        "Airport"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "South India",
+          "state": "Tamil Nadu",
+          "city": "Chennai"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Airport - Chennai",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "1733335",
+        "Airport",
+        "India",
+        "South India",
+        "Tamil Nadu",
+        "Chennai",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Tarmac Coach - Interior",
+        "Luggage Trolley",
+        "Tarmac Coach - Exterior",
+        "Arrival Area",
+        "Departure Area",
+        "Lounge",
+        "Newspaper Stickers - Economic Times",
+        "TN",
+        "IN",
+        "457500",
+        "113236500",
+        "17",
+        "226442000",
+        "31000",
+        "30",
+        "3",
+        "Domestic",
+        "Digital Screen",
+        "Meenambakkam",
+        "Kanchipuram",
+        "600027",
+        "Promotional Space",
+        "Lightbox",
+        "Totem"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Chennai Airport",
+      "urlSlug": "chennai-airport-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 1823304,
+          "formatted_value": "1.8M",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Domestic Travellers",
+          "value": 1317915,
+          "formatted_value": "1.3M",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "International Travellers",
+          "value": 505389,
+          "formatted_value": "505.4K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Number of Terminals",
+          "value": 3,
+          "formatted_value": 3
+        },
+        {
+          "showName": "Total Number of Airlines",
+          "value": 53,
+          "formatted_value": 53,
+          "icon": "Airplane",
+          "toolTip": "(Source - MAA, 2023)"
+        },
+        {
+          "showName": "Airport Type",
+          "value": "International"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airport"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5c9b40d47201bf2c46ae1f90",
+          "name": "Digital Screen",
+          "type": "Popular Media",
+          "_template": "62305460b6636e50cdd53775",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Specs - Digital Screen",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1763463464092-Chennai%2BAirport%2BDigital%2BScreen.pptx)"
+                },
+                {
+                  "key": "Format",
+                  "value": ".Mp4/Jpeg"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "digital-screen",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Digital Pod",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Digital Wall",
+                "Digital Pod"
+              ],
+              "difference": [],
+              "_id": "691c56266fdfa7784923eae5"
+            },
+            {
+              "defaultValue": "Terminal 2",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1 & 4",
+                "Terminal 2"
+              ],
+              "difference": [],
+              "_id": "691c56266fdfa7784923eae6"
+            },
+            {
+              "defaultValue": "Arrival",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Departure",
+                "Arrival"
+              ],
+              "difference": [],
+              "_id": "6323218f2f39a238bc47a7d0"
+            },
+            {
+              "defaultValue": "Arrival Passage",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Check In Area",
+                "Inside SHA",
+                "Sitting Hall Area",
+                "Arrival Passage",
+                "Baggage Reclaim",
+                "Arrival Exit Gate",
+                "Departure SHA"
+              ],
+              "difference": [],
+              "_id": "637b24e58e40ef5ccfd62e77"
+            },
+            {
+              "defaultValue": "65 Inch (T2 Package of 12 Units)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "16 W x 6 H ft (T1-2 & T4-2 Package of 4 Units)",
+                "42 W x 7 H ft (T1-3 & T4-1 Package of 4 Units)",
+                "65 Inch (T1-26 & T4-16 Package of 42 Units)",
+                "65 Inch (T1-24 & T4-16 Package of 40 Units)",
+                "86 Inch (T1-8 & T4-6 Package of 14 Units)",
+                "16 W x 4 H ft (T1-8 & T4-6 Package of 14 Units)",
+                "30 W x 10 H ft (T1-1 & T4-1 Package of 2 Units)",
+                "65 Inch (T2 Package of 12 Units)"
+              ],
+              "difference": [],
+              "_id": "637b24e58e40ef5ccfd62e78"
+            },
+            {
+              "defaultValue": "15 Sec In Every 2 Min",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "15 Sec In Every 1.5 Min",
+                "15 Sec In Every 3 Min",
+                "15 Sec In Every 4 Min",
+                "15 Sec In Every 2 Min"
+              ],
+              "difference": [],
+              "_id": "691c56266fdfa7784923eaea"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Terminal 1 & 4 - Check In Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763031623606/Screenshot%202025-11-13%20161108_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaeb"
+            },
+            {
+              "name": "Terminal 1 & 4 - Check In Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763031623582/Screenshot%202025-11-13%20161046_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaec"
+            },
+            {
+              "name": "Terminal 1 & 4 - Inside SHA",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763034351815/Screenshot%202025-11-13%20163509_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaed"
+            },
+            {
+              "name": "Terminal 1 & 4 - Inside SHA",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763034351739/Screenshot%202025-11-13%20163526_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaee"
+            },
+            {
+              "name": "Terminal 1 & 4 - Inside SHA",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763034351764/Screenshot%202025-11-13%20163447_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaef"
+            },
+            {
+              "name": "Terminal 1 & 4 - Sitting Hall Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763035052103/Screenshot%202025-11-13%20172713_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaf0"
+            },
+            {
+              "name": "Terminal 1 & 4 - Sitting Hall Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763035052134/Screenshot%202025-11-13%20172641_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaf1"
+            },
+            {
+              "name": "Terminal 1 & 4 - Arrival Passage",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763036968355/Screenshot%202025-11-13%20175911_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaf2"
+            },
+            {
+              "name": "Terminal 1 & 4 - Arrival Passage",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763036968377/Screenshot%202025-11-13%20175855_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaf3"
+            },
+            {
+              "name": "Terminal 1 & 4 - Baggage Reclaim",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763037099496/Screenshot%202025-11-13%20180032_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaf4"
+            },
+            {
+              "name": "Terminal 1 & 4 - Baggage Reclaim",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763037099468/Screenshot%202025-11-13%20180117_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaf5"
+            },
+            {
+              "name": "Terminal 1 & 4 - Baggage Reclaim",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763037099521/Screenshot%202025-11-13%20180050_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaf6"
+            },
+            {
+              "name": "Terminal 1 & 4 - Baggage Reclaim",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763098410630/Screenshot%202025-11-14%20105410_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaf7"
+            },
+            {
+              "name": "Terminal 1 & 4 - Baggage Reclaim",
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1763098411310/Screenshot%202025-11-14%20105346_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaf8"
+            },
+            {
+              "name": "Terminal 1 & 4 - Arrival Exit Gate",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763099002647/Screenshot%202025-11-14%20111100_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eaf9"
+            },
+            {
+              "name": "Terminal 2 - Departure SHA",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763463150149/Screenshot%202025-11-18%20154110_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eafa"
+            },
+            {
+              "name": "Terminal 2 - Arrival Passage",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763463150104/Screenshot%202025-11-18%20161143_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eafb"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions are mentioned in advanced pricing"
+              ],
+              "_id": "5e2e6b23b228423801f89ed4"
+            },
+            {
+              "key": "Creative Lead Time",
+              "type": "string",
+              "value": "2",
+              "_id": "61c55aca6b0d5867cdb59b3c"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)",
+              "_id": "61c55aca6b0d5867cdb59b3d"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61c55aca6b0d5867cdb59b3e"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once",
+              "_id": "61c55aca6b0d5867cdb59b3f"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "CDR/AI/PDF",
+              "_id": "61c55aca6b0d5867cdb59b40"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit?usp=sharing)",
+              "_id": "61c55aca6b0d5867cdb59b41"
+            },
+            {
+              "key": "Campaign Report Cadence",
+              "type": "string",
+              "value": "30",
+              "_id": "61c55aca6b0d5867cdb59b42"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 29500,
+              "discountedRate": 26700,
+              "minimumBilling": 400500
+            }
+          },
+          "lastUpdated": "2020-04-30T11:49:43.190Z",
+          "description": "You can book ads on digital screens located inside the airport, with two types of screens available. Digital Pod ads are displayed for 15 seconds in a 2, 3 & 4 min loop, Digital Wall ads for 15 seconds in a 1.5 & 3 loop. The screens operate 20 hours a day, ensuring continuous visibility to airport visitors.",
+          "unit": "Per Package/Unit Per Day"
+        },
+        {
+          "_id": "691c56266fdfa7784923eafc",
+          "name": "Lightbox",
+          "type": "Popular Media",
+          "_template": "63621be4a83d9716037ad9e5",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1763460550950-Chennai%2BAirport%2BStatic.pptx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "lightbox",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Terminal 2",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1 & 4",
+                "Terminal 2"
+              ],
+              "difference": [],
+              "_id": "66d5b6f77aef6dba30748ae3"
+            },
+            {
+              "defaultValue": "Departure",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Arrival",
+                "Departure"
+              ],
+              "difference": [],
+              "_id": "63624041a83d9716037aecf7"
+            },
+            {
+              "defaultValue": "Check In",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Exit Gate",
+                "A1 Exit Gate",
+                "Common Outdoor",
+                "Check In",
+                "Baggage Belt"
+              ],
+              "difference": [],
+              "_id": "63624041a83d9716037aecf8"
+            },
+            {
+              "defaultValue": "6 W x 4 H ft (Package of 3 Units)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "16 W x 8 H ft (T1-A2 & T4-A11 Package of 2 Units)",
+                "30 W x 10 H ft (Only 1 Unit)",
+                "30 W x 10 H ft (1&4, 2&5, 3&6 Package of 3 Units)",
+                "6 W x 4 H ft (Package of 3 Units)",
+                "16 W x 4 H ft (Package of 2 Units)",
+                "21 W x 7 H ft (Only 1 Unit)"
+              ],
+              "difference": [],
+              "_id": "63624041a83d9716037aecf9"
+            },
+            {
+              "defaultValue": "Back Lit",
+              "name": "Lit Type",
+              "type": "select",
+              "values": [
+                "Back Lit"
+              ],
+              "difference": [],
+              "_id": "67fe2a714492b0284f31dc8f"
+            },
+            {
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Exclusive"
+              ],
+              "difference": [],
+              "_id": "67fe2a714492b0284f31dc90"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Terminal 1 & 4 - Exit Gate",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763380928298/Screenshot%202025-11-14%20110433_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eb0b"
+            },
+            {
+              "name": "Terminal 1 & 4 - A1 Exit Gate",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763380928278/Screenshot%202025-11-17%20164029_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eb0c"
+            },
+            {
+              "name": "Terminal 1 & 4 - Common Outdoor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763380928296/Screenshot%202025-11-17%20164003_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eb0d"
+            },
+            {
+              "name": "Terminal 2 - Check In",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763445567346/Screenshot%202025-11-13%20154651_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eb0e"
+            },
+            {
+              "name": "Terminal 2 - Baggage Belt",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763459179080/Screenshot%202025-11-18%20151337_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eb0f"
+            },
+            {
+              "name": "Terminal 2 - Check In",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763460341298/Screenshot%202025-11-18%20153337_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eb10"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 44000,
+              "discountedRate": 40000,
+              "minimumBilling": 600000
+            }
+          },
+          "lastUpdated": "2025-04-18T11:11:19.314Z",
+          "description": "Lightbox Advertising is an interactive display ad that will showcase brand promotion on backlit screens. These lightbox ads are customizable ads available in different dimensions across the airport in arrival and departure areas and more.",
+          "unit": "Per Package/Unit Per Day"
+        },
+        {
+          "_id": "691c56266fdfa7784923eb11",
+          "name": "Totem",
+          "type": "Premium Media",
+          "_template": "680b6399f8757ce8c8961da3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications - Terminal 1,2 & 4",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 4
+                },
+                {
+                  "key": "Height",
+                  "value": 10
+                },
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "AI/PDF/CDR"
+                },
+                {
+                  "key": "Total Area",
+                  "value": "40 sqft"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "totem",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Terminal 2",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1 & 4",
+                "Terminal 2"
+              ],
+              "difference": [],
+              "_id": "67fe4779cdb2884bcdd8c5b1"
+            },
+            {
+              "defaultValue": "Departure",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Arrival",
+                "Departure"
+              ],
+              "difference": [],
+              "_id": "63624aa1a74d0415f08562ab"
+            },
+            {
+              "defaultValue": "Boarding Gate",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Baggage Reclaim Area",
+                "Boarding Gate"
+              ],
+              "difference": [],
+              "_id": "63624aa1a74d0415f08562ac"
+            },
+            {
+              "defaultValue": "4 W x 10 H ft (Package of 2 Units)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "4 W x 10 H ft (Max 6 Units)",
+                "4 W x 10 H ft (Package of 2 Units)"
+              ],
+              "difference": [],
+              "_id": "63624aa1a74d0415f08562ad"
+            },
+            {
+              "defaultValue": "Back Lit",
+              "name": "Lit Type",
+              "type": "select",
+              "values": [
+                "Back Lit"
+              ],
+              "difference": [],
+              "_id": "67fe4779cdb2884bcdd8c5b5"
+            },
+            {
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Exclusive"
+              ],
+              "difference": [],
+              "_id": "67fe4779cdb2884bcdd8c5b6"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Terminal 1 & 4 - Baggage Reclaim Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763382325497/Screenshot%202025-11-17%20175515_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eb1c"
+            },
+            {
+              "name": "Terminal 2 - Boarding Gate",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1763463777073/Screenshot%202025-11-18%20151116_logo.png",
+              "type": "image",
+              "_id": "691c56266fdfa7784923eb1d"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 45900,
+              "discountedRate": 41700,
+              "minimumBilling": 625500
+            }
+          },
+          "lastUpdated": "2025-04-18T11:11:36.779Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Totem Advertising is a cylindrical-shaped display ad showcasing brand promotion as double-sided advertising, which can be used effectively. Totem Ads can be customized and are available in different dimensions across the airport in both departure and arrival areas.",
+          "unit": "Per Package/Unit Per Day"
+        },
+        {
+          "_id": "5aaa462c5ef0eb320b8f6de3",
+          "name": "Luggage Trolley",
+          "type": "Other Media",
+          "_template": "5ce540afdc63a71f3b0a60b3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec - Luggage Trolly",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "CDR/AI/PDF"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1673332751321/Chennai+Airport+Trolleys.pptx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "luggage-trolley",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "6718e0a7e7e199e99ec4562f"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353049704/2_logo.jpg",
+              "type": "image",
+              "_id": "61f393f210c87e29f90c6bc7"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353049728/1_logo.jpg",
+              "type": "image",
+              "_id": "61f393f210c87e29f90c6bc8"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353049710/6_logo.jpg",
+              "type": "image",
+              "_id": "61f393f210c87e29f90c6bc9"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353049807/7_logo.jpg",
+              "type": "image",
+              "_id": "61f393f210c87e29f90c6bca"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353049739/4_logo.jpg",
+              "type": "image",
+              "_id": "61f393f210c87e29f90c6bcb"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353049756/5_logo.jpg",
+              "type": "image",
+              "_id": "61f393f210c87e29f90c6bcc"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353049734/9_logo.jpg",
+              "type": "image",
+              "_id": "61f393f210c87e29f90c6bcd"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353049756/3_logo.jpg",
+              "type": "image",
+              "_id": "61f393f210c87e29f90c6bce"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353049699/8_logo.jpg",
+              "type": "image",
+              "_id": "61f393f210c87e29f90c6bcf"
+            },
+            {
+              "name": "Chennai Airport- Luggage Trolley Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211049/ccb905292f3cf3c26e11583377e27e75.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af1d"
+            },
+            {
+              "name": "Chennai Airport- Luggage Trolley Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211049/c92774cc58681d5652f043cec0d68a7e.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af1e"
+            },
+            {
+              "name": "Chennai Airport- Luggage Trolley Advertising-Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211049/bfaccdd3e9892adb4f645073334dcba2.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af1f"
+            },
+            {
+              "name": "Chennai Airport- Luggage Trolley Advertising-Option 4",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211049/13736ff1602e1b243e17fa6867e706af.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af20"
+            },
+            {
+              "name": "Chennai Airport- Luggage Trolley Advertising-Option 5",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211049/2eb7807f44c60b6474e5e7773b97178a.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af21"
+            },
+            {
+              "name": "Chennai Airport- Luggage Trolley Advertising-Option 6",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211049/a5a3b7819cfbe906194fb824e3cfa22a.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af22"
+            },
+            {
+              "name": "Chennai Airport- Luggage Trolley Advertising-Option 6",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211049/dd75265894bbef2013dff1f197fcfc1c.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af23"
+            },
+            {
+              "name": "Chennai Airport- Luggage Trolley Advertising-Option 7",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211050/7cec95431b1d3d6a100033815c484567.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af24"
+            },
+            {
+              "name": "Chennai Airport- Luggage Trolley Advertising-Option 8",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211050/0949daa476225b7032afe352e7d884bb.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af25"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2500,
+              "discountedRate": 2000,
+              "minimumBilling": 600000
+            }
+          },
+          "lastUpdated": "2020-04-30T10:58:36.874Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Advertisements will be displayed on the luggage trolley at Chennai Airport. A minimum of 50 trolleys must be booked by the advertisers.",
+          "unit": "Per Trolley Per Month"
+        },
+        {
+          "_id": "691c56266fdfa7784923eb34",
+          "name": "Printing & Mounting",
+          "type": "Other Media",
+          "_template": "660e80b621d48515986d5dfd",
+          "attributes": [],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "printing-and-mounting",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1754907276118/Printing%20%26%20Mounting%20-%20Reference_logo_logo.jpg",
+              "type": "image",
+              "_id": "6899c28dbeada9c596dcce64"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {}
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Only printing and Mounting work will be done."
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45b8/1663246722862/Chennai%20Airport%20Logo_logo.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45b8/55f09bbf8ead0ec50c8b45b8.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45b8/55f09bbf8ead0ec50c8b45b8.jpg",
+      "views": 10783,
+      "serviceTaxPercentage": 18,
+      "connectivities": [],
+      "note": "The above prices are exclusive of printing and mounting charges if applicable.",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>Chennai Airport Advertisement</strong></h2><p><strong>Chennai Airport Advertisement </strong>is a relatively new practice compared to other forms of conventional advertising. Through all-day exposure due to extended layovers or travel time, <strong>Airport Advertisements</strong> will target a large-scale audience.</p><p><strong>Chennai Airport Advertisement</strong> offers companies a wide range of innovative advertising opportunities that promote their products and services. <strong>Airport Advertisement</strong> is the most successful form of advertising. By placing <strong>advertisements in airports</strong>, brands have a captive audience who are likely to be well-off and in need of their product or service.</p><h2><strong>Chennai Airport Ads</strong></h2><p><strong>Chennai Airport Ads</strong> are an attractive option for companies looking to improve their visibility. Being inundated with <strong>Airport Ads,</strong> companies look to increase sales and awareness using this marketing strategy.</p><p>With so many people travelling using airports, <strong>Chennai Airport Ads</strong> are a great way for businesses to promote their brands. <strong>Airport Ads</strong> also improve credibility by being visible throughout the airport where passengers may see them from one end to the other as they move through security, board planes and walk about.\u00a0</p><p>Brands should focus on developing an <strong>airport advertising campaign</strong> that will grab attention but also serve some type of purpose for those viewing it</p><h2><strong>Chennai Airport Advertising Rates</strong></h2><p><strong>Looking for Airport Advertising Rates</strong>? <strong>Chennai Airport Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Chennai Airport Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Chennai Airport Advertisement Rates</strong></h3><p>Each <strong>Chennai Airport Branding </strong>media option will have various<strong> Chennai Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><strong>Chennai Airport</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Chennai Airport Advertising</strong> placement options are available at discounted <strong>Chennai Airport Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Chennai Airport Advertising Cost</strong></h3><p><strong>Chennai Airport Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Chennai Airport Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airport Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airport Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Chennai Airport Advertising</strong>\u201d page which will include all the media options and <strong>Chennai Airport Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Chennai Airport Advertising Agency</strong></h2><p><strong>Want to do Advertising in Chennai Airport? </strong>The Media Ant is <strong>one of India\u2019s leading airport advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\" target=\"_blank\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\" target=\"_blank\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airport advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> in best possible rates available and flawless execution of your airport advertisement.</p><p>Our <strong>best rates for </strong><a href=\"https://www.themediaant.com/airport\" target=\"_blank\"><strong>advertising in airports\u00a0</strong></a>are available online on our website.\u00a0</p><p>As part of the execution process in <strong>airport advertising</strong>, The Media Ant will provide advertisers with images of the airport advertisement.</p><p><a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Get the best rates to place your Airport Advertising from The Media Ant</strong></a></p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airport in India </strong>through The Media Ant's <strong>airport advertising planning tools</strong>.\u00a0</p><p>You can contact us by Phone or Email, which are mentioned on the contact page. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>\u00a0Chennai Airport Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airport Advertising</strong>:</p><h4><strong>Why Do Advertising In Chennai Airport?</strong></h4><p><strong>Airport Advertising </strong>will help your company in building its brand recognition and display its products or services. <strong>Advertising in Chennai Airport </strong>can be done for various promotional activities.\u00a0</p><ul><li><strong>Advertising to the right target audience: Advertising in Chennai Airport </strong>is considered the best since Chennai Airport is the busiest airport in India in terms of passenger traffic. Most\u00a0<strong>Airport Advertising</strong> audiences are of good\u00a0<a href=\"https://blog.themediaant.com/understanding-basics-nccs\" target=\"_blank\"><strong>NCCS </strong></a>socio-economic status and have the highest consumer hold and better education.</li><li><strong>Advertising to a captive audience: Advertising in Chennai Airport </strong>can act as a crucial marketing tactic that can help various SMEs and businesses.</li><li><strong>Advertising across barriers:</strong> With huge international and national foot traffic, advertising in airports can help businesses with their growth and find new innovative ways to market themselves. <strong>Chennai Airport Advertising </strong>will include areas like FNB, Baggage Claim, Retail, Security Check-in, and Boarding Gates, which are the most popular advertising areas</li></ul><h4><strong>Who Are Chennai Airport Advertising Target Audience?</strong></h4><p><strong>Advertising in Chennai Airport </strong>is considered one of the busiest airports in India, having the most passenger foot traffic. <strong>Chennai Airport Advertising</strong> will help with the company\u2019s brand recognition and display of its products or services.</p><p><strong>Chennai Airport Advertising </strong>targets audiences of ages between 21 - 40 years of age. Most audiences who are targeted through <strong>Chennai Airport Advertising</strong> are mostly affluent and have the luxury of spending an excessive amount on products and services.\u00a0</p><h4><strong>How Much Does It Cost To Advertise in Chennai Airport?</strong></h4><p>Each <strong>Chennai Airport Advertising </strong>media option will have various<strong> Chennai Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor. The Media Ant pricing models for Airport Advertising are some of the best in the market offering companies the best prices for airport advertising deals.</p><h4><strong>How Do You Advertise in Chennai Airport?</strong></h4><p>The Media Ant is one of India\u2019s leading airport advertising agencies that helps you with marketing and brand recognition needs. We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country.\u00a0</p><p>Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your <strong>airport advertisement</strong>.</p><h4><strong>Are There Any Advertising Restrictions On Airport?</strong></h4><p>Any restrictions related to an\u00a0<strong>advertisement in Airports</strong> will be mentioned on the website. The Media Ant offers you the <strong>best rates in airport advertising</strong> with accurate information. We also help you in planning, buying and executing all your airport advertising campaigns.\u00a0</p><p>Brands will be able to target a receptive audience who comparatively pay more attention in an airport.\u00a0</p><h4><strong>What are some Airport Advertising options available?</strong></h4><p><strong>Airport Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airport Branding </strong>can engage audiences.\u00a0</p><p>Some media options available for <strong>Airport Branding</strong>\u00a0will be displayed in arrival, departure, lounge, and more.\u00a0</p><h4><strong>How Are Airport Advertised?</strong></h4><p><strong>Advertising in Airport</strong> is a form of out-of-home (OOH) marketing strategy, which is most effective because it provides direct and continuous exposure to target audiences in their most receptive state: outside their homes, during leisure time.</p><p><strong>Advertisements in Airports</strong> will give the impression of high-quality of brands to potential customers. These <strong>Airport ads</strong> may be on LED screens and monitors, or even on signs in front of boarding gates. The introduction of <strong>airport branding</strong> has helped many companies make their mark at airports across the country.\u00a0</p><p><strong>Branding in Airport </strong>will leave an impression on the brand and helps build recall. Some people are likely to buy brand products or take up their services immediately after being introduced to them through <strong>advertisements at airport</strong>.</p><h4><strong>How Effective Is Airport Advertising?</strong></h4><p><strong>Advertising in Airports </strong>provides brands with a top-scale identity. The airport industry offers attractive marketing options that cater to a wide range of audiences. Compared to other forms of advertising, brands will have better scope for huge consumer engagement and drive contextually relevant communication through <strong>advertisement in Airports</strong>. With Airports looking for new ways to increase revenues, advertisers have been investing in <b>branding</b>\u00a0<strong>at airports</strong>.\u00a0</p><p><strong>Airport Advertising </strong>provides the perfect opportunity for product placement. The interactive aspect of this marketing campaign has led companies to invest more in <strong>advertisements in Airports </strong>to create a more high impact.\u00a0</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "6347e685b1ee4939057a860c",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John",
+            "reportsTo": "58216864520e910a38419a17",
+            "role": "Category - Manager"
+          },
+          "activity": [
+            {
+              "_id": "639021566861ee230f5a3033",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-12-07T05:15:02.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63bff9d12a95fd3ac9f7e40d",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-12T12:15:13.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63d772eae3b7561454e32a74",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-30T07:34:02.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63da5c74e3b7561454e5329c",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-01T12:35:00.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "641ac6014d99061697c4470d",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-03-22T09:10:25.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-10-13T10:20:53.460Z",
+          "updatedAt": "2023-03-22T09:10:25.891Z",
+          "__v": 0
+        }
+      ],
+      "toolName": "airport",
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "geos": [
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 13.2611661,
+                "lng": 80.33632279999999
+              },
+              "southwest": {
+                "lat": 12.8338848,
+                "lng": 80.0817007
+              }
+            },
+            "location": {
+              "lat": 13.0826802,
+              "lng": 80.2707184
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 13.2611661,
+                "lng": 80.33632279999999
+              },
+              "southwest": {
+                "lat": 12.699852,
+                "lng": 79.968435
+              }
+            }
+          },
+          "types": [
+            "locality",
+            "political"
+          ],
+          "search_terms": [
+            "ChIJYTN9T-plUjoRM9RjaAunYW4",
+            "Chennai, Tamil Nadu, India",
+            "Chennai,Tamil Nadu,India",
+            "chennai",
+            "Chennai",
+            "chennai, tamil nadu, india",
+            "Chennai,Tamil",
+            "Chennai Upcountry",
+            "chennai upcountry",
+            "chennai,tamil nadu,india",
+            "Chennai, Kanchipuram",
+            "Chennai, Kolkata",
+            "Hyderabad, Chennai, Kochi",
+            "Chennai,Tamil Nadu",
+            "Chennai, Tamil Nadu"
+          ],
+          "_id": "61dfe86fc32bc3e2a95be1ec",
+          "place_id": "ChIJYTN9T-plUjoRM9RjaAunYW4",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "locality",
+                "political"
+              ],
+              "_id": "642c951c63a824e604e583e0",
+              "long_name": "Chennai",
+              "short_name": "Chennai"
+            },
+            {
+              "types": [
+                "administrative_area_level_3",
+                "political"
+              ],
+              "_id": "642c951c63a824e604e583e1",
+              "long_name": "Chennai",
+              "short_name": "Chennai"
+            },
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "642c951c63a824e604e583e2",
+              "long_name": "Tamil Nadu",
+              "short_name": "TN"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "642c951c63a824e604e583e3",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T08:53:03.618Z",
+          "formatted_address": "Chennai, Tamil Nadu, India",
+          "updatedAt": "2023-04-04T21:22:36.000Z",
+          "partial_match": true,
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              80.2707184,
+              13.0826802
+            ]
+          },
+          "hash": "in_tn_chennai"
+        }
+      ],
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "Chennai",
+      "locality": "",
+      "city": "Chennai",
+      "content": "<p><strong>Chennai Airport Advertising </strong>offers high-volume traffic by targeting captive passengers like tourists, business travellers etc, who spend considerable time in the airport.\u00a0<strong>Chennai Airport Ads</strong> promote brand visibility through unique advertising options that engage potential customers and deliver high impact to an affluent audience by adding brand value and improving credibility.\u00a0</p>",
+      "relatedMedias": [],
+      "title": "Advertising in Chennai Airport",
+      "description": "<p>When it comes to getting people to see your product, service or promotion, there\u2019s no better place to advertise than  Airport. With thousands of flights, thousands of employees passing through  Airport terminals, your message is sure to make an impression. With airline travel remaining remarkably consistent throughout the year, passengers are a captive audience as they have to pass through significant holding areas of the airport such as ticketing, security and baggage claim. \u00a0With all passengers following common paths through the terminal, this allows you to target your preferred audience.</p>                            <p> Airport is a haven of style and taste. A place to relax. This is a chance to reach an exclusive audience of premium travellers in a relaxed and receptive mood. Regardless of trip purpose, over 80% of all passengers spend up to 30 minutes in each: ticketing, security and baggage claim. About 90% of all travelers arrive to the airport 1+ hours prior to departure.</p>                            <p>Airport advertising in  delivers your message to business and leisure travelers. Whether you\u2019re trying to raise awareness about your brand, product or service, or encourage point-of-sale, Airport ads are the way to go. Choose from a variety of traditional and experiential displays and locations that are best suited for your campaign.</p>                            <p>There is also a wide variety of innovative advertising opportunities aimed at helping you deliver your marketing objectives. We work with you to design a range of fully integrated campaigns, from the subtlest brochures to interactive digital posters and bespoke experiential opportunities.</p><p></p><h3>Advantages of Chennai Airport Advertising:</h3><ol>            <li>Targeted reach to corporate professionals, decision makers and household bread winners</li><li>Direct Access to SEC A-B consumers </li><li>Target age group of 25 - 55 years</li><li>High dwell time and uncluttered environment ( According to AC Neilsen Survey, atleast 73% passengers view Airport advertisements ) </li><li>Scope for innovating marketing activities</li></ol><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Chennai Airport  Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Chennai Airport Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best  Advertising Agency in ."
+    }
+  },
+  "__N_SSP": true
+}

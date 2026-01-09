@@ -1,0 +1,23 @@
+--- Root Keys ---
+['pageProps', '__N_SSP']
+
+--- pageProps Keys ---
+['config', 'medias', 'metaTags', 'automatedMetaTags', 'pageContext', 'newQueryPath', 'hasUtm', 'rates']
+
+--- pageProps['config'] keys ---
+['filters', 'views', 'cardViewConfig', 'sorting', 'defaultView']
+
+--- pageProps['medias'] is a list of length 30 ---
+Sample item keys: ['_id', 'categories', 'name', 'urlSlug', 'attributes', 'logo', 'views', 'serviceTaxPercentage', 'toolName', 'geos', 'minimumBilling', 'targetAudience', 'category', 'locality']
+
+--- pageProps['metaTags'] keys ---
+['title', 'content', 'image', 'twitter', 'facebook', 'keyWords', 'description', 'heading', 'originalContent', 'ratesTableTitle']
+
+--- pageProps['automatedMetaTags'] keys ---
+['title', 'content', 'description', 'heading', 'ratesTableTitle']
+
+--- pageProps['pageContext'] keys ---
+['filters', 'limit', 'offset', 'sortBy']
+
+--- pageProps['rates'] is a list of length 5 ---
+Sample item keys: ['_id', 'name', 'type', 'min', 'max']

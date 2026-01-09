@@ -1,0 +1,1248 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "560489d38ead0ee770f608eb",
+      "artWorkFormats": [],
+      "categories": [
+        "News"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "The Hindu",
+        "News",
+        "Website",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "English",
+        "41 Mn",
+        "Impressions/Month",
+        "Native Banner - Website",
+        "Banner - Website",
+        "Leaderboard - Website",
+        "Expandable Banner - Website",
+        "Video - Website",
+        "Video Banner - Website",
+        "Interstitial Banner - Website",
+        "Native Banner",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Banner",
+        "Leaderboard",
+        "Expandable Banner",
+        "Video",
+        "Video Banner",
+        "Interstitial Banner",
+        "www.thehindu.com",
+        "Banner - Run On Site",
+        "The Hindu, Website",
+        "thehindu.com",
+        "thehindu.in",
+        "India",
+        "Roadblock Banner",
+        "Article",
+        "Social Media Post",
+        "Monthly Active Users",
+        "22 Mn",
+        "RoadBlock",
+        "Section",
+        "Language",
+        "2",
+        "thehinduweekend",
+        "the hindu weekend",
+        "hindu weekend",
+        "Interest Based Targeting",
+        "CPM",
+        "Managed",
+        "IN",
+        "Fixed",
+        2,
+        "Geo",
+        2
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f608eb/1719997161972/Untitled%20design%20%2848%29_logo.png",
+      "thumbnail": "/images/medias/560489d38ead0ee770f608eb/560489d38ead0ee770f608eb.jpg",
+      "imageUrl": "/images/medias/560489d38ead0ee770f608eb/560489d38ead0ee770f608eb.jpg",
+      "views": 13196,
+      "uniqueId": 2,
+      "name": "The Hindu",
+      "website": "",
+      "urlSlug": "the-hindu-advertising",
+      "about": "",
+      "mediaOptions": [
+        {
+          "_id": "5b3f340df2afca15be1ed918",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1737545606562-1736495398872-Ad_Specifications%20%281%29.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Estimated CTR",
+              "value": "0.30%"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic",
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "689c632b1c30b1244e9bba76"
+            },
+            {
+              "defaultValue": "Standard banner",
+              "name": "Banner Type",
+              "type": "select",
+              "values": [
+                "Standard banner"
+              ],
+              "difference": [],
+              "_id": "689c632b1c30b1244e9bba77"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo"
+              ],
+              "difference": [],
+              "_id": "689c632b1c30b1244e9bba78"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "The Hindu - Banner Advertising Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295313459/4e111d769338b330c689dcd7aa37b241.JPG",
+              "type": "image",
+              "_id": "5ba0e17d1b83c1799ef4369b"
+            },
+            {
+              "name": "The Hindu - Banner Advertising Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295313459/a3406ecd10beb58de2603e878e333ca3.JPG",
+              "type": "image",
+              "_id": "5ba0e17d1b83c1799ef4369c"
+            },
+            {
+              "name": "The Hindu - Banner Advertising Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295313459/ac5c8ffd37fc537b21152ed97a42153a.JPG",
+              "type": "image",
+              "_id": "5ba0e17d1b83c1799ef4369d"
+            },
+            {
+              "name": "The Hindu - Banner Advertising Option 4",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295313460/28a5e9e2e1e79049d0ffda7c0f43726d.JPG",
+              "type": "image",
+              "_id": "5ba0e17d1b83c1799ef4369a"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.1031,
+              "discountedRate": 0.0937,
+              "minimumBilling": 9999.9451
+            }
+          },
+          "lastUpdated": "2025-07-14T10:05:38.184Z",
+          "lastExecuted": "2018-11-26T18:30:00.000Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "Banner is an image ad format that appears on the homepage of The Hindu platforms\u2014The Hindu, Business Line, Sportstar, and The Hindu Tamil\u2014on both desktop and app. You can choose to run the banner across all platforms together or on any one platform separately, based on your requirement. The rates for individual platforms can be shared on request, while the rate shown on the site is for all platforms combined. Pricing is based on CPM (Cost Per Impression), and various banner sizes are available to match your campaign needs.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "5c2db92e6733f13111d2f51e",
+          "name": "RoadBlock",
+          "type": "Premium Media",
+          "_template": "5d136a249094db71666ad9fa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specs",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1737545606562-1736495398872-Ad_Specifications%20%281%29.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Estimated CTR",
+              "value": "0.30%"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "roadblock",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPD(Cost Per Day)",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPD(Cost Per Day)"
+              ],
+              "difference": [],
+              "_id": "608fb2150fd6213ed8d80e8e"
+            },
+            {
+              "defaultValue": "South India",
+              "name": "Targeting",
+              "type": "select",
+              "values": [
+                "South India",
+                "Pan India"
+              ],
+              "difference": [],
+              "_id": "689c66454fbfdc563167e7ff"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Website",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1629721759315/hundu%20roadblock%20image_logo.PNG",
+              "type": "image",
+              "_id": "612397187aefaa7282312931"
+            },
+            {
+              "name": "Mobile",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1629721774945/rb%20mobile_logo.PNG",
+              "type": "image",
+              "_id": "612397187aefaa7282312932"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Roadblock advertising is one of the most impactful ways to dominate a digital platform. With roadblock ads, your brand takes over an entire platform or its specific sections for a set duration, ensuring 100% share of voice. These ads are ideal for creating a powerful first impression, launching a product, or driving large-scale brand awareness. Whether on websites, apps, or OTT platforms, roadblock advertising guarantees maximum visibility and unmatched attention from your audience.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Roadblock Ads Cost\u00a0</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of {{name}} roadblock ads typically ranges from \u20b91.5 lakhs to \u20b950 lakhs or more. For smaller platforms or niche websites, the cost may start at \u20b91.5 lakhs for a 24-hour takeover. In contrast, premium platforms like high-traffic apps or OTT services may command rates as high as \u20b950 lakhs for the same duration, depending on their audience size and traffic volume\u200b</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">To get a tailored quote for your campaign, </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">contact The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where we ensure you get the best rates and maximize ROI for your roadblock ad campaigns.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Ads Benefits</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>100% Brand Visibility:</b> Roadblock ads give your brand exclusive attention, ensuring that no competing ads distract your audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> With total control over the platform, you can target a broad audience all at once, making it perfect for high-impact campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Boosted Brand Recall:</b> Roadblock ads create a lasting impression, especially during events, product launches, or seasonal sales.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Customizable Formats: </b>From homepage takeovers to app launch screens, roadblock ads offer creative flexibility to match your campaign goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High ROI:</b> With complete dominance of the platform, roadblock ads often yield excellent engagement and conversion rates.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Looking to dominate {{name}} with roadblock ads? Let The Media Ant help you craft and execute a campaign that stands out!</span></p>",
+            "metaTags": {
+              "title": "{{name}} Roadblock  Advertisement | {{name}} Roadblock  Ad Cost",
+              "description": "Advertise on {{name}} with affordable Roadblock  ads. Find the best {{name}} Roadblock  ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Roadblock Ads on {{name}}"
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 382800,
+              "discountedRate": 348000,
+              "minimumBilling": 348000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:05:39.512Z",
+          "description": "Roadblock is a high-impact image ad format that appears on the homepage of all The Hindu platforms\u2014The Hindu, Business Line, Sportstar, and The Hindu Tamil\u2014across both desktop and app. This ad option gives your brand exclusive visibility by occupying the banner space across the platform for a full day. The price is fixed for this format and covers all platforms together. Various banner sizes are used as per platform layout to ensure full-day visibility and maximum reach.",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "5c2db92e6733f13111d2f51c",
+          "name": "Article",
+          "type": "Premium Media",
+          "_template": "590c4ef88ead0ea97af7c595",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Text"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "article",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "70K",
+              "name": "Page Views",
+              "type": "select",
+              "values": [
+                "70K",
+                "100K"
+              ],
+              "difference": [],
+              "_id": "63d0d905e3b7561454e1b2d3"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "The Hindu - Article Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295313460/03fec94089b7ebf7ec16d06dfa285ca1.JPG",
+              "type": "image",
+              "_id": "5c2db92e6733f13111d2f51d"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 191400,
+              "discountedRate": 174000,
+              "minimumBilling": 174000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:05:40.937Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393526977/Sponsored-Content-Image-%26-Text.png",
+          "description": "Article Ads are branded content that provide a detailed description of a company\u2019s products or services. The article will be published on the Brand Hub page with a \u201cSponsored\u201d tag and will also be shared as one social media post on The Hindu Reader Connect Facebook page.",
+          "unit": "Per Article"
+        },
+        {
+          "_id": "5bffb3bf6dbf6b0d09373df2",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Specs",
+              "fields": [
+                {
+                  "key": "Container",
+                  "value": ".MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "In-Banner Video",
+              "name": "Video Type",
+              "type": "select",
+              "values": [
+                "In-Banner Video"
+              ],
+              "difference": [],
+              "_id": "63c92c3fddcc5b44d2df4a5d"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Geo Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Required"
+              ],
+              "difference": [],
+              "_id": "63c92c3fddcc5b44d2df4a5e"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Video",
+              "url": "DuVXc7e5170",
+              "type": "video",
+              "_id": "670f6f9196e8a3165d9ba266",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729064849154/DuVXc7e5170_thumbnail.webp"
+            },
+            {
+              "name": "The Hindu - Video Advertising Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295313460/7ae517331d752a2142ead440824b999a.JPG",
+              "type": "image",
+              "_id": "5ba0e17d1b83c1799ef43699"
+            },
+            {
+              "name": "The Hindu - Video Advertising Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295313460/a6179d8f56db7e3a0b0298509dda8429.JPG",
+              "type": "image",
+              "_id": "5ba0e17d1b83c1799ef43698"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.303,
+              "discountedRate": 0.275,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2025-07-14T10:05:42.453Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "The Hindu website offers Video Ads that are displayed in the video section of the site. The pricing for this ad option is available on request and will be shared based on the client\u2019s requirements.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "6909e78b5fc041aaa560a9df",
+          "name": "Listicle",
+          "type": "Popular Media",
+          "_template": "67470443c39231eca92d4b38",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "listicle",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "80K",
+              "name": "Guaranteed Views Per Article",
+              "type": "select",
+              "values": [
+                "80K",
+                "No commitments"
+              ],
+              "difference": [],
+              "_id": "6909e78b5fc041aaa560a9e6"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1762256635831/Imageee_logo.png",
+              "type": "image",
+              "_id": "6909e78b5fc041aaa560a9e7"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 319000,
+              "discountedRate": 290000,
+              "minimumBilling": 290000
+            }
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "The Listicle ad option on The Hindu platform allows brands to highlight their products or services through engaging article-based content. There are two types of Listicle options available \u2014 one offers around 80K page views along with a Facebook post on The Hindu Reader Connect handle, ensuring higher reach and visibility, while the other has no guaranteed views but still provides brand exposure through publication on The Hindu website. The price mentioned on the site is a standard rate and may vary based on the campaign requirements.",
+          "unit": "Per Article"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 38000000,
+          "formatted_value": "38M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: Publisher(July 2025) Data"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "Fixed"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Self and Managed"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "News"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "businessNature": "Newspaper",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>The Hindu Advertising</strong></h2><p><strong>The Hindu Advertising</strong> helps companies build brand recognition and boost product visibility. Some media ad options provided through <strong>The Hindu Advertising </strong>include banner ads, roadblock ads, video ads, and sponsored articles. <strong>If you're interested in advertising on The Hindu, contact us today!</strong></p><h2><strong>The Hindu Ads</strong></h2><p>The Hindu is currently published in 34 locations across 22 countries and offers Indian language editions as well as English editions for international readers. The Hindu also features articles about health & wellness, career advice, and other various topics.\u00a0</p><p><strong>The Hindu Ads </strong>will help companies build their brand recognition and boost visibility. <strong>The Hindu Ads</strong> allow the companies to reach the target audience they are looking for.</p><h2><strong>The Hindu Advertisement Agency</strong></h2><p><strong>Looking for The Hindu Ads Online Booking</strong>? The Media Ant is <strong>India\u2019s leading digital advertising agency</strong> that provides the <strong>best rates for all your digital advertising needs</strong>. Having a presence across India in major cities like Bangalore, Mumbai, and Delhi.</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/ad-campaign-brief\" target=\"_blank\"><strong>digital advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best advertising plans in India</strong> and monitors them to ensure flawless execution and the best performance.</p><p>The Media Ant also measures campaign engagement and provides you with the <strong>best rates for</strong> <strong>digital advertising campaigns</strong>.\u00a0</p><p><a href=\"https://www.themediaant.com/digital\" target=\"_blank\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant.</strong></a></p><p>You can monitor your <strong>ad campaigns</strong> on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand on various digital platforms</strong> in The Media Ant's <strong>digital advertising planning</strong> tools. You can contact us through , Phone, or Email. <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p><h3><strong>Who Should Do The Hindu Advertisement?</strong></h3><p><strong>The Hindu Advertisement </strong>provides the advertisers with a wide reach and builds brand awareness among the users. The Hindu has a strong presence pan India, <strong>advertising in The Hindu</strong> can prove beneficial for brands looking to target a wide audience within a timeframe.\u00a0</p><p>Some past advertisers who have done <strong>The Hindu Advertisement </strong>include Tata Motor, Samsung, Vivo, and more. Various sectors that do <strong>The Hindu Advertisement</strong> are</p><ul><li><strong>Consumer Discretionary:</strong> <a href=\"https://www.themediaant.com/digital/ott-platforms-advertising\" target=\"_blank\"><strong>OTT platforms</strong></a> like Netflix, <a href=\"https://www.themediaant.com/digital/amazon-website-advertising\" target=\"_blank\"><strong>Amazon</strong></a> Prime, and more use <strong>The Hindu Advertisement</strong> to promote new shows to users based on user preferences.\u00a0</li><li><strong>Automobile:</strong> Companies like <strong>Tata Motors </strong>and more have used <strong>The Hindu Advertisement</strong> to increase brand and promote new products using innovative advertising formats.\u00a0</li><li><strong>Telecommunications</strong>: Companies like <strong>Vivo</strong>, <strong>Samsung</strong>, and others use state-of-the-art innovative designs to display new products and offers, that will be displayed on <strong>The Hindu Advertisement</strong>.</li></ul><p>Companies <a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>looking for a ROI on their advertising campaigns</strong></a> can <strong>advertise in The Hindu Website</strong>. <strong>The Hindu Advertisement</strong> will help the companies in displaying their products and services. By planning ad strategies according to user preference, <strong>The Hindu Advertisement </strong>will focus on building consumer relationships.\u00a0</p><h3><strong>Who Are The Hindu Advertisement Target Audience?</strong></h3><p><strong>The Hindu Advertisement </strong>has a wide range of target audiences from various age groups, with easy access to the internet.\u00a0</p><ul><li><strong>The Hindu Advertisement </strong>in the app has around 78% male and 22% female users</li><li><strong>The Hindu Advertisement </strong>in the website has around 55% male and 45% female users.</li><li>Around 50% of users who watch <strong>The Hindu Advertisement</strong> in the app are aged 25 - 34 years.\u00a0</li><li>Around 35% of users who watch <strong>The Hindu Advertisement</strong> in the website are of ages 18 - 24 years.</li></ul>",
+              "_id": "62e8b34ede2f534bb8820538",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p>Building on its legacy as the oldest newspaper, <strong>The Hindu Advertisement</strong> has been dominating the digital world by providing quality advertising tactics. With <strong>over 16.7M monthly active users</strong>, it is ranked as the 2nd most circulated newspaper in India and also among the top ten globally, making it a valuable advertising platform for companies.</p><p><strong>The Hindu Advertisement </strong>is a great way to boost your company's visibility and build brand recognition. <strong>The Hindu Advertisement </strong>includes various types of ads, including banner ads, roadblock ads, video ads, and sponsored articles. <strong>Want to know more about The Hindu Advertisement? Read on!</strong></p>",
+              "heading": "The Hindu Advertisement",
+              "_id": "62d7bedb3a134976021ca0a3"
+            }
+          ],
+          "modified": true,
+          "_id": "608146eb0779453ffc40e37b",
+          "heading": ""
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h4><b>The Hindu Advertisement Artwork Related</b></h4><ol><li><a href=\"https://blog.themediaant.com/digital-advertising-an-advertisers-guide-to-display-ad-dimensions\" target=\"\" style=\"background-color: transparent;\"><u><b>Click Here</b></u></a>\u00a0to view The Media Ant\u2019s Guide to Ad Sizes</li><li><u><a href=\"https://docs.google.com/presentation/d/1sBsWGZxqCTF2vvaa6Wkr9glly1fzZ6rbdLbDmd2eeY8/edit?ts=5d8cadb4#slide=id.g63c0d3048a_1_30\" target=\"_blank\" style=\"background-color: transparent;\"><b>Click Here</b></a></u>\u00a0to view the detailed specifications for App Install Creatives.</li></ol>",
+              "_id": "608146eb0779453ffc40e389",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "608146eb0779453ffc40e388",
+          "heading": ""
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h3><strong>The Hindu Advertisement Execution Steps</strong></h3><ol><li>Add the media to the bag by clicking &#34;Add to Plan&#34;</li><li>In the bag, use the filters to customize your requirement and click &#34;Save to the Dashboard&#34;</li><li>In the Dashboard select\u00a0 dates and click &#34;Submit for Approval&#34;</li><li>Once approved upload the artwork and make the payment</li></ol><p><strong>*Offline help is available once the campaign is approved</strong></p><h3><strong>The Hindu Advertisement Execution Proof</strong></h3><ul><li>When the campaign is live, you will get a link to the dashboard from where you can track the campaign delivery on a daily basis.</li><li>After the completion of the campaign, a final report\u00a0will be shared with you.</li><li>The Hindu Advertisement screenshots can be shared on request but this is done manually and takes time.</li></ul>",
+              "_id": "608146eb0779453ffc40e38b",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "608146eb0779453ffc40e38a",
+          "heading": ""
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h4><strong>The Hindu Website Advertising Rates</strong></h4><p><strong>The Hindu Website Advertising Rates\u00a0</strong>can be found\u00a0in the Media Options and Pricing Tab of &#34;<strong>The Hindu Advertisement</strong>&#34; page. <strong>The Hindu Website Advertising Rates </strong>with their\u00a0detailed pricing for all media options available on The Media Ant website.</p><p>You can also use the advanced pricing filters to check the targeting available while looking for the\u00a0<strong>Cost Of Advertising In The Hindu</strong>. To access the advanced pricing section,\u00a0you need to\u00a0add the advertising option to the bag and customize it. In the same advanced pricing section, you can also check the best-discounted rate for your selected volume.</p><p><strong>The Hindu Website Advertising Rates</strong>\u00a0can be quoted in terms of CPM, CPC, or a fixed price. CPM rate for The Hindu, Website varies with the page position and the ad size. <strong>Cost Of Advertising In The Hindu</strong>\u00a0is one of the lowest CPM in the news category.</p><h4><strong>Advertising Agency for The Hindu, Website</strong></h4><p><strong>Looking to Advertise on The Hindu Website?</strong> The Media Ant is a recognized media agency to place your ads digitally on The Hindu Website. We help advertisers plan, buy, execute, and monitor their digital campaigns on The Hindu Website.</p><p>Our in-house performance team ensures that your <a href=\"https://www.themediaant.com/digital\"><strong>digital campaigns</strong></a> are monitored and tweaked to ensure the best performance. The parameters we monitor but are not limited to are Impressions, views, and clicks. In addition to this, we can also measure campaign engagement for relevant campaigns.</p><p>As a leading digital agency, The Media Ant assures the best advertising rate and flawless execution of your campaigns on The Hindu Website. Our online monitoring dashboard will help you monitor the campaign from your phone.</p><p>In case you are looking for an agency that can help you place ads on The Hindu Website, The Media Ant is the right choice. You can contact us over <a href=\"https://api..com/send?phone=6364145443\"><strong></strong></a>, Phone, or E-Mail. The contact details are mentioned in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong> </a>section of the website.</p><h4><strong>What Is The Process of Placing An Ad on The Hindu Website?</strong></h4><p>If you are looking\u00a0for\u00a0The Hindu Ads Online Booking with The Media Ant, you can use either the online or the offline process.\u00a0While\u00a0booking online, you can visit to the media page of The Hindu, Website.</p><p>Select the media option of your choice. Add your selected media options to the bag. You can customize your ad option in the bag by specifying the targeting options. <strong>Cost Of Advertising In The Hindu</strong> is shown for your selection. You can then add this to the dashboard.</p><p>Once in the dashboard, you can schedule dates, upload artwork, make the payment and take your campaign live. Once the payment has been made and the artwork uploaded, it can take up to 48 hours to take the campaign live.</p><p>To book the ad offline you can contact us through , email, or phone. You can also fill out the planning requirement form and share your requirement. Our client servicing team will reach out to you. Once you confirm your digital campaign, a client servicing or account manager is assigned to you who will remain your point of contact through the period of the campaign.</p><p>Once the campaign is over, we will provide you with a final report of the execution. Digital reports include impressions, clicks, CTR, and cost.</p>",
+              "_id": "608146eb0779453ffc40e38d",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "608146eb0779453ffc40e38c",
+          "heading": ""
+        }
+      ],
+      "toolName": "digital",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Binomo",
+              "hyperLink": ""
+            },
+            {
+              "value": "Busy Accounting",
+              "hyperLink": ""
+            },
+            {
+              "value": "Venus",
+              "hyperLink": ""
+            },
+            {
+              "value": "Tissot",
+              "hyperLink": ""
+            },
+            {
+              "value": "Garden City University",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Samsung(View)",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1657189666117/Samsung%20the%20hindu%20CS.png"
+            },
+            {
+              "value": "Tata Motor(View)",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1657189666137/Tatamotor%20the%20hindu%20CS.png"
+            },
+            {
+              "value": "Vivo(View)",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1657189666339/Vivo%20the%20hindu%20CS.png"
+            }
+          ],
+          "title": "Case Study"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 69,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 31,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "18-24",
+                  "value": 25
+                },
+                {
+                  "name": "25-34",
+                  "value": 28
+                },
+                {
+                  "name": "35-44",
+                  "value": 19
+                },
+                {
+                  "name": "45-54",
+                  "value": 13
+                },
+                {
+                  "name": "55-64",
+                  "value": 8
+                },
+                {
+                  "name": "65+",
+                  "value": 7
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Bangalore",
+                  "value": 6
+                },
+                {
+                  "name": "Chennai",
+                  "value": 4
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 4
+                },
+                {
+                  "name": "Mumbai",
+                  "value": 3
+                },
+                {
+                  "name": "Delhi",
+                  "value": 3
+                },
+                {
+                  "name": "Kochi",
+                  "value": 2
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 1
+                },
+                {
+                  "name": "Ahmedabad",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "City Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "Cities in%",
+              "stats": [
+                {
+                  "name": "Coimbatore",
+                  "value": 2
+                },
+                {
+                  "name": "Pune",
+                  "value": 1
+                },
+                {
+                  "name": "Lucknow",
+                  "value": 1
+                },
+                {
+                  "name": "Patna",
+                  "value": 1
+                },
+                {
+                  "name": "Nagpur",
+                  "value": 1
+                },
+                {
+                  "name": "Bhubaneswar",
+                  "value": 1
+                },
+                {
+                  "name": "Indore",
+                  "value": 1
+                },
+                {
+                  "name": "Visakhapatnam",
+                  "value": 1
+                },
+                {
+                  "name": "Jaipur",
+                  "value": 1
+                },
+                {
+                  "name": "Mysuru",
+                  "value": 1
+                },
+                {
+                  "name": "Guwahati",
+                  "value": 1
+                },
+                {
+                  "name": "Madurai",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Other Area Covered"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Tamil Nadu",
+                  "value": 20
+                },
+                {
+                  "name": "Karnataka",
+                  "value": 16
+                },
+                {
+                  "name": "Maharashtra",
+                  "value": 15
+                },
+                {
+                  "name": "Telangana",
+                  "value": 11
+                },
+                {
+                  "name": "Kerala",
+                  "value": 7
+                },
+                {
+                  "name": "West Bengal",
+                  "value": 6
+                },
+                {
+                  "name": "Uttar Pradesh",
+                  "value": 8
+                },
+                {
+                  "name": "Haryana",
+                  "value": 4
+                },
+                {
+                  "name": "Bihar",
+                  "value": 4
+                }
+              ]
+            }
+          ],
+          "subTitle": "State Wise Distribution",
+          "title": "Users"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 16
+                },
+                {
+                  "name": "Mid",
+                  "value": 31
+                },
+                {
+                  "name": "Low",
+                  "value": 53
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Income Level Distribution"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/the-hindu-website-advertising/media-kit-Media%20Kit%20-%20THG%20%281%29.pdf",
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "News",
+      "content": "<p>Delivering Yesterday, Today and Tomorrow, The Hindu offers news 24x7 unbiased information and is best known for its credibility and offers informed users interested in\u00a0current affairs, politics, and business the latest news. The Hindu Ads provide brands with a national reach and wide visibility to a diverse audience. Associating with them will help businesses create a large hype for their brands.</p>",
+      "relatedMedias": [
+        {
+          "_id": "560489d38ead0ee770f60932",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f60932/1719985820886/Untitled%20design%20%2816%29_logo.png",
+          "name": "Times of India",
+          "urlSlug": "times-of-india-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "5aa1342189dd073a8c8f9eb4",
+          "urlSlug": "dailyhunt-advertising",
+          "name": "Dailyhunt",
+          "logo": "https://tma-live.s3.amazonaws.com/medias/5aa1342189dd073a8c8f9eb4/1666004266184/Dailyhunt_logo.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "560489d38ead0ee770f608ee",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f608ee/1719999172720/Untitled%20design%20%2853%29_logo.png",
+          "name": "Hindustan Times",
+          "urlSlug": "hindustan-times-advertising",
+          "toolName": "digital"
+        }
+      ],
+      "title": "The Hindu Advertising Cost"
+    },
+    "metaTags": {
+      "title": "The Hindu Advertising Cost | The Hindu Ads | Advertise On The Hindu",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on The Hindu at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted The Hindu ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

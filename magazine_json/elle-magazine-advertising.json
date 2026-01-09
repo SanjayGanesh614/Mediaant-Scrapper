@@ -1,0 +1,948 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55b7e1ba8ead0e35288b4636",
+      "artWorkFormats": [
+        "PDF",
+        "TIFF",
+        "AI",
+        "PSD"
+      ],
+      "categories": [
+        "Lifestyle"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "All India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "magazine",
+        "magazines",
+        "advertise",
+        "advertising",
+        "advertisement",
+        "rate",
+        "price",
+        "cost",
+        "elle",
+        "elle magazine",
+        "english",
+        "monthly",
+        "rs. 75",
+        "female",
+        "adult",
+        "b2c",
+        "High Income",
+        "all india",
+        "Elle",
+        "Women",
+        "Female",
+        "Adult",
+        "English",
+        "Monthly",
+        "Rs. 75",
+        "India",
+        "All India",
+        "full page",
+        "half page",
+        "inside front cover",
+        "inside back cover",
+        "back cover",
+        "double spread",
+        "reverse gatefold",
+        "Fashion and Lifestyle",
+        "B2C",
+        "West India",
+        "Maharashtra",
+        "Mumbai",
+        "North India",
+        "Delhi NCR",
+        "Double Spread",
+        "Half Page",
+        "Full Page",
+        "Reverse Gatefold",
+        "Back Cover",
+        "Inside Back Cover",
+        "Inside Front Cover",
+        "0",
+        "Cover Page",
+        "Gate Fold",
+        "west India",
+        "fashion lifestyle and jewellery",
+        "entertainment fashion and lifestyle",
+        "elle india",
+        895,
+        "IN",
+        "Lifestyle",
+        "75",
+        895,
+        895
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7e1ba8ead0e35288b4636/1565801902511/55b7e1ba8ead0e35288b4636_logo.jpg",
+      "thumbnail": "/images/medias/55b7e1ba8ead0e35288b4636/55b7e1ba8ead0e35288b4636_thumbnail.jpg",
+      "imageUrl": "/images/medias/55b7e1ba8ead0e35288b4636/55b7e1ba8ead0e35288b4636_main.jpg",
+      "views": 18021,
+      "about": "Elle Magazine advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to 280455 readers. Place your ad in the hands of the most valuable audience of Elle. With the circulation of over 93485 Elle Magazine offers a unique opportunity to advertise to its most frequent and valuable customers. As Elle Magazine carries limited advertisements, it ensures high visibility to all readers. Elle is a Bi-Monthly Magazine in the Lifestyle Segment. Elle advertising is utilized by a variety of brands to reach out to their target audience. Book Elle Magazine ads online today. You can explore Elle advertising rates, different types of media options and advertising costs in Media Options and Pricing tab.",
+      "name": "Elle",
+      "urlSlug": "elle-magazine-advertising",
+      "attributes": [
+        {
+          "showName": "Circulation",
+          "value": 93485,
+          "formatted_value": "93.5K",
+          "icon": "AccountGroupOutline"
+        },
+        {
+          "showName": "Frequency",
+          "value": "Bi-Monthly",
+          "icon": "CalendarClock"
+        },
+        {
+          "showName": "Language",
+          "value": "English",
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Cover Price",
+          "value": 75,
+          "formatted_value": 75
+        },
+        {
+          "showName": "Readership",
+          "value": 280455,
+          "formatted_value": "280.5K"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Lifestyle"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "digital": "Yes",
+      "timeline": {
+        "onShelfDate": "5th of every month",
+        "bookingDeadline": "16th of previous month",
+        "artWorkSubmission": "23rd of previous month"
+      },
+      "uniqueId": 895,
+      "mediaOptions": [
+        {
+          "_id": "5a744c245f23a710698403c3",
+          "name": "Full Page",
+          "type": "Popular Media",
+          "_template": "5989506c8ead0ed1148b4568",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "full-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Regular"
+              ],
+              "_id": "5d1c3e6a2d93317c310438cd",
+              "difference": [],
+              "type": "select",
+              "name": "Position/Ad Type",
+              "defaultValue": "Regular"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "5ba0dd89832c8335ed260984",
+              "name": "Elle Magazine-Full Page Advertising",
+              "type": "image",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393486861/Full-Page.jpg"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5e3a47bd1aacb3563b8ae4b9",
+              "key": "Dimension",
+              "value": [
+                "Bleed - 27.5 x 21"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5e3a47bd1aacb3563b8ae4ba",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5e3a47bd1aacb3563b8ae4bb",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 165000,
+              "cardRate": 189750,
+              "minimumBilling": 165000
+            }
+          },
+          "lastUpdated": "2021-04-06T05:04:34.923Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393486860/fullPage.png",
+          "description": "Full Page covers the entire page of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Bleed - 27.5 x 21"
+        },
+        {
+          "_id": "5a744c245f23a710698403b7",
+          "name": "Double Spread",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4569",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "double-spread",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Regular"
+              ],
+              "_id": "5d1c3e6a2d93317c310438bd",
+              "difference": [],
+              "type": "select",
+              "name": "Position",
+              "defaultValue": "Regular"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "5ba0dd89832c8335ed260985",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393480995/eec7a373a6b03d9fd45f8727589461eb.jpg",
+              "type": "image",
+              "name": "Elle Magazine-Double Spread Advertising"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5e3a47bd1aacb3563b8ae4cf",
+              "key": "Dimension",
+              "value": [
+                "Regular - Bleed - 48.5 x 21",
+                "Center Page - Bleed - 48.5 x 21"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5e3a47bd1aacb3563b8ae4d0",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5e3a47bd1aacb3563b8ae4d1",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 330000,
+              "cardRate": 379500,
+              "minimumBilling": 330000
+            }
+          },
+          "lastUpdated": "2021-03-24T11:33:57.465Z",
+          "description": "A Double Spread Ad spreads on two pages of the magazine. A Central Double Spread Ad is placed in the two middle pages of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Regular - Bleed - 48.5 x 21,Center Page - Bleed - 48.5 x 21"
+        },
+        {
+          "_id": "5a744c245f23a710698403b4",
+          "name": "Gate Fold",
+          "type": "Premium Media",
+          "_template": "5989506d8ead0ed1148b456b",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 7
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "gate-fold",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Reverse Gate Fold"
+              ],
+              "_id": "5d1c3e6a2d93317c310438b8",
+              "difference": [],
+              "type": "select",
+              "name": "Position",
+              "defaultValue": "Reverse Gate Fold"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "5ba0dd89832c8335ed260987",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393483929/40deb8d00e8f7cd114ab1edf1dc8f1af.jpg",
+              "type": "image",
+              "name": "Elle Magazine-Gate Fold Advertising"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5e3a47bd1aacb3563b8ae4d7",
+              "key": "Dimension",
+              "value": [
+                "Reverse Gate Fold - Bleed - 27.5 x 41.4"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5e3a47bd1aacb3563b8ae4d8",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5e3a47bd1aacb3563b8ae4d9",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 550000,
+              "cardRate": 700000,
+              "minimumBilling": 550000
+            }
+          },
+          "lastUpdated": "2021-03-24T11:34:15.961Z",
+          "description": "A page in the magazine folded to the same size as the other pages but intended to be opened out for reading.",
+          "unit": "Per Insert",
+          "dimension": "Reverse Gate Fold - Bleed - 27.5 x 41.4"
+        }
+      ],
+      "sections": [
+        {
+          "_id": "5d1c3e6a2d93317c310438d2",
+          "contents": [
+            {
+              "_id": "6079e7bad92652400e47fc23",
+              "type": "text",
+              "content": "<p><b><i><u>Circulation Breakup</u></i></b><br/></p>",
+              "heading": ""
+            },
+            {
+              "_id": "5dc3ef6caf68023a51e3affe",
+              "content": [
+                [
+                  "Regions",
+                  "Split"
+                ],
+                [
+                  "Mumbai",
+                  "20,975"
+                ],
+                [
+                  "New Delhi",
+                  "20225"
+                ],
+                [
+                  "Bangalore",
+                  "5,825"
+                ],
+                [
+                  "Kolkata",
+                  "5,495"
+                ],
+                [
+                  "Chennai",
+                  "4,825"
+                ],
+                [
+                  "Hyderabad",
+                  "2,880"
+                ],
+                [
+                  "Pune",
+                  "1,665"
+                ],
+                [
+                  "Ahmedabad",
+                  "1,500"
+                ],
+                [
+                  "Chandigarh",
+                  "910"
+                ],
+                [
+                  "Lucknow",
+                  370
+                ],
+                [
+                  "Jaipur",
+                  "350"
+                ],
+                [
+                  "Others",
+                  "29,075"
+                ]
+              ],
+              "type": "table",
+              "heading": ""
+            },
+            {
+              "_id": "6079e7bad92652400e47fc25",
+              "type": "text",
+              "content": "<p><i><b><u>Distribution Channels</u></b></i><br/></p>",
+              "heading": ""
+            },
+            {
+              "_id": "5dc3ef6caf68023a51e3affd",
+              "type": "table",
+              "content": [
+                [
+                  "Channel",
+                  "Split"
+                ],
+                [
+                  "Newsstands",
+                  "73350"
+                ],
+                [
+                  "Subscriptions",
+                  "20,235"
+                ],
+                [
+                  "A H Wheeler-Railway Stalls",
+                  "2,125"
+                ],
+                [
+                  "Promotions / Office",
+                  "1,125"
+                ],
+                [
+                  "International",
+                  "375"
+                ]
+              ],
+              "heading": ""
+            }
+          ],
+          "heading": "Reach",
+          "modified": true
+        },
+        {
+          "_id": "5d1c3e6a2d93317c310438cf",
+          "contents": [
+            {
+              "_id": "5dc3ef6caf68023a51e3aff0",
+              "type": "text",
+              "content": "<p>No Data Available.</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "Other Media Facts",
+          "modified": true
+        },
+        {
+          "_id": "6079e7bad92652400e47fc2a",
+          "heading": "Performance Data",
+          "contents": [
+            {
+              "_id": "6079e7bad92652400e47fc2b",
+              "type": "text",
+              "content": "<p>No Data Available.</p>",
+              "heading": ""
+            }
+          ],
+          "modified": true
+        },
+        {
+          "_id": "5d1c3e6a2d93317c310438d1",
+          "contents": [
+            {
+              "_id": "5dc3ef6caf68023a51e3aff8",
+              "type": "text",
+              "content": "<p>Elle Magazine has carried advertisement of various brands covering multiple categories. Some of the brands who have advertised earlier are shown below:<br/></p>",
+              "heading": ""
+            },
+            {
+              "_id": "5dc3ef6caf68023a51e3aff7",
+              "type": "table",
+              "content": [
+                [
+                  "Client Name",
+                  "Category"
+                ],
+                [
+                  "Adidas",
+                  "Design"
+                ],
+                [
+                  "Dove",
+                  "Toiletries"
+                ],
+                [
+                  "Bvlgari",
+                  "Jewelry"
+                ],
+                [
+                  "Calvin Klein",
+                  "Fashion"
+                ],
+                [
+                  "Colgate",
+                  "Toothpaste"
+                ]
+              ],
+              "heading": ""
+            }
+          ],
+          "heading": "Past Advertisers",
+          "modified": true
+        },
+        {
+          "_id": "6079e7bad92652400e47fc2f",
+          "heading": "View Media Live",
+          "contents": [
+            {
+              "_id": "6079e7bad92652400e47fc30",
+              "type": "text",
+              "content": "<p style=\"font-size: 14px;\"><span style=\"font-size: 11pt;\">To view Elle magazine online, please click on the link provided below:\u00a0</span><br/></p><p style=\"font-size: 14px;\"><span style=\"font-size: 11pt;\"><a href=\"https://drive.google.com/file/d/1AFo6w8nJWkMgOz0HGrsx8NJLGiD81P1O/view\" target=\"_blank\" style=\"background-color: transparent;\">Link to Elle Magazine E-Copy</a></span></p>",
+              "heading": ""
+            }
+          ],
+          "modified": true
+        },
+        {
+          "_id": "6079e7bad92652400e47fc31",
+          "heading": "Artwork Related",
+          "contents": [
+            {
+              "_id": "6079e7bad92652400e47fc32",
+              "type": "text",
+              "content": "<div class=\"MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12\" style=\"font-size: medium;\"><div class=\"mar-top-20 line-height-25\"><div class=\"MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12\" style=\"font-size: medium;\"><div class=\"mar-top-20 line-height-25\"><div class=\"MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12\" style=\"font-size: medium;\"><div class=\"mar-top-20 line-height-25\"><p>Please visit the\u00a0<b>Media Option & Pricing Tab</b>\u00a0and then click on\u00a0<b>Step\u00a0</b>for the Ad type to see the dimension.</p></div></div></div></div></div></div>",
+              "heading": ""
+            }
+          ],
+          "modified": true
+        },
+        {
+          "_id": "5d1c3e6a2d93317c310438d0",
+          "contents": [
+            {
+              "_id": "60800e070779453ffc4093d6",
+              "type": "text",
+              "content": "<ol style=\"font-size: 14px;\"><li>Add the media to the bag by clicking &#34;Add to Plan&#34;</li><li>In the bag, use the filters to customize your requirement and click &#34;Save to the Dashboard&#34;</li><li>In the Dashboard select\u00a0 dates and click &#34;Submit for Approval&#34;</li><li>Once approved upload the artwork and make the payment\u00a0 \u00a0\u00a0</li></ol><div style=\"font-size: 14px;\"><b>*Offline help is available once the campaign is approved</b></div><div style=\"font-size: 14px;\"><b><br/></b></div><div style=\"font-size: 14px;\"><h3 style=\"color: inherit;font-size: 24px;\"><u><b>Execution Proof</b></u></h3></div><p style=\"font-size: 14px;\"><span style=\"font-size: 13.5pt;\">Post-release of your ad in India Today Magazine, TheMediaAnt would deliver a hard copy of the magazine to the address shared during booking. In addition, a picture of the ad in India Today magazine's respective edition to be shared via email.</span></p>",
+              "heading": ""
+            }
+          ],
+          "heading": "Execution Details",
+          "modified": true
+        },
+        {
+          "_id": "60013f742e637337a3181901",
+          "heading": "Other Information",
+          "contents": [
+            {
+              "_id": "60013f742e637337a3181902",
+              "type": "text",
+              "content": "<p><b><i><u>Elle  Advertising Rates 2022<br/></u></i></b></p><p>The Media Ant is committed to getting the most accurate data for the users. Hence, we ensure the advertising rates are updated frequently. Elle Advertising is one of the most popular Magazine Advertising options hence advertisers need to know\u00a0 Elle Advertising Rates 2022. You can find the updated Elle Advertising Rates 2022 under the tab \u201cMedia Options & Pricing\u201d To know the last updated date for Elle Media Kit 2022, please check the blue tick beside Elle Advertising Rates under the Media Options tab.\u00a0 \u00a0\u00a0<br/></p><p><b><i><u>Top 5 Lifestyle Magazine Advertising Sectors between Jan-March 2022</u></i></b><br/></p>",
+              "heading": ""
+            },
+            {
+              "_id": "610d231c82ade072fc83008e",
+              "type": "table",
+              "content": [
+                [
+                  "S. No.",
+                  "Category"
+                ],
+                [
+                  1,
+                  "Clothing"
+                ],
+                [
+                  2,
+                  "Bags"
+                ],
+                [
+                  3,
+                  "Jewellery"
+                ],
+                [
+                  4,
+                  "Footwear"
+                ],
+                [
+                  5,
+                  "Home Decor"
+                ]
+              ],
+              "heading": ""
+            },
+            {
+              "_id": "6079e7bad92652400e47fc3a",
+              "type": "text",
+              "content": "<p><b><i></i></b></p><p style=\"font-size: 14px;\"><b><i><b><i><u>Paper Quality\u200b</u></i></b></i></b></p><p style=\"font-size: 14px;\">Inside Paper - 70 GSM LWC</p><p style=\"font-size: 14px;\">Outside Cover Paper - 220 GSM art paper</p><p style=\"font-size: 14px;\"><b><i><b><i><u>Sections in Elle Magazine</u></i></b><br/></i></b></p><p style=\"font-size: 14px;\">Elle Magazine largely covers the below mentioned sections in each edition:</p><ul style=\"font-size: 14px;\"><li>Fashion</li><li>Beauty</li><li>Catwalk</li><li>Culture</li><li>Astro</li><li>Wedding</li><li>ELLE Blog</li><li>ELLE TV</li><li>Red Carpet</li></ul><p style=\"font-size: 14px;\">These are indicative and are subjected to change.</p><p><b><i><u>Other Similar Media available<br/></u></i></b></p><p>In addition to\u00a0Elle magazine advertising, one can explore more similar options and they are provided below.\u00a0Similar Magazines in Fashion and Lifestyle Category</p><div style=\"font-size: 14px;\"><ul><li><a href=\"https://www.themediaant.com/magazine/t3fs-magazine-advertising\" target=\"_blank\" style=\"background-color: transparent;\">T3FS</a></li><li><a href=\"https://www.themediaant.com/magazine/marwar-india-magazine-advertising\" target=\"_blank\" style=\"background-color: transparent;\">Marwar India</a><br/></li><li><a href=\"https://www.themediaant.com/magazine/imperia-hdfc-magazine-advertising\" target=\"_blank\" style=\"background-color: transparent;\">Imperia HDFC</a></li></ul><p><b><i><u>Digital Media<br/></u></i></b></p><p><span style=\"font-size: 14px;float: none;\">Click\u00a0</span><a href=\"https://www.themediaant.com/digital/elle-website-advertising\" target=\"_blank\" style=\"background-color: transparent;font-size: 14px;\">here</a><span style=\"font-size: 14px;float: none;\">\u00a0to view advertising options on Elle website.</span></p></div><p></p><p><b><i><u>FAQs</u></i></b><br/></p><p>How do I know my ad has been placed?<br/></p><p><span style=\"font-size: 14px;float: none;\">Once the advertisement is printed in Elle Magazine, copies of Elle Magazine are sent to the client within one working week.</span></p><p>When do I get the Hard copy of Elle Magazine?</p><p>With in 10-12 days of publishing Elle Magazine you will likely to get the Hard Copy.<br/></p>",
+              "heading": ""
+            }
+          ],
+          "modified": true
+        }
+      ],
+      "serviceTaxPercentage": 5,
+      "toolName": "magazine",
+      "faqs": [
+        {
+          "question": "I have just placed my first ad in a magazine. Anything that I should be aware of?",
+          "answer": "<ol><li>There is\u00a0 a delay of upto 7 days in printing of the ad and magazines hitting the shelf</li><li>You will receive hard copy of the magazine with ad within 15 days of the publication. Magazine come to us first and then we courier it to you.\u00a0</li></ol>"
+        },
+        {
+          "question": "What is the difference between Bleed and Non Bleed ad?",
+          "answer": "<p>Bleed is an ad type where content is beyond the area which will get trimmed while binding the magazine.\u00a0 Non Bleed ad is one where all content is within the safe area.\u00a0</p><p><br/></p><p><img src=\"https://tma-live.s3.ap-south-1.amazonaws.com/users/56101493c0ed7a5c1875c2e0/Sat%20Jan%2011%202020%2004%3A57%3A29%20GMT%2B0000%20%28UTC%29Tue%20Oct%2030%202018%2018_31_13%20GMT%2B0530%20%28IST%29Difference%20between%20bleed%20and%20non%20bleed%20ad.jpg\"/><br/></p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/elle-magazine-advertising/media-kit-ELLE%20Media%20Kit%202021%20%281%29.pdf",
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Lifestyle",
+      "content": "<p>Elle links fashion and real women. Inspiring them to develop a personal style. Informing them with intelligence and optimism. Entertaining them with seriousness in frivolity.</p>",
+      "relatedMedias": [
+        {
+          "_id": "55b7dd038ead0e4b288b459f",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7dd038ead0e4b288b459f/1565801070391/55b7dd038ead0e4b288b459f_logo.jpg",
+          "name": "Vogue",
+          "urlSlug": "vogue-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7e3508ead0e48288b48e1",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7e3508ead0e48288b48e1/1671630710987/Femina123_logo.png",
+          "name": "Femina",
+          "urlSlug": "femina-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7d7658ead0e48288b45fe",
+          "logo": "https://tma-live.s3.amazonaws.com/medias/55b7d7658ead0e48288b45fe/1565800660699/1079a7d4dc70deae2d56801514358ccc.jpg",
+          "name": "Cosmopolitan",
+          "urlSlug": "cosmopolitan-magazine-advertising",
+          "toolName": "magazine"
+        }
+      ],
+      "title": "Advertising in Elle Magazine",
+      "description": "<h3>Why Advertise In Elle Magazine? </h3><p>Elle Magazine advertising provides a unique opportunity for brand owners. The Magazine itself is produced by quality publisher and is utilized by many prestigious, high-end brands to support their advertising campaigns. Elle Magazine advertising is a proven method to target decision-makers and opinion leaders with a high-income. Elle advertising offers multiple opportunities to target a captive audience in an uncluttered environment with inspiring advice, insights and host of fascinating features. Reach out to the decision makers and professionals across India by placing ads.</p><h3>Effectiveness Of Elle Magazine Advertising</h3><h4><b>Message Impact</b></h4><p>Full-page Elle Print Magazine ads rich with color and visual imagery can attract attention and enhance the visual presentation of your products. Magazines commonly use glossy finish and allow for full-color spreads. You can use bleed images or color backgrounds -- meaning have them extend all the way to the page edges, without a border -- to present a product image that really stands out.</p><h4><b>Audience Interest</b></h4><p>A major factor of Elle Magazine advertising effectiveness relative to many other media is the interest of the audience. Readers typically have strong interest in the theme or topic of Elle Magazine. Finding this close link between readers and your brand is critical to effectiveness.</p><h4><b>Repeated Exposure</b></h4><p>Also contributing to the effectiveness of Elle Magazine ads is the potential for ongoing, repeated exposure. Homeowners and businesses commonly have Magazine racks or other spaces where they keep Elle for other readers or repeat use. This gives you the potential to reach a large number of people with one copy and the same reader multiple times. Plus, since Elle Magazine are a static medium, readers can analyze or look at your message indefinitely.</p><p><h3>Ways In Which Elle Magazine Deliver Engagement</h3><ul><li> The strong positive brand values of the Elle Magazine can transfer onto the advertisements.</li><li>Because advertisements are relevant and valued, ad clutter is not a problem in Elle Magazine.</li><li>Readers take action as a result of seeing advertising in Elle Magazine.</li><li>Targeting with precision and without wastage is a key strength of Elle Magazine.</li><li>Creative formats such as gatefolds, textures, special papers, samples, sponsorship, advertisement features (\u2018advertorials\u2019), and so on can create additional impact and interaction.</li><li>Advertising in Elle Magazine is a great, cost-effective way to reach an exclusive group of affluent and highly educated managers, owners, professionals and executives.</li></p><h3>Tips For Elle Magazine Branding</h3><p><ul><li>Booking the ad space earlier helps with an optimum placement.</li><li>Elle Magazine is a product catalog and maintains a premium image. They have the right to reject creatives that don't abide by their aesthetic guidelines.</li></ul></p><p><h3>How The Media Ant Can Help You</h3>The Media Ant is uniquely positioned to help you grow your business with highly effective, targeted print media buying. We as an advertising agency provide advertisers with the opportunity to target key professionals. Magazine advertising can be an expensive business, and that's why we take time to study you and your market to ensure that your budget is well spent. We guarantee you the best rates for Magazine advertising.</p></p>"
+    },
+    "metaTags": {
+      "title": "Elle Magazine Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "keyWords": [
+        "Magazines advertising rates",
+        "Magazines ad rates,  Magazines media kit",
+        "Magazines card rates",
+        "Magazines advertisement details",
+        "Magazines pricing details",
+        "how to advertise in  Magazines in India",
+        "Magazines media rates",
+        "Magazines advertising manager",
+        "Magazines contact details",
+        "Magazines advertising contact",
+        "Magazines media contact",
+        "back cover",
+        "double spread",
+        "full page",
+        "inside back cover",
+        "inside front cover",
+        "circulation",
+        "frequency",
+        "readership",
+        "bleed",
+        "non bleed",
+        "cost of advertising in magazines",
+        "magazine rate card, ad magazine india"
+      ],
+      "description": "Elle Magazine Advertising is a proven way to increase your product's brand awareness. Find the Magazine Rate that fit your budget in just few clicks. Discover from the Best Elle Magazine Advertising Agency."
+    }
+  },
+  "__N_SSP": true
+}

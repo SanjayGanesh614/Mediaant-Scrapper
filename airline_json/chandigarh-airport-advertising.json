@@ -1,0 +1,717 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "57c9483a7eec5c6c4ca0fc42",
+      "artWorkFormats": [],
+      "categories": [
+        "Airport"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "North India",
+          "state": "Chandigarh",
+          "city": "Chandigarh"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Airport - Chandigarh",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "166665",
+        "Airport",
+        "India",
+        "North India",
+        "Chandigarh",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Arrival Area",
+        "Luggage Trolley",
+        "Tarmac Coach - Interior",
+        "150000",
+        "CH",
+        "IN",
+        "128037000",
+        "15",
+        "253659000",
+        "1",
+        "6",
+        "Sangrur",
+        "PB",
+        "Punjab"
+      ],
+      "tables": [],
+      "urlSlug": "chandigarh-airport-advertising",
+      "name": "Chandigarh Airport",
+      "isActive": 1,
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 286703,
+          "formatted_value": "286.7K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Domestic Travellers",
+          "value": 272370,
+          "formatted_value": "272.4K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "International Travellers",
+          "value": 14333,
+          "formatted_value": "14.3K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Number of Terminals",
+          "value": 1,
+          "formatted_value": 1
+        },
+        {
+          "showName": "Airport Type",
+          "value": "International"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airport"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5a683895168b28762bda73c7",
+          "name": "Arrival Area",
+          "type": "Popular Media",
+          "_template": "5bea8cbc3e70e779cd04f79d",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "arrival-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Domestic Arrivals",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Domestic Arrivals"
+              ],
+              "difference": [],
+              "_id": "5eaa8c5c5e8a261785590f50",
+              "show": true
+            },
+            {
+              "defaultValue": "Non Lit Panel",
+              "name": "Media Option",
+              "type": "select",
+              "values": [
+                "Non Lit Panel"
+              ],
+              "difference": [],
+              "_id": "5eaa8c5c5e8a261785590f51",
+              "showName": ""
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856516202/f309201a14dd4dec5f3f4e614f02f88d.jpg",
+              "type": "image",
+              "_id": "5ba0efb4c2b7d53eea85c5cb"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "40 Sq ft"
+              ],
+              "_id": "5eaa8c5c5e8a261785590f4c"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eaa8c5c5e8a261785590f4d"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR format",
+              "_id": "5eaa8c5c5e8a261785590f4e"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5eaa8c5c5e8a261785590f4f"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 150000,
+              "discountedRate": 125000,
+              "minimumBilling": 125000
+            }
+          },
+          "lastUpdated": "2020-04-30T08:28:52.954Z",
+          "description": "Ad can be displayed on the back lit panels placed at Domestic & International Arrivals",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5aaa0bc25ef0eb320b8f68f8",
+          "name": "Luggage Trolley",
+          "type": "Other Media",
+          "_template": "5ce540afdc63a71f3b0a60b3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "luggage-trolley",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "With Printing",
+              "name": "Printing",
+              "type": "select",
+              "values": [
+                "With Printing"
+              ],
+              "difference": [],
+              "_id": "5eaa8c5c5e8a261785590f5b",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354361754/2_logo.jpg",
+              "type": "image",
+              "_id": "61f3990c2e8a2529e862176d"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354361726/1_logo.jpg",
+              "type": "image",
+              "_id": "61f3990c2e8a2529e862176e"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354361751/7_logo.jpg",
+              "type": "image",
+              "_id": "61f3990c2e8a2529e862176f"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354361932/6_logo.jpg",
+              "type": "image",
+              "_id": "61f3990c2e8a2529e8621770"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354361963/4_logo.jpg",
+              "type": "image",
+              "_id": "61f3990c2e8a2529e8621771"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354362010/3_logo.jpg",
+              "type": "image",
+              "_id": "61f3990c2e8a2529e8621772"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354361988/8_logo.jpg",
+              "type": "image",
+              "_id": "61f3990c2e8a2529e8621773"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354361945/9_logo.jpg",
+              "type": "image",
+              "_id": "61f3990c2e8a2529e8621774"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354361944/5_logo.jpg",
+              "type": "image",
+              "_id": "61f3990c2e8a2529e8621775"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856516202/5e354a054def0ccf98029c852c3635fd.jpg",
+              "type": "image",
+              "_id": "5ba0efb4c2b7d53eea85c5cc"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856516202/570df06398e2dd7904de1b576644e8bf.jpg",
+              "type": "image",
+              "_id": "5ba0efb4c2b7d53eea85c5cd"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856516202/3d730672b2ba364954d3c7aa2561e965.jpg",
+              "type": "image",
+              "_id": "5ba0efb4c2b7d53eea85c5ce"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856516202/c11a19b6000e05a3eccb6078a5bcb0dd.jpg",
+              "type": "image",
+              "_id": "5ba0efb4c2b7d53eea85c5cf"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856516202/00f01bf1d79e9130f53aa86699073005.jpg",
+              "type": "image",
+              "_id": "5ba0efb4c2b7d53eea85c5d0"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "[\"On Request\"]"
+              ],
+              "_id": "61fcc19e2e8a2529e862c4aa"
+            },
+            {
+              "key": "Creative Lead Time In Days",
+              "type": "string",
+              "value": "2",
+              "_id": "61fcc19e2e8a2529e862c4ab"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)",
+              "_id": "61fcc19e2e8a2529e862c4ac"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61fcc19e2e8a2529e862c4ad"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Twice",
+              "_id": "61fcc19e2e8a2529e862c4ae"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "CDR/AI/PDF",
+              "_id": "61fcc19e2e8a2529e862c4af"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit?usp=sharing)",
+              "_id": "61fcc19e2e8a2529e862c4b0"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "All Inclusive",
+              "_id": "61fcc19e2e8a2529e862c4b1"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2056,
+              "discountedRate": 1405,
+              "minimumBilling": 281000
+            }
+          },
+          "lastUpdated": "2020-04-30T07:35:09.057Z",
+          "description": "Ad will be displayed on the trolley.",
+          "unit": "Per Trolley Per Month"
+        },
+        {
+          "_id": "5eaa8c5c5e8a261785590f61",
+          "name": "Tarmac Coach - Interior",
+          "type": "Other Media",
+          "_template": "5a5c56720255ef13a35b6642",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "tarmac-coach-interior",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Grab Handles and Static Panels",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856516202/b0299a746031e471b16121f8b4d7c79b.PNG",
+              "type": "image",
+              "_id": "5ba0efb4c2b7d53eea85c5d1"
+            },
+            {
+              "name": "Static Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856516202/c4c80acbefcf01b9f7f2c3b283ea6dfc.jpg",
+              "type": "image",
+              "_id": "5ba0efb4c2b7d53eea85c5d2"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions will be given at the time of confirmation",
+                "Printing and Mounting charges - Rs 8,000 extra"
+              ],
+              "_id": "5eaa8c5c5e8a261785590f64"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eaa8c5c5e8a261785590f65"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR",
+              "_id": "5eaa8c5c5e8a261785590f66"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photograph of the Ad",
+              "_id": "5eaa8c5c5e8a261785590f67"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 72222,
+              "discountedRate": 65000,
+              "minimumBilling": 65000
+            }
+          },
+          "lastUpdated": "2020-04-30T07:36:28.760Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393083958/bus.png",
+          "description": "Advertisement will be displayed on 25 - 30  grab handles and 8 static panels inside the tarmac coaches.",
+          "unit": "Per Coach Per Month"
+        }
+      ],
+      "connectivities": [],
+      "views": 5334,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>Chandigarh Airport Advertisement</strong></h2><p><strong>Chandigarh Airport Advertisement </strong>is a relatively new practice compared to other forms of conventional advertising. Through all-day exposure due to extended layovers or travel time, <strong>Airport Advertisements</strong> will target a large-scale audience.</p><p><strong>Chandigarh Airport Advertisement</strong> offers companies a wide range of innovative advertising opportunities that promote their products and services. <strong>Airport Advertisement</strong> is the most successful form of advertising. By placing <strong>advertisements in airports</strong>, brands have a captive audience who are likely to be well-off and in need of their product or service.</p><h2><strong>Chandigarh Airport Ads</strong></h2><p><strong>Chandigarh Airport Ads</strong> are an attractive option for companies looking to improve their visibility. Being inundated with <strong>Airport Ads,</strong> companies look to increase sales and awareness using this marketing strategy.</p><p>With so many people travelling using airports, <strong>Chandigarh Airport Ads</strong> are a great way for businesses to promote their brands. <strong>Airport Ads</strong> also improve credibility by being visible throughout the airport where passengers may see them from one end to the other as they move through security, board planes and walk about.\u00a0</p><p>Brands should focus on developing an <strong>airport advertising campaign</strong> that will grab attention but also serve some type of purpose for those viewing it</p><h2><strong>Chandigarh Airport Advertising Rates</strong></h2><p><strong>Looking for Airport Advertising Rates</strong>? <strong>Chandigarh Airport Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Chandigarh Airport Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Chandigarh Airport Advertisement Rates</strong></h3><p>Each <strong>Chandigarh Airport Branding </strong>media option will have various<strong> Chandigarh Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><strong>Chandigarh Airport</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Chandigarh Airport Advertising</strong> placement options are available at discounted <strong>Chandigarh Airport Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Chandigarh Airport Advertising Cost</strong></h3><p><strong>Chandigarh Airport Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Chandigarh Airport Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airport Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airport Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Chandigarh Airport Advertising</strong>\u201d page which will include all the media options and <strong>Chandigarh Airport Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Chandigarh Airport Advertising Agency</strong></h2><p><strong>Want to do Advertising in Chandigarh Airport? </strong>The Media Ant is <strong>one of India\u2019s leading airport advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\" target=\"_blank\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\" target=\"_blank\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airport advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> in best possible rates available and flawless execution of your airport advertisement.</p><p>Our <strong>best rates for </strong><a href=\"https://www.themediaant.com/airport\" target=\"_blank\"><strong>advertising in airports\u00a0</strong></a>are available online on our website.\u00a0</p><p>As part of the execution process in <strong>airport advertising</strong>, The Media Ant will provide advertisers with images of the airport advertisement.</p><p><a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Get the best rates to place your Airport Advertising from The Media Ant</strong></a></p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airport in India </strong>through The Media Ant's <strong>airport advertising planning tools</strong>.\u00a0</p><p>You can contact us by Phone or Email, which are mentioned on the contact page. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>\u00a0Chandigarh Airport Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airport Advertising</strong>:</p><h4><strong>Why Do Advertising In Chandigarh Airport?</strong></h4><p><strong>Airport Advertising </strong>will help your company in building its brand recognition and display its products or services. <strong>Advertising in Chandigarh Airport </strong>can be done for various promotional activities.\u00a0</p><ul><li><strong>Advertising to the right target audience: Advertising in Chandigarh Airport </strong>is considered the best since Chandigarh Airport is the busiest airport in India in terms of passenger traffic. Most\u00a0<strong>Airport Advertising</strong> audiences are of good\u00a0<a href=\"https://blog.themediaant.com/understanding-basics-nccs\" target=\"_blank\"><strong>NCCS </strong></a>socio-economic status and have the highest consumer hold and better education.</li><li><strong>Advertising to a captive audience: Advertising in Chandigarh Airport </strong>can act as a crucial marketing tactic that can help various SMEs and businesses.</li><li><strong>Advertising across barriers:</strong> With huge international and national foot traffic, advertising in airports can help businesses with their growth and find new innovative ways to market themselves. <strong>Chandigarh Airport Advertising </strong>will include areas like FNB, Baggage Claim, Retail, Security Check-in, and Boarding Gates, which are the most popular advertising areas</li></ul><h4><strong>Who Are Chandigarh Airport Advertising Target Audience?</strong></h4><p><strong>Advertising in Chandigarh Airport </strong>is considered one of the busiest airports in India, having the most passenger foot traffic. <strong>Chandigarh Airport Advertising</strong> will help with the company\u2019s brand recognition and display of its products or services.</p><p><strong>Chandigarh Airport Advertising </strong>targets audiences of ages between 21 - 40 years of age. Most audiences who are targeted through <strong>Chandigarh Airport Advertising</strong> are mostly affluent and have the luxury of spending an excessive amount on products and services.\u00a0</p><h4><strong>How Much Does It Cost To Advertise in Chandigarh Airport?</strong></h4><p>Each <strong>Chandigarh Airport Advertising </strong>media option will have various<strong> Chandigarh Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor. The Media Ant pricing models for Airport Advertising are some of the best in the market offering companies the best prices for airport advertising deals.</p><h4><strong>How Do You Advertise in Chandigarh Airport?</strong></h4><p>The Media Ant is one of India\u2019s leading airport advertising agencies that helps you with marketing and brand recognition needs. We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country.\u00a0</p><p>Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your <strong>airport advertisement</strong>.</p><h4><strong>Are There Any Advertising Restrictions On Airport?</strong></h4><p>Any restrictions related to an\u00a0<strong>advertisement in Airports</strong> will be mentioned on the website. The Media Ant offers you the <strong>best rates in airport advertising</strong> with accurate information. We also help you in planning, buying and executing all your airport advertising campaigns.\u00a0</p><p>Brands will be able to target a receptive audience who comparatively pay more attention in an airport.\u00a0</p><h4><strong>What are some Airport Advertising options available?</strong></h4><p><strong>Airport Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airport Branding </strong>can engage audiences.\u00a0</p><p>Some media options available for <strong>Airport Branding</strong>\u00a0will be displayed in arrival, departure, lounge, and more.\u00a0</p><h4><strong>How Are Airport Advertised?</strong></h4><p><strong>Advertising in Airport</strong> is a form of out-of-home (OOH) marketing strategy, which is most effective because it provides direct and continuous exposure to target audiences in their most receptive state: outside their homes, during leisure time.</p><p><strong>Advertisements in Airports</strong> will give the impression of high-quality of brands to potential customers. These <strong>Airport ads</strong> may be on LED screens and monitors, or even on signs in front of boarding gates. The introduction of <strong>airport branding</strong> has helped many companies make their mark at airports across the country.\u00a0</p><p><strong>Branding in Airport </strong>will leave an impression on the brand and helps build recall. Some people are likely to buy brand products or take up their services immediately after being introduced to them through <strong>advertisements at airport</strong>.</p><h4><strong>How Effective Is Airport Advertising?</strong></h4><p><strong>Advertising in Airports </strong>provides brands with a top-scale identity. The airport industry offers attractive marketing options that cater to a wide range of audiences. Compared to other forms of advertising, brands will have better scope for huge consumer engagement and drive contextually relevant communication through <strong>advertisement in Airports</strong>. With Airports looking for new ways to increase revenues, advertisers have been investing in <b>branding</b>\u00a0<strong>at airports</strong>.\u00a0</p><p><strong>Airport Advertising </strong>provides the perfect opportunity for product placement. The interactive aspect of this marketing campaign has led companies to invest more in <strong>advertisements in Airports </strong>to create a more high impact.\u00a0</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "6347e685b1ee4939057a860c",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John",
+            "reportsTo": "58216864520e910a38419a17",
+            "role": "Category - Manager"
+          },
+          "activity": [
+            {
+              "_id": "639021566861ee230f5a3033",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-12-07T05:15:02.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63bff9d12a95fd3ac9f7e40d",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-12T12:15:13.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63d772eae3b7561454e32a74",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-30T07:34:02.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63da5c74e3b7561454e5329c",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-01T12:35:00.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "641ac6014d99061697c4470d",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-03-22T09:10:25.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-10-13T10:20:53.460Z",
+          "updatedAt": "2023-03-22T09:10:25.891Z",
+          "__v": 0
+        }
+      ],
+      "about": "",
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/57c9483a7eec5c6c4ca0fc42/1565806870939/628c6954159300cbec4e387a45b78e6d.jpg",
+      "serviceTaxPercentage": 18,
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/airport-airport-chandigarh-advertising/media-kit-Chandigarh%20Airport%20-%20Media%20Kit%20.pdf",
+      "toolName": "airport",
+      "geos": [
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 30.800142,
+                "lng": 76.8362439
+              },
+              "southwest": {
+                "lat": 30.6700209,
+                "lng": 76.690814
+              }
+            },
+            "location": {
+              "lat": 30.7333148,
+              "lng": 76.7794179
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 30.800142,
+                "lng": 76.8362439
+              },
+              "southwest": {
+                "lat": 30.6700209,
+                "lng": 76.690814
+              }
+            }
+          },
+          "types": [
+            "locality",
+            "political"
+          ],
+          "search_terms": [
+            "Chandigarh, India",
+            "ChIJa8lu5gvtDzkR_hlzUvln_6U",
+            "Chandigarh",
+            "Chandigarh,India",
+            "Chandigarh,Chandigarh,India",
+            "chandigarh",
+            "Chandigarh, Punjab",
+            "Chandigarh, Punjab",
+            "Chandigarh, Chandigarh"
+          ],
+          "_id": "61dff460c32bc3e2a95c352d",
+          "place_id": "ChIJa8lu5gvtDzkR_hlzUvln_6U",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "locality",
+                "political"
+              ],
+              "_id": "634f845cd5eb035105868c4b",
+              "long_name": "Chandigarh",
+              "short_name": "Chandigarh"
+            },
+            {
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ],
+              "_id": "634f845cd5eb035105868c4c",
+              "long_name": "Chandigarh",
+              "short_name": "Chandigarh"
+            },
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "634f845cd5eb035105868c4d",
+              "long_name": "Chandigarh",
+              "short_name": "CH"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "634f845cd5eb035105868c4e",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T09:44:00.127Z",
+          "formatted_address": "Chandigarh, India",
+          "updatedAt": "2022-10-19T05:00:12.817Z",
+          "partial_match": true,
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              76.7794179,
+              30.7333148
+            ]
+          },
+          "hash": "in_ch_chandigarh"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "ITM",
+              "hyperLink": ""
+            },
+            {
+              "value": "Air Asia",
+              "hyperLink": ""
+            },
+            {
+              "value": "Telangana Tourism",
+              "hyperLink": ""
+            },
+            {
+              "value": "Myntra",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Domestic",
+              "value": 99,
+              "hyperLink": ""
+            },
+            {
+              "name": "International",
+              "value": 1,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Type"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "Chandigarh",
+      "locality": "",
+      "city": "Chandigarh",
+      "content": "<p><strong>Chandigarh Airport Advertising </strong>offers high-volume traffic by targeting captive passengers like tourists, business travellers etc, who spend considerable time in the airport.\u00a0<strong>Chandigarh Airport Ads</strong> promote brand visibility through unique advertising options that engage potential customers and deliver high impact to an affluent audience by adding brand value and improving credibility.\u00a0</p>",
+      "relatedMedias": [],
+      "title": "Advertising in Chandigarh Airport",
+      "description": "<p>When it comes to getting people to see your product, service or promotion, there\u2019s no better place to advertise than  Airport. With thousands of flights, thousands of employees passing through  Airport terminals, your message is sure to make an impression. With airline travel remaining remarkably consistent throughout the year, passengers are a captive audience as they have to pass through significant holding areas of the airport such as ticketing, security and baggage claim. \u00a0With all passengers following common paths through the terminal, this allows you to target your preferred audience.</p>                            <p> Airport is a haven of style and taste. A place to relax. This is a chance to reach an exclusive audience of premium travellers in a relaxed and receptive mood. Regardless of trip purpose, over 80% of all passengers spend up to 30 minutes in each: ticketing, security and baggage claim. About 90% of all travelers arrive to the airport 1+ hours prior to departure.</p>                            <p>Airport advertising in  delivers your message to business and leisure travelers. Whether you\u2019re trying to raise awareness about your brand, product or service, or encourage point-of-sale, Airport ads are the way to go. Choose from a variety of traditional and experiential displays and locations that are best suited for your campaign.</p>                            <p>There is also a wide variety of innovative advertising opportunities aimed at helping you deliver your marketing objectives. We work with you to design a range of fully integrated campaigns, from the subtlest brochures to interactive digital posters and bespoke experiential opportunities.</p><p></p><h3>Advantages of Chandigarh Airport Advertising:</h3><ol>            <li>Targeted reach to corporate professionals, decision makers and household bread winners</li><li>Direct Access to SEC A-B consumers </li><li>Target age group of 25 - 55 years</li><li>High dwell time and uncluttered environment ( According to AC Neilsen Survey, atleast 73% passengers view Airport advertisements ) </li><li>Scope for innovating marketing activities</li></ol><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Chandigarh Airport  Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Chandigarh Airport Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best  Advertising Agency in ."
+    }
+  },
+  "__N_SSP": true
+}

@@ -1,0 +1,596 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45ab",
+      "artWorkFormats": [],
+      "categories": [
+        "Airport"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "West India",
+          "state": "Goa",
+          "city": "Panaji"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Airport - Goa",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "640835",
+        "Airport",
+        "India",
+        "West India",
+        "Goa",
+        "Panaji",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Tarmac Coach - Interior",
+        "Luggage Trolley",
+        "Tarmac Coach - Exterior",
+        "Departure Area",
+        "Newspaper Stickers - Economic Times",
+        "Arrival Area",
+        "GA",
+        "IN",
+        "296000",
+        "305267500",
+        "7",
+        "9565000",
+        "28",
+        "2",
+        "Lightbox",
+        "Digital Screen"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Goa Airport",
+      "urlSlug": "goa-airport-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 473068,
+          "formatted_value": "473.1K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Domestic Travellers",
+          "value": 459503,
+          "formatted_value": "459.5K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "International Travellers",
+          "value": 13565,
+          "formatted_value": "13.6K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Number of Terminals",
+          "value": 2,
+          "formatted_value": 2
+        },
+        {
+          "showName": "Airport Type",
+          "value": "International"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airport"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "63d79b5ce3b7561454e34897",
+          "name": "Lightbox",
+          "type": "Popular Media",
+          "_template": "63621be4a83d9716037ad9e5",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 7,
+              "formatted_value": 7,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec - Lightbox",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "CDR/AI/PDF"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click To View Detail Info](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675073219813-Lightbox+-+GOA+Airport.pptx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "lightbox",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Arrival",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Arrival",
+                "Departure"
+              ],
+              "difference": [],
+              "_id": "63d79b5ce3b7561454e3489a"
+            },
+            {
+              "defaultValue": "Domestic Arrival \u2013 Towards Exit Gate",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Domestic departure Check - In Area Near Boarding Counter",
+                "Domestic Departure Hall Wall Mount",
+                "Domestic Departure SHA - Arrival Hall",
+                "Domestic Baggage Claim Area",
+                "Domestic Arrival \u2013 Above the Exit Gate",
+                "Domestic Arrival \u2013 Towards Exit Gate",
+                "SHA Area",
+                "Retail Zone Area"
+              ],
+              "difference": [],
+              "_id": "63d79b5ce3b7561454e3489b"
+            },
+            {
+              "defaultValue": "3 W x 5 H .Ft{2 Unit Available}",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "12 W x 4 H .Ft{4 Units Available}",
+                "18 W x 6 H .Ft{Only 1 Unit Available}",
+                "14 W x 2 H .Ft{2 Unit Available}",
+                "10 W x 5 H .Ft{2 Unit Available}",
+                "3 W x 5 H .Ft{2 Unit Available}",
+                "7.7 W X 9.3 H Ft. {2 Unit Available}",
+                "7.7 W X 9.3 H Ft. {1 Unit Available}"
+              ],
+              "difference": [],
+              "_id": "63d79b5ce3b7561454e3489c"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1675071157932/dvda_logo.jpg",
+              "type": "image",
+              "_id": "63d79b5ce3b7561454e3489d"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1675071157998/yutkt_logo.jpg",
+              "type": "image",
+              "_id": "63d79b5ce3b7561454e3489e"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1675071157895/svds_logo.jpg",
+              "type": "image",
+              "_id": "63d79b5ce3b7561454e3489f"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1675071157900/dhfdt_logo.jpg",
+              "type": "image",
+              "_id": "63d79b5ce3b7561454e348a0"
+            },
+            {
+              "name": "Departure - Wall mount",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1680864169654/light%20box%20goa_logo.jpg",
+              "type": "image",
+              "_id": "642ff95068086b061102ec67"
+            },
+            {
+              "name": "Departure SHA",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1680864175488/light%20box%20goa%201_logo.jpg",
+              "type": "image",
+              "_id": "642ff95068086b061102ec68"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 6416,
+              "discountedRate": 5833,
+              "minimumBilling": 40831
+            }
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Lightbox Advertising is an interactive display ad that will showcase brand promotion on backlit screens. These lightbox ads are customizable ads available in different dimensions across the airport in arrival and departure areas and more.",
+          "unit": "Per Unit Per Day"
+        },
+        {
+          "_id": "642ff95068086b061102ec69",
+          "name": "Digital Screen",
+          "type": "Popular Media",
+          "_template": "62305460b6636e50cdd53775",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 7,
+              "formatted_value": 7,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Digital screen",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photographs"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "5"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)"
+            }
+          ],
+          "urlSlug": "digital-screen",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Baggage Belt Area",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Baggage Belt Area"
+              ],
+              "difference": [],
+              "_id": "642ff95068086b061102ec6b"
+            },
+            {
+              "defaultValue": "86 Inch. {4 Units}",
+              "name": "Dimesion",
+              "type": "select",
+              "values": [
+                "86 Inch. {4 Units}"
+              ],
+              "difference": [],
+              "_id": "642ff95068086b061102ec6c"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Digital Screen - Baggage Belt Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1680865418531/goa%20digi_logo.jpg",
+              "type": "image",
+              "_id": "642ff95068086b061102ec6d"
+            },
+            {
+              "name": "Digital Screen - Baggage Belt Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1680865421736/digi%20goa%201_logo.jpg",
+              "type": "image",
+              "_id": "642ff95068086b061102ec6e"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 20900,
+              "discountedRate": 19000,
+              "minimumBilling": 133000
+            }
+          },
+          "description": "Digital Screen Ads will play video or static image advertisements on the screens that are placed in the airport. Ad will be played for 15 Sec in 3 Minutes.",
+          "unit": "Per Package Per Day"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45ab/1565806226839/8c2e2d3d324c423577e79330cc0d973d.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45ab/55f09bbf8ead0ec50c8b45ab.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45ab/55f09bbf8ead0ec50c8b45ab.jpg",
+      "views": 7219,
+      "serviceTaxPercentage": 18,
+      "note": "",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p><strong>Goa Airport Advertising </strong>offers high-volume traffic by targeting captive passengers like tourists, business travellers etc, who spend considerable time in the airport.\u00a0<strong>Goa Airport Ads</strong> promote brand visibility through unique advertising options that engage potential customers and deliver high impact to an affluent audience by adding brand value and improving credibility.\u00a0</p>",
+              "_id": "643e907e68086b061106e8ca",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>Goa Airport Advertisement</strong></h2><p><strong>Goa Airport Advertisement </strong>is a relatively new practice compared to other forms of conventional advertising. Through all-day exposure due to extended layovers or travel time, <strong>Airport Advertisements</strong> will target a large-scale audience.</p><p><strong>Goa Airport Advertisement</strong> offers companies a wide range of innovative advertising opportunities that promote their products and services. <strong>Airport Advertisement</strong> is the most successful form of advertising. By placing <strong>advertisements in airports</strong>, brands have a captive audience who are likely to be well-off and in need of their product or service.</p><h2><strong>Goa Airport Ads</strong></h2><p><strong>Goa Airport Ads</strong> are an attractive option for companies looking to improve their visibility. Being inundated with <strong>Airport Ads,</strong> companies look to increase sales and awareness using this marketing strategy.</p><p>With so many people travelling using airports, <strong>Goa Airport Ads</strong> are a great way for businesses to promote their brands. <strong>Airport Ads</strong> also improve credibility by being visible throughout the airport where passengers may see them from one end to the other as they move through security, board planes and walk about.\u00a0</p><p>Brands should focus on developing an <strong>airport advertising campaign</strong> that will grab attention but also serve some type of purpose for those viewing it</p><h2><strong>Goa Airport Advertising Rates</strong></h2><p><strong>Looking for Airport Advertising Rates</strong>? <strong>Goa Airport Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Goa Airport Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Goa Airport Advertisement Rates</strong></h3><p>Each <strong>Goa Airport Branding </strong>media option will have various<strong> Goa Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><strong>Goa Airport</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Goa Airport Advertising</strong> placement options are available at discounted <strong>Goa Airport Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Goa Airport Advertising Cost</strong></h3><p><strong>Goa Airport Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Goa Airport Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airport Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airport Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Goa Airport Advertising</strong>\u201d page which will include all the media options and <strong>Goa Airport Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Goa Airport Advertising Agency</strong></h2><p><strong>Want to do Advertising in Goa Airport? </strong>The Media Ant is <strong>one of India\u2019s leading airport advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\" target=\"_blank\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\" target=\"_blank\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airport advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> in best possible rates available and flawless execution of your airport advertisement.</p><p>Our <strong>best rates for </strong><a href=\"https://www.themediaant.com/airport\" target=\"_blank\"><strong>advertising in airports\u00a0</strong></a>are available online on our website.\u00a0</p><p>As part of the execution process in <strong>airport advertising</strong>, The Media Ant will provide advertisers with images of the airport advertisement.</p><p><a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Get the best rates to place your Airport Advertising from The Media Ant</strong></a></p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airport in India </strong>through The Media Ant's <strong>airport advertising planning tools</strong>.\u00a0</p><p>You can contact us by Phone or Email, which are mentioned on the contact page. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "_id": "643e907e68086b061106e8cb",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>\u00a0Goa Airport Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airport Advertising</strong>:</p><h4><strong>Why Do Advertising In Goa Airport?</strong></h4><p><strong>Airport Advertising </strong>will help your company in building its brand recognition and display its products or services. <strong>Advertising in Goa Airport </strong>can be done for various promotional activities.\u00a0</p><ul><li><strong>Advertising to the right target audience: Advertising in Goa Airport </strong>is considered the best since Goa Airport is the busiest airport in India in terms of passenger traffic. Most\u00a0<strong>Airport Advertising</strong> audiences are of good\u00a0<a href=\"https://blog.themediaant.com/understanding-basics-nccs\" target=\"_blank\"><strong>NCCS </strong></a>socio-economic status and have the highest consumer hold and better education.</li><li><strong>Advertising to a captive audience: Advertising in Goa Airport </strong>can act as a crucial marketing tactic that can help various SMEs and businesses.</li><li><strong>Advertising across barriers:</strong> With huge international and national foot traffic, advertising in airports can help businesses with their growth and find new innovative ways to market themselves. <strong>Goa Airport Advertising </strong>will include areas like FNB, Baggage Claim, Retail, Security Check-in, and Boarding Gates, which are the most popular advertising areas</li></ul><h4><strong>Who Are Goa Airport Advertising Target Audience?</strong></h4><p><strong>Advertising in Goa Airport </strong>is considered one of the busiest airports in India, having the most passenger foot traffic. <strong>Goa Airport Advertising</strong> will help with the company\u2019s brand recognition and display of its products or services.</p><p><strong>Goa Airport Advertising </strong>targets audiences of ages between 21 - 40 years of age. Most audiences who are targeted through <strong>Goa Airport Advertising</strong> are mostly affluent and have the luxury of spending an excessive amount on products and services.\u00a0</p><h4><strong>How Much Does It Cost To Advertise in Goa Airport?</strong></h4><p>Each <strong>Goa Airport Advertising </strong>media option will have various<strong> Goa Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor. The Media Ant pricing models for Airport Advertising are some of the best in the market offering companies the best prices for airport advertising deals.</p><h4><strong>How Do You Advertise in Goa Airport?</strong></h4><p>The Media Ant is one of India\u2019s leading airport advertising agencies that helps you with marketing and brand recognition needs. We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country.\u00a0</p><p>Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your <strong>airport advertisement</strong>.</p><h4><strong>Are There Any Advertising Restrictions On Airport?</strong></h4><p>Any restrictions related to an\u00a0<strong>advertisement in Airports</strong> will be mentioned on the website. The Media Ant offers you the <strong>best rates in airport advertising</strong> with accurate information. We also help you in planning, buying and executing all your airport advertising campaigns.\u00a0</p><p>Brands will be able to target a receptive audience who comparatively pay more attention in an airport.\u00a0</p><h4><strong>What are some Airport Advertising options available?</strong></h4><p><strong>Airport Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airport Branding </strong>can engage audiences.\u00a0</p><p>Some media options available for <strong>Airport Branding</strong>\u00a0will be displayed in arrival, departure, lounge, and more.\u00a0</p><h4><strong>How Are Airport Advertised?</strong></h4><p><strong>Advertising in Airport</strong> is a form of out-of-home (OOH) marketing strategy, which is most effective because it provides direct and continuous exposure to target audiences in their most receptive state: outside their homes, during leisure time.</p><p><strong>Advertisements in Airports</strong> will give the impression of high-quality of brands to potential customers. These <strong>Airport ads</strong> may be on LED screens and monitors, or even on signs in front of boarding gates. The introduction of <strong>airport branding</strong> has helped many companies make their mark at airports across the country.\u00a0</p><p><strong>Branding in Airport </strong>will leave an impression on the brand and helps build recall. Some people are likely to buy brand products or take up their services immediately after being introduced to them through <strong>advertisements at airport</strong>.</p><h4><strong>How Effective Is Airport Advertising?</strong></h4><p><strong>Advertising in Airports </strong>provides brands with a top-scale identity. The airport industry offers attractive marketing options that cater to a wide range of audiences. Compared to other forms of advertising, brands will have better scope for huge consumer engagement and drive contextually relevant communication through <strong>advertisement in Airports</strong>. With Airports looking for new ways to increase revenues, advertisers have been investing in <b>branding</b>\u00a0<strong>at airports</strong>.\u00a0</p><p><strong>Airport Advertising </strong>provides the perfect opportunity for product placement. The interactive aspect of this marketing campaign has led companies to invest more in <strong>advertisements in Airports </strong>to create a more high impact.\u00a0</p>",
+              "_id": "643e907e68086b061106e8cc",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "643e907e68086b061106e8c7"
+        }
+      ],
+      "toolName": "airport",
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "geos": [
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 15.8010166,
+                "lng": 74.3364371
+              },
+              "southwest": {
+                "lat": 14.8984403,
+                "lng": 73.6769517
+              }
+            },
+            "location": {
+              "lat": 15.2993265,
+              "lng": 74.12399599999999
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 15.8010166,
+                "lng": 74.3364371
+              },
+              "southwest": {
+                "lat": 14.8984403,
+                "lng": 73.6769517
+              }
+            }
+          },
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ],
+          "search_terms": [
+            "Goa,India",
+            "Goa",
+            "Goa, India",
+            "ChIJQbc2YxC6vzsRkkDzYv-H-Oo",
+            "goa"
+          ],
+          "_id": "61dffdcfc32bc3e2a95c7fe9",
+          "place_id": "ChIJQbc2YxC6vzsRkkDzYv-H-Oo",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "63e24458ca85761fda200250",
+              "long_name": "Goa",
+              "short_name": "GA"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "63e24458ca85761fda200251",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T10:24:15.721Z",
+          "formatted_address": "Goa, India",
+          "updatedAt": "2023-02-07T12:30:16.357Z",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              74.12399599999999,
+              15.2993265
+            ]
+          },
+          "hash": "in_ga"
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "WD",
+              "hyperLink": ""
+            },
+            {
+              "value": "Avita",
+              "hyperLink": ""
+            },
+            {
+              "value": "Flyblade",
+              "hyperLink": ""
+            },
+            {
+              "value": "ABB",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Domestic",
+              "value": 98,
+              "hyperLink": ""
+            },
+            {
+              "name": "International",
+              "value": 2,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Type"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/goa-airport-advertising/media-kit-GOA+Airport.pptx",
+      "_mediaOptions": [],
+      "location": "Goa",
+      "locality": "",
+      "city": "",
+      "content": "<p>Known for its stunning beaches, vibrant nightlife, and unique culture, Goa is a prime tourist attraction catering to visitors from all over the globe.\u00a0Goa's Dabolim International Airport has a high footfall branded as a popular gateway of the state throughout the year. These ads provide brands with high visibility and create an impact by providing a competitive advantage.</p>",
+      "relatedMedias": [],
+      "title": "Advertising in Goa Airport",
+      "description": "<p>When it comes to getting people to see your product, service or promotion, there\u2019s no better place to advertise than  Airport. With thousands of flights, thousands of employees passing through  Airport terminals, your message is sure to make an impression. With airline travel remaining remarkably consistent throughout the year, passengers are a captive audience as they have to pass through significant holding areas of the airport such as ticketing, security and baggage claim. \u00a0With all passengers following common paths through the terminal, this allows you to target your preferred audience.</p>                            <p> Airport is a haven of style and taste. A place to relax. This is a chance to reach an exclusive audience of premium travellers in a relaxed and receptive mood. Regardless of trip purpose, over 80% of all passengers spend up to 30 minutes in each: ticketing, security and baggage claim. About 90% of all travelers arrive to the airport 1+ hours prior to departure.</p>                            <p>Airport advertising in  delivers your message to business and leisure travelers. Whether you\u2019re trying to raise awareness about your brand, product or service, or encourage point-of-sale, Airport ads are the way to go. Choose from a variety of traditional and experiential displays and locations that are best suited for your campaign.</p>                            <p>There is also a wide variety of innovative advertising opportunities aimed at helping you deliver your marketing objectives. We work with you to design a range of fully integrated campaigns, from the subtlest brochures to interactive digital posters and bespoke experiential opportunities.</p><p></p><h3>Advantages of Goa Airport Advertising:</h3><ol>            <li>Targeted reach to corporate professionals, decision makers and household bread winners</li><li>Direct Access to SEC A-B consumers </li><li>Target age group of 25 - 55 years</li><li>High dwell time and uncluttered environment ( According to AC Neilsen Survey, atleast 73% passengers view Airport advertisements ) </li><li>Scope for innovating marketing activities</li></ol><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Goa Airport  Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Goa Airport Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best  Advertising Agency in ."
+    }
+  },
+  "__N_SSP": true
+}

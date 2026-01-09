@@ -1,0 +1,1481 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "562e9ad78ead0e2b2e2009fe",
+      "artWorkFormats": [],
+      "categories": [
+        "Music"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Gaana",
+        "Entertainment",
+        "App",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "Hindi",
+        "38 Mn",
+        "Downloads",
+        "11 Mn",
+        "Unique Users/Month",
+        "Audio",
+        "Audio Banner - App",
+        "Billboard Banner - App",
+        "Banner - App",
+        "Banner - Website",
+        "Audio Banner - Website",
+        "Video Banner - Website",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Gana",
+        "Gana App",
+        "Gana Website",
+        "Gaana App",
+        "Gaana Website",
+        "Audio Banner",
+        "Billboard Banner",
+        "Banner",
+        "Video Banner",
+        "40 Mn",
+        "Audio Roadblock",
+        "Roadblock Banner",
+        "Masthead Banner",
+        "Overlay Banner",
+        "50 Mn",
+        "62 Mn",
+        "Gaana, App",
+        "125 Mn",
+        "78 Mn",
+        "Daily Active Users",
+        "India",
+        "Monthly Active Users",
+        "RoadBlock",
+        "Innovation",
+        "Age",
+        "Gender",
+        "Interest Based Targeting",
+        "150 Mn",
+        "Video",
+        "Multiple Languages",
+        "OTT",
+        "0.5%",
+        "Avg CTR",
+        "IN",
+        "English",
+        "185 Mn",
+        "CPM",
+        "Music",
+        "Fixed",
+        "Masthead"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/562e9ad78ead0e2b2e2009fe/1719989369451/logoo_logo.png",
+      "thumbnail": "/images/medias/562e9ad78ead0e2b2e2009fe/562e9ad78ead0e2b2e2009fe.jpg",
+      "imageUrl": "/images/medias/562e9ad78ead0e2b2e2009fe/562e9ad78ead0e2b2e2009fe.jpg",
+      "views": 21829,
+      "name": "Gaana",
+      "website": "https://gaana.com",
+      "urlSlug": "gaana-advertising",
+      "about": "",
+      "mediaOptions": [
+        {
+          "_id": "59898bb5420c3c1917b600be",
+          "name": "Audio",
+          "type": "Popular Media",
+          "_template": "590c4f1a8ead0ea97af7c703",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "audio",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".MP3"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "250Kb"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC:COMPANION BANNER",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 300
+                },
+                {
+                  "key": "Height",
+                  "value": 250
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "40Kb"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Restrictions",
+              "value": "#Maximum audio length 30 sec # Advertiser Name Maximum 45 characters #CTA Text also required # URLs should direct to https destinations only."
+            },
+            {
+              "key": "Estimated CTR",
+              "value": "0.20%"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1742820012801-Sample%20Report.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "audio",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Audio only(0-20Sec)",
+              "name": "Audio Type",
+              "type": "select",
+              "values": [
+                "Audio only(0-20Sec)",
+                "Audio only(0-20Sec Non-skippable)",
+                "Audio + Companion Banner"
+              ],
+              "difference": [],
+              "_id": "5f9be3fef6a8027c8ce1c7dd",
+              "show": true
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Gender and Age Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Gender Targeting",
+                "Age Targeting",
+                "Gender and Age Targeting"
+              ],
+              "difference": [
+                {
+                  "name": "Gender Targeting",
+                  "rate": "20%",
+                  "_id": "5fca0659cc014530ffcb26e4"
+                },
+                {
+                  "name": "Age Targeting",
+                  "rate": "20%",
+                  "_id": "5fca0659cc014530ffcb26e5"
+                },
+                {
+                  "name": "Gender and Age Targeting",
+                  "rate": "20%",
+                  "_id": "5fca0659cc014530ffcb26e6"
+                }
+              ],
+              "_id": "5f16abeef489512bac3fb0d3"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Geo Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Required"
+              ],
+              "difference": [],
+              "_id": "5cda9c088f28561c4a014249"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Interest Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Required"
+              ],
+              "difference": [
+                {
+                  "name": "Required",
+                  "rate": "%",
+                  "_id": "5eafd02827f2f9494de183b4"
+                }
+              ],
+              "_id": "5cda9c088f28561c4a014247"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Language Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "English",
+                "Regional,Hindi"
+              ],
+              "difference": [],
+              "_id": "5cda9c088f28561c4a014245"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Genre Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Required"
+              ],
+              "difference": [
+                {
+                  "name": "Required",
+                  "rate": "%",
+                  "_id": "5fca0659cc014530ffcb26f3"
+                }
+              ],
+              "_id": "5eafcd3427f2f9494de17c02"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Device Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Required"
+              ],
+              "difference": [],
+              "_id": "5fca0659cc014530ffcb26f7"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Gaana-Audio only Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1661409541175/audio%20only_logo.jpg",
+              "type": "image",
+              "_id": "63071a5c74f75b56905b7dc3"
+            },
+            {
+              "name": "Gaana - Audio with Companion Banner Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1661433293101/Audio%20with%20Companion_logo.jpg",
+              "type": "image",
+              "_id": "6307795208c9886e911ba990"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Estimated Click Through Rate",
+              "type": "string",
+              "value": "0.5%",
+              "_id": "5f86dbb898834173da5be58a"
+            },
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Audio",
+              "_id": "5e96ad3a4ffa27055a0eb2a4"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "Mp3",
+              "_id": "5e96ad3a4ffa27055a0eb2a5"
+            },
+            {
+              "key": "Specification",
+              "type": "string",
+              "value": "Min Audio length to be 10 sec, <20 secs (skippable after 5 seconds )",
+              "_id": "5fda407c188539719613f111"
+            },
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Standard Banner - 300x250"
+              ],
+              "_id": "60114c68248c4f04fe189947"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0,
+              "discountedRate": 0,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2023-08-10T12:49:42.657Z",
+          "lastExecuted": "2018-08-26T18:30:00.000Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393524606/Audio.png",
+          "description": "The status is unavailable as the platform currently does not offer any ad options.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "5a608839e7f9f6528fd505e1",
+          "name": "RoadBlock",
+          "type": "Premium Media",
+          "_template": "5d136a249094db71666ad9fa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://dl.themediaant.com/drive/6307166274f75b56905b7bae)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Estimated CTR",
+              "value": "0.05- 0.20%"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Deliverables](https://dl.themediaant.com/drive/6307168f74f75b56905b7bb0)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1742820012801-Sample%20Report.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "roadblock",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "App Only",
+              "name": "Platform",
+              "type": "select",
+              "values": [
+                "App Only"
+              ],
+              "difference": [],
+              "_id": "5cda9c088f28561c4a014218"
+            },
+            {
+              "defaultValue": "Audio/Video+Native+Bottom Banner Roadblock",
+              "name": "Roadblock Type",
+              "type": "select",
+              "values": [
+                "Blockbuster Roadblock",
+                "Audio/Video+Native+Bottom Banner Roadblock"
+              ],
+              "difference": [],
+              "_id": "5d6d4d90086d6e2e9fc00665"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Gaana - Roadblock Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1661408953779/Roadblock%202_logo.jpg",
+              "type": "image",
+              "_id": "63071a5c74f75b56905b7dcc"
+            },
+            {
+              "name": "Gaana - Roadblock Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1661408963597/Roadblock%203_logo.jpg",
+              "type": "image",
+              "_id": "63071a5c74f75b56905b7dcd"
+            },
+            {
+              "name": "Gaana - Roadblock Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1661408983206/Roadblock%201_logo.jpg",
+              "type": "image",
+              "_id": "63071a5c74f75b56905b7dce"
+            },
+            {
+              "name": "Gaana - Roadblock Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1661409033976/Roadblock%205_logo.jpg",
+              "type": "image",
+              "_id": "63071a5c74f75b56905b7dcf"
+            },
+            {
+              "name": "Gaana - Roadblock Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1661409042092/Roadblock%204_logo.jpg",
+              "type": "image",
+              "_id": "63071a5c74f75b56905b7dd0"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Estimated Impressions",
+              "type": "string",
+              "value": "25 Million",
+              "_id": "5eafd4a8a4f66d495dfc024d"
+            },
+            {
+              "key": "Estimated Click Through Rate",
+              "type": "string",
+              "value": "2-4%",
+              "_id": "5eafd4a8a4f66d495dfc024e"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Roadblock advertising is one of the most impactful ways to dominate a digital platform. With roadblock ads, your brand takes over an entire platform or its specific sections for a set duration, ensuring 100% share of voice. These ads are ideal for creating a powerful first impression, launching a product, or driving large-scale brand awareness. Whether on websites, apps, or OTT platforms, roadblock advertising guarantees maximum visibility and unmatched attention from your audience.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Roadblock Ads Cost\u00a0</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of {{name}} roadblock ads typically ranges from \u20b91.5 lakhs to \u20b950 lakhs or more. For smaller platforms or niche websites, the cost may start at \u20b91.5 lakhs for a 24-hour takeover. In contrast, premium platforms like high-traffic apps or OTT services may command rates as high as \u20b950 lakhs for the same duration, depending on their audience size and traffic volume\u200b</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">To get a tailored quote for your campaign, </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">contact The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where we ensure you get the best rates and maximize ROI for your roadblock ad campaigns.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Ads Benefits</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>100% Brand Visibility:</b> Roadblock ads give your brand exclusive attention, ensuring that no competing ads distract your audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> With total control over the platform, you can target a broad audience all at once, making it perfect for high-impact campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Boosted Brand Recall:</b> Roadblock ads create a lasting impression, especially during events, product launches, or seasonal sales.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Customizable Formats: </b>From homepage takeovers to app launch screens, roadblock ads offer creative flexibility to match your campaign goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High ROI:</b> With complete dominance of the platform, roadblock ads often yield excellent engagement and conversion rates.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Looking to dominate {{name}} with roadblock ads? Let The Media Ant help you craft and execute a campaign that stands out!</span></p>",
+            "metaTags": {
+              "title": "{{name}} Roadblock  Advertisement | {{name}} Roadblock  Ad Cost",
+              "description": "Advertise on {{name}} with affordable Roadblock  ads. Find the best {{name}} Roadblock  ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Roadblock Ads on {{name}}"
+            }
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0,
+              "discountedRate": 0,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2023-08-10T12:51:34.283Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "The status is unavailable as the platform currently does not offer any ad options.",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "604f318e00c2c956dbcf6944",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://dl.themediaant.com/drive/628e051ca07b307e220712ba)"
+                },
+                {
+                  "key": "Format",
+                  "value": ".MP4"
+                },
+                {
+                  "key": "Frames per second",
+                  "value": "25"
+                },
+                {
+                  "key": "Container",
+                  "value": ".MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Estimated CTR",
+              "value": "0.5"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1742820012801-Sample%20Report.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Not Required",
+              "name": "Gender and Age Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Gender Targeting",
+                "Age Targeting",
+                "Gender and Age Targeting"
+              ],
+              "difference": [
+                {
+                  "name": "Gender Targeting",
+                  "rate": "10%",
+                  "_id": "5fca02f0ba30d030ef86aebf"
+                },
+                {
+                  "name": "Age Targeting",
+                  "rate": "10%",
+                  "_id": "5fca02f0ba30d030ef86aec0"
+                },
+                {
+                  "name": "Gender and Age Targeting",
+                  "rate": "10%",
+                  "_id": "5fca02f0ba30d030ef86aec1"
+                }
+              ],
+              "_id": "5cd27296ad2cc835458a582a"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Geo Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Required"
+              ],
+              "difference": [
+                {
+                  "name": "Required",
+                  "rate": "10%",
+                  "_id": "5fca02f0ba30d030ef86aec4"
+                }
+              ],
+              "_id": "5cd27296ad2cc835458a5829"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Interest Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Required"
+              ],
+              "difference": [
+                {
+                  "name": "Required",
+                  "rate": "10%",
+                  "_id": "5fca02f0ba30d030ef86aec7"
+                }
+              ],
+              "_id": "5cd27296ad2cc835458a5828"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Language Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "English",
+                "Regional,Hindi"
+              ],
+              "difference": [
+                {
+                  "name": "English",
+                  "rate": "10%",
+                  "_id": "5fca02f0ba30d030ef86aeca"
+                },
+                {
+                  "name": "Regional,Hindi",
+                  "rate": "10%",
+                  "_id": "5fca02f0ba30d030ef86aecb"
+                }
+              ],
+              "_id": "5cd27296ad2cc835458a5827"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Genre Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Required"
+              ],
+              "difference": [
+                {
+                  "name": "Required",
+                  "rate": "10%",
+                  "_id": "5fca02f0ba30d030ef86aece"
+                }
+              ],
+              "_id": "5cd27296ad2cc835458a5826"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Content Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Required"
+              ],
+              "difference": [
+                {
+                  "name": "Required",
+                  "rate": "10%",
+                  "_id": "5fca02f0ba30d030ef86aed1"
+                }
+              ],
+              "_id": "5cd27296ad2cc835458a5825"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Device Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Required"
+              ],
+              "difference": [
+                {
+                  "name": "Required",
+                  "rate": "10%",
+                  "_id": "5fca02f0ba30d030ef86aed4"
+                }
+              ],
+              "_id": "5cd27296ad2cc835458a5824",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Jio Saavn- Video Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1587557564439/IMG_2174%20%281%29_logo.png",
+              "type": "image",
+              "_id": "5ea035ce43b1c47ee4ec5ebe"
+            },
+            {
+              "name": "Jio Saavn- Video Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1587557564697/IMG_2173_logo.png",
+              "type": "image",
+              "_id": "5ea035ce43b1c47ee4ec5ebc"
+            },
+            {
+              "name": "Jio Saavn- Video Advertising-Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1587557564710/IMG_2176%20%281%29_logo.png",
+              "type": "image",
+              "_id": "5ea035ce43b1c47ee4ec5ebd"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Video",
+              "_id": "5e9408fe97d336054bbc381f"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "mp4",
+              "_id": "5e9408fe97d336054bbc3820"
+            },
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Landscape/horizontal: 1280 \u00d7 720, 1920 \u00d7 1080, or 1440 \u00d7 1080. Portrait/vertical: 720 \u00d7 1280, 1080 \u00d7 1920, or 1080 \u00d7 1440.                                Square: 720 \u00d7 720, 1080 \u00d7 1080, 1920 \u00d7 1920"
+              ],
+              "_id": "5eafe65ea4f66d495dfc0818"
+            },
+            {
+              "key": "Estimated CTR",
+              "type": "string",
+              "value": "0.5%",
+              "_id": "609a1c51fe5948171dcc6afa"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0,
+              "discountedRate": 0,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2023-08-10T12:50:59.859Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "The status is unavailable as the platform currently does not offer any ad options.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "628e18c4a07b307e22071a1e",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Min File Size",
+                  "value": "70 KB"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://dl.themediaant.com/drive/63070c1e6273fd56a57b775c)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Restrictions",
+              "value": "#Max File Size 150 kb #Background must be a solid color/image and not transparent # ClickTag and Replay button will be embed on creative"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1742820012801-Sample%20Report.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Sticky + Bottom Banner",
+              "name": "Banner Type",
+              "type": "select",
+              "values": [
+                "Standard Banner",
+                "Interstitial Banner",
+                "Sticky + Bottom Banner"
+              ],
+              "difference": [],
+              "_id": "628e18c4a07b307e22071a20"
+            },
+            {
+              "defaultValue": "Genre",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Genre",
+                "Geo",
+                "Age & Gender",
+                "Language",
+                "Device",
+                "Audience",
+                "Not Required"
+              ],
+              "difference": [],
+              "_id": "62c2e22c830ca75b1ca43401"
+            },
+            {
+              "defaultValue": "Genre",
+              "name": "2 Level Targeting",
+              "type": "select",
+              "values": [
+                "Genre",
+                "Geo",
+                "Age & Gender",
+                "Language",
+                "Device",
+                "Audience",
+                "Not Required"
+              ],
+              "difference": [],
+              "_id": "62c2e22c830ca75b1ca43402"
+            },
+            {
+              "defaultValue": "Genre",
+              "name": "3 Level Targeting",
+              "type": "select",
+              "values": [
+                "Genre",
+                "Geo",
+                "Age & Gender",
+                "Language",
+                "Device",
+                "Audience",
+                "Not Required"
+              ],
+              "difference": [],
+              "_id": "62c2e22c830ca75b1ca43403"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Gaana - Native Banner Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1661406320342/Native%20Banner_logo.jpg",
+              "type": "image",
+              "_id": "63071a5c74f75b56905b7df4"
+            },
+            {
+              "name": "Gaana - Bottom Banner Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1661406350486/Bottom%20Banner_logo.jpg",
+              "type": "image",
+              "_id": "63071a5c74f75b56905b7df5"
+            },
+            {
+              "name": "Gaana - Interstitial Banner Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1661406670097/Interstitial%20Banner_logo.jpg",
+              "type": "image",
+              "_id": "63071a5c74f75b56905b7df6"
+            },
+            {
+              "name": "Gaana - Standard Banner Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1661410413883/standard%20banner_logo.jpg",
+              "type": "image",
+              "_id": "6307215674f75b56905b83aa"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0,
+              "discountedRate": 0,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2023-08-10T12:49:29.652Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "The status is unavailable as the platform currently does not offer any ad options.",
+          "unit": "Per Impression"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "attributes": [
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "Fixed"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Managed"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Music"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "businessNature": "Online Streaming",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2 style=\"text-align: justify;\"><strong>Rates to Advertise on Gaana App</strong></h2><p style=\"text-align: justify;\"><strong>The Media Ant </strong>is committed to getting the most accurate data for the users. Hence, we ensure the advertising rates are updated on a frequent basis. Gaana App Advertisement is one of the most popular digital advertising media ad options hence it is very important for advertisers to know the <strong>Rates to advertise on the Gaana App</strong>.\u00a0</p><p style=\"text-align: justify;\">You can find the updated Gaana Advertisement rates under the heading \u201cTop Choice/Other Ad Options\u201d after clicking on the particular advertising option. You can check the best rates to advertise on various platforms in the digital advertising planning tool on <strong>The Media Ant</strong>.\u00a0</p><p style=\"text-align: justify;\">You can contact us over , Phone, or email as well. Contact details are mentioned in the Contact Us section of the website.</p>",
+              "heading": "",
+              "_id": "62135088c7d1dd753334b14b"
+            },
+            {
+              "type": "text",
+              "content": "<h3 style=\"text-align: justify;\"><strong>Gaana Advertisement Cost</strong></h3><p style=\"text-align: justify;\"><strong>Gaana Advertisement Cost</strong> <span>will depend on the various media ad options chosen by the advertisers. Our pricing models for </span><strong>Gaana Advertisement Cost</strong> <span>are as per the ad option chosen and the customizations done to the ad options.</span></p><p style=\"text-align: justify;\"><a href=\"https://www.themediaant.com/ad-campaign-brief\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></p><p style=\"text-align: justify;\"><span>Our \u201cTop Choice\u201d section on \u201c</span><strong>Advertise on Gaana</strong><span>\u201d will include all the </span><a href=\"https://www.themediaant.com/digital\"><strong>digital advertising ad options</strong></a><span> the companies can choose from according to their requirements. Various ad options like video ads, banner ads, and more are available at discounted rates, from which brands and companies can select according to their requirements.</span></p><p style=\"text-align: justify;\"><span>Advertisers can monitor their </span><strong>digital ad campaigns</strong><span> through our online monitoring dashboard on their mobile phones. </span><a href=\"https://www.themediaant.com/mash\"><strong>Check the best rates to advertise on digital platforms</strong></a><span> in The Media Ant's </span><strong>digital advertising planning tools</strong><span>.\u00a0</span></p><p style=\"text-align: justify;\"><span>You can check out discounted </span><strong>Gaana Advertisement Cost</strong><span> on the official website of </span><a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a><span>. Companies can pick the ads option most relevant to their needs.</span></p>",
+              "_id": "635f9436a83d9716037a9092",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2 style=\"text-align: justify;\"><strong>Best Agency for Advertising on Gaana App</strong></h2><p style=\"text-align: justify;\"><span>The Media Ant is the</span> <strong>best agency for advertising on gaana App</strong><span>, a digital advertising agency that provides the </span><strong>best rates for all your digital advertising needs</strong><span>. Having a presence across India in major cities like Bangalore, Mumbai, and Delhi.</span></p><p style=\"text-align: justify;\"><span>We help you plan, buy, execute and monitor all your </span><a href=\"https://www.themediaant.com/ad-campaign-brief\"><strong>digital advertising campaigns</strong></a><span> across the country. Our in-house team ensures to provide you with the </span><strong>best advertising plans in India</strong><span> and monitors them to ensure flawless execution and the best performance. Our </span><strong>best rates for advertising on any digital platform</strong><span> are available online on our website.\u00a0</span></p><p style=\"text-align: justify;\"><span>The Media Ant also measures campaign engagement and provides you with the </span><strong>best rates for</strong> <strong>digital advertising campaigns</strong><span>. Get the </span><strong>best rates to place your </strong><a href=\"https://www.themediaant.com/digital\"><strong>ad on any digital platform</strong></a><span> on The Media Ant.</span></p><p style=\"text-align: justify;\"><span>You can monitor your </span><strong>ad campaigns</strong><span> on our online monitoring dashboard on your mobile phone. Check the </span><strong>best rates to advertise your brand on various digital platforms</strong><span> in The Media Ant's </span><strong>digital advertising planning</strong><span> tools. You can contact us through , Phone, or Email. </span><a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a><span> contact details are available in the </span><a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a><span> section of our website.</span></p>",
+              "_id": "635f9436a83d9716037a9093",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3 style=\"text-align: justify;\"><strong>FAQs on Gaana App Advertisement</strong></h3><h4><strong>How do I advertise on Gaana App?</strong></h4><p style=\"text-align: justify;\">Brands can book slots for <strong>Gaana App Advertisement</strong> by visiting the official website of The Media Ant. Companies can pick and choose their media ad options by logging into the website, selecting their <strong>Gaana Advertisement </strong>option, and customizing it in the bag.\u00a0</p><p style=\"text-align: justify;\">Having a solid fanbase, advertising on <strong>Gaana App Advertisement</strong> will provide brands and companies with a mass target audience. With a wide viewership, <strong>Gaana Advertisement</strong> is suitable for most companies and brands looking to launch new products, revamp their brand image and increase their brand awareness.</p><h4><strong>Does Gaana have audio ads?</strong></h4><p style=\"text-align: justify;\">Audio Ads are one of the most well-known ad formats in the Gaana App. At the opening of any song or show featuring a full banner, a 20-second skippable after the 5-second audio ad is played. To know more about the same visit The Media Ant.</p><h4 style=\"text-align: justify;\"><strong>How can I book slots for Gaana App Advertisement?</strong></h4><p style=\"text-align: justify;\">Brands can book slots for <strong>Gaana App Advertisement</strong> by visiting the official website of The Media Ant. Companies can pick and choose their media ad options by logging into the website, selecting their <strong>Gaana Advertisement </strong>option, and customizing it in the bag.\u00a0</p><p style=\"text-align: justify;\">Having a solid fanbase, advertising on <strong>Gaana App Advertisement</strong> will provide brands and companies with a mass target audience. With a wide viewership, <strong>Gaana Advertisement</strong> is suitable for most companies and brands looking to launch new products, revamp their brand image and increase their brand awareness.</p><h4><strong>How will Gaana App Advertisement help my brand?</strong></h4><p style=\"text-align: justify;\">With a stronghold in the field, <strong>Gaana Advertisement </strong>is suitable for companies and brands that are looking to target a mass audience. <strong>Gaana App Advertisement</strong> has big brands and advertisers from FMCG, E-Commerce, Wellness, Mobile Accessories, BFSI, Automobiles, and Service Provider backgrounds. Brands that are looking for Gaana App Advertisement can increase awareness around their products or services and target a mass audience.</p><h4><strong>Who can help me with Gaana App Advertisement?</strong></h4><p style=\"text-align: justify;\">Gaana Advertisement can be advertised by visiting the official website of The Media Ant. Sponsors can select their <strong>Gaana App Advertisement</strong>, add them to the bag, checkout, and pay on the website. Sponsors can reach out to our in-house digital advertising team for more information on <strong>Gaana Advertisement Cost.</strong></p><h4><strong>What happens after Gaana App Advertisement is displayed?</strong></h4><p style=\"text-align: justify;\">After displaying <strong>Gaana Advertisement</strong>, sponsors will receive execution proof which will be provided by The Media Ant. Execution proofs will include shots of Gaana ads and campaign reports of the ad campaigns.</p><h4 style=\"text-align: justify;\"><strong>What is Gaana Advertisement like?</strong></h4><p style=\"text-align: justify;\"><strong>Gaana App Advertisement </strong>differs from package to package, which the clients can pick and choose from on our official website of The Media Ant. <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong> </a>is a leading ad-buying platform that helps you with all your advertising needs. We aim to provide you with the best-discounted rates and have a presence in Bengaluru, Mumbai, and Delhi.</p><p style=\"text-align: justify;\">Gaana is an audio streaming platform that offers a variety of regional, national, and international audio services. Gaana was founded by Times Internet and launched in April 2010. With over <strong>28.5M monthly active users, Gaana Ads</strong> makes a good option for advertisers to build brand recognition.</p><p style=\"text-align: justify;\"><strong>Gaana App Advertisement</strong> will help companies drive traffic to their website, increase sales as well as boost the visibility of their brand. <strong>Gaana Advertisement</strong> will include various ad options such as audio ads, banner ads, and more. <strong>Want to learn more about how</strong> to <strong>Advertise On Gaana App?</strong> <strong>Get the best rates for your Gaana Advertisement</strong></p><h4 style=\"text-align: justify;\"><strong>What is Gaana App Advertisement?</strong></h4><p style=\"text-align: justify;\">Gaana App is a free music streaming website with a huge collection of licensed Indian & International music. It is one of the largest Indian commercial music streaming services with over 28.5M million monthly users. It was launched in April 2010 by Times Internet and provides both Indian and international music content.</p><p style=\"text-align: justify;\">The entire Indian music catalog is available to users all over the world. Ganna has various interesting advertising options to target specific users the brands are looking for.</p>",
+              "_id": "635f9436a83d9716037a9094",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "6081411e0779453ffc40e283",
+          "heading": ""
+        }
+      ],
+      "toolName": "digital",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/gaana-app-advertising/media-kit-Gaana%20Updated.pdf",
+      "demographics": [
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "12-15",
+                  "value": 2
+                },
+                {
+                  "name": "16-19",
+                  "value": 33
+                },
+                {
+                  "name": "20-29",
+                  "value": 28
+                },
+                {
+                  "name": "30-39",
+                  "value": 14
+                },
+                {
+                  "name": "40-49",
+                  "value": 10
+                },
+                {
+                  "name": "50+",
+                  "value": 13
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 63,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 37,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in Mn",
+              "stats": [
+                {
+                  "name": "Pune",
+                  "value": 10
+                },
+                {
+                  "name": "Chennai",
+                  "value": 10
+                },
+                {
+                  "name": "Ahmedabad",
+                  "value": 9
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 9
+                },
+                {
+                  "name": "Delhi",
+                  "value": 9
+                },
+                {
+                  "name": "Bangalore",
+                  "value": 8
+                },
+                {
+                  "name": "Mumbai",
+                  "value": 6
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 6
+                },
+                {
+                  "name": "Chandigarh",
+                  "value": 3
+                },
+                {
+                  "name": "Kanpur",
+                  "value": 4
+                }
+              ]
+            }
+          ],
+          "title": "Key Markets",
+          "subTitle": "Geo"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Hindi",
+                  "value": 50
+                },
+                {
+                  "name": "Regional",
+                  "value": 35
+                },
+                {
+                  "name": "English",
+                  "value": 15
+                }
+              ]
+            }
+          ],
+          "title": "Users Music Cosumption",
+          "subTitle": "By Launguage"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "New Age Romantics",
+                  "value": 50
+                },
+                {
+                  "name": "Partyholics",
+                  "value": 45
+                },
+                {
+                  "name": "Fitness  Enthusiasts",
+                  "value": 36
+                },
+                {
+                  "name": "Traditionalists",
+                  "value": 28
+                },
+                {
+                  "name": "Classical  Enthusiasts",
+                  "value": 20
+                },
+                {
+                  "name": "Kids & Family",
+                  "value": 20
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Online Behavior"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Mobile",
+                  "value": 92
+                },
+                {
+                  "name": "Desktop",
+                  "value": 8
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Device Split"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in Hrs",
+              "stats": [
+                {
+                  "name": "Per Week",
+                  "value": 22
+                }
+              ]
+            }
+          ],
+          "subTitle": "Time Spent",
+          "title": "Users"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Music",
+      "content": "<h2 style=\"text-align: justify;\"><strong>Types of Gaana Advertisement</strong></h2><p style=\"text-align: justify;\"><span>There are majorly two </span><span>types of Gaana advertisements</span><span>:</span></p><ol style=\"text-align: justify;\"><li><strong> Audio Ads: </strong><span>Audio Ads are one of the most well-known ad formats in the Gaana App. At the opening of any song or show featuring a full banner, a 20-second skippable after the 5-second audio ad is played.</span></li><li><strong> Display Advertising</strong><span>: As the name implies, display ads provide your company room to promote app installations, and product visits, or contact you.</span></li></ol><p style=\"text-align: justify;\"><span>These commercials are divided into two categories: ads with images and ads without images.\u00a0</span></p>",
+      "relatedMedias": [
+        {
+          "_id": "5732d6513fae3fba6a91968f",
+          "urlSlug": "jio-saavn-advertising",
+          "name": "Jio Saavn",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5732d6513fae3fba6a91968f/1719473254289/jio%20hd%20gray_logo.png",
+          "toolName": "digital"
+        },
+        {
+          "_id": "58a186d5ba02134e7189983e",
+          "urlSlug": "wynk-music-advertising",
+          "name": "Wynk Music",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58a186d5ba02134e7189983e/1565807043124/a1810c49712b737e53a33a44cc9307b9.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "5da02e2c39de6a0c79f56577",
+          "urlSlug": "spotify-advertising",
+          "toolName": "digital",
+          "name": "Spotify",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5da02e2c39de6a0c79f56577/1720007998879/Untitled%20design%20%2857%29_logo.png"
+        }
+      ],
+      "title": "Gaana Advertising Cost"
+    },
+    "metaTags": {
+      "title": "Gaana Advertising Cost | Gaana Ads | Advertise On Gaana",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Gaana at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Gaana ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

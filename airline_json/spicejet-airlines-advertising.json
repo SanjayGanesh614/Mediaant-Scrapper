@@ -1,0 +1,2034 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45a9",
+      "artWorkFormats": [],
+      "categories": [
+        "Airline"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [
+        {
+          "heading": "Magazine Options",
+          "urls": [
+            {
+              "name": "Spice Route - Spice Jet Inflight Magazine",
+              "hyperlink": "/magazine/spice-route-spice-jet-inflight-magazine-advertising"
+            }
+          ]
+        }
+      ],
+      "rjList": [],
+      "searchKeyWords": [
+        "inflight",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "advertise",
+        "advertising",
+        "advertisement",
+        "airline",
+        "airline - spice jet, india",
+        "all india",
+        "luggage tag",
+        "boarding pass",
+        "seat back",
+        "product sampling",
+        "jingle",
+        "food packaging branding",
+        "baggage tag",
+        "Airline - Spice Jet, India",
+        "1006417",
+        "34",
+        "No",
+        "267",
+        "8008",
+        "8",
+        "138",
+        "91.10%",
+        "0.29%",
+        "1.3",
+        "9933",
+        "12.70%",
+        "10,21,299",
+        "India",
+        "Luggage Tag",
+        "Boarding Pass",
+        "Seat Back",
+        "Product Sampling",
+        "Jingle",
+        "Food Packaging Branding",
+        "8002",
+        "93.20%",
+        "0.22%",
+        "1,096,100",
+        "289",
+        "8659",
+        "9",
+        "93.50%",
+        "0.31%",
+        "1,010,110",
+        "260",
+        "8,072",
+        "93%",
+        "0.20%",
+        "Luggage",
+        "Tags",
+        "Tag",
+        "Aircraft Wrap",
+        "eTicket",
+        "Seat Pocket Insert",
+        "e-Ticket",
+        "Inflight Sampling",
+        "993,785",
+        "8,148",
+        "263",
+        "92%",
+        "0.28%",
+        "Airline - SpiceJet, India",
+        "Food Packaging",
+        "1,053,603",
+        "8,283",
+        "0.10%",
+        "11,18,352",
+        "283",
+        "8,768",
+        "91.90%",
+        "0.34%",
+        "1,148,498",
+        "288",
+        "8,917",
+        "92.50%",
+        "0.67%",
+        "1,210,229",
+        "299",
+        "9,284",
+        "93.70%",
+        "1.66%",
+        "12,29,436",
+        "50",
+        "306",
+        "9,490",
+        "6",
+        "93.60%",
+        "0.77%",
+        "11,31,788",
+        "280",
+        "8,677",
+        "0.39%",
+        "Spice Jet airlines\tSpiceJet airlines\tSpiceJet flight\tSpice Jet flight",
+        "11,76,610",
+        "292",
+        "9,058",
+        "93.40%",
+        "0.38%",
+        "E Ticket",
+        "94.30%",
+        "9,748",
+        "314",
+        "11,49,628",
+        "11,48,919",
+        "315",
+        "9,761",
+        "94.50%",
+        "13,58,206",
+        "338",
+        "10,463",
+        "94.40%",
+        "0.40%",
+        "7",
+        "13,19,755",
+        "330",
+        "10,238",
+        "94.20%",
+        "0.55%",
+        "0.33%",
+        "10,627",
+        "343",
+        "13,64,334",
+        "14,27,146",
+        "353",
+        "10,947",
+        "95.60%",
+        "Head Rest",
+        "Seat Back Branding",
+        "Head Rest Cover",
+        "Beverage Cup Branding",
+        "Cabin Bulk Head",
+        "Step Ladder Branding",
+        "60",
+        "14,74,206",
+        "372",
+        "11,517",
+        "95.00%",
+        "Tarmac Coach Exterior Branding",
+        "0.51%",
+        "14,59,005",
+        "371",
+        "11,488",
+        "94.8%",
+        "0.41%",
+        "13,70,265",
+        "355",
+        "11,015",
+        "0.44%",
+        "1,427,257",
+        "368",
+        "11,401",
+        "93.80%",
+        "0.35%",
+        "90.80%",
+        "1,382,010",
+        "11,518",
+        "1,455,000",
+        "0.70%",
+        "12.50%",
+        "1,563,700",
+        "12,473",
+        "402",
+        "92.70%",
+        "0.72%",
+        "61",
+        "13.70%",
+        "1,557,868",
+        "12,059",
+        "389",
+        "94.00%",
+        "1.03%",
+        "1,581,456",
+        "418",
+        "12,968",
+        "93.00%",
+        "0.88%",
+        "13.60%",
+        "Skyline Panels",
+        "IN",
+        "Promotional Email",
+        "Domestic"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "SpiceJet Airlines",
+      "urlSlug": "spicejet-airlines-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 798347,
+          "formatted_value": "798.3K",
+          "icon": "SeatPassenger",
+          "toolTip": "Aug 2022, Source-DGCA"
+        },
+        {
+          "showName": "Total Operating Destinations",
+          "value": 64,
+          "formatted_value": 64
+        },
+        {
+          "showName": "Airport Type",
+          "value": "Domestic"
+        },
+        {
+          "showName": "Avg Seats in a Flight",
+          "value": 180,
+          "formatted_value": 180,
+          "toolTip": "2022, Source-Spicejet"
+        },
+        {
+          "showName": "Occupancy Rate",
+          "value": 93,
+          "formatted_value": 93,
+          "toolTip": "93%"
+        },
+        {
+          "showName": "Fleet Size",
+          "value": 91,
+          "formatted_value": 91,
+          "toolTip": "2022, Source-Spicejet"
+        },
+        {
+          "showName": "Avg Journey Time (Hrs)",
+          "value": 1.3,
+          "formatted_value": 1.3
+        },
+        {
+          "showName": "Market Share",
+          "value": 7.3,
+          "formatted_value": 7.3,
+          "toolTip": "(Source - Livemint, Jan 2023)"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airline"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5ac4639ea4914a36aced9063",
+          "name": "Head Rest Cover",
+          "type": "Popular Media",
+          "_template": "5ac452aca4914a36aced8f2b",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 28,
+              "formatted_value": 28
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs. 20,000 Per Aircraft"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            }
+          ],
+          "urlSlug": "head-rest-cover",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "62ebb3c75853b167b1eb9fe8"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "SpiceJet India Airlines-Head Rest Cover Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1568955013062/Picture1_logo.jpg",
+              "type": "image",
+              "_id": "5d845a8a2e0e6a30fd6974f0"
+            },
+            {
+              "name": "SpiceJet India Airlines-Head Rest Cover Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1578029260686/IMG-0260_logo.jpg",
+              "type": "image",
+              "_id": "5e0ed1232ab41020052965b9"
+            },
+            {
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1651820608450/Head%20cover_logo.jpg",
+              "type": "image",
+              "_id": "6274e25e905f7866fe6c9239"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 132000,
+              "discountedRate": 120000,
+              "minimumBilling": 1800000
+            }
+          },
+          "lastUpdated": "2025-07-18T10:06:12.262Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393472942/Headrest.png",
+          "description": "Advertisement will be displayed on Head Rest Cover which is placed on the seat head rest. The client needs to take the entire fleet. One aircraft contains average of 160 seats.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "5ac4639ea4914a36aced9061",
+          "name": "Cabin Bulk Head",
+          "type": "Popular Media",
+          "_template": "5ac457f2a4914a36aced8f63",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 30,
+              "formatted_value": 30
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs 50,000 Per Aircraft"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "cabin-bulk-head",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "4 Per Aircraft",
+              "name": "Quanity (Cabin Bulk Head)",
+              "type": "select",
+              "values": [
+                "4 Per Aircraft"
+              ],
+              "difference": [],
+              "_id": "687a1c8b461d6039f3a21c31"
+            },
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "62ebb3c75853b167b1eb9ff1"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "SpiceJet India Airlines-Cabin Bulk Head Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1581587521386/Rear_logo.jpg",
+              "type": "image",
+              "_id": "5e451c5138896d3f3220fcaa"
+            },
+            {
+              "name": "SpiceJet India Airlines-Cabin Bulk Head Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1572417499245/Picture3_logo.jpg",
+              "type": "image",
+              "_id": "5db9357135a3a534454caccf"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 275000,
+              "discountedRate": 250000,
+              "minimumBilling": 250000
+            }
+          },
+          "lastUpdated": "2025-07-18T09:35:04.332Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393472975/Aircraft%20Wrap.png",
+          "description": "Advertisement will be displayed on Cabin Bulk Head which is placed inside of the Aircraft. A total of 4 Bulkheads will be placed in an Aircraft, 2 Bulkheads in the front of the cabin and 2 Bulkheads at the Rear.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "5ac4639ea4914a36aced9065",
+          "name": "Seat Back Branding",
+          "type": "Popular Media",
+          "_template": "5ac38173a4914a36aced89a9",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 7,
+              "formatted_value": 7
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs. 10,000 Per Aircraft"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "seat-back-branding",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "62ebb3c75853b167b1eb9fdd"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651822532417/Seat%20Back_logo.jpg",
+              "type": "image",
+              "_id": "6274e25e905f7866fe6c9230"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 285000,
+              "discountedRate": 260000,
+              "minimumBilling": 260000
+            }
+          },
+          "lastUpdated": "2025-07-18T09:36:14.649Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393472974/Seat.png",
+          "description": "Branding is done on the meal tray which is installed at the back of the seats. Each tray is visible to all the 3 passengers sitting in a row throughout the duration of the flight. Around 160 graphics are installed in each aircraft.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "5ac464d5a4914a36aced907a",
+          "name": "E-Boarding Pass & E-Ticket",
+          "type": "Popular Media",
+          "_template": "628247e78404c765a5d9d0b5",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 10,
+              "formatted_value": 10
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 568
+                },
+                {
+                  "key": "Height",
+                  "value": 82
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Other related details",
+              "value": "[Demo-Click here to view](https://dl.themediaant.com/drive/6284e2e68404c765a5db8665)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Detail shared by Airline Authority"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "eboarding-pass-and-eticket",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "E-Boarding Pass",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "E-Boarding Pass",
+                "E-Ticket",
+                "Combo"
+              ],
+              "difference": [],
+              "_id": "687a1c8b461d6039f3a21c40"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "E-Boarding Pass",
+              "url": "oRMRsPRfJ50",
+              "type": "video",
+              "_id": "633ea53411d3e666582bb123",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665049907927/oRMRsPRfJ50_thumbnail.webp"
+            },
+            {
+              "name": "Web View- E-Boarding",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1652875661974/2%20Mobile%20view_logo.jpg",
+              "type": "image",
+              "_id": "6284f69f77d96f65b7e0d5a1"
+            },
+            {
+              "name": "E-Ticket",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1652875646494/1_logo.jpg",
+              "type": "image",
+              "_id": "6284f69f77d96f65b7e0d59f"
+            },
+            {
+              "name": "Mobile View- E-Boarding",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1652875661959/web%20view%28%20E-boarding%20pass%29_logo.jpg",
+              "type": "image",
+              "_id": "6284f69f77d96f65b7e0d5a0"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 1.92,
+              "discountedRate": 1.75,
+              "minimumBilling": 700000
+            }
+          },
+          "lastUpdated": "2025-07-18T09:47:30.876Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "E-Boarding Pass: Depending on the  check-in platform used (Mobile/Desktop Browser or App), your advertisement would appear on the E- boarding pass, In addition, an email is also sent to the passenger which contains the e-boarding pass in the form a PDF attachment with the advertisement banner displayed prominently.The branded banner will be clickable re-directing passengers to your company\u2019s website.\n\nE-Ticket: Once the ticket is booked, the passenger receives a confirmation email where your advertisement is displayed prominently on the body of the email. The branded banner is clickable re-directing passengers to your company\u2019s website.",
+          "unit": "Per Unit"
+        },
+        {
+          "_id": "5d415c7acb85f82acb6404da",
+          "name": "Skyline Panel",
+          "type": "Popular Media",
+          "_template": "5d415b19cb85f82acb6404d4",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 30,
+              "formatted_value": 30
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs. 1,70,000 Per Aircraft"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "skyline-panel",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "32-40 Panel Per Aircraft",
+              "name": "Quantity (Skyline Panel)",
+              "type": "select",
+              "values": [
+                "32-40 Panel Per Aircraft"
+              ],
+              "difference": [],
+              "_id": "687a1c8b461d6039f3a21c49"
+            },
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "62ebb3c75853b167b1eba003"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "SpiceJet India Airlines-Skyline Panels Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1564564184334/1564563132428-Skyline%20panels_logo.png",
+              "type": "image",
+              "_id": "5d415b19cb85f82acb6404d5"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651818703238/Skyline%20Panel_logo.jpg",
+              "type": "image",
+              "_id": "6274e25e905f7866fe6c9253"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 462000,
+              "discountedRate": 420000,
+              "minimumBilling": 420000
+            }
+          },
+          "lastUpdated": "2025-07-18T09:48:34.461Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Advertisement will be placed on the Large Format media placed above the windows, across the length and breadth of the Aircraft. Visible at all times during the duration of the flight .Around 16 \u2013 20 panels on each side, making it a total of 32 \u2013 40 panels inside each aircraft.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "6274e25e905f7866fe6c9264",
+          "name": "Inflight Food & Beverage Menu Card",
+          "type": "Popular Media",
+          "_template": "624be05b1eae9d19bc402664",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 28,
+              "formatted_value": 28
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "CDR/AI/PDF"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Detail shared by Airline Authority"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "inflight-food-and-beverage-menu-card",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Inner Page",
+              "name": "Ad Placement",
+              "type": "select",
+              "values": [
+                "Inner Page",
+                "Back Inner Cover",
+                "Back Outer Cover"
+              ],
+              "difference": [],
+              "_id": "6274e25e905f7866fe6c9266"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651759438404/menu%20card_logo.jpg",
+              "type": "image",
+              "_id": "6274e25e905f7866fe6c9267"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 330000,
+              "discountedRate": 300000,
+              "minimumBilling": 600000
+            }
+          },
+          "lastUpdated": "2025-07-18T09:56:51.587Z",
+          "description": "Advertisements will be displayed on the SpiceJet Inflight Food & Beverage Menu Card, which will be distributed before breakfast/lunch/dinner is rolled out. Advertisements can be showcased on either the Inner Page, Back Inner Cover, or Back Outer Cover of the menu card.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "5ac4639ea4914a36aced9064",
+          "name": "Inflight Sampling",
+          "type": "Premium Media",
+          "_template": "5ac37657a4914a36aced8830",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 14,
+              "formatted_value": 14
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "Subject to review of sample\u2019s size, weight, etc"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Other related details",
+              "value": "#Cost related to samples/vouchers for distribution will be managed by brand only. #Subject to review of sample\u2019s size, weight, etc"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Detail shared by Airline Authority"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "inflight-sampling",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "3 Lakhs-12 Lakhs",
+              "name": "Minimum Order Quantity (Sampling)",
+              "type": "select",
+              "values": [
+                "3 Lakhs-12 Lakhs"
+              ],
+              "difference": [],
+              "_id": "687a1c8b461d6039f3a21c57"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "SpiceJet India Airlines-Inflight Sampling Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211059/c02b7bc9c4abbd87fe0a187b04a8ca3b.jpg",
+              "type": "image",
+              "_id": "5b96412781131d1e6c4a1472"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1681373540930/sample_logo.jpg",
+              "type": "image",
+              "_id": "6437b9a8085e8606353c645a"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659613034799/sampling%20imag_logo.png",
+              "type": "image",
+              "_id": "62ebb3c75853b167b1eb9fe2"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 4,
+              "discountedRate": 3,
+              "minimumBilling": 900000
+            }
+          },
+          "lastUpdated": "2025-07-18T09:58:33.139Z",
+          "description": "In SpiceJet Airlines, various product samples are provided as part of the In-flight Sampling to all passengers.",
+          "unit": "Per Unit"
+        },
+        {
+          "_id": "624c472930c56319cc8a8942",
+          "name": "Aircraft Exterior Branding",
+          "type": "Premium Media",
+          "_template": "624bdde11eae9d19bc402660",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 28,
+              "formatted_value": 28
+            },
+            {
+              "showName": "Span",
+              "value": 3,
+              "formatted_value": 3,
+              "unit": "months"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Production - Rs 30,00,000 Per Aircraft, Hanger - Rs 15,00,000 Per Aircraft"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Demo-Click here to view](https://dl.themediaant.com/drive/6284e98f8404c765a5db86c1)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "aircraft-exterior-branding",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "62ebb3c75853b167b1eba015"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1649165878431/2_logo.jpg",
+              "type": "image",
+              "_id": "624c472930c56319cc8a8945"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651817312744/aircraft%20wrap_logo.jpg",
+              "type": "image",
+              "_id": "6274e25e905f7866fe6c925f"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 4950000,
+              "discountedRate": 4500000,
+              "minimumBilling": 13500000
+            }
+          },
+          "lastUpdated": "2025-07-18T09:58:56.634Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Advertisements are displayed as a wrap covering the entire aircraft of SpiceJet Airlines. Aircraft Wrap will provide extensive 360-degree press coverage.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "6274e25e905f7866fe6c9272",
+          "name": "Inflight Announcement",
+          "type": "Premium Media",
+          "_template": "5db9224f35a3a534454ca7d3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Audio"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 14,
+              "formatted_value": 14
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "audio",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "Audio File/Words"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Other related details",
+              "value": "[Demo-Click here to view](https://dl.themediaant.com/drive/6284edef77d96f65b7e0d4bf)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Vedio"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "inflight-announcement",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "300 - 500 Flights",
+              "name": "Avg. Flight a Day",
+              "type": "select",
+              "values": [
+                "300 - 500 Flights"
+              ],
+              "difference": [],
+              "_id": "674576bb740f5fdf6dcfa597"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659614141151/announcement_logo.png",
+              "type": "image",
+              "_id": "62ebb3c75853b167b1eba028"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1572414027168/Picture1_logo.jpg",
+              "type": "image",
+              "_id": "5db9224f35a3a534454ca7d5"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 3300000,
+              "discountedRate": 3000000,
+              "minimumBilling": 3000000
+            }
+          },
+          "lastUpdated": "2025-07-18T10:01:17.090Z",
+          "description": "Promote your brand through Spice Jet Airlines\u2019 in-flight PA system, which is used to communicate with passengers and the cabin crew. Your message will reach a large audience across 300\u2013500 domestic flights every day. Whether through customized or pre-recorded announcements, your brand's message will be heard by passengers just before takeoff, ensuring maximum attention. With flights all over India and a wide fleet covering major cities, this advertising option offers excellent visibility and helps your brand stay top of mind. It\u2019s ideal for reaching business, leisure, and frequent travelers.",
+          "unit": "Per Month"
+        },
+        {
+          "_id": "6274e25e905f7866fe6c926f",
+          "name": "Promotional Email",
+          "type": "Other Media",
+          "_template": "6274af8418fad21de8a29d08",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 10,
+              "formatted_value": 10
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".JPEG"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Details shared by Airline Authority"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "promotional-email",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651814766072/email%20logo_logo.jpg",
+              "type": "image",
+              "_id": "6274e25e905f7866fe6c9271"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 4,
+              "discountedRate": 3,
+              "minimumBilling": 1500000
+            }
+          },
+          "lastUpdated": "2025-07-18T10:02:11.585Z",
+          "description": "Customized Ads will be displayed on the promotional email for SpiceJet Airlines. Promotional Email Ads can be displayed as banner ads with a clickable link to the brand homepage. Extra charges will be applicable for customised emails.",
+          "unit": "Per Unit"
+        },
+        {
+          "_id": "62860c3478dac82fb50c5352",
+          "name": "Tarmac Coach - Interior",
+          "type": "Other Media",
+          "_template": "5a5c56720255ef13a35b6642",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 7,
+              "formatted_value": 7
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1666960767133-TRAMIC.pptx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs 8,000 Per Coach"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "tarmac-coach-interior",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "62ebb3c75853b167b1eba02e"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1652946285718/Tarmac_logo.jpg",
+              "type": "image",
+              "_id": "62860c3478dac82fb50c5355"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 36300,
+              "discountedRate": 33000,
+              "minimumBilling": 33000
+            }
+          },
+          "lastUpdated": "2025-07-18T10:02:19.187Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393083958/bus.png",
+          "description": "Advertisements will be displayed on the grab handles and static digital panels in the Tarmac Coaches of SpiceJet Airlines. Extra printing and mounting charges will be applicable.",
+          "unit": "Per Coach Per Month"
+        },
+        {
+          "_id": "60c1b94c50a875685351db5d",
+          "name": "Step Ladder Branding",
+          "type": "Other Media",
+          "_template": "5ac458e6a4914a36aced8f73",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 10,
+              "formatted_value": 10
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs. 20,000 Per Aircraft"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "step-ladder-branding",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "62ebb3c75853b167b1eba00a"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Spicejet Step Ladder",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1623313463534/step_logo.JPG",
+              "type": "image",
+              "_id": "60c1cc4e50a875685351dc88"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651821046007/Step%20ladder%202_logo.jpg",
+              "type": "image",
+              "_id": "6274e25e905f7866fe6c9259"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651821051288/Step%20ladder_logo.jpg",
+              "type": "image",
+              "_id": "6274e25e905f7866fe6c925a"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 55000,
+              "discountedRate": 50000,
+              "minimumBilling": 50000
+            }
+          },
+          "lastUpdated": "2025-07-18T10:05:53.063Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Advertisements will be displayed on the Step Ladders used by passengers to get inside the aircraft. These advertisements will be displayed twice during the journey.",
+          "unit": "Per Aircraft Per Month"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a9/1659614464059/logo_logo.png",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45a9/55f09bbf8ead0ec50c8b45a9.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45a9/55f09bbf8ead0ec50c8b45a9.jpg",
+      "views": 14837,
+      "serviceTaxPercentage": 18,
+      "note": "",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>Being India\u2019s biggest cost-effective airline, SpiceJet offers domestic air travel services to various locations. <strong>SpiceJet Advertising </strong>can provide brands with interactive marketing plans to build visibility and drives high impact. Through <strong>SpiceJet Advertising</strong>, brands can use subtle advertising strategies to target potential customers who spend a considerable time.\u00a0Spice Jet has a large-scale reach in India and through <b>flight advertising</b> in SpiceJet, brands can reach an affluent audience.\u00a0</p>",
+              "_id": "6350ee2dbf18247f8f7fb988",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p><strong>SpiceJet Airlines Advertising</strong> is a marketing strategy is an overall business plan that aims to reach prospective consumers and turn them into customers. <strong>Airline Branding</strong> can promote companies using their brand logo or message on various advertising options.</p><p>Through interactive means, <strong>SpiceJet Airlines Advertising</strong> targets a wide audience who travel on air and engages them using innovative methods. <strong>Place Your SpiceJet Airlines Branding Now!</strong></p>",
+              "heading": "Advertise on SpiceJet",
+              "_id": "6350ee2dbf18247f8f7fb989"
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>SpiceJet Airlines Advertisement</strong></h2><p><strong>SpiceJet Airlines Advertisement </strong>help companies in increasing customer loyalty and boosting sales by advertising to travellers across the demographic. By targeting travellers, <strong>Airline Advertisement</strong> focuses on boosting brand recall and helps promote new products and services.</p><p><strong>SpiceJet Airlines Advertisement </strong>is a relatively new mode of advertising that is a part of large-scale marketing options. <b>Place Your SpiceJet Ads Now!</b></p><h2><strong>SpiceJet Airlines Ads</strong></h2><p><strong>SpiceJet Airlines Ads</strong> enables companies to attract more customers in a competitive market. India is one of the fastest growing aviation markets with its domestic passenger traffic forecast to grow by more than 10% annually over the next 20 years. Through <strong>Airline Branding</strong>, companies will be able to increase their consumers\u2019 trust and brand loyalty.\u00a0</p><p><strong>SpiceJet Airlines Ads</strong> use the right branding tactics to get better scope for customer engagement.\u00a0</p><h2><strong>SpiceJet Airlines Advertising Rates</strong></h2><p><strong>Looking for Airline Advertising Rates</strong>? <strong>SpiceJet Airlines Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>SpiceJet Airlines Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>SpiceJet Airlines Advertisement Rates</strong></h3><p>Each <strong>SpiceJet Airlines Advertising </strong>media option will have various<strong> SpiceJet Airlines Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><a href=\"https://www.themediaant.com/roas-calculator\"><strong>Get the best rates to place your Airline Advertising from The Media Ant</strong></a></p><p><strong>SpiceJet Airlines</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>SpiceJet Airlines Advertising</strong> placement options are available at discounted <strong>SpiceJet Airlines Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>SpiceJet Airlines Advertising Cost</strong></h3><p><strong>SpiceJet Airlines Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>SpiceJet Airlines Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airline Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airline Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>SpiceJet Airlines Advertising</strong>\u201d page which will include all the media options and <strong>SpiceJet Airlines Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>SpiceJet Airlines Advertising Agency</strong></h2><p><strong>Want to do Advertising in SpiceJet Airlines? </strong>The Media Ant is <strong>one of India\u2019s leading airline advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airline advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airline advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airline </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your airline advertisement.</p><p><a href=\"https://www.themediaant.com/airport?categories=Airline\"><strong>Our best rates for advertising in airlines are available online on our website.\u00a0</strong></a></p><p>As part of the execution process in <strong>airline advertising</strong>, The Media Ant will provide advertisers with images of the airline advertisement.</p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airline in India </strong>through The Media Ant's <strong>airline advertising planning tools</strong>.\u00a0</p><p>You can contact us through , Phone, or Email to place your <strong>Airline Branding</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><h3><strong>SpiceJet Airlines Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airline Advertising</strong>:</p><h4><strong>Can you advertise on a plane?</strong></h4><p><strong>Advertising in Airlines</strong> is possible in most airlines that allow it. <strong>Airline Advertising</strong> offers companies an advantage over their competitors by targeting a wide range of audiences from different demographics.\u00a0</p><p>Through <strong>advertising on Airlines</strong>, companies can captivate their audience and engage them in areas they are likely to spend more time in.\u00a0</p><h4><strong>What are some Airline Advertising options available?</strong></h4><p><strong>Airline Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airline Branding </strong>can engage audiences.\u00a0\u00a0Some media options available for <strong>Airline Advertising</strong> include in-flight sampling, overhead bin panels, cabin ads, and more.</p>",
+              "_id": "6350ee2dbf18247f8f7fb98a",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "6350ee2dbf18247f8f7fb986"
+        }
+      ],
+      "toolName": "airport",
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Female",
+              "value": 66,
+              "hyperLink": ""
+            },
+            {
+              "name": "Male",
+              "value": 34,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": ">20",
+                  "value": 10
+                },
+                {
+                  "name": "21-35",
+                  "value": 25
+                },
+                {
+                  "name": "36-45",
+                  "value": 40
+                },
+                {
+                  "name": "46-59",
+                  "value": 20
+                },
+                {
+                  "name": "60+",
+                  "value": 5
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Business",
+              "value": 65,
+              "hyperLink": ""
+            },
+            {
+              "name": "Leisure",
+              "value": 35,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger in %",
+          "subTitle": "Travel purpose"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": ">5 lacs",
+                  "value": 5
+                },
+                {
+                  "name": "5-12 lacs",
+                  "value": 45
+                },
+                {
+                  "name": "12-20 lacs",
+                  "value": 28
+                },
+                {
+                  "name": "20-28 lacs",
+                  "value": 16
+                },
+                {
+                  "name": "<28 lacs",
+                  "value": 6
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "NCCS - Income"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "SME",
+                  "value": 29
+                },
+                {
+                  "name": "Corporate",
+                  "value": 25
+                },
+                {
+                  "name": "PSU",
+                  "value": 11
+                },
+                {
+                  "name": "Govt",
+                  "value": 7
+                },
+                {
+                  "name": "Others",
+                  "value": 28
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Other Profiling"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/spicejet-airlines-advertising/media-kit-Spicejet1.pptx",
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "content": "<p>Spicejet Airlines is considered a cost-effective airline offering high visibility\u00a0from budget-conscious tourists to business travellers. By targeting affluent consumers, SpiceJet Ads will be able to reach a large-scale audience and deliver a high impact. SpiceJet Airlines Ads are a great way for brands to innovatively display brands using unique ideas, which will increase brand loyalty and association.</p>",
+      "relatedMedias": [
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a3",
+          "name": "IndiGo Airlines",
+          "urlSlug": "indigo-airlines-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a3/1565806230600/a449046fdfa4256443afaa79c3167c8d.jpg",
+          "toolName": "airport"
+        },
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a8",
+          "name": "Air India Express",
+          "urlSlug": "air-india-express-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a8/1743507066166/Air%20India%20Express%20Logo_logo.jpg",
+          "toolName": "airport"
+        },
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a7",
+          "name": "Air India",
+          "urlSlug": "air-india-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a7/1565806213812/7b6941d142a84f60443ae33cf8c5e507.jpg",
+          "toolName": "airport"
+        }
+      ],
+      "title": "Advertising in SpiceJet Airlines",
+      "description": "<p>SpiceJet Airlines advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to  monthly travelers. Using SpiceJet Airlines digital and print platforms you can engage and interact with passengers, from trip planning to touch down and beyond.</p><p>Travelling inspires people and removes them from the distractions of their everyday routine. This is the perfect moment for brands to reach and engage with a real audience when they have the time, focus and mind-set to respond.  passengers tend to spend money and make decisions in their local community.  A high level of this highly desirable captive audience are the business decision makers because corporate executives often fly out regardless of the ticket cost \u2013 it is a matter of convenience because time is money!</p><h3>Benefits For Advertisers And Partners</h3><p></p><ul><li>The opportunity to communicate directly with this captive audience: make them taste your product, highlight your special offer and generate direct response.</li><li>Use a premium environment for your campaign: the airline, with no distractions from home life/work. </li><li>Highest brand recall and most effective impact of your advertising campaign without significant stray.</li></ul><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "SpiceJet Airlines Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "SpiceJet Airlines  Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best SpiceJet Airlines Advertising Agency here."
+    }
+  },
+  "__N_SSP": true
+}

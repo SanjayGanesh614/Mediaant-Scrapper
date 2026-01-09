@@ -1,0 +1,1026 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55b7dd0e8ead0e4b288b45a6",
+      "artWorkFormats": [
+        "PDF",
+        "TIFF",
+        "AI",
+        "PSD"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "All India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Music",
+        "B2C",
+        "Rolling Stone",
+        "magazine",
+        "magazines",
+        "rate",
+        "price",
+        "cost",
+        "English",
+        "Monthly",
+        "Rs. 100",
+        "India",
+        "All India",
+        "full page",
+        "half page",
+        "inside front cover",
+        "inside back cover",
+        "back cover",
+        "double spread",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "horizontal strip",
+        "front cover spread",
+        "back reverse gatefold",
+        "content page solus box",
+        "Adult",
+        "Student",
+        "Rolling Stones",
+        "Full Page",
+        "Half Page",
+        "Double Spread",
+        "Horizontal Strip",
+        "Content Page Solus Box",
+        "Inside Front Cover",
+        "Inside Back Cover",
+        "Back Cover",
+        "Front Cover Spread",
+        "Back Reverse Gatefold",
+        "West India",
+        "Maharashtra",
+        "Mumbai",
+        "North India",
+        "Delhi NCR",
+        "Delhi",
+        "RollingStone",
+        "0",
+        "Cover Page",
+        "Quarter Page",
+        "Gate Fold",
+        430,
+        "Lifestyle",
+        "IN"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.amazonaws.com/medias/55b7dd0e8ead0e4b288b45a6/1565800660708/042d25468c8daae06ec6c22037650fe3.jpg",
+      "thumbnail": "/images/medias/55b7dd0e8ead0e4b288b45a6/55b7dd0e8ead0e4b288b45a6_thumbnail.jpg",
+      "imageUrl": "/images/medias/55b7dd0e8ead0e4b288b45a6/55b7dd0e8ead0e4b288b45a6_main.jpg",
+      "views": 10961,
+      "name": "Rolling Stone",
+      "urlSlug": "rolling-stone-magazine-advertising",
+      "attributes": [
+        {
+          "showName": "Circulation",
+          "value": 60000,
+          "formatted_value": "60K",
+          "icon": "AccountGroupOutline"
+        },
+        {
+          "showName": "Frequency",
+          "value": "Monthly",
+          "icon": "CalendarClock"
+        },
+        {
+          "showName": "Language",
+          "value": "English",
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Cover Price",
+          "value": 100,
+          "formatted_value": 100
+        },
+        {
+          "showName": "Readership",
+          "value": 180000,
+          "formatted_value": "180K"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Lifestyle"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "digital": "Yes",
+      "timeline": {
+        "onShelfDate": "1st of every month",
+        "bookingDeadline": "2 Weeks Prior To The Publication Date",
+        "artWorkSubmission": "24th of the previous month"
+      },
+      "uniqueId": 430,
+      "mediaOptions": [
+        {
+          "_id": "5aaba40491a9de4b158e4065",
+          "name": "Full Page",
+          "type": "Popular Media",
+          "_template": "5989506c8ead0ed1148b4568",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "full-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Regular"
+              ],
+              "_id": "5ccc0e956cd5d9107b27f562",
+              "type": "select",
+              "name": "Position/Ad Type",
+              "defaultValue": "Regular",
+              "difference": []
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Full Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393486861/Full-Page.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260984"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "667e9d84767c066974603dd0",
+              "key": "Dimension",
+              "value": [
+                "Bleed - 21 x 27.5",
+                "Non Bleed - 18 x 24.5"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "667e9d84767c066974603dd1",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "667e9d84767c066974603dd2",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "Discontinued",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 150000,
+              "discountedRate": 71500,
+              "minimumBilling": 71500
+            }
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393486860/fullPage.png",
+          "description": "Full Page covers the entire page of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Bleed - 21 x 27.5,Non Bleed - 18 x 24.5"
+        },
+        {
+          "_id": "5aaba40491a9de4b158e4066",
+          "name": "Cover Page",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4567",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "cover-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Back Cover",
+                "Inside Back Cover",
+                "Inside Front Cover"
+              ],
+              "_id": "5ccc0e956cd5d9107b27f55d",
+              "type": "select",
+              "name": "Position",
+              "defaultValue": "Back Cover",
+              "difference": []
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Cover Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393483965/eb1e7e1b45faf0b5a6b60623799eea67.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260983"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "667e9d84767c066974603dde",
+              "key": "Dimension",
+              "value": [
+                "Back Cover - Bleed - 21 x 27.5",
+                "Back Cover - Non Bleed - 18 x 24.5",
+                "Inside Back Cover - Bleed - 21 x 27.5",
+                "Inside Back Cover - Non Bleed - 18 x 24.5",
+                "Inside Front Cover - Bleed - 21 x 27.5",
+                "Inside Front Cover - Non Bleed - 18 x 24.5"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "667e9d84767c066974603ddf",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "667e9d84767c066974603de0",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "Discontinued",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 360000,
+              "discountedRate": 264600,
+              "minimumBilling": 264600
+            }
+          },
+          "description": "Ad is placed on the Inside Front Cover on the left hand side, Inside Back Cover on the right hand side and Back Cover of the Magazine.",
+          "unit": "Per Insert",
+          "dimension": "Back Cover - Bleed - 21 x 27.5,Back Cover - Non Bleed - 18 x 24.5,Inside Back Cover - Bleed - 21 x 27.5,Inside Back Cover - Non Bleed - 18 x 24.5,Inside Front Cover - Bleed - 21 x 27.5,Inside Front Cover - Non Bleed - 18 x 24.5"
+        },
+        {
+          "_id": "5aaba40491a9de4b158e4067",
+          "name": "Double Spread",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4569",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "double-spread",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Regular"
+              ],
+              "_id": "5ccc0e956cd5d9107b27f552",
+              "type": "select",
+              "name": "Position",
+              "defaultValue": "Regular",
+              "difference": []
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Double Spread",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393480995/eec7a373a6b03d9fd45f8727589461eb.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260985"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "667e9d84767c066974603de6",
+              "key": "Dimension",
+              "value": [
+                "Regular - Bleed - 42 x 27.5",
+                "Regular - Non Bleed - 36 x 24.5",
+                "Center Page - Bleed - 42 x 27.5",
+                "Center Page - Non Bleed - 36 x 24.5"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "667e9d84767c066974603de7",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "667e9d84767c066974603de8",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "Discontinued",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 300000,
+              "discountedRate": 130000,
+              "minimumBilling": 130000
+            }
+          },
+          "description": "A Double Spread Ad spreads on two pages of the magazine. A Central Double Spread Ad is placed in the two middle pages of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Regular - Bleed - 42 x 27.5,Regular - Non Bleed - 36 x 24.5,Center Page - Bleed - 42 x 27.5,Center Page - Non Bleed - 36 x 24.5"
+        },
+        {
+          "_id": "5aaba40491a9de4b158e4068",
+          "name": "Quarter Page",
+          "type": "Other Media",
+          "_template": "5989506d8ead0ed1148b456d",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "quarter-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Horizontal Strip"
+              ],
+              "_id": "5ccc0e956cd5d9107b27f54d",
+              "type": "select",
+              "name": "Placement",
+              "defaultValue": "Horizontal Strip",
+              "difference": []
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Quarter Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393478390/Quarter-Page.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260989"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Discontinued",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 50000,
+              "discountedRate": 42500
+            }
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393478390/quarterPage.png",
+          "description": "It covers quarter page of the magazine.",
+          "unit": "Per Insert"
+        },
+        {
+          "_id": "5bf50945ae46511639be5422",
+          "name": "Gate Fold",
+          "type": "Premium Media",
+          "_template": "5989506d8ead0ed1148b456b",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 7
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "gate-fold",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Reverse Gate Fold"
+              ],
+              "_id": "5ccc0e956cd5d9107b27f547",
+              "type": "select",
+              "name": "Position",
+              "defaultValue": "Reverse Gate Fold",
+              "difference": []
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "5ba0efb2c2b7d53eea85ad38",
+              "name": "Gatefold",
+              "type": "image",
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1565856109559/40deb8d00e8f7cd114ab1edf1dc8f1af.jpg"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Discontinued",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 500000,
+              "discountedRate": 410000,
+              "minimumBilling": 410000
+            }
+          },
+          "description": "A page in the magazine folded to the same size as the other pages but intended to be opened out for reading.",
+          "unit": "Per Insert"
+        }
+      ],
+      "about": "Rolling Stone Magazine advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to 180000 readers. Place your ad in the hands of the most valuable audience of Rolling Stone. With the circulation of over 60000 Rolling Stone Magazine offers a unique opportunity to advertise to its most frequent and valuable customers. As Rolling Stone Magazine carries limited advertisements, it ensures high visibility to all readers. Rolling Stone is a Monthly Magazine in the Lifestyle Segment. Rolling Stone advertising is utilized by a variety of brands to reach out to their target audience. Book Rolling Stone Magazine ads online today. You can explore Rolling Stone advertising rates, different types of media options and advertising costs in Media Options and Pricing tab.",
+      "sections": [
+        {
+          "_id": "5ccc0e956cd5d9107b27f565",
+          "contents": [
+            {
+              "_id": "5db963be35a3a534454cc43a",
+              "heading": "Magazine Soft Copy",
+              "type": "text",
+              "content": "<p>Find Soft Copy of the Rolling Stone Magazine. You can download or view it to see the reader profile of Rolling Stone Magazine.<br/></p><p><span style=\"text-decoration: underline;font-size: 10pt;\"><a class=\"in-cell-link\" href=\"https://tma-live.s3.ap-south-1.amazonaws.com/sections/1565872981927/Rolling_Stone_India_-_May_2017.pdf\" target=\"_blank\" style=\"background-color: transparent;\">View/Download</a></span><br style=\"font-size: 14px;\"/><!--EndFragment--><br/><br/><br/></p>"
+            }
+          ],
+          "heading": "About Rolling Stone Magazine Advertising"
+        },
+        {
+          "_id": "5ccc0e956cd5d9107b27f564",
+          "contents": [
+            {
+              "_id": "5db963be35a3a534454cc438",
+              "type": "table",
+              "content": [
+                [
+                  "Regions",
+                  "Circulation"
+                ],
+                [
+                  "Mumbai",
+                  "20219"
+                ],
+                [
+                  "Delhi NCR",
+                  "18243"
+                ],
+                [
+                  "Bangalore",
+                  "5789"
+                ],
+                [
+                  "Kolkata & North India",
+                  "5489"
+                ],
+                [
+                  "Chennai",
+                  "3312"
+                ],
+                [
+                  "Pune",
+                  "3314"
+                ],
+                [
+                  "Hyderabad",
+                  "616"
+                ],
+                [
+                  "Ahmedabad",
+                  "318"
+                ],
+                [
+                  "Others",
+                  "2700"
+                ]
+              ],
+              "heading": "Circulation Breakup"
+            },
+            {
+              "_id": "5db963be35a3a534454cc437",
+              "type": "text",
+              "content": "<ul><li>Rolling Stone is targeted at young urban thought leaders with a global outlook - Trendy, fashionable, bold and technology friendly</li><li>The core target audience is in the age group of 20-35 years though it commands a huge following even in the age group above 35 years</li><li>The Rolling Stone reader is well informed, has social or political views and is one who not likely to be cowered by censorship or suppression in voicing one&#8217;s opinion</li></ul>",
+              "heading": "Readership Profile"
+            }
+          ],
+          "heading": "Facts and Figures"
+        },
+        {
+          "_id": "5ccc0e956cd5d9107b27f563",
+          "contents": [
+            {
+              "_id": "5db963be35a3a534454cc435",
+              "type": "text",
+              "content": "<p><b>Step 1:</b> Select Variables: Media Option, Ad Position, Number of Insertions and Magazine Issue Dates.&#160;</p><p>In case you need any help with planning, please write to <b>help@TheMediaAnt.com</b></p>",
+              "heading": "Steps in Execution"
+            },
+            {
+              "_id": "5db963be35a3a534454cc434",
+              "type": "table",
+              "content": [
+                [
+                  "Variables",
+                  "Sample Variable Selections"
+                ],
+                [
+                  "Media Option",
+                  "Full Page/ Back Cover/ Gatefold"
+                ],
+                [
+                  "Ad Position",
+                  "Regular/ Premium/ Innovative"
+                ],
+                [
+                  "Number of Insertions",
+                  "1/ 3/ 7"
+                ],
+                [
+                  "Magazine Issue Dates",
+                  "January/ February/ May"
+                ]
+              ],
+              "heading": ""
+            },
+            {
+              "_id": "5db963be35a3a534454cc433",
+              "type": "text",
+              "content": "<p><b>Step 2: </b>Email the filled table to <b>help@TheMediaAnt.com</b> or <b>Create Package</b> online at <b>The Media Ant.</b></p><p><b>Step 3:</b> We will check the ad space availability and prevailing discount at the time of booking.</p><p><b>Step 4: </b>Upon confirmation of availability from our end, you need to submit the artwork and make the payment.</p>",
+              "heading": ""
+            },
+            {
+              "_id": "5db963be35a3a534454cc432",
+              "type": "text",
+              "content": "<p>Once the advertisement is printed in the Magazine, copies of the Magazine are sent to the client within one working week.</p><p><br></p><p><br></p>",
+              "heading": "How do I know my ad has been placed?"
+            }
+          ],
+          "heading": "Execution Process"
+        }
+      ],
+      "serviceTaxPercentage": 5,
+      "toolName": "magazine",
+      "categories": [
+        "Lifestyle"
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Lifestyle",
+      "faqs": [
+        {
+          "question": "What is the difference between Bleed and Non Bleed ad?",
+          "answer": "<p>Bleed is an ad type where content is beyond the area which will get trimmed while binding the magazine.\u00a0 Non Bleed ad is one where all content is within the safe area.\u00a0</p><p><br/></p><p><img src=\"https://tma-live.s3.ap-south-1.amazonaws.com/users/56101493c0ed7a5c1875c2e0/Sat%20Jan%2011%202020%2004%3A57%3A29%20GMT%2B0000%20%28UTC%29Tue%20Oct%2030%202018%2018_31_13%20GMT%2B0530%20%28IST%29Difference%20between%20bleed%20and%20non%20bleed%20ad.jpg\"/><br/></p>"
+        },
+        {
+          "question": "I have just placed my first ad in a magazine. Anything that I should be aware of?",
+          "answer": "<ol><li>There is\u00a0 a delay of upto 7 days in printing of the ad and magazines hitting the shelf</li><li>You will receive hard copy of the magazine with ad within 15 days of the publication. Magazine come to us first and then we courier it to you.\u00a0</li></ol>"
+        }
+      ],
+      "content": "<ul><li>Verizon</li><li>Motorola</li><li>Dell</li><li>Volkswagen</li><li>Allen Solly</li></ul>",
+      "relatedMedias": [
+        {
+          "_id": "55b7dd038ead0e4b288b459f",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7dd038ead0e4b288b459f/1565801070391/55b7dd038ead0e4b288b459f_logo.jpg",
+          "name": "Vogue",
+          "urlSlug": "vogue-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7e3508ead0e48288b48e1",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7e3508ead0e48288b48e1/1671630710987/Femina123_logo.png",
+          "name": "Femina",
+          "urlSlug": "femina-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7d7658ead0e48288b45fe",
+          "logo": "https://tma-live.s3.amazonaws.com/medias/55b7d7658ead0e48288b45fe/1565800660699/1079a7d4dc70deae2d56801514358ccc.jpg",
+          "name": "Cosmopolitan",
+          "urlSlug": "cosmopolitan-magazine-advertising",
+          "toolName": "magazine"
+        }
+      ],
+      "title": "Advertising in Rolling Stone Magazine",
+      "description": "<h3>Why Advertise In Rolling Stone Magazine? </h3><p>Rolling Stone Magazine advertising provides a unique opportunity for brand owners. The Magazine itself is produced by quality publisher and is utilized by many prestigious, high-end brands to support their advertising campaigns. Rolling Stone Magazine advertising is a proven method to target decision-makers and opinion leaders with a high-income. Rolling Stone advertising offers multiple opportunities to target a captive audience in an uncluttered environment with inspiring advice, insights and host of fascinating features. Reach out to the decision makers and professionals across India by placing ads.</p><h3>Effectiveness Of Rolling Stone Magazine Advertising</h3><h4><b>Message Impact</b></h4><p>Full-page Rolling Stone Print Magazine ads rich with color and visual imagery can attract attention and enhance the visual presentation of your products. Magazines commonly use glossy finish and allow for full-color spreads. You can use bleed images or color backgrounds -- meaning have them extend all the way to the page edges, without a border -- to present a product image that really stands out.</p><h4><b>Audience Interest</b></h4><p>A major factor of Rolling Stone Magazine advertising effectiveness relative to many other media is the interest of the audience. Readers typically have strong interest in the theme or topic of Rolling Stone Magazine. Finding this close link between readers and your brand is critical to effectiveness.</p><h4><b>Repeated Exposure</b></h4><p>Also contributing to the effectiveness of Rolling Stone Magazine ads is the potential for ongoing, repeated exposure. Homeowners and businesses commonly have Magazine racks or other spaces where they keep Rolling Stone for other readers or repeat use. This gives you the potential to reach a large number of people with one copy and the same reader multiple times. Plus, since Rolling Stone Magazine are a static medium, readers can analyze or look at your message indefinitely.</p><p><h3>Ways In Which Rolling Stone Magazine Deliver Engagement</h3><ul><li> The strong positive brand values of the Rolling Stone Magazine can transfer onto the advertisements.</li><li>Because advertisements are relevant and valued, ad clutter is not a problem in Rolling Stone Magazine.</li><li>Readers take action as a result of seeing advertising in Rolling Stone Magazine.</li><li>Targeting with precision and without wastage is a key strength of Rolling Stone Magazine.</li><li>Creative formats such as gatefolds, textures, special papers, samples, sponsorship, advertisement features (\u2018advertorials\u2019), and so on can create additional impact and interaction.</li><li>Advertising in Rolling Stone Magazine is a great, cost-effective way to reach an exclusive group of affluent and highly educated managers, owners, professionals and executives.</li></p><h3>Tips For Rolling Stone Magazine Branding</h3><p><ul><li>Booking the ad space earlier helps with an optimum placement.</li><li>Rolling Stone Magazine is a product catalog and maintains a premium image. They have the right to reject creatives that don't abide by their aesthetic guidelines.</li></ul></p><p><h3>How The Media Ant Can Help You</h3>The Media Ant is uniquely positioned to help you grow your business with highly effective, targeted print media buying. We as an advertising agency provide advertisers with the opportunity to target key professionals. Magazine advertising can be an expensive business, and that's why we take time to study you and your market to ensure that your budget is well spent. We guarantee you the best rates for Magazine advertising.</p></p>"
+    },
+    "metaTags": {
+      "title": "Rolling Stone Magazine Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "keyWords": [
+        "Magazines advertising rates",
+        "Magazines ad rates,  Magazines media kit",
+        "Magazines card rates",
+        "Magazines advertisement details",
+        "Magazines pricing details",
+        "how to advertise in  Magazines in India",
+        "Magazines media rates",
+        "Magazines advertising manager",
+        "Magazines contact details",
+        "Magazines advertising contact",
+        "Magazines media contact",
+        "back cover",
+        "double spread",
+        "full page",
+        "inside back cover",
+        "inside front cover",
+        "circulation",
+        "frequency",
+        "readership",
+        "bleed",
+        "non bleed",
+        "cost of advertising in magazines",
+        "magazine rate card, ad magazine india"
+      ],
+      "description": "Rolling Stone Magazine Advertising is a proven way to increase your product's brand awareness. Find the Magazine Rate that fit your budget in just few clicks. Discover from the Best Rolling Stone Magazine Advertising Agency."
+    }
+  },
+  "__N_SSP": true
+}

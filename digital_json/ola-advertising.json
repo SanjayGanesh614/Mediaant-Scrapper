@@ -1,0 +1,862 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "5a252dbfe489f10b8bd82280",
+      "artWorkFormats": [],
+      "categories": [
+        "Travel"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "OLA",
+        "App",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "Banner",
+        "Carousel",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Travel and Tourism",
+        "English",
+        "Downloads",
+        "Welcome Screen",
+        "Ola app",
+        "OLA, App",
+        "Ola cab app",
+        "India",
+        "ola cab",
+        "ola taxi",
+        "in cab",
+        "Pre Roll Video",
+        "ola play",
+        "Monthly Users",
+        "18 Mn",
+        "Others",
+        "Video",
+        "Pincode",
+        "Gender",
+        "Income Level",
+        "Interest Based Targeting",
+        "Income",
+        "Hyperlocal",
+        "0.5%",
+        "Avg CTR",
+        "CPM",
+        "Managed",
+        "Travel",
+        "IN"
+      ],
+      "tables": [],
+      "urlSlug": "ola-advertising",
+      "name": "OLA",
+      "isActive": 1,
+      "mediaOptions": [
+        {
+          "_id": "5bffb3696dbf6b0d09373892",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Ola App",
+              "name": "Platform",
+              "type": "select",
+              "values": [
+                "Ola App",
+                "Ola Prime Screen"
+              ],
+              "difference": [
+                {
+                  "name": "Ola Prime Screen",
+                  "rate": "0.15",
+                  "_id": "5e8da346c804157b60f15a0a"
+                }
+              ],
+              "_id": "5cdaa75c8f28561c4a015196"
+            },
+            {
+              "defaultValue": "Stamp (Text + Logo)",
+              "name": "Banner Type",
+              "type": "select",
+              "values": [
+                "Stamp (Text + Logo)",
+                "Standard Banner"
+              ],
+              "difference": [
+                {
+                  "name": "Standard Banner",
+                  "rate": "0.05",
+                  "_id": "5e8da346c804157b60f15a0d"
+                }
+              ],
+              "_id": "5e8da346c804157b60f15a0b",
+              "showName": ""
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Time",
+              "type": "select",
+              "values": [
+                "Any",
+                "Specific"
+              ],
+              "difference": [
+                {
+                  "name": "Specific",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a10"
+                }
+              ],
+              "_id": "5cdaa75c8f28561c4a015194"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Geo",
+              "type": "select",
+              "values": [
+                "Any",
+                "Specific-City",
+                "Specific-Pincode",
+                "Specific - Airport"
+              ],
+              "difference": [
+                {
+                  "name": "Specific-Pincode",
+                  "rate": "0.1",
+                  "_id": "5e53b79dc8bd34323d67873a"
+                },
+                {
+                  "name": "Specific - Airport",
+                  "rate": "0.2",
+                  "_id": "5e53b79dc8bd34323d67873b"
+                }
+              ],
+              "_id": "5cdaa75c8f28561c4a015193"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Gender",
+              "type": "select",
+              "values": [
+                "Any",
+                "Specific"
+              ],
+              "difference": [
+                {
+                  "name": "Specific",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a18"
+                }
+              ],
+              "_id": "5cdaa75c8f28561c4a015192"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Income Level",
+              "type": "select",
+              "values": [
+                "Any",
+                "Specific"
+              ],
+              "difference": [
+                {
+                  "name": "Specific",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a1b"
+                }
+              ],
+              "_id": "5cdaa75c8f28561c4a015191"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Premium Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Working Professionals",
+                "Premium Apartments",
+                "Airport",
+                "Others"
+              ],
+              "difference": [
+                {
+                  "name": "Working Professionals",
+                  "rate": "0.2",
+                  "_id": "5e8da346c804157b60f15a1e"
+                },
+                {
+                  "name": "Premium Apartments",
+                  "rate": "0.2",
+                  "_id": "5e8da346c804157b60f15a1f"
+                },
+                {
+                  "name": "Airport",
+                  "rate": "0.2",
+                  "_id": "5e8da346c804157b60f15a20"
+                },
+                {
+                  "name": "Others",
+                  "rate": "0.2",
+                  "_id": "5e8da346c804157b60f15a21"
+                }
+              ],
+              "_id": "5cdaa75c8f28561c4a015190"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Lead Generation",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Required"
+              ],
+              "difference": [],
+              "_id": "5cdaa75c8f28561c4a01518f"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Cab Type",
+              "type": "select",
+              "values": [
+                "Any",
+                "Auto Bike and Share",
+                "Micro and Mini",
+                "Prime-Play Executive SUV"
+              ],
+              "difference": [
+                {
+                  "name": "Auto Bike and Share",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a25"
+                },
+                {
+                  "name": "Micro and Mini",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a26"
+                },
+                {
+                  "name": "Prime-Play Executive SUV",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a27"
+                }
+              ],
+              "_id": "5cf5ffabf7281e5e0c2b847a"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "OLA, App - Banner Advertising Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1574062178597/15_logo.jpg",
+              "type": "image",
+              "_id": "5dd24887882c753d2dcc3c1f"
+            },
+            {
+              "name": "OLA, App - Banner Advertising Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1576139992320/Ref%20Images%20for%20MO%20%2812%29_logo.jpg",
+              "type": "image",
+              "_id": "5df215bec517d1354d3584da"
+            },
+            {
+              "name": "OLA, App - Banner Advertising Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1574062178610/12_logo.jpg",
+              "type": "image",
+              "_id": "5dd24887882c753d2dcc3c1d"
+            },
+            {
+              "name": "OLA, App - Banner Advertising Option 4",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1574062178600/13_logo.jpg",
+              "type": "image",
+              "_id": "5dd24887882c753d2dcc3c1c"
+            },
+            {
+              "name": "OLA, App - Banner Advertising Option 5",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1574062178544/14_logo.jpg",
+              "type": "image",
+              "_id": "5dd24887882c753d2dcc3c1b"
+            },
+            {
+              "name": "OLA, App - Banner Advertising Option 6",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1576141263727/Ref%20Images%20for%20MO%20%2813%29_logo.jpg",
+              "type": "image",
+              "_id": "5df215bec517d1354d3584d6"
+            },
+            {
+              "name": "OLA, App - Banner Advertising Option 7",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1574665464712/Ref%20Images%20for%20MO%20%281%29_logo.jpg",
+              "type": "image",
+              "_id": "5ddb7d789c781575d58ce80c"
+            },
+            {
+              "name": "OLA, App - Banner Advertising Option 8",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1576142079262/Ref%20Images%20for%20MO%20%2814%29_logo.jpg",
+              "type": "image",
+              "_id": "5df215bec517d1354d3584d4"
+            },
+            {
+              "name": "OLA, App - Banner Advertising - Sample Creative - App 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1591083213074/Tikotra-Final-5%20-%20revised_logo.jpg",
+              "type": "image",
+              "_id": "5ed600e5b86317030e4a72d4"
+            },
+            {
+              "name": "OLA, App - Banner Advertising - Sample Creative - App 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1591083213082/Tikotra-Final-1%20revised_logo.jpg",
+              "type": "image",
+              "_id": "5ed600e5b86317030e4a72d5"
+            },
+            {
+              "name": "OLA, App - Banner Advertising - Sample Creative - App 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1591083213034/Range%20Ola1220x640px-02%20%281%29_logo.jpg",
+              "type": "image",
+              "_id": "5ed600e5b86317030e4a72d6"
+            },
+            {
+              "name": "OLA, App - Banner Advertising - Sample Creative - App 4",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1591083213036/Range%20Ola1220x640px-01%20%281%29_logo.jpg",
+              "type": "image",
+              "_id": "5ed600e5b86317030e4a72d7"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Estimated Click Through Rate",
+              "type": "string",
+              "value": "0.5%",
+              "_id": "5f86dcdd98834173da5bea8c"
+            },
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Image",
+              "_id": "5e53b79dc8bd34323d67872d"
+            },
+            {
+              "key": "Filters Possible",
+              "type": "string",
+              "value": "Geo, Gender, Income, Cab Category",
+              "_id": "5e53b79dc8bd34323d67872e"
+            },
+            {
+              "key": "Estimated Impressions",
+              "type": "string",
+              "value": "250 M",
+              "_id": "5e53b79dc8bd34323d67872f"
+            },
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "336 (W) x 180 (H) (Android), 351 (W) x 180 (H) (iOS @1x)"
+              ],
+              "_id": "5e53b79dc8bd34323d678730"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "JPG, PNG Upto 500kb",
+              "_id": "5e53b79dc8bd34323d678731"
+            },
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Primary text: max 35 to 38 characters",
+                "Secondary text: max. 100 characters",
+                "CTA: max. 25 characters (incl. spaces) along with RGB values of CTA text based on brand guidelines of partners"
+              ],
+              "_id": "5e53b79dc8bd34323d678732"
+            },
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "For Ola Play : Banner ad - 1220x640, Max. File size: 200KB jpg/png"
+              ],
+              "_id": "5e53b79dc8bd34323d678733"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.3,
+              "discountedRate": 0.25,
+              "minimumBilling": 25000
+            }
+          },
+          "lastUpdated": "2020-03-03T09:27:48.919Z",
+          "lastExecuted": "2019-03-31T18:30:00.000Z",
+          "ribbon": {
+            "color": "darkorange",
+            "recommended": false,
+            "value": "Offers!"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "This media option is currently unavailable as the site cannot be commercialized, so advertising or promotional activities cannot be carried out here.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "5c092552c0183d68e5889b07",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Ola Cab",
+              "name": "Platforms",
+              "type": "select",
+              "values": [
+                "Ola Cab"
+              ],
+              "difference": [],
+              "_id": "5cdaa75c8f28561c4a01507c"
+            },
+            {
+              "defaultValue": "Prime Cabs",
+              "name": "Cab Filter",
+              "type": "select",
+              "values": [
+                "Prime Cabs"
+              ],
+              "difference": [],
+              "_id": "5cdaa75c8f28561c4a01507b"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Time Filter",
+              "type": "select",
+              "values": [
+                "Any",
+                "Specific"
+              ],
+              "difference": [
+                {
+                  "name": "Specific",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a63"
+                }
+              ],
+              "_id": "5cdaa75c8f28561c4a01507a"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Geo Filter",
+              "type": "select",
+              "values": [
+                "Any",
+                "Specific-Pincode",
+                "Specific-City",
+                "Specific - Airport"
+              ],
+              "difference": [
+                {
+                  "name": "Specific-Pincode",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a66"
+                },
+                {
+                  "name": "Specific - Airport",
+                  "rate": "0.2",
+                  "_id": "5e8da346c804157b60f15a68"
+                }
+              ],
+              "_id": "5cdaa75c8f28561c4a015079"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Gender Filter",
+              "type": "select",
+              "values": [
+                "Any",
+                "Specific"
+              ],
+              "difference": [
+                {
+                  "name": "Specific",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a6b"
+                }
+              ],
+              "_id": "5cdaa75c8f28561c4a015078"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Income Level",
+              "type": "select",
+              "values": [
+                "Any",
+                "Specific"
+              ],
+              "difference": [
+                {
+                  "name": "Specific",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a6e"
+                }
+              ],
+              "_id": "5cdaa75c8f28561c4a015077"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Premium Sets",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Airport",
+                "Premium Apartments",
+                "Working Professionals",
+                "Others"
+              ],
+              "difference": [
+                {
+                  "name": "Airport",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a71"
+                },
+                {
+                  "name": "Premium Apartments",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a72"
+                },
+                {
+                  "name": "Working Professionals",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a73"
+                },
+                {
+                  "name": "Others",
+                  "rate": "0.1",
+                  "_id": "5e8da346c804157b60f15a74"
+                }
+              ],
+              "_id": "5cdaa75c8f28561c4a015076"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "OLA, App- Video Ads - For Illustrative Purpose  Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1576218096595/Ref%20Images%20for%20MO_logo.png",
+              "type": "image",
+              "_id": "5df32e12c517d1354d35a1b4"
+            },
+            {
+              "name": "OLA, App- Video Ads - Live Environment  Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1574680409186/Ref%20Images%20for%20MO%20%285%29_logo.jpg",
+              "type": "image",
+              "_id": "5ddbbedab4579f75c6b35c33"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Video",
+              "_id": "5e53b79dc8bd34323d67887f"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "MP4",
+              "_id": "5e53b79dc8bd34323d678880"
+            },
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Video - Non Skippable - 10 sec mp4 (max file size 2 mb)",
+                "Video - Skippable - 30 sec mp4 (max file size 2 mb)"
+              ],
+              "_id": "5e53b79dc8bd34323d678881"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.75,
+              "discountedRate": 0.75,
+              "minimumBilling": 30000
+            }
+          },
+          "lastUpdated": "2020-01-13T11:34:06.532Z",
+          "lastExecuted": "2018-11-30T18:30:00.000Z",
+          "ribbon": {
+            "recommended": false,
+            "value": "10% Off",
+            "color": "ribbon-red"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "This media option is currently unavailable as the site cannot be commercialized, so advertising or promotional activities cannot be carried out here.",
+          "unit": "Per Impression"
+        }
+      ],
+      "attributes": [
+        {
+          "showName": "Medium",
+          "value": "App",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Managed"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Travel"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "views": 16203,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5a252dbfe489f10b8bd82280/1565810458359/b523b7de38449ffba0cf50c62b33c9c3.png",
+      "serviceTaxPercentage": 18,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Ola Advertising</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ola isn't just a ride-hailing app\u2014it's India's most trusted mobility partner. With millions of daily rides across 250+ cities, Ola connects brands with urban professionals, young millennials, business travelers, and digitally-savvy consumers during their most attentive moments\u2014their daily commute. This makes Ola advertising a powerful channel for reaching high-value, mobile audiences when they have time to engage with your brand message.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">At The Media Ant, we see Ola as more than a transportation platform\u2014it's a captive audience environment, a daily habit, a trusted companion. When passengers are settled in for their ride, checking their phones, or planning their day, that's the perfect moment for your brand to deliver relevant, memorable experiences.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What are the Benefits of Ola Advertising?</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ola offers unique opportunities for brands to connect with consumers during focused, uninterrupted moments\u2014right when they're most receptive to brand messages. Here's why smart marketers choose Ola advertising:</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. Captive Audience Engagement</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ola passengers have dedicated time during rides to consume content without the usual distractions. Whether it's a 15-minute ride or an hour-long journey, you have their focused attention for meaningful brand interaction. Unlike other advertising platforms where users can skip or scroll away, in-cab advertising ensures complete message delivery.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Premium Urban Demographics</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ola users are predominantly urban professionals, college students, young families, and business executives\u2014ideal for brands targeting affluent, tech-savvy, experience-driven consumers with high disposable income. Studies show that 78% of Ola users fall in the 22-45 age group with household incomes above \u20b95 lakhs annually.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Multi-Touchpoint Brand Experience</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">From app loading screens to in-cab displays and post-ride notifications, Ola advertising offers multiple brand exposure opportunities throughout the entire journey experience\u2014before, during, and after the ride. This creates a comprehensive brand journey that increases message retention by up to 65%.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Real-Time Location-Based Targeting</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Target users traveling to specific areas like business districts, shopping malls, airports, or residential neighborhoods. Perfect for location-relevant offers, store promotions, or event-based campaigns. You can even target users heading to competitor locations or specific venues for maximum impact.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. High-Frequency Exposure with Daily Habits</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Regular Ola users see your brand multiple times per week, creating strong recall and familiarity. Daily commuters become highly familiar with brands they encounter consistently during their routine travels, leading to 3x higher brand recall compared to traditional outdoor advertising.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>6. Cost-Effective Reach Compared to Traditional Media</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ola advertising offers better cost-per-impression rates compared to television or print media while delivering more targeted, engaged audiences. You pay only for actual rides and engaged users, not estimated viewership numbers.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>7. Measurable Performance Metrics</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Unlike traditional outdoor advertising, Ola campaigns provide detailed analytics including impression counts, engagement rates, click-throughs, and even post-ride actions. This data-driven approach allows for real-time campaign optimization and clear ROI measurement.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>8. Mood-Positive Brand Association</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Passengers using Ola are typically in a positive mindset\u2014they're heading somewhere they want to go, avoiding traffic stress, or enjoying comfortable travel. This creates favorable conditions for brand messaging and positive brand association.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>9. Extended Dwell Time for Message Absorption</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Average Ola rides last 15-25 minutes in metros and up to 45+ minutes for outstation trips. This extended exposure time allows for detailed product demonstrations, storytelling, or complex message delivery that's impossible with quick-impression formats.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>10. Hyper-Local Market Penetration</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Target specific neighborhoods, office complexes, residential areas, or commercial zones with precision. This hyper-local targeting is perfect for local businesses, store openings, area-specific offers, or community-based campaigns.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>11. Premium Brand Positioning</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Advertising on Ola, especially in premium categories like Ola Prime or Ola Lux, associates your brand with quality, convenience, and modern lifestyle choices. This premium association enhances brand perception among target audiences.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>12. Cross-Device Integration Opportunities</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Combine in-cab displays with mobile retargeting, email follow-ups, and social media extensions for comprehensive omnichannel campaigns that maximize brand impact across all touchpoints.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What Types of Ads Can You Run on Ola?</b></span></h2><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. In-App Display Ads</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Full-screen ads on the Ola app during booking, ride tracking, or post-ride screens\u2014excellent for app installs, brand awareness, and immediate call-to-action campaigns.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. In-Cab Digital Screens</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Interactive tablet displays inside Ola Prime and Lux vehicles showing engaging content, videos, and interactive brand experiences during the ride.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Branded Cab Wraps</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Complete vehicle branding with eye-catching designs that create mobile billboards throughout the city\u2014perfect for large-scale brand visibility and outdoor-style impact.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Audio Advertising</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Branded audio messages or sponsored content through in-cab entertainment systems\u2014ideal for creating memorable brand recall through jingles, offers, or announcements.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Push Notifications & SMS</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Targeted notifications sent to users based on their location, ride frequency, or preferences\u2014great for time-sensitive offers, event promotions, or app downloads.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>6. Ride Receipts & Email Marketing</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Sponsored content in digital receipts and follow-up emails\u2014perfect for coupons, cross-selling, loyalty programs, or detailed product information.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>7. Sponsored Ride Categories</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Brand partnerships with specific ride types like &#34;Ola Corporate&#34; or &#34;Ola Outstation&#34;\u2014creating strong association between your brand and premium travel experiences.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How Ola Advertising Works?</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ola's advertising ecosystem leverages real-time location data, user behavior patterns, and ride preferences to deliver highly targeted, contextually relevant brand experiences.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Age, gender, location, ride frequency, time of travel, destination patterns, and premium vs. economy preference targeting.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Journey-Based Delivery</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Ads strategically placed during different phases of the ride experience\u2014booking, waiting, traveling, and post-ride.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Multiple Platforms</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> Ola mobile app, in-cab displays, SMS, email, and integrated partner platforms for comprehensive reach.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Performance Tracking</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> Real-time metrics on impressions, engagement rates, click-throughs, and conversion tracking for measurable ROI.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How Much Does Ola Advertising Cost?</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ola advertising typically starts from \u20b91,50,000 for basic in-app display campaigns and can scale up to \u20b98,00,000+ for comprehensive multi-format campaigns including cab wraps and premium in-cab displays. Costs vary significantly based on targeting specificity, campaign duration, and city tiers.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Minimum campaign spends usually begin at \u20b91.5 lakhs, while high-impact formats like city-wide cab wrapping or prime-time in-cab advertising can command premium rates, especially during peak commuting hours or festive seasons.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What Factors Affect Ola Advertising Costs?</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Several key elements influence your Ola advertising investment:</span></p><ul><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Ad Format & Placement</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Premium in-cab displays and full-vehicle wraps cost more than standard in-app banner ads or push notifications.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>City Tier & Market Size</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> Campaigns in metro cities like Bangalore, Mumbai, Delhi, and Hyderabad are priced higher due to larger user base and higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Time & Seasonality</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Peak commuting hours (8-10 AM, 6-8 PM), weekdays, and festival seasons typically command premium pricing due to higher ride volumes.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Targeting Precision</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> Highly specific targeting like &#34;business travelers to IT parks&#34; or &#34;weekend leisure riders&#34; may cost more due to reduced inventory and higher relevance.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>: </b>Longer campaigns often receive volume discounts, while short-burst campaigns during high-demand periods may have premium rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Creative Complexity</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> Interactive in-cab displays and custom audio content require additional production investment compared to standard display formats.</span></p></li></ul><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How to Advertise on Ola?</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With The Media Ant, launching effective Ola advertising campaigns is strategic, seamless, and results-driven.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 1: Audience & Objective Definition</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We analyze your target demographics, campaign goals\u2014whether brand awareness, app installs, store visits, or sales\u2014and identify the most relevant Ola users for your brand.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 2: Format Selection & Strategy</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Our team recommends optimal ad formats, targeting parameters, and budget allocation across different touchpoints based on your objectives and audience behavior.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 3. Creative Development & Production</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We assist in creating compelling ad creatives optimized for mobile screens, in-cab displays, and audio formats that align with Ola's user experience and brand guidelines.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 4: Campaign Launch & Optimization</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We coordinate with Ola's advertising team, implement tracking systems, and monitor campaign performance with real-time optimization for maximum engagement and conversions.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 5: Performance Analysis & Reporting</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Receive detailed reports with metrics like impressions, click-through rates, engagement time, location-based performance, and conversion tracking to measure campaign effectiveness.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Why Partner with The Media Ant for Ola Advertising?</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Direct Platform Access</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> - Established relationships with Ola's advertising team for premium inventory access.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mobility Marketing Expertise</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> - Specialized experience in transportation and location-based advertising strategies.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Data-Driven Targeting</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>- Advanced audience segmentation based on commute patterns, location preferences, and user behavior.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Creative Excellence</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> - Proven track record in creating engaging mobile and in-cab advertising content.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Comprehensive Campaign Management</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>- End-to-end service from strategy to execution and performance optimization.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Multi-City Capabilities</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> -</b> Successfully managed Ola campaigns across tier-1 and tier-2 cities nationwide.</span></p></li></ul><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Whether you're launching a new app, promoting local store visits, targeting business travelers, or building brand awareness among urban millennials, Ola advertising puts your brand directly in front of India's most mobile, engaged audience during their daily journeys.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">From app screens to city streets\u2014let's integrate your brand into India's mobility revolution. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 12pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact The Media Ant</span></a><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to launch your targeted Ola advertising campaign.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Frequently Asked Questions</b></span></h2><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1) What is Ola advertising and how does it work?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ola advertising allows brands to reach over 150 million urban users through multiple touchpoints including in-app displays, in-cab screens, push notifications, and vehicle wraps. With 2 million daily rides across 250+ cities, it provides access to captive audiences during their 15-45 minute commutes.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2) How much does Ola advertising cost?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ola advertising campaigns typically start from \u20b91,50,000 for basic formats and can scale up to \u20b98,00,000+ for comprehensive multi-format campaigns. Costs vary based on ad format, targeting specificity, city tier, and campaign duration. Minimum spend is usually \u20b91.5 lakhs.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3) Who can advertise on Ola?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Any business can advertise on Ola through authorized partners. The platform accepts advertisers from FMCG, e-commerce, BFSI, automotive, wellness, and service sectors. Both large brands and small businesses can leverage flexible pricing models to fit different budgets.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4) What targeting options are available?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ola offers advanced targeting based on user demographics (age, gender, income), location patterns (business districts, malls, airports), travel behavior (ride frequency, destinations), time-based targeting (peak hours, weekends), and hyper-local neighborhood-level precision.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5) What are the key benefits of advertising on Ola?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Key benefits include captive audience engagement (30+ minute average ride time), premium urban demographics (78% users aged 22-45 with \u20b95+ lakh income), precise location-based targeting, measurable performance metrics, and 3x higher brand recall compared to traditional outdoor advertising.</span></p>",
+              "_id": "68abf205531f9486d936c3db",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "68abf205531f9486d936c3d8"
+        }
+      ],
+      "toolName": "digital",
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        }
+      ],
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Travel",
+      "content": "<p><strong></strong></p><p><strong style=\"font-size: 14px;\">OLA Ads\u00a0</strong><span style=\"font-size: 14px;float: none;\">help\u00a0reach more people and target consumers using online channels at every sales funnel stage.\u00a0</span><strong style=\"font-size: 14px;\">OLA Ads\u00a0</strong><span style=\"font-size: 14px;float: none;\">are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales.\u00a0With  monthly active users,\u00a0</span><b style=\"font-size: 14px;\">OLA Ads</b><span style=\"font-size: 14px;float: none;\">\u00a0target a large-scale audience using precision retargeting.</span><br/><b></b></p><p></p>",
+      "relatedMedias": [
+        {
+          "_id": "62d94a842610914513dcda37",
+          "toolName": "digital",
+          "name": "Tummoc",
+          "urlSlug": "tummoc-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/62d94a842610914513dcda37/1658485467701/Logo%20-%20Gradient_logo.png"
+        },
+        {
+          "_id": "65fd006a60f693a275de7790",
+          "toolName": "digital",
+          "name": "Cityflo",
+          "urlSlug": "cityflo-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/65fd006a60f693a275de7790/1711521292806/Cityflo%20Logo_TMA_logo.jpg"
+        },
+        {
+          "_id": "64b61f7a0b67bc56264355a3",
+          "toolName": "digital",
+          "name": "Rapido",
+          "urlSlug": "rapido-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/64b61f7a0b67bc56264355a3/1689657220707/rapido_logo.png"
+        }
+      ],
+      "title": "OLA Advertising Cost",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "OLA Advertising Cost | OLA Ads | Advertise On OLA",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on OLA at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted OLA ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

@@ -1,0 +1,1152 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "560489d38ead0ee770f6095b",
+      "artWorkFormats": [],
+      "categories": [
+        "Business",
+        "News"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "digital",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "cost",
+        "price",
+        "rate",
+        "economic times",
+        "business and finance",
+        "website",
+        "english",
+        "masthead - video , home page",
+        "ros - banner, all pages",
+        "expando - banner",
+        "expandable - banner, all pages",
+        "gutter - image , home page",
+        "interstitial - banner, home page",
+        "roadblock - banner, home page",
+        "roadblock + gutter - banner & image, home page",
+        "page push + roadblock - banner, home page",
+        "site sync - banner",
+        "roadblock - banner, market page",
+        "gutter - image , market page",
+        "masthead - video , home page 1",
+        "roadblock + gutter - banner & image, market page",
+        "page push + roadblock - banner, market page",
+        "Economic Times",
+        "Business and Finance",
+        "Website",
+        "English",
+        "37 Mn",
+        "Monthly Impressions",
+        "Masthead - Video , Home Page",
+        "ROS - Banner, All Pages",
+        "Expando - Banner",
+        "Expandable - Banner, All Pages",
+        "Gutter - Image , Home Page",
+        "Interstitial - Banner, Home Page",
+        "Roadblock - Banner, Home Page",
+        "Roadblock + Gutter - Banner & Image, Home Page",
+        "Page Push + Roadblock - Banner, Home Page",
+        "Site Sync - Banner",
+        "Roadblock - Banner, Market Page",
+        "Gutter - Image , Market Page",
+        "Masthead - Video , Home Page 1",
+        "Roadblock + Gutter - Banner & Image, Market Page",
+        "Page Push + Roadblock - Banner, Market Page",
+        "Masthead Video, Top - Home Page",
+        "Half Page Banner - Run On Site",
+        "Expandable Banner - Run On Site",
+        "Pop Up Banner - Run On Site",
+        "Gutter Image - Home Page",
+        "Interstitial Banner - Home Page",
+        "Roadblock Banner - Home Page",
+        "Roadblock & Gutter Banner & Image - Home Page",
+        "Page Push & Roadblock Banner - Home Page",
+        "Site Sync Banner - Home Page",
+        "Roadblock Banner - Markets Page",
+        "Gutter Image - Markets Page",
+        "Masthead Video - Markets Page",
+        "Roadblock & Gutter Banner & Image - Markets Page",
+        "Page Push & Roadblock Banner - Markets Page",
+        "Roadblock Banner - News Page",
+        "Gutter Image - News Page",
+        "Roadblock & Gutter Banner & Image - News Page",
+        "Masthead Video - News Page",
+        "Roadblock & Skinning - News Page",
+        "Roadblock Banner - Opinion Page",
+        "Gutter Image - Opinion Page",
+        "Roadblock & Gutter Banner & Image - Opinion Page",
+        "Roadblock Banner - Tech Page",
+        "Gutter Image - Tech Page",
+        "Roadblock & Gutter Banner & Image - Tech Page",
+        "Medium Rectangle Banner - Run On Site",
+        "Pre Roll Video",
+        "18 Mn",
+        "Unique Visitors",
+        "Impressions/Month",
+        "Unique Visitors/Month",
+        "Economy and Finance",
+        "Banner - Run On Site",
+        "economictimes.com",
+        "economictimes.indiatimes.com",
+        "ET Website",
+        "EconomicTimes",
+        "Expandable Banner - Website",
+        "Banner - Website",
+        "Article",
+        "Banner - App",
+        "Video - App",
+        "Roadblock Banner - Website",
+        "13 Mn",
+        "Expandable Banner",
+        "Banner",
+        "Roadblock Banner",
+        "Website Takeover",
+        "Site Takeover",
+        "Rich Media",
+        "Rich Media (Website , Mobile Site and App)",
+        "Native Article",
+        "economictimes.in",
+        "ET",
+        "Economic Times, Website",
+        "India",
+        "Monthly Active Users",
+        "16 Mn",
+        "RoadBlock",
+        "Section",
+        "Language",
+        "the economic times online",
+        "the economic times web",
+        "the economic times website",
+        114,
+        "Business, Finance And Management",
+        "0.3%",
+        "Avg CTR",
+        "IN",
+        "110 Mn",
+        "CPM",
+        "Fixed",
+        "Managed",
+        "Social Media Post",
+        "News",
+        "Geo",
+        "Audience",
+        "CPC",
+        114
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f6095b/1719996403804/Untitled%20design%20%2845%29_logo.png",
+      "thumbnail": "/images/medias/560489d38ead0ee770f6095b/560489d38ead0ee770f6095b.jpg",
+      "imageUrl": "/images/medias/560489d38ead0ee770f6095b/560489d38ead0ee770f6095b.jpg",
+      "views": 17695,
+      "uniqueId": 114,
+      "name": "Economic Times",
+      "website": "http://economictimes.com",
+      "urlSlug": "economic-times-advertising",
+      "about": "",
+      "mediaOptions": [
+        {
+          "_id": "5b3e0b3d6bbaaa0e8eb312a9",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1737545606562-1736495398872-Ad_Specifications%20%281%29.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM",
+                "CPC(Cost Per Click)"
+              ],
+              "difference": [],
+              "_id": "62bc5a59a044213c3e01f3e8"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic",
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "67b5684cc87065135115a594"
+            },
+            {
+              "defaultValue": "Standard Banner",
+              "name": "Banner Type",
+              "type": "select",
+              "values": [
+                "Standard Banner",
+                "Medium Rectangle Banner",
+                "Skinning Banner",
+                "Leaderboard Banner",
+                "Bottom Overlay Banner",
+                "Page Push Down Banner"
+              ],
+              "difference": [],
+              "_id": "67b5684cc87065135115a596"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age",
+                "Gender",
+                "Income",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "67b5684cc87065135115a595"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Economic Times- Banner Advertising-Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1582199147133/51_logo.jpg",
+              "type": "image",
+              "_id": "5e4e768eb36b93115343b128"
+            },
+            {
+              "name": "Economic Times- Banner Advertising-Option 5",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1582199147167/52_logo.jpg",
+              "type": "image",
+              "_id": "5e4e768eb36b93115343b12a"
+            },
+            {
+              "name": "Sticky Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1739940320096/_logo.png",
+              "type": "image",
+              "_id": "67b5684cc87065135115a591"
+            },
+            {
+              "name": "Skinning Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1739940320082/_logo.png",
+              "type": "image",
+              "_id": "67b5684cc87065135115a592"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.1031,
+              "discountedRate": 0.0937,
+              "minimumBilling": 9999.9451
+            }
+          },
+          "lastUpdated": "2025-07-14T10:05:25.495Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "Banners are image-based ads that appear on websites and apps in various styles. Common types include Standard Banner, a simple rectangular ad; Medium Rectangle Banner, a small box-shaped ad placed in sidebars or at the bottom of pages; Skinning Banner, which wraps around the page\u2019s background or borders to blend with the content; Leaderboard Banner, a wide ad positioned at the top of the page; Bottom Overlay Banner, which appears at the bottom without blocking content; and Page Push Down Banner, which pushes the content down to create ad space. These ads can be booked directly through a sales team or programmatic platforms, with pricing based on CPM (Cost Per Thousand Impressions) or CPC (Cost Per Click).",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "5b3e0b3d6bbaaa0e8eb312a8",
+          "name": "Article",
+          "type": "Premium Media",
+          "_template": "590c4ef88ead0ea97af7c595",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Text"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "article",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "No views commitment",
+              "name": "Deliverables",
+              "type": "select",
+              "values": [
+                "No views commitment",
+                "40K page views"
+              ],
+              "difference": [],
+              "_id": "68f9f05418a5b30502096633"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Economic Times- Article Advertising-Option 1",
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1582200395807/54_logo.jpg",
+              "type": "image",
+              "_id": "5e4e768eb36b93115343b135"
+            },
+            {
+              "name": "Economic Times- Article Advertising-Option 3",
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1582200395866/56_logo.jpg",
+              "type": "image",
+              "_id": "5e4e768eb36b93115343b137"
+            },
+            {
+              "name": "Economic Times- Article Advertising-Option 4",
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1582200395825/57_logo.jpg",
+              "type": "image",
+              "_id": "5e4e768eb36b93115343b138"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 139700,
+              "discountedRate": 127000,
+              "minimumBilling": 127000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:05:26.648Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393526977/Sponsored-Content-Image-%26-Text.png",
+          "description": "The Article ad option on Economic Times platform lets brands promote their content in the form of a sponsored article that appears alongside regular news stories. This article looks like editorial content and helps brands explain their product or message in detail to readers who are already interested in business and financial news.",
+          "unit": "Per Article"
+        },
+        {
+          "_id": "5b3e0b3d6bbaaa0e8eb312a7",
+          "name": "RoadBlock",
+          "type": "Premium Media",
+          "_template": "5d136a249094db71666ad9fa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1737545606562-1736495398872-Ad_Specifications%20%281%29.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            },
+            {
+              "key": "Estimated CTR",
+              "value": "0.15 - 0.20%"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "roadblock",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "1 City(City Wise Rate Varies)",
+              "name": "Targeting",
+              "type": "select",
+              "values": [
+                "1 City(City Wise Rate Varies)",
+                "Pan India"
+              ],
+              "difference": [],
+              "_id": "67b569845e000acf2b624331"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "tower ad",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1662449482349/14%20PM%20%281%29_logo.jpeg",
+              "type": "image",
+              "_id": "6316f77adf50c4679e403d92"
+            },
+            {
+              "name": "Economic Times- Roadblock Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1582199197148/49_logo.jpg",
+              "type": "image",
+              "_id": "5e4e768eb36b93115343b140"
+            },
+            {
+              "name": "Skinner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1657006124406/image7_logo.png",
+              "type": "image",
+              "_id": "62c3e84f830ca75b1ca43b91"
+            },
+            {
+              "name": "Mrec",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1657006129014/image8_logo.png",
+              "type": "image",
+              "_id": "62c3e84f830ca75b1ca43b92"
+            },
+            {
+              "name": "Desktop Tower Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1662449512605/tower%20banner%20of%20et_logo.png",
+              "type": "image",
+              "_id": "6316f77adf50c4679e403d99"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time (in days)",
+              "type": "number",
+              "value": 2,
+              "_id": "61d5828c9ba6fd47bb7bcd25"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/16LurfSIwyEcXedS9hm6APZFXH2WuVPradDaEyUjpO6M/edit#gid=1080143528)",
+              "_id": "61d5828c9ba6fd47bb7bcd26"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61d5828c9ba6fd47bb7bcd27"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Daily",
+              "_id": "61d5828c9ba6fd47bb7bcd28"
+            },
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "On Request"
+              ],
+              "_id": "5e4e768eb36b93115343b13d"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "Pixels",
+              "_id": "61d6ae3ff7e11963b0977380"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": ".JPG",
+              "_id": "5e4e768eb36b93115343b13c"
+            },
+            {
+              "key": "Estimated Impressions",
+              "type": "string",
+              "value": "16million",
+              "_id": "612dcc33ecd05a369aa29f21"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "61d6ae3ff7e11963b0977383"
+            },
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Image",
+              "_id": "5e4e768eb36b93115343b13b"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Roadblock advertising is one of the most impactful ways to dominate a digital platform. With roadblock ads, your brand takes over an entire platform or its specific sections for a set duration, ensuring 100% share of voice. These ads are ideal for creating a powerful first impression, launching a product, or driving large-scale brand awareness. Whether on websites, apps, or OTT platforms, roadblock advertising guarantees maximum visibility and unmatched attention from your audience.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Roadblock Ads Cost\u00a0</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of {{name}} roadblock ads typically ranges from \u20b91.5 lakhs to \u20b950 lakhs or more. For smaller platforms or niche websites, the cost may start at \u20b91.5 lakhs for a 24-hour takeover. In contrast, premium platforms like high-traffic apps or OTT services may command rates as high as \u20b950 lakhs for the same duration, depending on their audience size and traffic volume\u200b</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">To get a tailored quote for your campaign, </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">contact The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where we ensure you get the best rates and maximize ROI for your roadblock ad campaigns.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Ads Benefits</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>100% Brand Visibility:</b> Roadblock ads give your brand exclusive attention, ensuring that no competing ads distract your audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> With total control over the platform, you can target a broad audience all at once, making it perfect for high-impact campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Boosted Brand Recall:</b> Roadblock ads create a lasting impression, especially during events, product launches, or seasonal sales.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Customizable Formats: </b>From homepage takeovers to app launch screens, roadblock ads offer creative flexibility to match your campaign goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High ROI:</b> With complete dominance of the platform, roadblock ads often yield excellent engagement and conversion rates.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Looking to dominate {{name}} with roadblock ads? Let The Media Ant help you craft and execute a campaign that stands out!</span></p>",
+            "metaTags": {
+              "title": "{{name}} Roadblock  Advertisement | {{name}} Roadblock  Ad Cost",
+              "description": "Advertise on {{name}} with affordable Roadblock  ads. Find the best {{name}} Roadblock  ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Roadblock Ads on {{name}}"
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 258500,
+              "discountedRate": 235000,
+              "minimumBilling": 235000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:05:28.067Z",
+          "description": "A Roadblock Ad is an image-based ad format that appears across multiple locations on a website and app for one day, ensuring maximum visibility. The ad is displayed in different sections of the site, creating a strong presence. The pricing for a roadblock ad is typically fixed, but the rates listed on the site are estimated and may vary depending on the selected city.",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "690af80b9f828efc97977eff",
+          "name": "Listicle",
+          "type": "Popular Media",
+          "_template": "67470443c39231eca92d4b38",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "listicle",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "30K",
+              "name": "Guaranteed Click Per Article",
+              "type": "select",
+              "values": [
+                "30K"
+              ],
+              "difference": [],
+              "_id": "690af80b9f828efc97977f04"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1762326483265/Referance_logo.png",
+              "type": "image",
+              "_id": "690af80b9f828efc97977f05"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 658350,
+              "discountedRate": 598500,
+              "minimumBilling": 598500
+            }
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "The Listicle ad option on The Economic Times platform allows brands to showcase their products or services through engaging, article-style content presented in a list format, such as \u201cTop 5 Investment Options\u201d or \u201c10 Smart Ways to Save Money.\u201d This native content format helps brands educate and connect with readers while promoting their offerings in an informative way. The price mentioned on the site is based on 30,000 clicks, and it may vary depending on the total number of clicks generated during the campaign.",
+          "unit": "Per Article"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 37000000,
+          "formatted_value": "37M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: Publisher(July 2025) Data"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPC",
+            "CPM",
+            "Fixed",
+            "Others"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Managed"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Business",
+            "News"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "businessNature": "Newspaper",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>The Economic Times is India\u2019s largest digital business news website, that informs entrepreneurs and business owners about the latest market news and economic growth. Economic Times is owned and published by Bennett, Coleman & Co. Ltd. <strong>Initiated in 1999</strong>, the Economic Times website is part of the Times Internet.</p><p><strong>Economic Times Website Advertising</strong> helps companies with brand visibility and draws in traffic to their website. By <strong>advertising in Economic Times Website</strong>, companies can target domestic and international users in their target reach. With various <strong>Economic Times Advertising </strong>options like banner ads, video ads and more, the platform offers approx. 24.1M monthly active users. <strong>Place Your Advertisement on Economic Website.\u00a0</strong></p>",
+              "_id": "6332c9f6e50415606106043e",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p><strong>Economic Times Advertisement </strong>are an affordable way to reach more people and target consumers at every stage of the sales funnel. <strong>Economic Times Advertisement </strong>are an innovative way to showcase your brand, products or services, as opposed to other traditional advertising tactics.\u00a0</p><p>With\u00a037000000 monthly active users, Economic Times Advertisement will help target a large-scale audience.\u00a0</p>",
+              "heading": "Advertise on Economic Times Website",
+              "_id": "6332c9f6e50415606106043f"
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>Economic Times Advertising</strong></h2><p><strong>Looking to Place A Digital Advertisement? Economic Times Advertising </strong>will help with a targeted, data-driven advertising strategy for reaching consumers in every stage of the buying funnel and moving them from one stage of the buying funnel to the next.</p><p><strong>Economic Times Advertising</strong> promotes business, products, and services to generate brand visibility, sales, and more among a large number of people.\u00a0</p><h2><strong>Economic Times Ads</strong></h2><p><strong>Confused On Which Platform To Place Your Digital Ads? Economic Times Ads </strong>will help companies with an impressive <a href=\"https://www.themediaant.com/roas-calculator\"><strong>Return On Investment</strong></a> for their marketing campaigns. The advertising sector is always changing and evolving, with <strong>Digital Advertising</strong> becoming a key player in the industry.\u00a0</p><p><strong>Economic Times Ads</strong> will help companies increase their marketing performance and build traction in their target markets using minimal effort. <strong>Online Advertising in Economic Times</strong>also comes with a massive amount of data. You can track the performance and target different audiences based on their preferences.\u00a0</p><h2><strong>Economic Times Advertisement Cost</strong></h2><p><strong>Economic Times Advertisement Cost</strong> will depend on the various media ad options chosen by the advertisers. Our pricing models for <strong>Economic Times Advertisement Rates </strong>are as per the ad option chosen and customise accordingly. <br/><br/></p><p><a href=\"https://www.themediaant.com/ad-campaign-brief\" target=\"_blank\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></p><h3><strong>Economic Times Advertisement Rates</strong></h3><p><strong>Economic Times Advertisement Rates </strong>can be found by visiting the \u201cTop Choice\u201d section on \u201c<strong>Advertise on Economic Times</strong>\u201d will include all the <a href=\"https://www.themediaant.com/digital\"><strong>digital advertising ad options</strong></a> the companies can choose from according to their requirements. Various ad options like video ads, banner ads, and more are available for <strong>Economic Times Advertisement</strong> at discounted rates, from which brands and companies can select according to their requirements.</p><h3><strong>Economic Times Advertising Rates</strong></h3><p>Advertisers can monitor their <strong>digital ad campaigns</strong> through our online monitoring dashboard on their mobile phones. <a href=\"https://www.themediaant.com/mash\" target=\"_blank\"><strong>Check the best rates to advertise on digital platforms</strong></a> in The Media Ant's <strong>digital advertising planning tools</strong>.\u00a0</p><p>You can check out discounted <strong>Economic Times Advertisement Cost</strong> on the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>. Companies can pick the ads option most relevant to their needs and requirements.</p><h2><strong>Economic Times Advertisement Agency</strong></h2><p><strong>Looking to Advertise on Economic Times App? </strong>The Media Ant is <strong>India\u2019s leading digital advertising agency</strong> that provides the <strong>best rates for all your digital advertising needs</strong>. Having a presence across India in major cities like Bangalore, Mumbai, and Delhi.</p><p><strong>Where Can I Get The Best Digital Advertising Prices? </strong>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/ad-campaign-brief\" target=\"_blank\"><strong>digital advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best advertising plans in India</strong> and monitors them to ensure flawless execution and the best performance. <a href=\"https://www.themediaant.com/ads?tools=digital\" target=\"_blank\"><strong>Check Out</strong> <strong>Our Previous Ads for Digital Platforms</strong></a></p><p><strong>Who Does Digital Advertising? </strong>The Media Ant also measures campaign engagement and provides you with the <strong>best rates for</strong> <strong>digital advertising campaigns</strong>. You can monitor your <strong>ad campaigns</strong> on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand on various digital platforms</strong> in The Media Ant's <strong>digital advertising planning</strong> tools.\u00a0</p><p><a href=\"https://www.themediaant.com/digital\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></p><p>You can contact us through , Phone, or Email. <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p><h3><strong>FAQs for Advertising for Economic Times</strong></h3><h4><strong>How Can I Book Slots For Economic Times Advertisement?</strong></h4><p>Brands can book ad slots for <strong>Economic Times Advertisement</strong>\u00a0by visiting the official website of The Media Ant. Companies can pick and choose their media ad options by logging into the website, selecting their ad option, and customizing it in the bag.\u00a0</p><p>Having a solid fanbase, <strong>advertising on</strong> <strong>Economic Times </strong>will provide brands and companies with a mass target audience. With a wide viewership, <strong>Economic Times</strong> is suitable for most companies and brands looking to launch new products, revamp their brand image and increase their brand awareness.\u00a0</p><h4><strong>Why Should I Advertise Economic Times Ads?</strong></h4><p>With a stronghold, <strong>Advertising for</strong> <strong>Economic Times</strong> is suitable for companies and brands looking to target a mass audience. <strong>Economic Times</strong> has big brand advertisers and sponsors from FMCG, E-Commerce, Wellness, Mobile Accessories, BFSI, Automobiles, and Service Provider backgrounds.\u00a0</p><p><strong>What Do You Get By Placing Economic Times Ads? </strong>Sponsors can find media options that meet all their advertising requirements. <strong>Economic Times Ad Rates</strong> and ad options offered by The Media Ant can help build brand awareness of your company.</p><h4><strong>Who Can Help Me With Economic Times Advertisements?</strong></h4><p><strong>Want to Place Your Digital Advertisement? Advertising for Economic Times </strong>can be advertised by visiting the official website of The Media Ant. Sponsors can select their <strong>Economic Times</strong> <strong>Ads</strong>, add them to the bag, checkout, and pay on the website.\u00a0</p><p>Sponsors can reach out to our in-house digital advertising team for more information on <strong>Economic Times Advertisement</strong>\u00a0<strong>rates</strong>.</p><h4><strong>What Happens After Economic Times Advertisement Is Displayed?</strong></h4><p>After displaying <strong>Economic Times</strong> <strong>Advertisement,</strong> sponsors will receive execution proof. Execution proofs will include screenshots of the ads and campaign reports of their progress over the duration of <strong>Economic Times</strong> <strong>Advertisements</strong>.</p><h4><strong>What Is Economic Times Ad Cost?</strong></h4><p><strong>Economic Times Ad Cost </strong>differs from media option to media option, which the clients can pick and choose from on our official website of The Media Ant. The Media Ant is a leading ad-buying platform that helps you with all your advertising needs.<br/>We aim to provide you with the best-discounted rates and have a presence in Bengaluru, Mumbai, and Delhi.</p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What types of ads can I run on Economic Times?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">You can run sponsored listings, display ads, video ads, carousel ads, and app install ads on Economic Times. Each format caters to specific goals, like increasing brand visibility or driving sales. The Media Ant helps you pick the best type for your needs.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How much does advertising on Economic Times cost?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ad costs depend on format, targeting, and budget. PPC ranges from \u20b95\u2013\u20b920 per click, while CPM is \u20b950\u2013\u20b9100 per 1,000 impressions. Daily budgets can start at \u20b9500\u2013\u20b91,000. The Media Ant helps optimize your spend for maximum ROI.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How do I start advertising on Economic Times?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Create an account, choose your ad objectives (like boosting sales or website visits), and pick an ad format such as display or video ads. Set your audience and budget, then launch your campaign. The Media Ant offers expert guidance for seamless setup and management.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How to do ads on Economic Times?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Choose an ad type (e.g., display, carousel), define your target audience, and create engaging ad creatives. Set your budget and monitor performance to optimize results. The Media Ant assists at every step for effective campaigns.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How do I advertise a new product on Economic Times?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Use formats like sponsored listings or carousel ads, highlight your product\u2019s unique features, target the right audience, and track results. The Media Ant helps craft impactful campaigns to boost visibility.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\">What are the benefits of running ads on Economic Times?</span></h3><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Increased brand visibility</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Advanced audience targeting options</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Customizable ad formats for specific goals</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Flexible budgeting and cost control</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Comprehensive performance tracking</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Maximized ROI with expert support from The Media Ant</span></p></li></ul>",
+              "_id": "6332c9f6e504156061060440",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "6332c9f6e50415606106043c"
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>A Times Internet Product the Economic Times is an English-language Indian daily news application published by Bennett, Coleman & Co. Ltd., more popularly known as The Times Group. The Economic Times is the No. 1 Business News website in the country. The Economic Times had vernacular editions and is accessible on both desktop and mobile. Get the best rates for advertising on Economic Times with The Media Ant.</p>",
+              "heading": "About Economic Times in 60 words",
+              "_id": "5f453bd6bd7be325285fad58"
+            },
+            {
+              "type": "text",
+              "content": "<p>The Media Ant is committed to getting the most accurate data for the users. Hence, we ensure the advertising rates are updated on a frequent basis. Economic Times Advertising is one of the most popular Digital advertising options hence it is very important for advertisers to know Economic Times Advertising Rates 2022. You can find the updated Economic Times Advertising Rates 2022 under the heading \u201cTop Choice /Other Ad Options\u201d.</p>",
+              "heading": "Economic Times Advertising Rates 2022",
+              "_id": "620de7c5b3c036752033669d"
+            },
+            {
+              "type": "text",
+              "content": "<p>The Media Ant is India's one of the leading digital advertising agencies. With a presence across top cities like Mumbai, Delhi, and Bangalore, we are India's best digital advertising agency. We help advertisers plan, buy, execute, and monitor their Hotstar ad campaigns. Our in-house performance team ensures that your Hotstar App advertising campaigns are monitored to ensure the best performance.<br/>In addition to this, we can also measure campaign engagement for relevant campaigns. As a leading digital ad agency, The Media Ant assures the best advertising rate and flawless execution of your campaigns in connected TV ads. Get the best rates to place your ad on any digital platform of your choice. Our best rates for advertising on the Hotstar app are available on our online monitoring dashboard that will help you to monitor the campaign from your phone. You can check the best rates to advertise on various platforms in the digital advertising planning tool on The Media Ant. You can contact us over , Phone, or email. Contact details are mentioned in the Contact Us section of the website.</p>",
+              "heading": "Economic Times, Website  Ad Agency",
+              "_id": "620f89d1c7d1dd7533348ccb"
+            }
+          ],
+          "modified": true,
+          "_id": "5f453bd6bd7be325285fad57",
+          "heading": ""
+        }
+      ],
+      "toolName": "digital",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Navi",
+              "hyperLink": ""
+            },
+            {
+              "value": "Lendbox",
+              "hyperLink": ""
+            },
+            {
+              "value": "HP",
+              "hyperLink": ""
+            },
+            {
+              "value": "Busy Accounting",
+              "hyperLink": ""
+            },
+            {
+              "value": "Future Generali",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 74,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 26,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "12-15",
+                  "value": 1
+                },
+                {
+                  "name": "16-19",
+                  "value": 17
+                },
+                {
+                  "name": "20-29",
+                  "value": 37
+                },
+                {
+                  "name": "30-39",
+                  "value": 15
+                },
+                {
+                  "name": "40-49",
+                  "value": 11
+                },
+                {
+                  "name": "50+",
+                  "value": 19
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Mumbai",
+                  "value": 14
+                },
+                {
+                  "name": "Delhi",
+                  "value": 6
+                },
+                {
+                  "name": "Bangalore",
+                  "value": 5
+                },
+                {
+                  "name": "Chennai",
+                  "value": 4
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 4
+                },
+                {
+                  "name": "Ahmedabad",
+                  "value": 2
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 2
+                },
+                {
+                  "name": "Kochi",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "subTitle": "City Wise Distribution",
+          "title": "Users"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 18
+                },
+                {
+                  "name": "Mid",
+                  "value": 36
+                },
+                {
+                  "name": "Low",
+                  "value": 46
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Income Level Distribution"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/economic-times-website-advertising/media-kit-Economic%20Times-Deck.pdf",
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Business",
+      "content": "<p>Mostly business-focused, Economic Times is a respected English news platform targeting business professionals, investors, and decision-makers. Economic Times Ads\u00a0help businesses build credibility and trust with their audience. Economic Times Ads delivers a high impact and is a strong contender for businesses looking to advertise in a respected and trusted business news platform.</p>",
+      "relatedMedias": [
+        {
+          "_id": "560489d38ead0ee770f60932",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f60932/1719985820886/Untitled%20design%20%2816%29_logo.png",
+          "name": "Times of India",
+          "urlSlug": "times-of-india-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "5aa1342189dd073a8c8f9eb4",
+          "urlSlug": "dailyhunt-advertising",
+          "name": "Dailyhunt",
+          "logo": "https://tma-live.s3.amazonaws.com/medias/5aa1342189dd073a8c8f9eb4/1666004266184/Dailyhunt_logo.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "560489d38ead0ee770f60946",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f60946/1663309701494/mcontrol%20logo_logo.png",
+          "name": "Money Control",
+          "urlSlug": "money-control-advertising",
+          "toolName": "digital"
+        }
+      ],
+      "title": "Economic Times Advertising Cost"
+    },
+    "metaTags": {
+      "title": "Economic Times Advertising Cost | Economic Times Ads | Advertise On Economic Times",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Economic Times at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Economic Times ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

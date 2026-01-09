@@ -1,0 +1,623 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55fb00a28ead0e79178b5e80",
+      "artWorkFormats": [],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "tv",
+        "television",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "all india",
+        "star sports 1",
+        "sports",
+        "hindi",
+        "english",
+        "STAR Sports 1",
+        "Sports",
+        "Hindi",
+        "English",
+        "No",
+        "India",
+        "All India",
+        "Mixed Time",
+        "STARSports",
+        "STARSports1",
+        "STARSports 1",
+        "sportsstar",
+        "Video Ad",
+        "Packages",
+        "Packages - Live Matches",
+        "Packages - Live Cricket Matches (Domestic and India)",
+        "IPL",
+        "World Cup Advertising",
+        "IPL Advertising",
+        "IPL 2019",
+        "Packages - Live Cricket Matches (Domestic and International)",
+        "Packages - Live Cricket Matches",
+        "tele vision",
+        "IN",
+        "Delhi",
+        "DL",
+        "Kolkata",
+        "WB",
+        "West Bengal",
+        "Bengaluru",
+        "Bangalore Urban",
+        "KA",
+        "Tamil",
+        "1800-2400",
+        "18:00-24:00",
+        "18:00 - 24:00"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "STAR Sports 1",
+      "urlSlug": "star-sports-1-tv-advertising",
+      "about": "Traditional airtime advertising is the most cost effective way to reach large audiences at a time when they are relaxed, receptive and enjoying some time watching their favorite programmes.STAR Sports 1 is the premier provider of real-world entertainment, offering a signature mix of compelling, high-end production values and vivid cinematography that consistently represent quality for viewers. STAR Sports 1 advertising unrivalled ability to create business profit, sales and numerous other positive effects were enjoyed by many new or returning brands to Television channels last year. However, for first-timers wanting to make the step up to Television channel advertising, it can seem a little daunting, which is why we\u2019ve put together this section of the website to guide you through it all.Whatever your budget: gain inspiration from other advertisers who have dipped their toes in the TV waters with great success; be able to get to grips with some of that STAR Sports 1 advertising jargon, and a whole lot more besides.Whatever your budget: gain inspiration from other advertisers who have dipped their toes in the TV waters with great success; be able to get to grips with some of that STAR Sports 1 advertising jargon, and a whole lot more besides.Before launching into this toothsome section, let\u2019s remind ourselves of some of the reasons why STAR Sports 1 Television advertising is so brilliant at creating success for brands and businesses both in the short-term and the long-term.",
+      "programs": [],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a28ead0e79178b5e80/1660038655786/star%20sports%201%20logo_logo.png",
+      "thumbnail": "/images/medias/55fb00a28ead0e79178b5e80/55fb00a28ead0e79178b5e80.jpg",
+      "imageUrl": "/images/medias/55fb00a28ead0e79178b5e80/55fb00a28ead0e79178b5e80.jpg",
+      "views": 35874,
+      "serviceTaxPercentage": 18,
+      "mediaOptions": [
+        {
+          "_id": "59c0b2c98181913e9af07cc5",
+          "name": "Video Ad",
+          "type": "Popular Media",
+          "_template": "599aa82f8ead0e29240e55a0",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://dl.themediaant.com/drive/626128249a1bf2669211830d)"
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#[Telecast Certificate](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1683004442823-Sample%20Telecast%20Certificate.pdf) will be provided within 15 working days of campaign completion",
+              "required": true
+            },
+            {
+              "key": "Documents Required",
+              "value": "#Address Proof, #GST Certificate, #Certificate of Incorporation / Business License, #PAN Card"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video-ad",
+          "variablePricingUnits": [
+            {
+              "name": "Second",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "64251b60b3eda81d3de38681",
+              "min": 10,
+              "max": 90,
+              "step": 5
+            },
+            {
+              "defaultValue": "Mixed Time",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed Time",
+                "Prime Time"
+              ],
+              "difference": [],
+              "_id": "64251b60b3eda81d3de38682"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "STAR Sports 1-Video Advertising-Option 1",
+              "url": "qwjaHbbQ7gA",
+              "type": "video",
+              "_id": "5db1771f7959f3720991d347",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1660038167515/qwjaHbbQ7gA_thumbnail.webp"
+            },
+            {
+              "name": "STAR Sports 1-Video Advertising-Option 2",
+              "url": "bvZrdyWpXIw",
+              "type": "video",
+              "_id": "5db1771f7959f3720991d346",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1660038167466/bvZrdyWpXIw_thumbnail.webp"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time",
+              "type": "string",
+              "value": "2",
+              "_id": "61eea0872e8a2529e861b11e"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Approximate Ad Timings](https://docs.google.com/spreadsheets/d/1ZEmAx2rLAXwVok-oBF4ODO5zo3_tHpqhpq-1elbv2R4/edit#gid=1398269478), [Daily Report](https://docs.google.com/spreadsheets/d/1V1JdogcQWlsDY4FT12pZUze807HdOd1UZNZFXHPdkUU/edit#gid=354188164), [Weekly Report](https://docs.google.com/spreadsheets/d/1z43Y42NZ1uiVxLZic7nsAURpXv31rDaMhY1VDq2HCNQ/edit#gid=354188164)",
+              "_id": "61eea0872e8a2529e861b11f"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61eea0872e8a2529e861b120"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once",
+              "_id": "61eea0872e8a2529e861b121"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "Video",
+              "_id": "61eea0872e8a2529e861b122"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "61eea0872e8a2529e861b123"
+            },
+            {
+              "key": "Ad Type",
+              "type": "string",
+              "value": "Video",
+              "_id": "61eea0872e8a2529e861b124"
+            },
+            {
+              "key": "Documents Required",
+              "type": "tags",
+              "value": [
+                "Address Proof",
+                "GST Certificate",
+                "Certificate of Incorporation / Business License",
+                "PAN Card"
+              ],
+              "_id": "5f083ec40ff9ac7e56dd9f82"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 290.95,
+              "discountedRate": 253,
+              "minimumBilling": 12650
+            }
+          },
+          "lastUpdated": "2021-03-11T09:22:04.825Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393486814/time.png",
+          "description": "Video ads are telecasted during ad breaks. The minimum duration for a video ad is 10 seconds and increases by a factor of 5. Click on \"Add to Bag\" and enter the ad duration in seconds, number of days, frequency per day and the timeband to know the cost of the campaign.",
+          "unit": "Per Second"
+        }
+      ],
+      "attributes": [
+        {
+          "showName": "Monthly Cume Reach",
+          "value": 15997830,
+          "formatted_value": "16M",
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ],
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Prime Time",
+          "value": "18:00 - 24:00",
+          "icon": "ClockOutline"
+        },
+        {
+          "showName": "Metro Share (%)",
+          "value": 10.32,
+          "formatted_value": 10.32,
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Monthly AMA",
+          "value": 313612310,
+          "formatted_value": "313.6M",
+          "icon": "ChartBoxOutline",
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Sports"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "isHD": false,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>Star Sports 1 is one of the leading English sports channel networks. Star Sports 1 has <strong>approx.</strong>\u00a0<strong>342.8B monthly AMA and approx. 17.4M monthly reach.</strong> <strong>Advertising on Star Sports </strong><b>1 </b>will help advertisers to create trust and creditworthiness among the audience.</p><p><strong></strong>Using repeated advertising, <b>Star Sports 1 Advertising</b>\u00a0will help build awareness and recall among potential customers. Star Sports 1 caters to a specific audience and can deliver high impact for big as well as small brands.\u00a0<strong>Place Your Star Sports Ads Now!</strong></p>",
+              "_id": "63917299187de922fa7c7693",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p><strong>STAR Sports 1 Advertising</strong> is one of the most common and effective forms of marketing that offers a large reach during a short span of time. <strong>Television Advertising</strong> has a high impact on viewers and attracts loyal viewers. <strong>TV Advertising </strong>conveys the brand message with sight, sound, and motion, providing brand products or services with instant trustworthiness.</p><p>With <strong>over 313612310 monthly AMA</strong>, <strong>STAR Sports 1 Advertising</strong> will target a wide range of audiences and ensures a boost in visibility.\u00a0<strong>Advertising on TV</strong> is a reliable tool that gives your brand a personality and is effective for businesses that rely on repeated advertising. <strong>Place Your TV Ads Now!</strong></p>",
+              "_id": "63917299187de922fa7c7694",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>STAR Sports 1 Advertisement</strong></h2><p><strong>STAR Sports 1 Advertisement </strong>ensures companies with visibility of their products and services. STAR Sports 1 is a English language 24-hr TV Channel that has garnered a large following among the people. With a massive fan following, <strong>Advertising on TV</strong> will build brand position and nurture proper leads.\u00a0</p><p><strong>STAR Sports 1 Advertisement</strong> significantly raises the chance of targeted marketing among the right audiences and helps boost sales. Airing commercials on TV will help boost awareness and improves brand recognition among potential customers.\u00a0</p><h2><strong>STAR Sports 1 Ads</strong></h2><p><strong>With a reach of 15997830, STAR Sports 1 Ads</strong> will help advertisers ensure maximum visibility for their brand and help bring in new customers and retain old ones. People trust TVs so <strong>advertising in TV</strong> can drive market shares and improve the brand image.\u00a0</p><p><strong>STAR Sports 1 Ads</strong> will showcase various advertising options like pre-roll, mid-roll, and post-roll video <strong>TV ads</strong>. <strong>Television Ads</strong> will help companies establish their brand position and funnel sales using demand generation.\u00a0</p><h2><strong>STAR Sports 1 Advertising Cost</strong></h2><p><strong>Want to Get Television Advertising Cost? STAR Sports 1 Advertisement Cost </strong>may vary depending on the time slot chosen by the brands. Our pricing models for <strong>STAR Sports 1 Advertising Cost</strong> are according to the media options selected by the advertisers.</p><p>Advertisers can choose to play their <strong>STAR Sports 1 Advertisement </strong>during their favourite show as pre-roll, mid-roll, and post-roll video ads. Advertisement in Television is helpful to reach a vast audience.</p><h3><strong>STAR Sports 1 Advertising Rates</strong></h3><p><strong>STAR Sports 1 Advertising Rates </strong>will depend on the media option the client chooses, the total seconds of the ad\u2019s airtime, and the frequency of ads per day. Each television advertising option will include various options for <strong>STAR Sports 1 Advertising </strong>like pre-roll and mid-roll ads and promotional videos.\u00a0</p><p><strong>STAR Sports 1 Advertising Rates </strong>will depend on the media options the advertisers have selected based on their requirements.\u00a0</p><p><a href=\"https://www.themediaant.com/mash\"><strong>Check STAR Sports 1 Advertising Rates offered by The Media Ant</strong></a></p><p><strong>STAR Sports 1 Advertisement Rates</strong> will range according to the timeframe of the video ad, its timeslot, and more. <strong>STAR Sports 1 Advertisement Rates</strong> are available at discounted rates, from which brands and companies can select their timeslot according to their requirements and availability.</p><p>To find the best rates for TV Advertising can be found in the \u201cTop Choice\u201d section on \u201c<strong>Advertising on STAR Sports 1</strong>\u201d page which will include all the <a href=\"https://www.themediaant.com/television\"><strong>television advertising</strong></a> media ad options and their rates which you can choose from according to their requirements.\u00a0</p><p>You can check out discounted <strong>Television Advertisement Rates </strong>on the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>. Companies can pick the ad options most relevant to their needs.</p><h2><strong>Television Advertising Agency</strong></h2><p><strong>Looking to Place Your Ads in TV? </strong><a href=\"https://www.themediaant.com/\"><strong>The Media Ant </strong></a>is <strong>one of India\u2019s leading television advertising agencies</strong> that helps you with advertising and brand recognition needs.\u00a0</p><p>With a presence across top Indian cities like <strong>Bangalore</strong>, <strong>Mumbai</strong>, and <strong>Delhi</strong>, The Media Ant ensures you a one-stop solution for all your television advertising needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <strong>television advertising campaigns</strong> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>TV </strong><strong>Adverts plans</strong> at the best possible rates available and flawless execution of the advertising in television.</p><p>Our <strong>best rates for advertising on TV platforms</strong> are available online on our website. As part of the execution process in <strong>television advertising</strong>, The Media Ant will provide advertisers with broadcast certificates.</p><p>You can contact us through , Phone, or Email for all your <strong>ads in TV</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><h2><strong>STAR Sports 1</strong><strong> Contact Number to Book Ads</strong></h2><p>To book advertisements on Television, brands can turn to The Media Ant, a leading media buying and advertising agency that can help you with the latest market rates for all your TV advertising needs.\u00a0</p><p>The Media Ant will provide you with the <strong>best advertising rates for television advertising</strong> and flawlessly executing your TV campaigns.\u00a0</p><p>You can contact us through , Phone, or Email to place your <strong>ads on TV</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><p><strong>STAR Sports 1 Contact Number </strong>for Booking TV Ads is 080-67415510</p><p>As part of our execution process, advertisers will be provided with timely updates and the broadcast certificate that proves that their advertisement has been broadcasted.\u00a0</p>",
+              "_id": "63917299187de922fa7c7695",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>STAR Sports 1 Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>STAR Sports 1 Advertisement</strong>:</p><h4><strong>Who Should Do STAR Sports 1 Advertising?</strong></h4><p><strong>STAR Sports 1 Advertisement </strong>is done by various companies looking to create a major impact by targeting a large-scale audience.\u00a0</p><ul><ul><li><strong>Home Products:</strong> Home Product Companies like Lizol, Unilever, and more have been doing <strong>advertisements in television</strong> for a long time. Over the years we have seen an <strong>increase</strong> <strong>in ad volumes</strong> for home products, the sector will continue to thrive by<strong> Advertising in television.</strong></li></ul></ul><ul><li><strong><strong>Automobiles: </strong>Companies like Hyundai Motors, Mahindra & Mahindra, and more have been using <strong>advertisement in television </strong>to showcase new products and services they are to provide. Most consumers being exposed to <strong>Ads in tv, </strong>being from <a href=\"https://blog.themediaant.com/understanding-basics-nccs\"><strong>varied NCCS socio-economic backgrounds</strong></a> are an excellent audience to target such brands.</strong></li></ul><ul><li><strong>Consumer Durables</strong>: Recently, consumer durable companies like Bajaj Electricals Ltd, Blue Star Ltd, Whirlpool, and more have had a <strong>6% increase in ad volumes</strong> through <strong>Advertising in TV</strong>.\u00a0</li><li><strong>Women Products</strong>: Companies like Nykaa, and Johnson & Johnson have been doing <strong>STAR Sports 1 Advertisements</strong> for a long time. Recently around 22% of ad volumes were spent only on <strong>TV Advertising</strong>.</li><li><strong>E-commerce:</strong> Companies like Snapdeal, Flipkart, <a href=\"https://www.themediaant.com/digital/amazon-website-advertising\"><strong>Amazon</strong></a>, and more have used <strong>STAR Sports 1 Advertising </strong>slots to market their products and services.</li><li><strong>FMCG</strong>: Companies like Hindustan Lever Ltd, ITC Ltd, Nestle Ltd, Godrej Consumer Products, and more have been some brands that have successfully done <strong>STAR Sports 1 Ads</strong>. With <strong>ad volume growth of over 22%</strong> in 2021, FMCG products have been dominating <a href=\"https://www.themediaant.com/television\"><strong>TV Advertising</strong></a> market in recent years, making <strong>STAR Sports 1 Ads</strong> a good option for them.</li></ul><h4><strong>Why Should I Do STAR Sports 1 Advertisement?</strong></h4><p><strong>STAR Sports 1 Advertising </strong>has strong viewership and a good reputation among its fans, making it a good option for advertisers. <strong>STAR Sports 1 Advertisement </strong>will help companies in building strong relationships with their viewers through innovative advertising and will help bring in new customers.</p><p><strong>STAR Sports 1 Advertising </strong>will also help advertisers in showcasing their products and services in an authentic way.</p><h4><strong>How Does TV Advertising Work?</strong></h4><p>TV Adverts have a large-scale viewership with a loyal audience. The popularity of television advertising is understandable because it can be effective and necessary. Television Advertising has a high impact on viewers and attracts loyal viewers.</p><p>Ads on TV allow for quick responses from customers by following up on advertisements in real-time as they are being aired or streamed live online. Advertising on TV is a reliable tool that gives your brand a personality and is effective for businesses</p><h4><strong>How Much Does TV Advertising Cost?</strong></h4><p>Television Advertisement Rates will range according to the timeframe of the video ad, its timeslot, and more. Advertisement Rates on TV are available at discounted rates, from which brands and companies can select their timeslot according to their requirements and availability.</p><p>To get the best rates for advertisement on TV visit <a href=\"https://www.themediaant.com/\">The Media Ant</a> website.\u00a0</p><h4><strong>How Will Customers Engage With TV Ads?</strong></h4><p>Advertising on TV will convey the brand message with sight, sound, and motion, providing brand products or services with instant trustworthiness. Advertisement on TV will target a wide range of audiences and ensures a boost in visibility for brands or companies looking to sell their product/service.</p><p>Through advertisements in TV, brands will be able to engage the audience and build awareness about the brand as well as build recall.\u00a0</p>",
+              "_id": "63917299187de922fa7c7696",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "63917299187de922fa7c7691"
+        }
+      ],
+      "toolName": "television",
+      "channelNetwork": "Star Network",
+      "categories": [
+        "Sports"
+      ],
+      "relatedLinks": [],
+      "faqs": [
+        {
+          "question": "For the cost mentioned on the site how many times would my ad be shown?",
+          "answer": "<p>Shared rate for Television is per second. Let me explain this through an example.\u00a0</p><p>Rate Star Plus - Rs 2,000 per sec</p><p>Length of your ad - 20 seconds</p><p>So every time your ad gets played, you would need to pay Rs 2000 X 20 = Rs 40,000</p><p><br/></p><p>Now, if you play this ad 10 times it would cost Rs 40,000 X 10 = Rs 400,000</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "subTitle": "Gender Distribution",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 53
+            },
+            {
+              "name": "Female",
+              "value": 47
+            }
+          ]
+        },
+        {
+          "subTitle": "Prime vs Non Prime",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "PT",
+              "value": 68
+            },
+            {
+              "name": "NPT",
+              "value": 32
+            }
+          ]
+        },
+        {
+          "subTitle": "Urban vs Rural",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Urban",
+              "value": 54
+            },
+            {
+              "name": "Rural",
+              "value": 46
+            }
+          ]
+        },
+        {
+          "subTitle": "Age Distribution",
+          "title": "Pan India Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "12 - 15",
+                  "value": 6
+                },
+                {
+                  "name": "16 - 19",
+                  "value": 12
+                },
+                {
+                  "name": "20 - 29",
+                  "value": 18
+                },
+                {
+                  "name": "30 - 39",
+                  "value": 20
+                },
+                {
+                  "name": "40 - 49",
+                  "value": 19
+                },
+                {
+                  "name": "50+",
+                  "value": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "NCCS Data",
+          "title": "Pan India Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 33
+                },
+                {
+                  "name": "Mid",
+                  "value": 36
+                },
+                {
+                  "name": "Low",
+                  "value": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "City Wise Distribution",
+          "title": "Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Mumbai",
+                  "value": 4.26
+                },
+                {
+                  "name": "Bangalore",
+                  "value": 2.43
+                },
+                {
+                  "name": "Delhi",
+                  "value": 1.93
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 0.79
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 0.6
+                },
+                {
+                  "name": "Chennai",
+                  "value": 0.31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "State Wise Distribution",
+          "title": "Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Karnataka",
+                  "value": 13.33
+                },
+                {
+                  "name": "Maharashtra / Goa",
+                  "value": 11.02
+                },
+                {
+                  "name": "Andhra Pradesh / Telangana",
+                  "value": 9.42
+                },
+                {
+                  "name": "West Bengal",
+                  "value": 1.93
+                },
+                {
+                  "name": "Tamil Nadu / Pondicherry",
+                  "value": 0.89
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "content": "<p>The renowned destination for all sports lovers, Star Sports 1 broadcasts all major live sports events from National to International. They are rightfully serving their tagline \u201cbelieve\u201d as viewers believe them for bringing the match from the field into the audience\u2019s house. Advertising with them boosts visibility among its viewers.<br/></p>",
+      "relatedMedias": [
+        {
+          "_id": "569ccce68ead0e21236eb474",
+          "name": "Sony Sports Ten 3 HD",
+          "urlSlug": "sony-sports-ten-3-hd-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/569ccce68ead0e21236eb474/1693896680432/star%20sports%20ten%203%20hd_logo.svg",
+          "toolName": "television"
+        },
+        {
+          "_id": "58089c77f297cb205707c9cf",
+          "urlSlug": "sony-sports-ten-1-tv-advertising",
+          "name": "Sony Sports Ten 1",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58089c77f297cb205707c9cf/1693896536083/star%20sports%20ten1_logo.svg",
+          "toolName": "television"
+        },
+        {
+          "_id": "55fb00a28ead0e79178b5e85",
+          "name": "Sony SIX",
+          "urlSlug": "sony-six-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a28ead0e79178b5e85/1565810040665/55fb00a28ead0e79178b5e85.jpg",
+          "toolName": "television"
+        }
+      ],
+      "title": "Advertising in STAR Sports 1"
+    },
+    "metaTags": {
+      "title": "STAR Sports 1 Advertising Rates | STAR Sports 1 Advertising",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Reach a wider audience with STAR Sports 1 Advertising through The Media Ant. Discover the best rates and book your TV ad campaign today!"
+    }
+  },
+  "__N_SSP": true
+}

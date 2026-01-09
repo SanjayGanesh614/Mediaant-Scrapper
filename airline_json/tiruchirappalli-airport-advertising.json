@@ -1,0 +1,1314 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45ba",
+      "artWorkFormats": [],
+      "categories": [
+        "Airport"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "South India",
+          "state": "Tamil Nadu",
+          "city": "Tiruchirappalli"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Airport - Tiruchirappalli",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "116666",
+        "Airport",
+        "India",
+        "South India",
+        "Tamil Nadu",
+        "Tiruchirappalli",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Outside Area",
+        "Arrival Area",
+        "Departure Area",
+        "Tarmac Coach - Interior",
+        "Luggage Trolley",
+        "Lounge",
+        "trichy",
+        "TrichyAirport",
+        "Thiruchirapalli",
+        "thiru",
+        "Tiru",
+        "Trichi",
+        "50000",
+        "TN",
+        "IN",
+        "28335500",
+        "41",
+        "39171000",
+        "20",
+        "2",
+        "5",
+        "Domestic"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Tiruchirappalli Airport",
+      "urlSlug": "tiruchirappalli-airport-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 182967,
+          "formatted_value": "183K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Domestic Travellers",
+          "value": 70558,
+          "formatted_value": "70.6K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "International Travellers",
+          "value": 112409,
+          "formatted_value": "112.4K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Number of Terminals",
+          "value": 2,
+          "formatted_value": 2
+        },
+        {
+          "showName": "Airport Type",
+          "value": "International"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airport"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5a253a70e489f10b8bd823ef",
+          "name": "Outside Area",
+          "type": "Premium Media",
+          "_template": "5b7aa54bef784323c0a88998",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "outside-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "25 x 10 Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "25 x 10 Ft",
+                "4 x 10 Ft"
+              ],
+              "difference": [],
+              "_id": "5ce52b71dc63a71f3b0a496a"
+            },
+            {
+              "defaultValue": "Drop Off and Pick Up Road",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Drop Off and Pick Up Road",
+                "Near Pay and Park Exit"
+              ],
+              "difference": [],
+              "_id": "5ce52b71dc63a71f3b0a4969"
+            },
+            {
+              "defaultValue": "Road Median ( 6 Units )",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Road Median ( 6 Units )",
+                "Hoarding"
+              ],
+              "difference": [],
+              "_id": "5ce52b71dc63a71f3b0a4968"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Road Median - Drop Off And Pick Up Road - 4 W x 10 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199402/d2cfae2656ea5f687534b60265e351b6.jpg",
+              "type": "image",
+              "_id": "5c8b9f74eb5ec62d60863d87"
+            },
+            {
+              "name": "Hoarding - Drop Off And Pick Up Road - 25 W x 10 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199402/442083a881cf6993da3de136a3706f19.png",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af40"
+            },
+            {
+              "name": "Hoarding - Near Pay And Park Exit - 25 W x 10 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199402/581a83f044f92b75976a3bf4487a60c7.png",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af41"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Mentioned in Advanced Filter"
+              ],
+              "_id": "5eb3f4700880be0ab457b463"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3f4700880be0ab457b464"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative",
+              "_id": "5eb3f4700880be0ab457b465"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photograph",
+              "_id": "5eb3f4700880be0ab457b466"
+            }
+          ],
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 480000,
+              "discountedRate": 410000,
+              "minimumBilling": 410000
+            }
+          },
+          "lastUpdated": "2019-01-02T11:29:02.846Z",
+          "description": "Advertisement can be displayed on Hoarding or Road Medians in the premises of the airport",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5a253a70e489f10b8bd823ec",
+          "name": "Arrival Area",
+          "type": "Popular Media",
+          "_template": "5bea8cbc3e70e779cd04f79d",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "arrival-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "3 x 6 Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "3 x 6 Ft",
+                "8 x 6 Ft",
+                "8 x 4 Ft",
+                "12 x 4 Ft"
+              ],
+              "difference": [],
+              "_id": "5ce52b71dc63a71f3b0a495d"
+            },
+            {
+              "defaultValue": "International Arrival corridor",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "International Arrival corridor",
+                "International Arrival passage enroute Immigration",
+                "At Baggage Hall",
+                "Arrival Corridor",
+                "At Baggage Belts"
+              ],
+              "difference": [],
+              "_id": "5ce52b71dc63a71f3b0a495c"
+            },
+            {
+              "defaultValue": "Standee",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Standee",
+                "Scroller",
+                "Back Lit Panel"
+              ],
+              "difference": [],
+              "_id": "5ce52b71dc63a71f3b0a495b"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Arrival corridor - 3 x 6 ft - Standee",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199402/77a0615a9ddc4ed015621b0cdd49de41.jpg",
+              "type": "image",
+              "_id": "5c8f491afe42c62d92eff660"
+            },
+            {
+              "name": "Arrival passage enroute Immigration - 8 x 6 ft - Back Lit Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199402/edd449431eb9b2def2067b41c24f9574.jpg",
+              "type": "image",
+              "_id": "5c8f4629fe42c62d92eff530"
+            },
+            {
+              "name": "Arrival Area ( Common ) - 8 x 4 ft - Back Lit Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199402/16a457cfd188a67f887d0e7bf58add26.jpg",
+              "type": "image",
+              "_id": "5c8f4629fe42c62d92eff52f"
+            },
+            {
+              "name": "Scroller - At Baggage Belts - 12 W x 4 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199402/8fcd874fdbc81cc36a5d3e85c54fc318.JPG",
+              "type": "image",
+              "_id": "5c2c9f796733f13111d2eeb5"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Mentioned in Advanced Filter"
+              ],
+              "_id": "5eb3f4700880be0ab457b474"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3f4700880be0ab457b475"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative",
+              "_id": "5eb3f4700880be0ab457b476"
+            },
+            {
+              "key": "Filter Possible",
+              "type": "string",
+              "value": "Standee (3 x 6 ft) - 3 Units, \tBack Lit Panel ( 8 x 4 ft ) - 2 Units",
+              "_id": "5eb3f4700880be0ab457b477"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photograph",
+              "_id": "5eb3f4700880be0ab457b478"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 200000,
+              "discountedRate": 170000,
+              "minimumBilling": 170000
+            }
+          },
+          "lastUpdated": "2020-05-11T06:06:47.435Z",
+          "description": "Ad will be displayed on the media options like Back Lit panel, Scroller and Standee at the airport.",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5a253a70e489f10b8bd823df",
+          "name": "Departure Area",
+          "type": "Popular Media",
+          "_template": "5b7a9a80160df0175524db74",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "departure-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "12 x 8 Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "12 x 8 Ft",
+                "12 x 4 Ft",
+                "10 x 5 Ft",
+                "20 x 10 Ft",
+                "15 x 5 Ft",
+                "16 x 8 Ft"
+              ],
+              "difference": [],
+              "_id": "5ce52b71dc63a71f3b0a494a"
+            },
+            {
+              "defaultValue": "Departure Check In Area",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Departure Check In Area",
+                "Enroute Departure SHA First floor",
+                "SHA First floor, Enroute Domestic Boarding Gates",
+                "SHA Ground floor, Near Domestic Boarding Gates",
+                "Departure Main Entrance",
+                "EnrouteSecurity Check, SHA First floor",
+                "Between Boarding Gates 3 & 4, SHA First floor",
+                "SHA First floor"
+              ],
+              "difference": [],
+              "_id": "5ce52b71dc63a71f3b0a4949"
+            },
+            {
+              "defaultValue": "Wall Mount",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Wall Mount",
+                "Drop Down"
+              ],
+              "difference": [],
+              "_id": "5ce52b71dc63a71f3b0a4948"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Wall Mount - SHA Ground floor, Near Domestic Boarding Gates - 10 W x 5 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199402/5bb22c6d547fc4b448a39d89766caa45.png",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af49"
+            },
+            {
+              "name": "Wall Mount - SHA First floor, Enroute Domestic Boarding Gates - 12 W x 8 Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199402/6189a554856d5cd088138129aa200d81.png",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af4a"
+            },
+            {
+              "name": "Wall Mount - SHA Ground floor, Near Domestic Boarding Gates - 10 W x 5 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199402/739963597363636ae9edc3f4e90dc4d9.png",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af4b"
+            },
+            {
+              "name": "Wall Mount - Enroute Departure SHA First floor - 12 W x 4 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199402/b1048db51b8a5ad6c279277c184f50be.png",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af4c"
+            },
+            {
+              "name": "Wall Mount - Departure check in area - 12 W x 8 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199402/1d3a1e1e412acb90db26d52fe1b77f77.png",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af4d"
+            },
+            {
+              "name": "Drop Down - SHA First floor - 16 W x 8 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199402/43fe9e0b648a4d7efe16797d3da81831.JPG",
+              "type": "image",
+              "_id": "5c2c9f796733f13111d2eead"
+            },
+            {
+              "name": "Departure - Between boarding gates 3 & 4, SHA First floor - 20 x 10 ft  - Drop Down",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199403/22292d582f862bc2672bd770ec0c69db.jpg",
+              "type": "image",
+              "_id": "5c8f4629fe42c62d92eff52e"
+            },
+            {
+              "name": "Departure - SHA First Floor-  15 x 5 ft - Drop Down",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199403/4a7cc484de538b944c0f2aac0cffba47.jpg",
+              "type": "image",
+              "_id": "5c8f4629fe42c62d92eff52d"
+            },
+            {
+              "name": "Departure main entrance - 20 x 10 ft  - Drop Down",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199403/fadab1ce4524d27c4986dee0a82bfc9d.jpg",
+              "type": "image",
+              "_id": "5c8f491afe42c62d92eff65f"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions are mentioned at advanced pricing"
+              ],
+              "_id": "5eb3f4700880be0ab457b48b"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3f4700880be0ab457b48c"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative",
+              "_id": "5eb3f4700880be0ab457b48d"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photograph",
+              "_id": "5eb3f4700880be0ab457b48e"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 223529,
+              "discountedRate": 190000,
+              "minimumBilling": 190000
+            }
+          },
+          "lastUpdated": "2020-05-11T06:05:53.651Z",
+          "description": "Ad will be displayed on the Media options like Back Lit Panel or Back Lit Scroller placed at Domestic & International Departures.",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5a5c5d7c0255ef13a35b669b",
+          "name": "Tarmac Coach - Interior",
+          "type": "Other Media",
+          "_template": "5a5c56720255ef13a35b6642",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "tarmac-coach-interior",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Grab Handles and Static Panels",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199403/265f7545b9c54aba3923dab325821a67.PNG",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af4e"
+            },
+            {
+              "name": "Static Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199403/3a39a4438b3070330ac6904e3b446410.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af4f"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions will be given at the time of confirmation",
+                "Printing and Mounting charges - Rs 8,000 extra"
+              ],
+              "_id": "5eb3f4710880be0ab457b49e"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3f4710880be0ab457b49f"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR",
+              "_id": "5eb3f4710880be0ab457b4a0"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photograph of the Ad",
+              "_id": "5eb3f4710880be0ab457b4a1"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 72222,
+              "discountedRate": 65000,
+              "minimumBilling": 65000
+            }
+          },
+          "lastUpdated": "2019-01-02T11:29:39.967Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393083958/bus.png",
+          "description": "Advertisement will be displayed on 25 - 30  grab handles and 8 static panels inside the tarmac coaches.",
+          "unit": "Per Coach Per Month"
+        },
+        {
+          "_id": "5aa8d2225ef0eb320b8f5f81",
+          "name": "Luggage Trolley",
+          "type": "Other Media",
+          "_template": "5ce540afdc63a71f3b0a60b3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "luggage-trolley",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "With Printing",
+              "name": "Printing",
+              "type": "select",
+              "values": [
+                "With Printing"
+              ],
+              "difference": [],
+              "_id": "5ce52b71dc63a71f3b0a4931"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199403/9323425663ea5310b3b048247a8668bf.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af50"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199403/d29b3038e5280343b6cc394c93a7c0f5.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af51"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199403/ca81a503d06e116e591b77b80640de50.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af52"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199403/b449859ea4d1abf6cfdd9060f1cf1058.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af53"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199403/135577383dc096d30dd2abe1a442b97b.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af54"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199403/99b3d07a6fd16ff0c843507d7475be83.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af55"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352805321/2_logo.jpg",
+              "type": "image",
+              "_id": "61f392f52e8a2529e86211c8"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352805324/4_logo.jpg",
+              "type": "image",
+              "_id": "61f392f52e8a2529e86211c9"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352805378/8_logo.jpg",
+              "type": "image",
+              "_id": "61f392f52e8a2529e86211ca"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352805320/9_logo.jpg",
+              "type": "image",
+              "_id": "61f392f52e8a2529e86211cb"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352805370/7_logo.jpg",
+              "type": "image",
+              "_id": "61f392f52e8a2529e86211cc"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352805364/6_logo.jpg",
+              "type": "image",
+              "_id": "61f392f52e8a2529e86211cd"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352805338/1_logo.jpg",
+              "type": "image",
+              "_id": "61f392f52e8a2529e86211ce"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352805353/5_logo.jpg",
+              "type": "image",
+              "_id": "61f392f52e8a2529e86211cf"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352805319/3_logo.jpg",
+              "type": "image",
+              "_id": "61f392f52e8a2529e86211d0"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "[\"On Request\"]"
+              ],
+              "_id": "61fcbc4b10c87e29f90d1b63"
+            },
+            {
+              "key": "Creative Lead Time In Days",
+              "type": "string",
+              "value": "2",
+              "_id": "61fcbc4b10c87e29f90d1b64"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)",
+              "_id": "61fcbc4b10c87e29f90d1b65"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61fcbc4b10c87e29f90d1b66"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Twice",
+              "_id": "61fcbc4b10c87e29f90d1b67"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "CDR/AI/PDF",
+              "_id": "61fcbc4b10c87e29f90d1b68"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit?usp=sharing)",
+              "_id": "61fcbc4b10c87e29f90d1b69"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "All Inclusive",
+              "_id": "61fcbc4b10c87e29f90d1b6a"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 967,
+              "discountedRate": 790,
+              "minimumBilling": 237000
+            }
+          },
+          "lastUpdated": "2019-01-02T11:29:29.949Z",
+          "description": "Ad will be displayed on the trolley.",
+          "unit": "Per Trolley Per Month"
+        },
+        {
+          "_id": "5ca88b8087602723cde94c04",
+          "name": "Lounge",
+          "type": "Premium Media",
+          "_template": "5ca71f9187602723cde91a85",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "lounge",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Golden Chariot",
+              "name": "Lounge Name",
+              "type": "select",
+              "values": [
+                "Golden Chariot"
+              ],
+              "difference": [],
+              "_id": "5ce52b71dc63a71f3b0a4924"
+            },
+            {
+              "defaultValue": "Domestic Terminal",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Domestic Terminal"
+              ],
+              "difference": [],
+              "_id": "5ce52b71dc63a71f3b0a4923"
+            },
+            {
+              "defaultValue": "Digital Vertical Standee",
+              "name": "Media Option",
+              "type": "select",
+              "values": [
+                "Digital Vertical Standee",
+                "Table Top Display",
+                "Mobile/Laptop Charging Station",
+                "LCD with sponsored Content"
+              ],
+              "difference": [],
+              "_id": "5ce52b71dc63a71f3b0a4922"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Digital Vertical Standee",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295424246/911b3b2d3b9a5defcfee3ac612fe38e0.jpg",
+              "type": "image",
+              "_id": "5ca7259c87602723cde91bff"
+            },
+            {
+              "name": "Tabletop Display",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295424246/6c1d1adcc9f2398bd573f939e69d2cec.jpg",
+              "type": "image",
+              "_id": "5ca7259c87602723cde91bfe"
+            },
+            {
+              "name": "Mobile/Laptop Charging Station",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295424247/0d9c94f6c1f3c7fe4cfe13b3eba01753.jpg",
+              "type": "image",
+              "_id": "5ca7259c87602723cde91bfd"
+            },
+            {
+              "name": "LCD with sponsored content",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295424247/8edbba9573dfbf93ae047bd3d65f76e8.jpg",
+              "type": "image",
+              "_id": "5ca7259c87602723cde91bfc"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimension will be given at the time of confirmation"
+              ],
+              "_id": "5eb3f4710880be0ab457b4c2"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3f4710880be0ab457b4c3"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR format or AI file",
+              "_id": "5eb3f4710880be0ab457b4c4"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5eb3f4710880be0ab457b4c5"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 34500,
+              "discountedRate": 30000,
+              "minimumBilling": 30000
+            }
+          },
+          "lastUpdated": "2020-05-11T06:06:02.931Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Ad can be displayed on various media options such as digital vertical standee, tabletop display, LCD with sponsored content, etc. Customized branding can be done as per brand's requirements and the ad rates would vary accordingly.",
+          "unit": "Per Unit Per Month"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45ba/1565806220336/8dc0267d9af2f9b59cbe79ddc74fe1ef.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45ba/55f09bbf8ead0ec50c8b45ba.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45ba/55f09bbf8ead0ec50c8b45ba.jpg",
+      "views": 4850,
+      "serviceTaxPercentage": 18,
+      "note": "The above prices are exclusive of Printing and Mounting charges, if applicable",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>We are a one-stop airport ad agency for all advertising requirements at the Tiruchirappalli Airport. There are multiple agencies with rights to one or more media at the Tiruchirappalli Airport. The Media Ant is a specialist agency in Airport Advertising and works across multiple vendors to ensure a one-stop solution for all your advertising requirements at the Tiruchirappalli airport. The Media Ant provides a data research-backed plan and ensures that you get the best rates for advertising at the Tiruchirappalli airport. In case you need any help with planning, please contact Help@TheMediaAnt.com.<br/></p>",
+              "heading": "How to select the right agency for advertising in Tiruchirappalli Airport",
+              "_id": "5ef1b2c8ea6e162e0faa2647"
+            },
+            {
+              "type": "text",
+              "content": "<p>Following are a few reasons why Tiruchirappalli Airport advertising would work the best for your brand:</p><div><u><b>1. Advertise to a captive audience:\u00a0</b></u>An average air traveler spends about 3 hours following a fixed path for checking-in, security check, and boarding. The majority of this time is spent waiting in a queue. The only engagement for passengers during this time is to watch advertisements</div><div><b><u>2. Advertise to a young, urban audience with high purchasing power: </u></b>About 95% of air travelers in India belong to NCCS A and 70% of the passengers are millennials with high purchasing power. Hence, targeting air travelers in Tiruchirappalli Airport can increase your chances of conversion.</div>",
+              "heading": "Why should You Advertise In Tiruchirappalli Airport?",
+              "_id": "5eb245bdce9e3a728d32ab24"
+            },
+            {
+              "type": "text",
+              "content": "<p>While planning to advertise in the Airport, one should consider the following 2 important factors :</p><div><b><u>i)Strategic Area:</u></b> Whether one should advertise in departure or arrival area should be based on the dwell time of passengers in each location. Normally passengers spend more time in the departure area than arrival, so advertising in the departure area is most preferred by brands.</div><div><b><u>ii) Duration:</u></b> Although most brands prefer to book any media for a minimum duration of 1 month but based on budget 1-week campaign can also be booked. In such cases rate is being calculated on a pro-rata basis.</div>",
+              "heading": "How Does Airport Advertising Works?",
+              "_id": "5eb245bdce9e3a728d32ab25"
+            }
+          ],
+          "heading": "About Advertising In Tiruchirappalli Airport",
+          "modified": true,
+          "_id": "5eafac8d27f2f9494de17737"
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p style=\"font-size: 14px;\">Brands with the following applicable factors should advertise<br/></p><table xmlns=\"http://www.w3.org/1999/xhtml\" cellspacing=\"0\" cellpadding=\"0\" dir=\"ltr\" border=\"1\" style=\"text-align: center;font-size: 10pt;width: 0px;\"><colgroup><col width=\"100\"/><col width=\"242\"/><col width=\"119\"/></colgroup><tbody><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\"><b>No.</b></td><td style=\"text-align: center;vertical-align: bottom;\"><b>Factors</b></td><td style=\"text-align: center;vertical-align: bottom;\"><b>Applicability</b></td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">1</td><td style=\"text-align: center;vertical-align: bottom;\">Long term brand building</td><td style=\"text-align: center;vertical-align: bottom;\">Yes</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">2</td><td style=\"text-align: center;vertical-align: bottom;\">Premium Audience</td><td style=\"text-align: center;vertical-align: bottom;\">Yes</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">3</td><td style=\"text-align: center;vertical-align: bottom;\">Frequent Flyers</td><td style=\"text-align: center;vertical-align: bottom;\">Yes</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">4</td><td style=\"text-align: center;vertical-align: bottom;\">Key Business Decision Makers</td><td style=\"text-align: center;vertical-align: bottom;\">Yes</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">5</td><td style=\"text-align: center;vertical-align: bottom;\">Travel Related Brands</td><td style=\"text-align: center;vertical-align: bottom;\">Yes</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">6</td><td style=\"text-align: center;vertical-align: bottom;\">Luxury Product Launch</td><td style=\"text-align: center;vertical-align: bottom;\">Yes</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">7</td><td style=\"text-align: center;vertical-align: bottom;\">National Reach</td><td style=\"text-align: center;vertical-align: bottom;\">No</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">8</td><td style=\"text-align: center;vertical-align: bottom;\">City Reach</td><td style=\"text-align: center;vertical-align: bottom;\">No</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">9</td><td style=\"text-align: center;vertical-align: bottom;\">Hyperlocal Reach</td><td style=\"text-align: center;vertical-align: bottom;\">No</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">10</td><td style=\"text-align: center;vertical-align: bottom;\">Short Term Performance</td><td style=\"text-align: center;vertical-align: bottom;\">No</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">11</td><td style=\"text-align: center;vertical-align: bottom;\">Low budget</td><td style=\"text-align: center;vertical-align: bottom;\">No</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">12</td><td style=\"text-align: center;vertical-align: bottom;\">Frequency</td><td style=\"text-align: center;vertical-align: bottom;\">No</td></tr></tbody></table>",
+              "heading": "Who Should Advertise?",
+              "_id": "5eb24858ce9e3a728d32aed1"
+            },
+            {
+              "type": "table",
+              "content": [
+                [
+                  "Brand Name",
+                  "Category"
+                ],
+                [
+                  "Telangana Tourism",
+                  "Tourism"
+                ],
+                [
+                  "LIC",
+                  "Finance"
+                ],
+                [
+                  "Amazon",
+                  "E-Commerce"
+                ],
+                [
+                  "Daikin",
+                  "Consumer Electronics"
+                ],
+                [
+                  "Indigo",
+                  "Airlines"
+                ]
+              ],
+              "heading": "Past Advertisers",
+              "_id": "5eb24858ce9e3a728d32aed2"
+            }
+          ],
+          "heading": "Features Of  Tiruchirappalli  Airport",
+          "modified": true,
+          "_id": "5eafb27327f2f9494de1790c"
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>Total Annual Passengers Traffic in the Year 2018-2019- 1.4 million (Source: www.aai.aero)</p>",
+              "heading": "Reach",
+              "_id": "5eb2483fce9e3a728d32ae6f"
+            }
+          ],
+          "heading": "Facts And Figures Of Tiruchirappalli Airport",
+          "modified": true,
+          "_id": "5eafb374a4f66d495dfbfbb9"
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p><b><u>Step 1:Planning and Availability Check :</u></b>Select the location, media option, number of units, duration and send the details to help@themediaant.com with the start date. We will check and confirm availability within 6 working hours.</p><div><b><u>Step 2 : Artwork and Payment: </u></b>Once availability is confirmed then we will share Proforma Invoice with final payable details. The brand needs to submit the artwork and also need to make the payment in advance.</div><div><b><u><br/></u></b></div><div><b><u>Step 3: Execution: </u></b>We will share jpeg of the artwork for approval and based on approval we will proceed with printing and mounting. Once mounting is done then start and end dated images will be shared with a newspaper.</div>",
+              "heading": "Execution Process Flow",
+              "_id": "5eb247f18b9541729ba37eed"
+            },
+            {
+              "type": "text",
+              "content": "<p>Click <a href=\"https://drive.google.com/file/d/1R10UnFJHBzOqgbyv-lcm8ACmaC07Wh7J/view?usp=sharing\" target=\"_blank\">here</a> to <a href=\"https://drive.google.com/file/d/1R10UnFJHBzOqgbyv-lcm8ACmaC07Wh7J/view?usp=sharing\" target=\"_blank\">view</a> the images of past executions.</p>",
+              "heading": "Images/Videos Of Past Execution",
+              "_id": "5eb247f18b9541729ba37eee"
+            }
+          ],
+          "heading": "Execution Details Related To Advertising In Tiruchirappalli Airport",
+          "modified": true,
+          "_id": "5eafb3e1a4f66d495dfbfbba"
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>Following are popular  Tiruchirappalli  airport advertising options:</p><ul><li><b><u>Departure Area Advertising</u></b>: Ad will be displayed on the Media options such as Standee, Back Lit Scroller or Signage placed at the Departure Area.</li><li><b><u>Arrival Area Advertising</u></b>: Ad will be displayed on the Media options such as Standee, Back Lit Scroller or Signage placed at the Arrival Area.</li><li><b><u>Lounge Advertising:</u></b> Ad can be displayed on various media options like digital vertical standee, tabletop display, LCD with sponsored content, mobile/laptop charging station, etc. inside airport lounges.</li><li><b><u>Luggage Trolley Advertising:</u></b> Ads would be pasted on the luggage trolley.</li></ul>",
+              "heading": "",
+              "_id": "5eb397988b9541729ba393a1"
+            }
+          ],
+          "heading": "Top Tiruchirappalli Airport Advertising Options",
+          "modified": true,
+          "_id": "5eb13365bd06986376e78704"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/airport-tiruchirapalli-advertising/media-kit-Trichy%20Airport.pdf",
+      "toolName": "airport",
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Tiruchirappalli",
+              "short_name": "Tiruchirappalli",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Tiruchirappalli",
+              "short_name": "Tiruchirappalli",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Tamil Nadu",
+              "short_name": "TN",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "Tiruchirappalli, Tamil Nadu, India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 10.8953451,
+                "lng": 78.76229529999999
+              },
+              "southwest": {
+                "lat": 10.7363442,
+                "lng": 78.6157607
+              }
+            },
+            "location": {
+              "lat": 10.7904833,
+              "lng": 78.7046725
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 10.8953451,
+                "lng": 78.76229529999999
+              },
+              "southwest": {
+                "lat": 10.7363442,
+                "lng": 78.6157607
+              }
+            }
+          },
+          "place_id": "ChIJrc2u8g_1qjsRpq677Tss4G0",
+          "types": [
+            "locality",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in_tn_tiruchirappalli",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.7046725,
+              10.7904833
+            ]
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "demographics": [
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Salaried Professional",
+                  "value": 53
+                },
+                {
+                  "name": "Labour/Manual Worker",
+                  "value": 13
+                },
+                {
+                  "name": "Self-Employed Professional",
+                  "value": 10
+                },
+                {
+                  "name": "Businessman/Industrialist",
+                  "value": 9
+                },
+                {
+                  "name": "Student",
+                  "value": 5
+                },
+                {
+                  "name": "Housewife",
+                  "value": 4
+                },
+                {
+                  "name": "Others",
+                  "value": 8
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Occupation Classification"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Leisure",
+                  "value": 39
+                },
+                {
+                  "name": "Business",
+                  "value": 29
+                },
+                {
+                  "name": "Both",
+                  "value": 32
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Travel Purpose"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Smart Phone",
+                  "value": 79
+                },
+                {
+                  "name": "Purchase Online",
+                  "value": 79
+                },
+                {
+                  "name": "OTT platform",
+                  "value": 71
+                },
+                {
+                  "name": "Business Hotels",
+                  "value": 58
+                },
+                {
+                  "name": "Buy Jewellery Ornaments",
+                  "value": 46
+                },
+                {
+                  "name": "Own 4 Wheelers",
+                  "value": 46
+                },
+                {
+                  "name": "Insurance Policies",
+                  "value": 33
+                },
+                {
+                  "name": "Invest in Mutual Funds",
+                  "value": 25
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Life Style"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "Tiruchirappalli",
+      "locality": "",
+      "city": "Tiruchirappalli",
+      "content": "<p>The rate for advertising in Tiruchirappalli Airport is available in the Media Option and Pricing tab of this page. Pricing for different advertising options at Tiruchirappalli airport can be found there. Do note that the ad cost at Tiruchirappalli airport is updated periodically and one should check for the latest price before planning the campaign. <br/></p>",
+      "relatedMedias": [],
+      "title": "Advertising in Tiruchirappalli Airport",
+      "description": "<p>When it comes to getting people to see your product, service or promotion, there\u2019s no better place to advertise than  Airport. With thousands of flights, thousands of employees passing through  Airport terminals, your message is sure to make an impression. With airline travel remaining remarkably consistent throughout the year, passengers are a captive audience as they have to pass through significant holding areas of the airport such as ticketing, security and baggage claim. \u00a0With all passengers following common paths through the terminal, this allows you to target your preferred audience.</p>                            <p> Airport is a haven of style and taste. A place to relax. This is a chance to reach an exclusive audience of premium travellers in a relaxed and receptive mood. Regardless of trip purpose, over 80% of all passengers spend up to 30 minutes in each: ticketing, security and baggage claim. About 90% of all travelers arrive to the airport 1+ hours prior to departure.</p>                            <p>Airport advertising in  delivers your message to business and leisure travelers. Whether you\u2019re trying to raise awareness about your brand, product or service, or encourage point-of-sale, Airport ads are the way to go. Choose from a variety of traditional and experiential displays and locations that are best suited for your campaign.</p>                            <p>There is also a wide variety of innovative advertising opportunities aimed at helping you deliver your marketing objectives. We work with you to design a range of fully integrated campaigns, from the subtlest brochures to interactive digital posters and bespoke experiential opportunities.</p><p></p><h3>Advantages of Tiruchirappalli Airport Advertising:</h3><ol>            <li>Targeted reach to corporate professionals, decision makers and household bread winners</li><li>Direct Access to SEC A-B consumers </li><li>Target age group of 25 - 55 years</li><li>High dwell time and uncluttered environment ( According to AC Neilsen Survey, atleast 73% passengers view Airport advertisements ) </li><li>Scope for innovating marketing activities</li></ol><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Tiruchirappalli Airport  Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Tiruchirappalli Airport Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best  Advertising Agency in ."
+    }
+  },
+  "__N_SSP": true
+}

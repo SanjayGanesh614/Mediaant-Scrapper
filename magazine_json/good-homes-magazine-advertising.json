@@ -1,0 +1,849 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55b7dcea8ead0e4b288b4592",
+      "artWorkFormats": [
+        "PDF",
+        "TIFF",
+        "AI",
+        "PSD"
+      ],
+      "categories": [
+        "Interior Design And Architecture"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "All India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Interior Design and Architecture",
+        "Adult",
+        "B2C",
+        "GoodHomes",
+        "magazine",
+        "magazines",
+        "rate",
+        "price",
+        "cost",
+        "English",
+        "Monthly",
+        "Rs. 100",
+        "India",
+        "All India",
+        "full page",
+        "half page",
+        "inside front cover",
+        "inside back cover",
+        "back cover",
+        "double spread",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Good Homes",
+        "BBC Good Homes",
+        "Full Page",
+        "Cover Page",
+        "Double Spread",
+        "0",
+        "110001",
+        "IN",
+        410,
+        410
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7dcea8ead0e4b288b4592/1565801169837/4e3e5689bbe2bdf2df161eff1d0ec1b1.png",
+      "thumbnail": "/images/medias/55b7dcea8ead0e4b288b4592/55b7dcea8ead0e4b288b4592_thumbnail.jpg",
+      "imageUrl": "/images/medias/55b7dcea8ead0e4b288b4592/55b7dcea8ead0e4b288b4592_main.jpg",
+      "views": 11126,
+      "name": "Good Homes",
+      "urlSlug": "good-homes-magazine-advertising",
+      "attributes": [
+        {
+          "showName": "Circulation",
+          "value": 120000,
+          "formatted_value": "120K",
+          "icon": "AccountGroupOutline"
+        },
+        {
+          "showName": "Frequency",
+          "value": "Monthly",
+          "icon": "CalendarClock"
+        },
+        {
+          "showName": "Language",
+          "value": "English",
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Cover Price",
+          "value": 100,
+          "formatted_value": 100
+        },
+        {
+          "showName": "Readership",
+          "value": 360000,
+          "formatted_value": "360K"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Interior Design And Architecture"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "digital": "Yes",
+      "timeline": {
+        "onShelfDate": "1st of every month",
+        "bookingDeadline": "14th of the previous month",
+        "artWorkSubmission": "17th of the previous month"
+      },
+      "uniqueId": 410,
+      "mediaOptions": [
+        {
+          "_id": "59a6bab1361a9e74f99f27b1",
+          "name": "Full Page",
+          "type": "Popular Media",
+          "_template": "5989506c8ead0ed1148b4568",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "full-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Regular"
+              ],
+              "_id": "5dd37de2882c753d2dcc6741",
+              "type": "select",
+              "name": "Position/Ad Type",
+              "difference": [],
+              "defaultValue": "Regular"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Full Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393486861/Full-Page.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260984"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5e70989c0a05a91dab4f57bf",
+              "key": "Dimension",
+              "value": [
+                "Bleed - 22.8 x 28.4",
+                "Non Bleed - 21 x 26.6"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5e70989c0a05a91dab4f57c0",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5e70989c0a05a91dab4f57c1",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 80000,
+              "cardRate": 200000,
+              "minimumBilling": 80000
+            }
+          },
+          "lastUpdated": "2021-03-25T14:13:07.883Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/magazine/1566393486860/fullPage.png",
+          "description": "Full Page covers the entire page of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Bleed - 22.8 x 28.4,Non Bleed - 21 x 26.6"
+        },
+        {
+          "_id": "59a6bab1361a9e74f99f27b0",
+          "name": "Cover Page",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4567",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "cover-page",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Back Cover",
+                "Inside Back Cover"
+              ],
+              "_id": "5dd37de2882c753d2dcc673c",
+              "type": "select",
+              "name": "Position",
+              "difference": [],
+              "defaultValue": "Back Cover"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Cover Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393483965/eb1e7e1b45faf0b5a6b60623799eea67.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed260983"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5e70989c0a05a91dab4f57cd",
+              "key": "Dimension",
+              "value": [
+                "Back Cover - Bleed - 22.8 x 28.4",
+                "Back Cover - Non Bleed - 21 x 26.6",
+                "Inside Back Cover - Bleed - 22.8 x 28.4",
+                "Inside Back Cover - Non Bleed - 21 x 26.6",
+                "Inside Front Cover - Bleed - 22.8 x 28.4",
+                "Inside Front Cover - Non Bleed - 21 x 26.6"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5e70989c0a05a91dab4f57ce",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5e70989c0a05a91dab4f57cf",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 140000,
+              "cardRate": 350000,
+              "minimumBilling": 140000
+            }
+          },
+          "lastUpdated": "2021-03-25T14:14:42.820Z",
+          "description": "Ad is placed on the Inside Front Cover on the left hand side, Inside Back Cover on the right hand side and Back Cover of the Magazine.",
+          "unit": "Per Insert",
+          "dimension": "Back Cover - Bleed - 22.8 x 28.4,Back Cover - Non Bleed - 21 x 26.6,Inside Back Cover - Bleed - 22.8 x 28.4,Inside Back Cover - Non Bleed - 21 x 26.6,Inside Front Cover - Bleed - 22.8 x 28.4,Inside Front Cover - Non Bleed - 21 x 26.6"
+        },
+        {
+          "_id": "59a6bab1361a9e74f99f27af",
+          "name": "Double Spread",
+          "type": "Premium Media",
+          "_template": "5989506c8ead0ed1148b4569",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Soft Copies will be provided within 2-3 working days after the campaign goes live. # Magazine hard Copies will be provided within 7 - 10 working days of campaign completion, copies limited to 3 units only.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 7,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "double-spread",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Regular"
+              ],
+              "_id": "5dd37de2882c753d2dcc6731",
+              "type": "select",
+              "name": "Position",
+              "difference": [],
+              "defaultValue": "Regular"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "5ba0dd89832c8335ed260985",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393480995/eec7a373a6b03d9fd45f8727589461eb.jpg",
+              "type": "image",
+              "name": "Double Spread"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "5e70989c0a05a91dab4f57d5",
+              "key": "Dimension",
+              "value": [
+                "Regular - Bleed - 45 x 28.4",
+                "Regular - Non Bleed - 43.1 x 26.5",
+                "Center Page - Bleed - 45 x 28.4",
+                "Center Page - Non Bleed - 43.1 x 26.5"
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "5e70989c0a05a91dab4f57d6",
+              "key": "Creative Resolution",
+              "type": "string",
+              "value": "300 Dpi"
+            },
+            {
+              "_id": "5e70989c0a05a91dab4f57d7",
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 190000,
+              "cardRate": 475000,
+              "minimumBilling": 190000
+            }
+          },
+          "lastUpdated": "2021-03-25T14:18:31.655Z",
+          "description": "A Double Spread Ad spreads on two pages of the magazine. A Central Double Spread Ad is placed in the two middle pages of the magazine.",
+          "unit": "Per Insert",
+          "dimension": "Regular - Bleed - 45 x 28.4,Regular - Non Bleed - 43.1 x 26.5,Center Page - Bleed - 45 x 28.4,Center Page - Non Bleed - 43.1 x 26.5"
+        }
+      ],
+      "about": "Good Homes Magazine advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to 360000 readers. Place your ad in the hands of the most valuable audience of Good Homes. With the circulation of over 120000 Good Homes Magazine offers a unique opportunity to advertise to its most frequent and valuable customers. As Good Homes Magazine carries limited advertisements, it ensures high visibility to all readers. Good Homes is a Monthly Magazine in the Interior Design And Architecture Segment. Good Homes advertising is utilized by a variety of brands to reach out to their target audience. Book Good Homes Magazine ads online today. You can explore Good Homes advertising rates, different types of media options and advertising costs in Media Options and Pricing tab.",
+      "sections": [
+        {
+          "_id": "5dd37de2882c753d2dcc6752",
+          "contents": [
+            {
+              "_id": "5dd37de2882c753d2dcc6755",
+              "heading": "Readership Profile",
+              "content": "<ul><li>The upwardly-mobile contemporary Indian woman.</li><li>Age group: 25 to 55 years</li><li>Sec: Sec A+</li><li>Stylish, appreciates good design, ambitious,&#160;<span>out going, well-travelled, family oriented.</span></li></ul>",
+              "type": "text"
+            },
+            {
+              "_id": "5dd37de2882c753d2dcc6754",
+              "heading": "Editorial Calendar",
+              "content": [
+                [
+                  "Issue Month",
+                  "Issue Topic",
+                  "On Stand Date"
+                ],
+                [
+                  "January 2018",
+                  "The Brand New Season",
+                  "1st of January"
+                ],
+                [
+                  "February 2018",
+                  "The Smart Living Issue",
+                  "1st of February"
+                ],
+                [
+                  "March 2018",
+                  "All About Kitchens",
+                  "1st of March"
+                ],
+                [
+                  "April 2018",
+                  "Bathroom Special",
+                  "1st of April"
+                ],
+                [
+                  "May 2018",
+                  "Children Special",
+                  "1st of May"
+                ],
+                [
+                  "June 2018",
+                  "The Refurbishing Special",
+                  "1st of June"
+                ],
+                [
+                  "July 2018",
+                  "Our Smart, Small Spaces Special",
+                  "1st of July"
+                ],
+                [
+                  "August 2018",
+                  "Colour & Flooring Special",
+                  "1st of August"
+                ],
+                [
+                  "September 2018",
+                  "Pre-Diwali Special",
+                  "1st of September"
+                ],
+                [
+                  "October 2018",
+                  "Diwali Special",
+                  "1st of October"
+                ],
+                [
+                  "November 2018",
+                  "Festive Special",
+                  "1st of November"
+                ],
+                [
+                  "December 2018",
+                  "Anniversary Special",
+                  "1st of December"
+                ]
+              ],
+              "type": "table"
+            },
+            {
+              "_id": "5dd37de2882c753d2dcc6753",
+              "type": "text",
+              "content": "<p>Good Homes Magazine largely covers the below mentioned sections in each edition:</p><ul><li>\u200bShopping & Trends\u00a0<br/></li><li>Style\u00a0</li><li>People\u00a0</li><li>Homes</li><li>Mood board of the month</li><li>Get the look</li><li>Hot right now</li><li>Piece of the Month</li><li>Cutting Edge</li><li>Online Market\u00a0</li></ul><p>These are indicative and are subjected to change.</p><p><br/></p>",
+              "heading": "Sections in Good Homes Magazine"
+            }
+          ],
+          "heading": "Facts and Figures of Good Homes Magazine"
+        },
+        {
+          "_id": "5dd37de2882c753d2dcc674d",
+          "contents": [
+            {
+              "_id": "5dd37de2882c753d2dcc6751",
+              "heading": "Steps in Execution",
+              "content": "<p><b>&#160;Step 1:</b> Select Variables: Media Option, Ad Position, Number of Insertions and Magazine Issue Dates.&#160;</p><p>In case you need any help with planning, please write to <b>help@TheMediaAnt.com</b></p>",
+              "type": "text"
+            },
+            {
+              "_id": "5dd37de2882c753d2dcc6750",
+              "content": [
+                [
+                  "Variables",
+                  "Sample Variable Selections"
+                ],
+                [
+                  "Media Option",
+                  "Full Page/ Back Cover/ Gatefold"
+                ],
+                [
+                  "Ad Position",
+                  "Regular/ Premium/ Innovative"
+                ],
+                [
+                  "Number of Insertions",
+                  "1/ 3/ 7"
+                ],
+                [
+                  "Magazine Issue Dates",
+                  "January/ February/ May"
+                ]
+              ],
+              "type": "table",
+              "heading": ""
+            },
+            {
+              "_id": "5dd37de2882c753d2dcc674f",
+              "content": "<p><b>Step 2: </b>Email the filled table to <b>help@TheMediaAnt.com</b> or <b>Create Package</b> online at <b>The Media Ant.</b></p><p><b>Step 3: </b>We will check the ad space availability and prevailing discount at the time of booking.</p><p><b>Step 4:</b> Upon confirmation of availability from our end, you need to submit the artwork and make the payment.</p>",
+              "type": "text",
+              "heading": ""
+            },
+            {
+              "_id": "5dd37de2882c753d2dcc674e",
+              "heading": "Proof of Execution",
+              "content": "<p></p><p>Post release of your ad in Good Homes Magazine, TheMediaAnt would deliver a hard copy of the magazine to the address shared during booking. In addition, a picture of the ad in Good Homes magazine's respective edition to be shared via email.</p>",
+              "type": "text"
+            }
+          ],
+          "heading": "Execution Process"
+        },
+        {
+          "_id": "5dd37de2882c753d2dcc674b",
+          "heading": "Similar Media",
+          "contents": [
+            {
+              "_id": "5dd37de2882c753d2dcc674c",
+              "type": "text",
+              "content": "<p>In addition to Good Homes magazine advertising, one can explore more similar options and they are provided below.</p><div>1. Similar Magazines in Interior Design and Architecture Category<ul><li><a href=\"https://tma-live.s3.ap-south-1.amazonaws.com/sections/1573728657669/society-interiors-magazine-advertising\" target=\"_blank\">Society Interiors</a></li><li><a href=\"https://www.themediaant.com/magazine/good-housekeeping-magazine-advertising\" target=\"_blank\">Good Housekeeping</a></li><li><a href=\"https://www.themediaant.com/magazine/better-interiors-magazine-advertising\" target=\"_blank\">Better Interiors</a></li></ul><p><br/></p></div>",
+              "heading": "Other options in Interior Design and Architecture Category"
+            }
+          ],
+          "modified": true
+        },
+        {
+          "_id": "5dd37de2882c753d2dcc6748",
+          "heading": "FAQs",
+          "contents": [
+            {
+              "_id": "5dd37de2882c753d2dcc674a",
+              "type": "text",
+              "content": "<p>Once the advertisement is printed in Good Homes Magazine, copies of Good Homes Magazine are sent to the client within one working week.<br/></p>",
+              "heading": "How do I know my ad has been placed?"
+            },
+            {
+              "_id": "5dd37de2882c753d2dcc6749",
+              "type": "text",
+              "content": "<p>With in 10-12 days of publishing Good Homes Magazine you will likely to get the Hard Copy.<br/></p>",
+              "heading": "When do I get the Hard copy of Good Homes Magazine?"
+            }
+          ]
+        }
+      ],
+      "serviceTaxPercentage": 5,
+      "toolName": "magazine",
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "I have just placed my first ad in a magazine. Anything that I should be aware of?",
+          "answer": "<ol><li>There is\u00a0 a delay of upto 7 days in printing of the ad and magazines hitting the shelf</li><li>You will receive hard copy of the magazine with ad within 15 days of the publication. Magazine come to us first and then we courier it to you.\u00a0</li></ol>"
+        },
+        {
+          "question": "What is the difference between Bleed and Non Bleed ad?",
+          "answer": "<p>Bleed is an ad type where content is beyond the area which will get trimmed while binding the magazine.\u00a0 Non Bleed ad is one where all content is within the safe area.\u00a0</p><p><br/></p><p><img src=\"https://tma-live.s3.ap-south-1.amazonaws.com/users/56101493c0ed7a5c1875c2e0/Sat%20Jan%2011%202020%2004%3A57%3A29%20GMT%2B0000%20%28UTC%29Tue%20Oct%2030%202018%2018_31_13%20GMT%2B0530%20%28IST%29Difference%20between%20bleed%20and%20non%20bleed%20ad.jpg\"/><br/></p>"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/good-homes-magazine-advertising/media-kit-GoodHomes%20Media%20Kit%202019%20%282%29-converted.pdf",
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Interior Design And Architecture",
+      "content": "<p></p><p>To view Good Homes magazine online, please click on the link provided below: </p><p><a href=\"https://tma-live.s3.ap-south-1.amazonaws.com/sections/1565872981961/GoodHomes_India__January_2018.pdf\" target=\"_blank\">Link to Good Homes Magazine E-Copy</a></p>",
+      "relatedMedias": [
+        {
+          "_id": "55b7d81e8ead0e48288b464d",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7d81e8ead0e48288b464d/1565801169843/3d663ad412d39a50320474e41aa208e9.JPG",
+          "name": "Architect and Interiors India",
+          "urlSlug": "architect-and-interiors-india-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "55b7e1078ead0e48288b4767",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55b7e1078ead0e48288b4767/1669629104203/elle%20decor%20logo_logo.png",
+          "name": "Elle Decor",
+          "urlSlug": "elle-decor-magazine-advertising",
+          "toolName": "magazine"
+        },
+        {
+          "_id": "5731aa233fae3fba6a9187e7",
+          "urlSlug": "architectural-digest-magazine-advertising",
+          "name": "Architectural Digest",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5731aa233fae3fba6a9187e7/1565810948724/76e45db14750ccb98b6474188fd53e1d.jpg",
+          "toolName": "magazine"
+        }
+      ],
+      "title": "Advertising in Good Homes Magazine",
+      "description": "<h3>Why Advertise In Good Homes Magazine? </h3><p>Good Homes Magazine advertising provides a unique opportunity for brand owners. The Magazine itself is produced by quality publisher and is utilized by many prestigious, high-end brands to support their advertising campaigns. Good Homes Magazine advertising is a proven method to target decision-makers and opinion leaders with a high-income. Good Homes advertising offers multiple opportunities to target a captive audience in an uncluttered environment with inspiring advice, insights and host of fascinating features. Reach out to the decision makers and professionals across India by placing ads.</p><h3>Effectiveness Of Good Homes Magazine Advertising</h3><h4><b>Message Impact</b></h4><p>Full-page Good Homes Print Magazine ads rich with color and visual imagery can attract attention and enhance the visual presentation of your products. Magazines commonly use glossy finish and allow for full-color spreads. You can use bleed images or color backgrounds -- meaning have them extend all the way to the page edges, without a border -- to present a product image that really stands out.</p><h4><b>Audience Interest</b></h4><p>A major factor of Good Homes Magazine advertising effectiveness relative to many other media is the interest of the audience. Readers typically have strong interest in the theme or topic of Good Homes Magazine. Finding this close link between readers and your brand is critical to effectiveness.</p><h4><b>Repeated Exposure</b></h4><p>Also contributing to the effectiveness of Good Homes Magazine ads is the potential for ongoing, repeated exposure. Homeowners and businesses commonly have Magazine racks or other spaces where they keep Good Homes for other readers or repeat use. This gives you the potential to reach a large number of people with one copy and the same reader multiple times. Plus, since Good Homes Magazine are a static medium, readers can analyze or look at your message indefinitely.</p><p><h3>Ways In Which Good Homes Magazine Deliver Engagement</h3><ul><li> The strong positive brand values of the Good Homes Magazine can transfer onto the advertisements.</li><li>Because advertisements are relevant and valued, ad clutter is not a problem in Good Homes Magazine.</li><li>Readers take action as a result of seeing advertising in Good Homes Magazine.</li><li>Targeting with precision and without wastage is a key strength of Good Homes Magazine.</li><li>Creative formats such as gatefolds, textures, special papers, samples, sponsorship, advertisement features (\u2018advertorials\u2019), and so on can create additional impact and interaction.</li><li>Advertising in Good Homes Magazine is a great, cost-effective way to reach an exclusive group of affluent and highly educated managers, owners, professionals and executives.</li></p><h3>Tips For Good Homes Magazine Branding</h3><p><ul><li>Booking the ad space earlier helps with an optimum placement.</li><li>Good Homes Magazine is a product catalog and maintains a premium image. They have the right to reject creatives that don't abide by their aesthetic guidelines.</li></ul></p><p><h3>How The Media Ant Can Help You</h3>The Media Ant is uniquely positioned to help you grow your business with highly effective, targeted print media buying. We as an advertising agency provide advertisers with the opportunity to target key professionals. Magazine advertising can be an expensive business, and that's why we take time to study you and your market to ensure that your budget is well spent. We guarantee you the best rates for Magazine advertising.</p></p>"
+    },
+    "metaTags": {
+      "title": "Good Homes Magazine Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "keyWords": [
+        "Magazines advertising rates",
+        "Magazines ad rates,  Magazines media kit",
+        "Magazines card rates",
+        "Magazines advertisement details",
+        "Magazines pricing details",
+        "how to advertise in  Magazines in India",
+        "Magazines media rates",
+        "Magazines advertising manager",
+        "Magazines contact details",
+        "Magazines advertising contact",
+        "Magazines media contact",
+        "back cover",
+        "double spread",
+        "full page",
+        "inside back cover",
+        "inside front cover",
+        "circulation",
+        "frequency",
+        "readership",
+        "bleed",
+        "non bleed",
+        "cost of advertising in magazines",
+        "magazine rate card, ad magazine india"
+      ],
+      "description": "Good Homes Magazine Advertising is a proven way to increase your product's brand awareness. Find the Magazine Rate that fit your budget in just few clicks. Discover from the Best Good Homes Magazine Advertising Agency."
+    }
+  },
+  "__N_SSP": true
+}

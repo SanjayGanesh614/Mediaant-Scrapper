@@ -1,0 +1,1212 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45b7",
+      "artWorkFormats": [],
+      "categories": [
+        "Airport"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "South India",
+          "state": "Kerala",
+          "city": "Kozhikode"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "inflight",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "advertise",
+        "advertising",
+        "advertisement",
+        "airport - calicut",
+        "kozhikode",
+        "kerala",
+        "back lit totem 1 - departure lounge",
+        "back lit totem 2 - checkin area",
+        "back lit totem 3 - baggage claim area",
+        "back lit bill board - arrival lounge",
+        "luggage trolley",
+        "Airport - Calicut",
+        "215312",
+        "Yes",
+        "India",
+        "Kerala",
+        "Kozhikode",
+        "Back Lit Totem 1 - Departure Lounge",
+        "Back Lit Totem 2 - Checkin Area",
+        "Back Lit Totem 3 - Baggage Claim Area",
+        "Back Lit Bill Board - Arrival Lounge",
+        "Luggage Trolley",
+        "Back Lit Totem - 3 x 15 ft",
+        "Back Lit Totem, Checkin Area - 3 x 12 ft",
+        "Back Lit Totem - 3 x 12 ft",
+        "Back Lit Totem - 4 x 12 ft",
+        "Back Lit Bill Board - 12 x 4 ft",
+        "Luggage Trolley - 2 x 1 ft",
+        "212,362",
+        "1,385",
+        "Internal Branding",
+        "Back Lit Bill Board - 12 X 4 Ft",
+        "Luggage Trolley - 2 X 1 Ft",
+        "Back Lit Totem - 4 X 12 Ft",
+        "Back Lit Totem - 3 X 12 Ft",
+        "Back Lit Totem - 3 X 15 Ft",
+        "Tarmac Coach - Interior",
+        "Back Lit Totem",
+        "Back Lit Bill Board",
+        "South India",
+        "Lounge",
+        "calicut",
+        "calicutairport",
+        "kozhikodeairport",
+        "kozhi",
+        "airportsinkerala",
+        "cali",
+        "269159",
+        "KL",
+        "IN",
+        "93562500",
+        "21",
+        "31001000",
+        "156124000",
+        "23",
+        "2",
+        "5",
+        "Kozhikode Airport",
+        "Malappuram",
+        "Malappuram",
+        "Karipur",
+        "Karipur",
+        "Malappuram",
+        "Malappuram",
+        "673647",
+        "673647",
+        "Digital Screen",
+        "Lightbox",
+        "Static Panel"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Calicut Airport",
+      "urlSlug": "calicut-airport-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 333603,
+          "formatted_value": "333.6K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Domestic Travellers",
+          "value": 82376,
+          "formatted_value": "82.4K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "International Travellers",
+          "value": 251227,
+          "formatted_value": "251.2K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Number of Terminals",
+          "value": 2,
+          "formatted_value": 2
+        },
+        {
+          "showName": "Airport Type",
+          "value": "International"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airport"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "68ee34edef8ef0150a3bcfcd",
+          "name": "Digital Screen",
+          "type": "Popular Media",
+          "_template": "62305460b6636e50cdd53775",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 10,
+              "formatted_value": 10,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1760438113947-Calicut%2BAirport%2BDigital%2BScreen.pptx)"
+                },
+                {
+                  "key": "Format",
+                  "value": ".MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            }
+          ],
+          "urlSlug": "digital-screen",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Digital Pillar",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Digital Pillar"
+              ],
+              "difference": [],
+              "_id": "67ff4965cdb2884bcdd93c87"
+            },
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1"
+              ],
+              "difference": [],
+              "_id": "671a25ad03ae4f46730253ca"
+            },
+            {
+              "defaultValue": "Arrival",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Arrival"
+              ],
+              "difference": [],
+              "_id": "5d428f3ecb85f82acb643fb5"
+            },
+            {
+              "defaultValue": "Common Arrival \u2013 Near Baggage Belt No. 1 Pillar",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Common Arrival \u2013 Near Baggage Belt No. 1 Pillar",
+                "Common Arrival \u2013 Near Baggage Belt No. 2 Pillar",
+                "Common Arrival \u2013 Near Baggage Belt No. 4 Pillar"
+              ],
+              "difference": [],
+              "_id": "63441a5d10e516666dde3668"
+            },
+            {
+              "defaultValue": "3 W x 6 H ft (Only 1 Unit)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "3 W x 6 H ft (Only 1 Unit)",
+                "2.9 W x 3.9 H ft (Only 1 Unit)",
+                "2.9 W x 4.9 H ft (Only 1 Unit)"
+              ],
+              "difference": [],
+              "_id": "63441a5d10e516666dde3669"
+            },
+            {
+              "defaultValue": "10 Sec In Every 1 Min",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "10 Sec In Every 1 Min"
+              ],
+              "difference": [],
+              "_id": "5d428f3ecb85f82acb643fb6"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Terminal 1 - Near Baggage Belt No. 1 Pillar",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1760437503366/Digital%201_logo.jpg",
+              "type": "image",
+              "_id": "68ee34edef8ef0150a3bcfd9"
+            },
+            {
+              "name": "Terminal 1 - Near Baggage Belt No. 2 & 4 Pillar",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1760437540842/Digital%202_logo.png",
+              "type": "image",
+              "_id": "68ee34edef8ef0150a3bcfda"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 6600,
+              "discountedRate": 6000,
+              "minimumBilling": 60000
+            }
+          },
+          "lastUpdated": "2025-04-18T11:52:10.500Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "You can book ads on digital screens located inside the airport, with five types of screens available. Digital Pod ads are displayed for 10 seconds in a 90-second loop, Digital Wall ads for 15 seconds in a 30-second loop, and Digital Panel and Digital Pole ads for 15 seconds in a 180-second loop. The screens operate 20 hours a day, ensuring continuous visibility to airport visitors.",
+          "unit": "Per Screen Per Day"
+        },
+        {
+          "_id": "68ee34edef8ef0150a3bcfdb",
+          "name": "Lightbox",
+          "type": "Popular Media",
+          "_template": "63621be4a83d9716037ad9e5",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1760440715411-Calicut%2BAirport%2BLightbox.pptx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            }
+          ],
+          "urlSlug": "lightbox",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1"
+              ],
+              "difference": [],
+              "_id": "62a0345efd8ac471a0114a45"
+            },
+            {
+              "defaultValue": "Departure",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Departure",
+                "Arrival"
+              ],
+              "difference": [],
+              "_id": "62a0345efd8ac471a0114a46"
+            },
+            {
+              "defaultValue": "International Departure \u2013 First floor SHA Gate No. 2",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "International Departure \u2013 First floor SHA Gate No. 2",
+                "International Arrival \u2013 Exit Gate",
+                "International Arrival \u2013 Aerobridge Passage (LHS & RHS)"
+              ],
+              "difference": [],
+              "_id": "62a0345efd8ac471a0114a47"
+            },
+            {
+              "defaultValue": "16 W x 4 H ft (Only 1 Unit)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "16 W x 4 H ft (Only 1 Unit)",
+                "30 W x 6 H ft (Only 1 Unit)",
+                "8 W x 8 H ft (Max 2 Units)"
+              ],
+              "difference": [],
+              "_id": "62a0345efd8ac471a0114a48"
+            },
+            {
+              "defaultValue": "Back Lit",
+              "name": "Lit Type",
+              "type": "select",
+              "values": [
+                "Back Lit"
+              ],
+              "difference": [],
+              "_id": "67ff5ac5cdb2884bcdd98785"
+            },
+            {
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Exclusive"
+              ],
+              "difference": [],
+              "_id": "67ff5ac5cdb2884bcdd98786"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "International Departure \u2013 First floor SHA Gate No. 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1760439869667/Backlit%201_logo.png",
+              "type": "image",
+              "_id": "68ee34edef8ef0150a3bcfe7"
+            },
+            {
+              "name": "International Arrival \u2013 Exit Gate",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1760439869665/Backlit%202_logo.png",
+              "type": "image",
+              "_id": "68ee34edef8ef0150a3bcfe8"
+            },
+            {
+              "name": "International Arrival \u2013 Aerobridge Passage (LHS & RHS)",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1760439869626/Backlit%203_logo.png",
+              "type": "image",
+              "_id": "68ee34edef8ef0150a3bcfe9"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 16500,
+              "discountedRate": 15000,
+              "minimumBilling": 225000
+            }
+          },
+          "lastUpdated": "2025-04-18T11:26:29.274Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Lightbox Advertising is an interactive display ad that will showcase brand promotion on backlit screens. These lightbox ads are customizable ads available in different dimensions across the airport in arrival and departure areas and more.",
+          "unit": "Per Unit Per Day"
+        },
+        {
+          "_id": "68ee34edef8ef0150a3bcfea",
+          "name": "Static Panel",
+          "type": "Popular Media",
+          "_template": "62316e98b6636e50cdd54760",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications - International Arrival \u2013 Opp Parking Area",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 30
+                },
+                {
+                  "key": "Height",
+                  "value": 15
+                },
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                },
+                {
+                  "key": "Total Area",
+                  "value": "450 sqft"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            }
+          ],
+          "urlSlug": "static-panel",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1"
+              ],
+              "difference": [],
+              "_id": "6278f275dbc28d7009f1b564"
+            },
+            {
+              "defaultValue": "Arrival",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Arrival"
+              ],
+              "difference": [],
+              "_id": "637cc3db35108a7e16929ac0"
+            },
+            {
+              "defaultValue": "International Arrival \u2013 Opp Parking Area",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "International Arrival \u2013 Opp Parking Area"
+              ],
+              "difference": [],
+              "_id": "637cc3db35108a7e16929ac1"
+            },
+            {
+              "defaultValue": "30 W x 15 H ft (Only 1 Unit)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "30 W x 15 H ft (Only 1 Unit)"
+              ],
+              "difference": [],
+              "_id": "637cc3db35108a7e16929ac2"
+            },
+            {
+              "defaultValue": "Ambient Lit",
+              "name": "Lit Type",
+              "type": "select",
+              "values": [
+                "Ambient Lit"
+              ],
+              "difference": [],
+              "_id": "6808952221a9c0a31e58d4e3"
+            },
+            {
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Exclusive"
+              ],
+              "difference": [],
+              "_id": "6808952221a9c0a31e58d4e4"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "International Arrival \u2013 Opp Parking Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1760441426240/Static_logo.png",
+              "type": "image",
+              "_id": "68ee34edef8ef0150a3bcff4"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 22000,
+              "discountedRate": 20000,
+              "minimumBilling": 300000
+            }
+          },
+          "lastUpdated": "2025-04-23T07:22:01.930Z",
+          "description": "Ads will be displayed on static panels having different dimensions placed at different locations within the airport",
+          "unit": "Per Unit Per Day"
+        },
+        {
+          "_id": "5a6eb246168b28762bdacd93",
+          "name": "Luggage Trolley",
+          "type": "Other Media",
+          "_template": "5ce540afdc63a71f3b0a60b3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "AI/PDF/CDR"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "On Request"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photographs"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "5"
+            }
+          ],
+          "urlSlug": "luggage-trolley",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Front - Top & Bottom and Back Side",
+              "name": "Ad Visibility",
+              "type": "select",
+              "values": [
+                "Front - Top & Bottom and Back Side"
+              ],
+              "difference": [],
+              "_id": "68ee34edef8ef0150a3bd000"
+            },
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "61f39b032e8a2529e86219db"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354850657/3_logo.jpg",
+              "type": "image",
+              "_id": "61f39b032e8a2529e86219dc"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354850642/1_logo.jpg",
+              "type": "image",
+              "_id": "61f39b032e8a2529e86219dd"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354850644/4_logo.jpg",
+              "type": "image",
+              "_id": "61f39b032e8a2529e86219de"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354850645/5_logo.jpg",
+              "type": "image",
+              "_id": "61f39b032e8a2529e86219df"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354850812/9_logo.jpg",
+              "type": "image",
+              "_id": "61f39b032e8a2529e86219e0"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354850647/2_logo.jpg",
+              "type": "image",
+              "_id": "61f39b032e8a2529e86219e1"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354850647/6_logo.jpg",
+              "type": "image",
+              "_id": "61f39b032e8a2529e86219e2"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354850809/7_logo.jpg",
+              "type": "image",
+              "_id": "61f39b032e8a2529e86219e3"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/2af1a20edbd26e7dad2f9e0a0e7e2f55.jpg",
+              "type": "image",
+              "_id": "5c0dfad153e3f6152b34eb1e"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/70b289d42843e668b5f1d86c782a7096.jpg",
+              "type": "image",
+              "_id": "5c0dfad153e3f6152b34eb1d"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/eacf9b7cbacf188284e761b51f3051c8.jpg",
+              "type": "image",
+              "_id": "5c0dfad153e3f6152b34eb1c"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/33120755c722c57b18d2498cc8981c3b.jpg",
+              "type": "image",
+              "_id": "5b8cfe9d54ac4729e078547c"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354850662/8_logo.jpg",
+              "type": "image",
+              "_id": "61f39b032e8a2529e86219e8"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "[\"On Request\"]"
+              ],
+              "_id": "61fcba8210c87e29f90d18cb"
+            },
+            {
+              "key": "Creative Lead Time In Days",
+              "type": "string",
+              "value": "2",
+              "_id": "61fcba8210c87e29f90d18cc"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)",
+              "_id": "61fcba8210c87e29f90d18cd"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61fcba8210c87e29f90d18ce"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Twice",
+              "_id": "61fcba8210c87e29f90d18cf"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "CDR/AI/PDF",
+              "_id": "61fcba8210c87e29f90d18d0"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit?usp=sharing)",
+              "_id": "61fcba8210c87e29f90d18d1"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "All Inclusive",
+              "_id": "61fcba8210c87e29f90d18d2"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": null,
+              "discountedRate": null,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2020-05-18T05:54:17.618Z",
+          "description": "Advertisements will be displayed on the luggage trolley at Mumbai Airport. A minimum of 100 trolleys must be booked by the advertisers.",
+          "unit": "Per Trolley Per Month"
+        },
+        {
+          "_id": "68ee34edef8ef0150a3bd00f",
+          "name": "Printing & Mounting",
+          "type": "Other Media",
+          "_template": "660e80b621d48515986d5dfd",
+          "attributes": [],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "printing-and-mounting",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1754907276118/Printing%20%26%20Mounting%20-%20Reference_logo_logo.jpg",
+              "type": "image",
+              "_id": "6899c28dbeada9c596dcce64"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {}
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Only printing and Mounting work will be done."
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45b7/1565805110482/c80054c46b2f439d57d3a759e7aefade.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45b7/55f09bbf8ead0ec50c8b45b7.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45b7/55f09bbf8ead0ec50c8b45b7.jpg",
+      "views": 6643,
+      "serviceTaxPercentage": 18,
+      "note": "The above prices are exclusive of Printing and Mounting charges, if applicable",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>Calicut Airport Advertisement</strong></h2><p><strong>Calicut Airport Advertisement </strong>is a relatively new practice compared to other forms of conventional advertising. Through all-day exposure due to extended layovers or travel time, <strong>Airport Advertisements</strong> will target a large-scale audience.</p><p><strong>Calicut Airport Advertisement</strong> offers companies a wide range of innovative advertising opportunities that promote their products and services. <strong>Airport Advertisement</strong> is the most successful form of advertising. By placing <strong>advertisements in airports</strong>, brands have a captive audience who are likely to be well-off and in need of their product or service.</p><h2><strong>Calicut Airport Ads</strong></h2><p><strong>Calicut Airport Ads</strong> are an attractive option for companies looking to improve their visibility. Being inundated with <strong>Airport Ads,</strong> companies look to increase sales and awareness using this marketing strategy.</p><p>With so many people travelling using airports, <strong>Calicut Airport Ads</strong> are a great way for businesses to promote their brands. <strong>Airport Ads</strong> also improve credibility by being visible throughout the airport where passengers may see them from one end to the other as they move through security, board planes and walk about.\u00a0</p><p>Brands should focus on developing an <strong>airport advertising campaign</strong> that will grab attention but also serve some type of purpose for those viewing it</p><h2><strong>Calicut Airport Advertising Rates</strong></h2><p><strong>Looking for Airport Advertising Rates</strong>? <strong>Calicut Airport Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Calicut Airport Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Calicut Airport Advertisement Rates</strong></h3><p>Each <strong>Calicut Airport Branding </strong>media option will have various<strong> Calicut Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><strong>Calicut Airport</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Calicut Airport Advertising</strong> placement options are available at discounted <strong>Calicut Airport Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Calicut Airport Advertising Cost</strong></h3><p><strong>Calicut Airport Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Calicut Airport Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airport Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airport Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Calicut Airport Advertising</strong>\u201d page which will include all the media options and <strong>Calicut Airport Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Calicut Airport Advertising Agency</strong></h2><p><strong>Want to do Advertising in Calicut Airport? </strong>The Media Ant is <strong>one of India\u2019s leading airport advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\" target=\"_blank\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\" target=\"_blank\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airport advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> in best possible rates available and flawless execution of your airport advertisement.</p><p>Our <strong>best rates for </strong><a href=\"https://www.themediaant.com/airport\" target=\"_blank\"><strong>advertising in airports\u00a0</strong></a>are available online on our website.\u00a0</p><p>As part of the execution process in <strong>airport advertising</strong>, The Media Ant will provide advertisers with images of the airport advertisement.</p><p><a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Get the best rates to place your Airport Advertising from The Media Ant</strong></a></p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airport in India </strong>through The Media Ant's <strong>airport advertising planning tools</strong>.\u00a0</p><p>You can contact us by Phone or Email, which are mentioned on the contact page. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>\u00a0Calicut Airport Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airport Advertising</strong>:</p><h4><strong>Why Do Advertising In Calicut Airport?</strong></h4><p><strong>Airport Advertising </strong>will help your company in building its brand recognition and display its products or services. <strong>Advertising in Calicut Airport </strong>can be done for various promotional activities.\u00a0</p><ul><li><strong>Advertising to the right target audience: Advertising in Calicut Airport </strong>is considered the best since Calicut Airport is the busiest airport in India in terms of passenger traffic. Most\u00a0<strong>Airport Advertising</strong> audiences are of good\u00a0<a href=\"https://blog.themediaant.com/understanding-basics-nccs\" target=\"_blank\"><strong>NCCS </strong></a>socio-economic status and have the highest consumer hold and better education.</li><li><strong>Advertising to a captive audience: Advertising in Calicut Airport </strong>can act as a crucial marketing tactic that can help various SMEs and businesses.</li><li><strong>Advertising across barriers:</strong> With huge international and national foot traffic, advertising in airports can help businesses with their growth and find new innovative ways to market themselves. <strong>Calicut Airport Advertising </strong>will include areas like FNB, Baggage Claim, Retail, Security Check-in, and Boarding Gates, which are the most popular advertising areas</li></ul><h4><strong>Who Are Calicut Airport Advertising Target Audience?</strong></h4><p><strong>Advertising in Calicut Airport </strong>is considered one of the busiest airports in India, having the most passenger foot traffic. <strong>Calicut Airport Advertising</strong> will help with the company\u2019s brand recognition and display of its products or services.</p><p><strong>Calicut Airport Advertising </strong>targets audiences of ages between 21 - 40 years of age. Most audiences who are targeted through <strong>Calicut Airport Advertising</strong> are mostly affluent and have the luxury of spending an excessive amount on products and services.\u00a0</p><h4><strong>How Much Does It Cost To Advertise in Calicut Airport?</strong></h4><p>Each <strong>Calicut Airport Advertising </strong>media option will have various<strong> Calicut Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor. The Media Ant pricing models for Airport Advertising are some of the best in the market offering companies the best prices for airport advertising deals.</p><h4><strong>How Do You Advertise in Calicut Airport?</strong></h4><p>The Media Ant is one of India\u2019s leading airport advertising agencies that helps you with marketing and brand recognition needs. We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country.\u00a0</p><p>Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your <strong>airport advertisement</strong>.</p><h4><strong>Are There Any Advertising Restrictions On Airport?</strong></h4><p>Any restrictions related to an\u00a0<strong>advertisement in Airports</strong> will be mentioned on the website. The Media Ant offers you the <strong>best rates in airport advertising</strong> with accurate information. We also help you in planning, buying and executing all your airport advertising campaigns.\u00a0</p><p>Brands will be able to target a receptive audience who comparatively pay more attention in an airport.\u00a0</p><h4><strong>What are some Airport Advertising options available?</strong></h4><p><strong>Airport Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airport Branding </strong>can engage audiences.\u00a0</p><p>Some media options available for <strong>Airport Branding</strong>\u00a0will be displayed in arrival, departure, lounge, and more.\u00a0</p><h4><strong>How Are Airport Advertised?</strong></h4><p><strong>Advertising in Airport</strong> is a form of out-of-home (OOH) marketing strategy, which is most effective because it provides direct and continuous exposure to target audiences in their most receptive state: outside their homes, during leisure time.</p><p><strong>Advertisements in Airports</strong> will give the impression of high-quality of brands to potential customers. These <strong>Airport ads</strong> may be on LED screens and monitors, or even on signs in front of boarding gates. The introduction of <strong>airport branding</strong> has helped many companies make their mark at airports across the country.\u00a0</p><p><strong>Branding in Airport </strong>will leave an impression on the brand and helps build recall. Some people are likely to buy brand products or take up their services immediately after being introduced to them through <strong>advertisements at airport</strong>.</p><h4><strong>How Effective Is Airport Advertising?</strong></h4><p><strong>Advertising in Airports </strong>provides brands with a top-scale identity. The airport industry offers attractive marketing options that cater to a wide range of audiences. Compared to other forms of advertising, brands will have better scope for huge consumer engagement and drive contextually relevant communication through <strong>advertisement in Airports</strong>. With Airports looking for new ways to increase revenues, advertisers have been investing in <b>branding</b>\u00a0<strong>at airports</strong>.\u00a0</p><p><strong>Airport Advertising </strong>provides the perfect opportunity for product placement. The interactive aspect of this marketing campaign has led companies to invest more in <strong>advertisements in Airports </strong>to create a more high impact.\u00a0</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "6347e685b1ee4939057a860c",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John"
+          },
+          "activity": [
+            {
+              "_id": "639021566861ee230f5a3033",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-12-07T05:15:02.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63bff9d12a95fd3ac9f7e40d",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-12T12:15:13.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63d772eae3b7561454e32a74",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-30T07:34:02.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63da5c74e3b7561454e5329c",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-01T12:35:00.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "641ac6014d99061697c4470d",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-03-22T09:10:25.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-10-13T10:20:53.460Z",
+          "updatedAt": "2023-03-22T09:10:25.891Z",
+          "__v": 0
+        }
+      ],
+      "toolName": "airport",
+      "geos": [
+        {
+          "_id": "63831c015a400acf1909e792",
+          "place_id": "ChIJ3yaItv5OpjsReigCbYGd8qw",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "airport",
+                "establishment",
+                "point_of_interest"
+              ],
+              "_id": "684679ef1ad9d63c6cb1fd30",
+              "long_name": "Calicut International Airport",
+              "short_name": "Calicut International Airport"
+            },
+            {
+              "types": [
+                "premise"
+              ],
+              "_id": "684679ef1ad9d63c6cb1fd31",
+              "long_name": "Airport P.O",
+              "short_name": "Airport P.O"
+            },
+            {
+              "types": [
+                "route"
+              ],
+              "_id": "684679ef1ad9d63c6cb1fd32",
+              "long_name": "Airport Rd",
+              "short_name": "Airport Rd"
+            },
+            {
+              "types": [
+                "political",
+                "sublocality",
+                "sublocality_level_1"
+              ],
+              "_id": "684679ef1ad9d63c6cb1fd33",
+              "long_name": "Malappuram",
+              "short_name": "Malappuram"
+            },
+            {
+              "types": [
+                "locality",
+                "political"
+              ],
+              "_id": "684679ef1ad9d63c6cb1fd34",
+              "long_name": "Karipur",
+              "short_name": "Karipur"
+            },
+            {
+              "types": [
+                "administrative_area_level_3",
+                "political"
+              ],
+              "_id": "684679ef1ad9d63c6cb1fd35",
+              "long_name": "Malappuram",
+              "short_name": "Malappuram"
+            },
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "684679ef1ad9d63c6cb1fd36",
+              "long_name": "Kerala",
+              "short_name": "KL"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "684679ef1ad9d63c6cb1fd37",
+              "long_name": "India",
+              "short_name": "IN"
+            },
+            {
+              "types": [
+                "postal_code"
+              ],
+              "_id": "684679ef1ad9d63c6cb1fd38",
+              "long_name": "673647",
+              "short_name": "673647"
+            }
+          ],
+          "createdAt": "2022-11-27T08:12:49.388Z",
+          "formatted_address": "Calicut International Airport, Airport P.O, Airport Rd, Malappuram, Karipur, Kerala 673647, India",
+          "geometry": {
+            "location": {
+              "lat": 11.1363818,
+              "lng": 75.9545375
+            },
+            "location_type": "ROOFTOP",
+            "viewport": {
+              "northeast": {
+                "lat": 11.1407957,
+                "lng": 75.9545375
+              },
+              "southwest": {
+                "lat": 11.1363818,
+                "lng": 75.94829039999999
+              }
+            }
+          },
+          "plus_code": {
+            "compound_code": "4XP3+HR Karipur, Kerala, India",
+            "global_code": "7J3Q4XP3+HR"
+          },
+          "search_terms": [
+            "ChIJ3yaItv5OpjsReigCbYGd8qw",
+            "Calicut airport",
+            "Kozhikode International Airport, Airport Rd, Malappuram, Karipur, Kerala, India",
+            "Calicut International Airport, Kerala"
+          ],
+          "types": [
+            "airport",
+            "establishment",
+            "point_of_interest"
+          ],
+          "updatedAt": "2025-06-09T06:06:39.409Z",
+          "partial_match": true,
+          "navigation_points": [
+            {
+              "location": {
+                "latitude": 11.140778,
+                "longitude": 75.94829039999999
+              },
+              "restricted_travel_modes": [
+                "WALK"
+              ]
+            },
+            {
+              "location": {
+                "latitude": 11.1400263,
+                "longitude": 75.9515268
+              },
+              "restricted_travel_modes": [
+                "DRIVE"
+              ]
+            }
+          ],
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              75.9545375,
+              11.1363818
+            ]
+          },
+          "hash": "in_kl_karipur_malappuram"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "Malappuram",
+      "locality": "Malappuram",
+      "city": "Karipur",
+      "content": "<p><strong>Calicut Airport Advertising </strong>offers high-volume traffic by targeting captive passengers like tourists, business travellers etc, who spend considerable time in the airport.\u00a0<strong>Calicut Airport Ads</strong> promote brand visibility through unique advertising options that engage potential customers and deliver high impact to an affluent audience by adding brand value and improving credibility.\u00a0</p>",
+      "relatedMedias": [],
+      "title": "Advertising in Calicut Airport",
+      "description": "<p>When it comes to getting people to see your product, service or promotion, there\u2019s no better place to advertise than  Airport. With thousands of flights, thousands of employees passing through  Airport terminals, your message is sure to make an impression. With airline travel remaining remarkably consistent throughout the year, passengers are a captive audience as they have to pass through significant holding areas of the airport such as ticketing, security and baggage claim. \u00a0With all passengers following common paths through the terminal, this allows you to target your preferred audience.</p>                            <p> Airport is a haven of style and taste. A place to relax. This is a chance to reach an exclusive audience of premium travellers in a relaxed and receptive mood. Regardless of trip purpose, over 80% of all passengers spend up to 30 minutes in each: ticketing, security and baggage claim. About 90% of all travelers arrive to the airport 1+ hours prior to departure.</p>                            <p>Airport advertising in  delivers your message to business and leisure travelers. Whether you\u2019re trying to raise awareness about your brand, product or service, or encourage point-of-sale, Airport ads are the way to go. Choose from a variety of traditional and experiential displays and locations that are best suited for your campaign.</p>                            <p>There is also a wide variety of innovative advertising opportunities aimed at helping you deliver your marketing objectives. We work with you to design a range of fully integrated campaigns, from the subtlest brochures to interactive digital posters and bespoke experiential opportunities.</p><p></p><h3>Advantages of Calicut Airport Advertising:</h3><ol>            <li>Targeted reach to corporate professionals, decision makers and household bread winners</li><li>Direct Access to SEC A-B consumers </li><li>Target age group of 25 - 55 years</li><li>High dwell time and uncluttered environment ( According to AC Neilsen Survey, atleast 73% passengers view Airport advertisements ) </li><li>Scope for innovating marketing activities</li></ol><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Calicut Airport  Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Calicut Airport Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best  Advertising Agency in ."
+    }
+  },
+  "__N_SSP": true
+}

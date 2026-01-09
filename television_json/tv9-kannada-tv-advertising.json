@@ -1,0 +1,1461 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55fb00a38ead0e79178b5eb3",
+      "artWorkFormats": [],
+      "categories": [
+        "News"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "South India",
+          "state": "Karnataka"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "tv",
+        "television",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "all india",
+        "tv9 kannada",
+        "news",
+        "kannada",
+        "TV9 Kannada",
+        "News",
+        "Kannada",
+        "No",
+        "India",
+        "All India",
+        "Mixed Time",
+        "12:00-17:00",
+        "17:00-23:00",
+        "06:00-12:00",
+        "24:00-05:00 (US)",
+        "Scrollers",
+        "Scroller",
+        "Current Affairs and Updates",
+        "Current Affairs and News",
+        "Aston Band",
+        "L Band",
+        "trial",
+        "popular",
+        "high impact",
+        "highImpact",
+        "Trial",
+        "Popular",
+        "High Impact",
+        "TV9Kannada",
+        "Packages",
+        "Video Ad",
+        "L-Band",
+        "tv 9",
+        "tv 9 kannada",
+        "South India",
+        "Karnataka",
+        "Logo Bug",
+        "tele vision",
+        "KA",
+        "IN",
+        "Bengaluru",
+        "Bangalore Urban",
+        "1800-2400",
+        "37676",
+        "212674",
+        "22",
+        "48",
+        "Marathi",
+        "18:00-24:00",
+        "Show Sponsorship",
+        "Bangalore Division",
+        "Mangaluru",
+        "07:00 - 12:00, 18:00 - 24:00"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "TV9 Kannada",
+      "urlSlug": "tv9-kannada-tv-advertising",
+      "about": "Traditional airtime advertising is the most cost effective way to reach large audiences at a time when they are relaxed, receptive and enjoying some time watching their favorite programmes.TV9 Kannada is the premier provider of real-world entertainment, offering a signature mix of compelling, high-end production values and vivid cinematography that consistently represent quality for viewers. TV9 Kannada advertising unrivalled ability to create business profit, sales and numerous other positive effects were enjoyed by many new or returning brands to Television channels last year. However, for first-timers wanting to make the step up to Television channel advertising, it can seem a little daunting, which is why we\u2019ve put together this section of the website to guide you through it all.Whatever your budget: gain inspiration from other advertisers who have dipped their toes in the TV waters with great success; be able to get to grips with some of that TV9 Kannada advertising jargon, and a whole lot more besides.Whatever your budget: gain inspiration from other advertisers who have dipped their toes in the TV waters with great success; be able to get to grips with some of that TV9 Kannada advertising jargon, and a whole lot more besides.Before launching into this toothsome section, let\u2019s remind ourselves of some of the reasons why TV9 Kannada Television advertising is so brilliant at creating success for brands and businesses both in the short-term and the long-term.",
+      "programs": [],
+      "mediaOptions": [
+        {
+          "_id": "599ea335ec79d42a22da56f9",
+          "name": "Video Ad",
+          "type": "Popular Media",
+          "_template": "599aa82f8ead0e29240e55a0",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1682664450877-FCT%20SPECIFICATIONS.jpg)"
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#[Telecast Certificate](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1683004442823-Sample%20Telecast%20Certificate.pdf) will be provided within 15 working days of campaign completion",
+              "required": true
+            },
+            {
+              "key": "Documents Required",
+              "value": "#Address Proof, #GST Certificate, #Certificate of Incorporation / Business License, #PAN Card"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video-ad",
+          "variablePricingUnits": [
+            {
+              "name": "Second",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "64251b60b3eda81d3de38681",
+              "min": 10,
+              "max": 90,
+              "step": 5
+            },
+            {
+              "defaultValue": "Mixed Time",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed Time",
+                "Prime Time"
+              ],
+              "difference": [],
+              "_id": "64251b60b3eda81d3de38682"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "IXIGO TV Commercial",
+              "url": "qwjaHbbQ7gA",
+              "type": "video",
+              "_id": "5db1771f7959f3720991d347",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659593107765/qwjaHbbQ7gA_thumbnail.webp"
+            },
+            {
+              "name": "Cred TV Commercial",
+              "url": "bvZrdyWpXIw",
+              "type": "video",
+              "_id": "5db1771f7959f3720991d346",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659593107814/bvZrdyWpXIw_thumbnail.webp"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 279,
+              "discountedRate": 253,
+              "minimumBilling": 101200
+            }
+          },
+          "lastUpdated": "2021-05-06T05:22:25.534Z",
+          "lastExecuted": "2019-12-08T18:30:00.000Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393486814/time.png",
+          "description": "Video ads are telecasted during ad breaks. The minimum duration for a video ad is 10 seconds and increases by a factor of 5. Click on \"Add to Bag\" and enter the ad duration in seconds, number of days, frequency per day and the timeband to know the cost of the campaign.",
+          "unit": "Per Second"
+        },
+        {
+          "_id": "599ea335ec79d42a22da56f8",
+          "name": "Aston Band",
+          "type": "Other Media",
+          "_template": "599aa82f8ead0e29240e55a2",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 1730
+                },
+                {
+                  "key": "Height",
+                  "value": 210
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1682664097319-ASTON%20BAND%20SPECIFICATIONS.jpg)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#[Telecast Certificate](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1683004442823-Sample%20Telecast%20Certificate.pdf) will be provided within 15 working days of campaign completion",
+              "required": true
+            },
+            {
+              "key": "Documents Required",
+              "value": "#Address Proof, #GST Certificate, #Certificate of Incorporation / Business License, #PAN Card"
+            }
+          ],
+          "urlSlug": "aston-band",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Mixed Time",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed Time",
+                "Prime Time"
+              ],
+              "difference": [],
+              "_id": "648ae6c187af1bdd2af576a5"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Aston Band",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393480990/Aston%20Band.jpg",
+              "type": "image",
+              "_id": "5ba0dd89832c8335ed2609b2"
+            },
+            {
+              "name": "Aston Band",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659610799308/Aston%20Band_logo.jpg",
+              "type": "image",
+              "_id": "62eba6bc5853b167b1eb9bc3"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 3618,
+              "discountedRate": 3289,
+              "minimumBilling": 101959
+            }
+          },
+          "lastUpdated": "2021-05-06T05:22:50.151Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393480990/Scroller.png",
+          "description": "Aston Bands are thin horizontal strips that appear during a program at the bottom of the screen. The Aston Band duration per exposure is 10 seconds.",
+          "unit": "Per Aston Band"
+        },
+        {
+          "_id": "599ea335ec79d42a22da56f7",
+          "name": "Scroller",
+          "type": "Other Media",
+          "_template": "599aa82f8ead0e29240e55a4",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Text"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "text",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Max Character Length",
+                  "value": 80
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Other related details",
+              "value": "80 Character limits & logo"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#[Telecast Certificate](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1683004442823-Sample%20Telecast%20Certificate.pdf) will be provided within 15 working days of campaign completion",
+              "required": true
+            },
+            {
+              "key": "Documents Required",
+              "value": "#Address Proof, #GST Certificate, #Certificate of Incorporation / Business License, #PAN Card"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "scroller",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Mixed Time",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed Time",
+                "Prime Time"
+              ],
+              "difference": [],
+              "_id": "6908827a3abbb69a753bb917"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Scroller Ad",
+              "url": "0hGSaVgHbJc",
+              "type": "video",
+              "_id": "62f104ba969445679cb9b96f",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659962554613/0hGSaVgHbJc_thumbnail.webp"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 77924,
+              "discountedRate": 70840,
+              "minimumBilling": -2
+            }
+          },
+          "lastUpdated": "2021-05-06T05:22:55.842Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393480991/Scroller.png",
+          "description": "Brand Ads will be displayed on the strip placed at the bottom of the TV screen. These ads will be shown in text format, showcasing the brand message and can be displayed the number of times decided by the brand.",
+          "unit": "Per Scroller"
+        },
+        {
+          "_id": "60d0988b725ed8177de36c0b",
+          "name": "L Band",
+          "type": "Premium Media",
+          "_template": "599aa82f8ead0e29240e55a3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "285 x 775 (V) By 1730 X 195 (H) [Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1682664214825-L%20BAND%20SPECIFICATIONS.jpg)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "l-band",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Mixed",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed",
+                "Prime"
+              ],
+              "difference": [],
+              "_id": "67a9bcf64c9cc54ab5ca3d33"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "L band",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1739177308266/L%20Band%20Ref%20Image_logo.jpg",
+              "type": "image",
+              "_id": "67a9bd674c9cc54ab5ca3d99"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 3897,
+              "discountedRate": 3542,
+              "minimumBilling": 102718
+            }
+          },
+          "lastUpdated": "2021-05-04T10:19:24.961Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393486817/Scroller.png",
+          "description": "L Band is one of the most preferred advertising medium in television advertising. L Shape ads helps to grab the attention of the viewers as it inevitably dominates the visual space on the screen",
+          "unit": "Per LBand"
+        },
+        {
+          "_id": "644929b1821f1471191f8112",
+          "name": "Headline Sponsorship",
+          "type": "Other Media",
+          "_template": "5e3913de1aacb3563b8ad2c0",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "Logo updated in open file format"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#[Telecast Certificate](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1683004442823-Sample%20Telecast%20Certificate.pdf) - It will be provided within 15 days of campaign completion"
+            },
+            {
+              "key": "Documents Required",
+              "value": "#Address Proof, #GST Certificate, #Certificate of Incorporation / Business License, #PAN Card"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "headline-sponsorship",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "_id": "62ed01175853b167b1ebb35a",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659699461027/Cover%20Page_logo.jpg",
+              "type": "image",
+              "name": "Headline Sponsorship"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {}
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Headline Sponsorship are short 2.5 second tags played few times in a day at the beginning of each headline news, such as, this headline is brought to you by (brand name).",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "675836744d04eae8571a7787",
+          "name": "Live Interview",
+          "type": "Other Media",
+          "_template": "65684e215bcad74aa1fb8efa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "Logo updated in open file format"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Recordings",
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            },
+            {
+              "key": "Documents Required",
+              "value": "#Address Proof, #GST Certificate, #Certificate of Incorporation / Business License, #PAN Card"
+            }
+          ],
+          "urlSlug": "live-interview",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Program Integration",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659689544547/Program%20Integration1_logo.jpg",
+              "type": "image",
+              "_id": "62ecda54969445679cb9887b"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 220000,
+              "discountedRate": 200000,
+              "minimumBilling": 200000
+            }
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "The client gets a chance to promote the products and services that their brand provides during the live interview session.",
+          "unit": "Per Show"
+        },
+        {
+          "_id": "68077592cfa4b07f01362495",
+          "name": "J-Band",
+          "type": "Premium Media",
+          "_template": "6447b56d0e8f1e188cbcd805",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#[Telecast Certificate](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1683004442823-Sample%20Telecast%20Certificate.pdf) will be provided within 15 working days of campaign completion",
+              "required": true
+            },
+            {
+              "key": "Documents Required",
+              "value": "#Address Proof, #GST Certificate, #Certificate of Incorporation / Business License, #PAN Card"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "jband",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Mixed",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed",
+                "Prime"
+              ],
+              "_id": "69089b1a3abbb69a753f1ede",
+              "difference": []
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "J-Band",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1682421088707/J%20band%20-%20News18%20UP_logo.JPG",
+              "type": "image",
+              "_id": "6447b56d0e8f1e188cbcd806"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 3897,
+              "discountedRate": 3542,
+              "minimumBilling": 102718
+            }
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393486817/Scroller.png",
+          "description": "J-Bands are J-shaped ads that appear on the screen during a particular program for a duration of 10 seconds.  Choose the number of J-Bands per day and the total number of days you'd prefer to advertise. Prices vary according to the timeband chosen.",
+          "unit": "Per J-Band"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a38ead0e79178b5eb3/1660122988807/Untitled%20design%20%282%29_logo.png",
+      "thumbnail": "/images/medias/55fb00a38ead0e79178b5eb3/55fb00a38ead0e79178b5eb3.jpg",
+      "imageUrl": "/images/medias/55fb00a38ead0e79178b5eb3/55fb00a38ead0e79178b5eb3.jpg",
+      "views": 23165,
+      "serviceTaxPercentage": 18,
+      "attributes": [
+        {
+          "showName": "Monthly Cume Reach",
+          "value": 36918670,
+          "formatted_value": "36.9M",
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "Kannada"
+          ],
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Prime Time",
+          "value": "07:00 - 12:00, 18:00 - 24:00",
+          "icon": "ClockOutline"
+        },
+        {
+          "showName": "Metro Share (%)",
+          "value": 16.48,
+          "formatted_value": 16.48,
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Monthly AMA",
+          "value": 488081810,
+          "formatted_value": "488.1M",
+          "icon": "ChartBoxOutline",
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "News"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "isHD": false,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p><strong>TV9 Kannada Advertising</strong> is one of the most common and effective forms of marketing that offers a large reach during a short span of time. <strong>Television Advertising</strong> has a high impact on viewers and attracts loyal viewers. <strong>TV Advertising </strong>conveys the brand message with sight, sound, and motion, providing brand products or services with instant trustworthiness.</p><p>With <strong>over  36918670   monthly reach</strong>,\u00a0<strong>TV9 Kannada Advertising</strong> will target a wide range of audiences and ensures a boost in visibility.\u00a0<strong>Advertising on TV</strong> is a reliable tool that gives your brand a personality and is effective for businesses that rely on repeated advertising. <strong>Place Your TV Ads Now!</strong></p>",
+              "_id": "6406d52dfe4cb6643067b8bf",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>TV9 Kannada Advertisement</strong></h2><p><strong>TV9 Kannada Advertisement </strong>ensures companies with visibility of their products and services. TV9 Kannada is a Kannada language 24-hr TV Channel that has garnered a large following among the people. With a massive fan following, <strong>Advertising on TV</strong> will build brand position and nurture proper leads.\u00a0</p><p><strong>TV9 Kannada Advertisement</strong> significantly raises the chance of targeted marketing among the right audiences and helps boost sales. Airing commercials on TV will help boost awareness and improves brand recognition among potential customers.\u00a0</p><h2><strong>TV9 Kannada Ads</strong></h2><p><strong>With a reach of  36918670 , TV9 Kannada Ads</strong> will help advertisers ensure maximum visibility for their brand and help bring in new customers and retain old ones. People trust TVs so <strong>advertising in TV</strong> can drive market shares and improve the brand image.\u00a0</p><p><strong>TV9 Kannada Ads</strong> will showcase various advertising options like pre-roll, mid-roll, and post-roll video <strong>TV ads</strong>. <strong>Television Ads</strong> will help companies establish their brand position and funnel sales using demand generation.\u00a0</p><h2><strong>TV9 Kannada Advertising Cost</strong></h2><p><strong>Want to Get Television Advertising Cost? TV9 Kannada Advertisement Cost </strong>may vary depending on the time slot chosen by the brands. Our pricing models for <strong>TV9 Kannada Advertising Cost</strong> are according to the media options selected by the advertisers.</p><p>Advertisers can choose to play their <strong>TV9 Kannada Advertisement </strong>during their favourite show as pre-roll, mid-roll, and post-roll video ads. Advertisement in Television is helpful to reach a vast audience.</p><h3><strong>TV9 Kannada Advertising Rates</strong></h3><p><strong>TV9 Kannada Advertising Rates </strong>will depend on the media option the client chooses, the total seconds of the ad\u2019s airtime, and the frequency of ads per day. Each television advertising option will include various options for <strong>TV9 Kannada Advertising </strong>like pre-roll and mid-roll ads and promotional videos.\u00a0</p><p><strong>TV9 Kannada Advertising Rates </strong>will depend on the media options the advertisers have selected based on their requirements.\u00a0</p><p><a href=\"https://www.themediaant.com/mash\"><strong>Check TV9 Kannada Advertising Rates offered by The Media Ant</strong></a></p><p><strong>TV9 Kannada Advertisement Rates</strong> will range according to the timeframe of the video ad, its timeslot, and more. <strong>TV9 Kannada Advertisement Rates</strong> are available at discounted rates, from which brands and companies can select their timeslot according to their requirements and availability.</p><p>To find the best rates for TV Advertising can be found in the \u201cTop Choice\u201d section on \u201c<strong>Advertising on TV9 Kannada</strong>\u201d page which will include all the <a href=\"https://www.themediaant.com/television\"><strong>television advertising</strong></a> media ad options and their rates which you can choose from according to their requirements.\u00a0</p><p>You can check out discounted <strong>Television Advertisement Rates </strong>on the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>. Companies can pick the ad options most relevant to their needs.</p><h2><strong>Television Advertising Agency</strong></h2><p><strong>Looking to Place Your Ads in TV? </strong><a href=\"https://www.themediaant.com/\"><strong>The Media Ant </strong></a>is <strong>one of India\u2019s leading television advertising agencies</strong> that helps you with advertising and brand recognition needs.\u00a0</p><p>With a presence across top Indian cities like <strong>Bangalore</strong>, <strong>Mumbai</strong>, and <strong>Delhi</strong>, The Media Ant ensures you a one-stop solution for all your television advertising needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <strong>television advertising campaigns</strong> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>TV </strong><strong>Adverts plans</strong> at the best possible rates available and flawless execution of the advertising in television.</p><p>Our <strong>best rates for advertising on TV platforms</strong> are available online on our website. As part of the execution process in <strong>television advertising</strong>, The Media Ant will provide advertisers with broadcast certificates.</p><p>You can contact us through Phone, or Email for all your <strong>ads in TV</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><h2><strong>TV9 Kannada</strong><strong> Contact Number to Book Ads</strong></h2><p>To book advertisements on Television, brands can turn to The Media Ant, a leading media buying and advertising agency that can help you with the latest market rates for all your TV advertising needs.\u00a0</p><p>The Media Ant will provide you with the <strong>best advertising rates for television advertising</strong> and flawlessly executing your TV campaigns.\u00a0</p><p>You can contact us by Phone, or Email to place your <strong>ads on TV</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><p><strong>TV9 Kannada Contact Number </strong>for Booking Ads is 080-67415510</p><p>As part of our execution process, advertisers will be provided with timely updates and the broadcast certificate that proves that their advertisement has been broadcasted.\u00a0</p>",
+              "_id": "6406d52dfe4cb6643067b8c0",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>TV9 Kannada Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>TV9 Kannada Advertisement</strong>:</p><h4><strong>Who Should Do TV9 Kannada Advertising?</strong></h4><p><strong>TV9 Kannada Advertisement </strong>is done by various companies looking to create a major impact by targeting a large-scale audience.\u00a0</p><ul><li><strong>Home Products:</strong> Home Product Companies like Lizol, Unilever, and more have been doing <strong>advertisements in television</strong> for a long time. Over the years we have seen an <strong>increase</strong><strong>in ad volumes</strong> for home products, the sector will continue to thrive by<strong> Advertising in television.</strong></li><li><strong><strong>Automobiles: </strong></strong>Companies like Hyundai Motors, Mahindra & Mahindra, and more have been using advertisements in television to showcase new products and services they are to provide. Most consumers being exposed to Ads in tv, being from <a href=\"https://blog.themediaant.com/understanding-basics-nccs\">varied NCCS socio-economic backgrounds</a> are an excellent audience to target such brands.</li><li><strong>Consumer Durables</strong>: Recently, consumer durable companies like Bajaj Electricals Ltd, Blue Star Ltd, Whirlpool, and more have had a <strong>6% increase in ad volumes</strong> through <strong>Advertising in TV</strong>.\u00a0</li><li><strong>Women Products</strong>: Companies like Nykaa, and Johnson & Johnson have been doing <strong>TV9 Kannada Advertisements</strong> for a long time. Recently around 22% of ad volumes were spent only on <strong>TV Advertising</strong>.</li><li><strong>E-commerce:</strong> Companies like Snapdeal, Flipkart, <a href=\"https://www.themediaant.com/digital/amazon-website-advertising\"><strong>Amazon</strong></a>, and more have used <strong>TV9 Kannada Advertising </strong>slots to market their products and services.</li><li><strong>FMCG</strong>: Companies like Hindustan Lever Ltd, ITC Ltd, Nestle Ltd, Godrej Consumer Products, and more have been some brands that have successfully done <strong>TV9 Kannada Ads</strong>. With <strong>ad volume growth of over 22%</strong> in 2021, FMCG products have been dominating <a href=\"https://www.themediaant.com/television\"><strong>TV Advertising</strong></a> market in recent years, making <strong>TV9 Kannada Ads</strong> a good option for them.</li></ul><h4><strong>Why Should I Do TV9 Kannada Advertisement?</strong></h4><p><strong>TV9 Kannada Advertising </strong>has strong viewership and a good reputation among its fans, making it a good option for advertisers. <strong>TV9 Kannada Advertisement </strong>will help companies in building strong relationships with their viewers through innovative advertising and will help bring in new customers.</p><p><strong>TV9 Kannada Advertising </strong>will also help advertisers in showcasing their products and services in an authentic way.</p><h4><strong>How Does TV Advertising Work?</strong></h4><p>TV Adverts have a large-scale viewership with a loyal audience. The popularity of television advertising is understandable because it can be effective and necessary. Television Advertising has a high impact on viewers and attracts loyal viewers.</p><p>Ads on TV allow for quick responses from customers by following up on advertisements in real-time as they are being aired or streamed live online. Advertising on TV is a reliable tool that gives your brand a personality and is effective for businesses</p><h4><strong>How Much Does TV Advertising Cost?</strong></h4><p>Television Advertisement Rates will range according to the timeframe of the video ad, its timeslot, and more. Advertisement Rates on TV are available at discounted rates, from which brands and companies can select their timeslot according to their requirements and availability.</p><p>To get the best rates for advertisement on TV visit <a href=\"https://www.themediaant.com/\">The Media Ant</a> website.\u00a0</p><h4><strong>How Will Customers Engage With TV Ads?</strong></h4><p>Advertising on TV will convey the brand message with sight, sound, and motion, providing brand products or services with instant trustworthiness. Advertisement on TV will target a wide range of audiences and ensures a boost in visibility for brands or companies looking to sell their product/service.</p><p>Through advertisements in TV, brands will be able to engage the audience and build awareness about the brand as well as build recall.\u00a0</p>",
+              "_id": "6406d52dfe4cb6643067b8c1",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "6406d52dfe4cb6643067b8bc"
+        }
+      ],
+      "toolName": "television",
+      "channelNetwork": "TV9 Network",
+      "faqs": [
+        {
+          "question": "For the cost mentioned on the site how many times would my ad be shown?",
+          "answer": "<p>Shared rate for Television is per second. Let me explain this through an example.\u00a0</p><p>Rate Star Plus - Rs 2,000 per sec</p><p>Length of your ad - 20 seconds</p><p>So every time your ad gets played, you would need to pay Rs 2000 X 20 = Rs 40,000</p><p><br/></p><p>Now, if you play this ad 10 times it would cost Rs 40,000 X 10 = Rs 400,000</p>"
+        }
+      ],
+      "geos": [
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 18.4777206,
+                "lng": 78.5877024
+              },
+              "southwest": {
+                "lat": 11.5944707,
+                "lng": 74.05399349999999
+              }
+            },
+            "location": {
+              "lat": 15.3172775,
+              "lng": 75.7138884
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 18.4777206,
+                "lng": 78.5877024
+              },
+              "southwest": {
+                "lat": 11.5944707,
+                "lng": 74.05399349999999
+              }
+            }
+          },
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ],
+          "search_terms": [
+            "ChIJj0i_N0xaozsR1Xx10YzS8UE",
+            "Karnataka",
+            "Karnataka, India",
+            "[{\"state\":\"Karnataka\",\"city\":\"Bangalore\",\"place\":\"city\"}]",
+            "Karnataka Karnataka",
+            "South Karnataka",
+            "All Karnataka edition",
+            "All Karnataka",
+            "Entire Karnataka",
+            "Major cities of Karnataka",
+            "KARNATAKA",
+            "56 bhog Karnataka"
+          ],
+          "_id": "61dff3f2c32bc3e2a95c3291",
+          "place_id": "ChIJj0i_N0xaozsR1Xx10YzS8UE",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "664b32d080553e297798f6be",
+              "long_name": "Karnataka",
+              "short_name": "KA"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "664b32d080553e297798f6bf",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T09:42:10.597Z",
+          "formatted_address": "Karnataka, India",
+          "updatedAt": "2024-05-20T11:24:00.695Z",
+          "partial_match": true,
+          "hash": "in_ka",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              75.7138884,
+              15.3172775
+            ]
+          }
+        },
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 13.173706,
+                "lng": 77.8826809
+              },
+              "southwest": {
+                "lat": 12.7342888,
+                "lng": 77.3791981
+              }
+            },
+            "location": {
+              "lat": 12.9715987,
+              "lng": 77.5945627
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 13.173706,
+                "lng": 77.8826809
+              },
+              "southwest": {
+                "lat": 12.7342888,
+                "lng": 77.3791981
+              }
+            }
+          },
+          "types": [
+            "locality",
+            "political"
+          ],
+          "search_terms": [
+            "ChIJbU60yXAWrjsR4E9-UejD3_g",
+            "Bangalore",
+            "Bangalore, Karnataka, India",
+            "bangalore",
+            "bangalore, karnataka, india",
+            "Bengaluru",
+            "Bengaluru, Karnataka, India",
+            "Bangalore,Karnataka",
+            "Bangalore'",
+            "bengaluru,karnataka,india",
+            "bengaluru",
+            "Bengaluru,Karnataka,India.amp",
+            "bengaluru, karnataka, india",
+            "Bangalore, Karnataka",
+            "Bangalore, Karnataka, Republic of India",
+            "Bengaluru,Karnataka,India",
+            "Bangalore - Pune highway",
+            "Bangalore-Pune highway",
+            "Bangalore West"
+          ],
+          "_id": "61dfe41cc32bc3e2a95bccaa",
+          "place_id": "ChIJbU60yXAWrjsR4E9-UejD3_g",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "locality",
+                "political"
+              ],
+              "_id": "6603f43601bdcf8cdce68890",
+              "long_name": "Bengaluru",
+              "short_name": "Bengaluru"
+            },
+            {
+              "types": [
+                "administrative_area_level_3",
+                "political"
+              ],
+              "_id": "6603f43601bdcf8cdce68891",
+              "long_name": "Bengaluru Urban",
+              "short_name": "Bengaluru Urban"
+            },
+            {
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ],
+              "_id": "6603f43601bdcf8cdce68892",
+              "long_name": "Bangalore Division",
+              "short_name": "Bangalore Division"
+            },
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "6603f43601bdcf8cdce68893",
+              "long_name": "Karnataka",
+              "short_name": "KA"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "6603f43601bdcf8cdce68894",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T08:34:35.957Z",
+          "formatted_address": "Bengaluru, Karnataka, India",
+          "updatedAt": "2024-03-27T10:25:58.096Z",
+          "partial_match": true,
+          "hash": "in_ka_bengaluru",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              77.5945627,
+              12.9715987
+            ]
+          }
+        },
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 13.0055614,
+                "lng": 74.90796089999999
+              },
+              "southwest": {
+                "lat": 12.840423,
+                "lng": 74.7961663
+              }
+            },
+            "location": {
+              "lat": 12.9141417,
+              "lng": 74.8559568
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 13.0055614,
+                "lng": 74.90796089999999
+              },
+              "southwest": {
+                "lat": 12.840423,
+                "lng": 74.7961663
+              }
+            }
+          },
+          "types": [
+            "locality",
+            "political"
+          ],
+          "search_terms": [
+            "ChIJj0i_N0xaozsRZP78dHq8e4I",
+            "Mangaluru",
+            "Mangalore",
+            "Mangaluru Upcountry",
+            "Mangalore, Karnataka, India",
+            "Mangaluru, Karnataka, India",
+            "mangalore",
+            "mangaluru"
+          ],
+          "_id": "61dff376c32bc3e2a95c2fe9",
+          "place_id": "ChIJj0i_N0xaozsRZP78dHq8e4I",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "locality",
+                "political"
+              ],
+              "_id": "63484e1f7824e5ec8254a3f5",
+              "long_name": "Mangaluru",
+              "short_name": "Mangaluru"
+            },
+            {
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ],
+              "_id": "63484e1f7824e5ec8254a3f6",
+              "long_name": "Dakshina Kannada",
+              "short_name": "Dakshina Kannada"
+            },
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "63484e1f7824e5ec8254a3f7",
+              "long_name": "Karnataka",
+              "short_name": "KA"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "63484e1f7824e5ec8254a3f8",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T09:40:06.187Z",
+          "formatted_address": "Mangaluru, Karnataka, India",
+          "updatedAt": "2022-10-13T17:42:55.825Z",
+          "partial_match": true,
+          "hash": "in_ka_mangaluru",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              74.8559568,
+              12.9141417
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "subTitle": "Gender Distribution",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 51
+            },
+            {
+              "name": "Female",
+              "value": 49
+            }
+          ]
+        },
+        {
+          "subTitle": "Prime vs Non Prime",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "PT",
+              "value": 80
+            },
+            {
+              "name": "NPT",
+              "value": 20
+            }
+          ]
+        },
+        {
+          "subTitle": "Urban vs Rural",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Urban",
+              "value": 40
+            },
+            {
+              "name": "Rural",
+              "value": 60
+            }
+          ]
+        },
+        {
+          "subTitle": "Age Distribution",
+          "title": "Pan India Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "12 - 15",
+                  "value": 7
+                },
+                {
+                  "name": "16 - 19",
+                  "value": 15
+                },
+                {
+                  "name": "20 - 29",
+                  "value": 21
+                },
+                {
+                  "name": "30 - 39",
+                  "value": 19
+                },
+                {
+                  "name": "40 - 49",
+                  "value": 16
+                },
+                {
+                  "name": "50+",
+                  "value": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "NCCS Data",
+          "title": "Pan India Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 24
+                },
+                {
+                  "name": "Mid",
+                  "value": 36
+                },
+                {
+                  "name": "Low",
+                  "value": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "City Wise Distribution",
+          "title": "Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Bangalore",
+                  "value": 15.89
+                },
+                {
+                  "name": "Mumbai",
+                  "value": 0.32
+                },
+                {
+                  "name": "Delhi",
+                  "value": 0.17
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 0.07
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 0.03
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "State Wise Distribution",
+          "title": "Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Karnataka",
+                  "value": 94.78
+                },
+                {
+                  "name": "Tamil Nadu / Pondicherry",
+                  "value": 1.14
+                },
+                {
+                  "name": "Andhra Pradesh / Telangana",
+                  "value": 1.13
+                },
+                {
+                  "name": "Maharashtra / Goa",
+                  "value": 1.11
+                },
+                {
+                  "name": "West Bengal",
+                  "value": 0.1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "Karnataka",
+      "locality": "",
+      "city": "",
+      "content": "<p>Mirroring the world in front of its viewers, TV9 Kannada is delivering news in a simple, crisp, and bold manner. It has a huge influence on its viewers as it tries to shape their thoughts through its focused, factual, and human-reflected stories. Advertising with them will bring in higher engagement for your brand.<br/></p>",
+      "relatedMedias": [
+        {
+          "_id": "55fb00a38ead0e79178b5eaf",
+          "name": "Public TV",
+          "urlSlug": "public-tv-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a38ead0e79178b5eaf/1565806498020/55fb00a38ead0e79178b5eaf.jpg",
+          "toolName": "television"
+        },
+        {
+          "_id": "55fb00a38ead0e79178b5eb1",
+          "name": "Asianet Suvarna News",
+          "urlSlug": "asianet-suvarna-news-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a38ead0e79178b5eb1/1565808564120/55fb00a38ead0e79178b5eb1.jpg",
+          "toolName": "television"
+        },
+        {
+          "_id": "569ccce78ead0e21236eb484",
+          "name": "News18 Kannada",
+          "urlSlug": "news18-kannada-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/569ccce78ead0e21236eb484/1565806584955/fbfebf1ac75d62b9139838e9d657fed9.jpg",
+          "toolName": "television"
+        }
+      ],
+      "title": "Advertising in TV9 Kannada"
+    },
+    "metaTags": {
+      "title": "TV9 Kannada Advertising Rates | TV9 Kannada Advertising",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Reach a wider audience with TV9 Kannada Advertising through The Media Ant. Discover the best rates and book your TV ad campaign today!"
+    }
+  },
+  "__N_SSP": true
+}

@@ -1,0 +1,1900 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45b0",
+      "artWorkFormats": [],
+      "categories": [
+        "Airport"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "East India",
+          "state": "West Bengal",
+          "city": "Kolkata"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Airport - Kolkata",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "1658335",
+        "Airport",
+        "India",
+        "East India",
+        "West Bengal",
+        "Kolkata",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Luggage Trolley",
+        "Arrival Area",
+        "Departure Area",
+        "Tarmac Coach - Interior",
+        "Tarmac Coach - Exterior",
+        "Outside Area",
+        "Lounge",
+        "Newspaper Stickers - Economic Times",
+        "WB",
+        "IN",
+        "Kiosk",
+        "891330",
+        "620963500",
+        "4",
+        "1207851000",
+        "65",
+        "3",
+        "66",
+        "Digital Screen",
+        "Promotional Space"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Kolkata Airport",
+      "urlSlug": "kolkata-airport-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 1580106,
+          "formatted_value": "1.6M",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Domestic Travellers",
+          "value": 1399366,
+          "formatted_value": "1.4M",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "International Travellers",
+          "value": 180740,
+          "formatted_value": "180.7K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Number of Terminals",
+          "value": 3,
+          "formatted_value": 3
+        },
+        {
+          "showName": "Airport Type",
+          "value": "International"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airport"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5a1d26011179ca0cefb8016b",
+          "name": "Luggage Trolley",
+          "type": "Other Media",
+          "_template": "5ce540afdc63a71f3b0a60b3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "CDR/AI/PDF"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Click Here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1702538211788/Screenshot%202023-12-14%20124604.png)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Latex Vinyl Printing and Mounting will be charged Rs.350/trolley + 18% GST will be charged extra."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photographs"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "luggage-trolley",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1702537874884/Screenshot%202023-12-14%20123547_logo.png",
+              "type": "image",
+              "_id": "657aacff9ccb7d13c3ddbdc4"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1702537874985/Screenshot%202023-12-14%20123418_logo.png",
+              "type": "image",
+              "_id": "657aacff9ccb7d13c3ddbdc5"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1702537874785/Screenshot%202023-12-14%20123526_logo.png",
+              "type": "image",
+              "_id": "657aacff9ccb7d13c3ddbdc6"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1702537874985/Screenshot%202023-12-14%20123509_logo.png",
+              "type": "image",
+              "_id": "657aacff9ccb7d13c3ddbdc7"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1702537874784/Screenshot%202023-12-14%20123442_logo.png",
+              "type": "image",
+              "_id": "657aacff9ccb7d13c3ddbdc8"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "On Request"
+              ],
+              "_id": "61fa565110c87e29f90cf7c0"
+            },
+            {
+              "key": "Creative Lead Time In Days",
+              "type": "string",
+              "value": "2",
+              "_id": "61fa565110c87e29f90cf7c1"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)",
+              "_id": "61fa565110c87e29f90cf7c2"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61fa565110c87e29f90cf7c3"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Twice",
+              "_id": "61fa565110c87e29f90cf7c4"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "CDR/AI/PDF",
+              "_id": "61fa565110c87e29f90cf7c5"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit?usp=sharing)",
+              "_id": "61fa565110c87e29f90cf7c6"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "All Inclusive",
+              "_id": "61fa565110c87e29f90cf7c7"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2200,
+              "discountedRate": 2000,
+              "minimumBilling": 400000
+            }
+          },
+          "lastUpdated": "2020-05-04T11:11:19.113Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Advertisements will be displayed on the luggage trolley at Kolkata Airport. A minimum of 200 trolleys must be booked by the advertisers.",
+          "unit": "Per Trolly Per Month"
+        },
+        {
+          "_id": "5a5c9b361b119969257df48c",
+          "name": "Arrival Area",
+          "type": "Popular Media",
+          "_template": "5bea8cbc3e70e779cd04f79d",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "arrival-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Arrival Area, Aero Bridge Walkway",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Arrival Area, Aero Bridge Walkway",
+                "Conveyor Belts",
+                "Near Pick Up Canopy Waiting Area",
+                "Arrival Hall, Near Conveyor Belt  And Exit Gates",
+                "Near Conveyor Belts In - Between  Conveyor Belt No 7 & 8",
+                "Arrival  Aero Bridge Pathway"
+              ],
+              "difference": [],
+              "_id": "5cdcf0c278c4f62068d8519a",
+              "show": true
+            },
+            {
+              "defaultValue": "30 x 6 Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "30 x 6 Ft",
+                "86 Inch",
+                "24 x 8 Ft",
+                "65 Inch",
+                "30 x 8 Ft"
+              ],
+              "difference": [],
+              "_id": "5dd7dff4b4579f75c6b275ae",
+              "show": true
+            },
+            {
+              "defaultValue": "Wall Branding",
+              "name": "Media Options",
+              "type": "select",
+              "values": [
+                "Wall Branding",
+                "Digital Screen",
+                "Digital Walls",
+                "Digital Pods",
+                "Mega Light Box"
+              ],
+              "difference": [],
+              "_id": "5dd7dff4b4579f75c6b275ad",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Kolkata Airport-Wall Advertising - Arrival Area, Aero Bridge Walkway - 30 W x 6 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188312/de7e86019d2933a849d0428231a01d2a.jpg",
+              "type": "image",
+              "_id": "5c823ae0850f37367bfa1bd7"
+            },
+            {
+              "name": "Kolkata Airport-Digital Screens Advertising - Conveyor Belts - 86 Inch",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188312/9d1a9e3e3fb663a6aeff415865a7d137.jpg",
+              "type": "image",
+              "_id": "5c823ae0850f37367bfa1bd6"
+            },
+            {
+              "name": "Kolkata Airport-Digital Pods Advertising  - Arrival Hall, Near Conveyor Belt  And Exit Gates - 65 Inch",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188312/e107ec8395f84c84d41677c9c0e8b895.jpg",
+              "type": "image",
+              "_id": "5c823ae0850f37367bfa1bd3"
+            },
+            {
+              "name": "Kolkata Airport-Mega Lit Box Advertising - Near Conveyor Belts In - Between  Conveyor Belt No 7 & 8 - 30 W x 8 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1574424570696/1_logo.jpg",
+              "type": "image",
+              "_id": "5dd7dff4b4579f75c6b275b2"
+            },
+            {
+              "name": "Kolkata Airport-Digital Pods Advertising- Arrival Hall, Aero Bridge Pathway - 65 Inch",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1574426398957/Arrival%20%20Aerobridge%20Pathway_logo.jpg",
+              "type": "image",
+              "_id": "5dd7dff4b4579f75c6b275b1"
+            },
+            {
+              "name": "Kolkata Airport-Digital Pods Advertising - Arrival Hall, Near Conveyor Belt  And Exit Gates - 65 Inch",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1574426399143/Arrival%20Hall%2C%20Near%20Conveyor_logo.jpg",
+              "type": "image",
+              "_id": "5dd7dff4b4579f75c6b275b0"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions are mentioned in advanced pricing"
+              ],
+              "_id": "5e2eed5bb228423801f8a9a1"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5e2eed5bb228423801f8a9a0"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR Format",
+              "_id": "5e2eed5bb228423801f8a99f"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "Printing and Mounting Charges will be shared at the times of Confirmation",
+              "_id": "5e2eed5bb228423801f8a99e"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5e2eed5bb228423801f8a99d"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2000000,
+              "discountedRate": 1700000,
+              "minimumBilling": 1700000
+            }
+          },
+          "lastUpdated": "2020-05-04T11:14:32.208Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Ad will be displayed on the media options such as Wall Branding, Digital Screen, Digital Pods and Mega Light Box at the arrival area of the airport.",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5a5c9b361b119969257df48b",
+          "name": "Departure Area",
+          "type": "Popular Media",
+          "_template": "5b7a9a80160df0175524db74",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 10,
+              "formatted_value": 10,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "65 Inch"
+                },
+                {
+                  "key": "Format",
+                  "value": ".Mp4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "departure-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1"
+              ],
+              "difference": [],
+              "_id": "671a2f24e7e199e99ec60abf"
+            },
+            {
+              "defaultValue": "Approach to Terminal, Near Entry Gates",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Approach to Terminal, Near Entry Gates",
+                "Approach to Terminal, Above Gate No 2",
+                "Approach to Terminal Gate No 4",
+                "Security Hold Area",
+                "Check-in Counter, Security Gates",
+                "Upper Security Hold Area, Sitting Area, Boarding Gates Indicator, Food Court Retail Area"
+              ],
+              "difference": [],
+              "_id": "5cdcf0c278c4f62068d8518a"
+            },
+            {
+              "defaultValue": "6 x 14 Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "6 x 14 Ft",
+                "30 x 8 Ft",
+                "18 x 6 Ft",
+                "18 x 8 Ft",
+                "65 Inch{42 Units}"
+              ],
+              "difference": [],
+              "_id": "5dd7dff4b4579f75c6b2759c",
+              "show": true
+            },
+            {
+              "defaultValue": "Pylon",
+              "name": "Media Options",
+              "type": "select",
+              "values": [
+                "Pylon",
+                "Light Box",
+                "Digital Wall",
+                "Digital Pods"
+              ],
+              "difference": [],
+              "_id": "5dd7dff4b4579f75c6b2759b",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Kolkata Airport-Departure Area Advertising-Digital Pods - Check-in Counter, Security Gates - 65 Inch",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729769155699/Screenshot%202024-10-24%20165515_logo.png",
+              "type": "image",
+              "_id": "671a2f24e7e199e99ec60aca"
+            },
+            {
+              "name": "Kolkata Airport-Departure Area Advertising-Pylon - Approach to Terminal, Near Entry Gates - 6 W x 14 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188312/88021eb832515bba32d356b854bec8b7.jpg",
+              "type": "image",
+              "_id": "5c823ae0850f37367bfa1bd2"
+            },
+            {
+              "name": "Kolkata Airport-Departure Area Advertising-Light Box - Approach to Terminal, Above Gate No 2 - 30 W x 8 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188312/d17499fd13ee1986523e2a9dd783ac48.jpg",
+              "type": "image",
+              "_id": "5c823ae0850f37367bfa1bd1"
+            },
+            {
+              "name": "Kolkata Airport-Departure Area Advertising-Light Box - Approach to Terminal Gate No 4 - 18 W x 6 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188312/02d04cfcbe57ce1da305ad62c29d3c02.jpg",
+              "type": "image",
+              "_id": "5c823ae0850f37367bfa1bd0"
+            },
+            {
+              "name": "Kolkata Airport-Departure Area Advertising-Digital Walls - Security Hold Area - 18 W x 8 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188312/8a97170e2a565d245ef55d22a24a8424.jpg",
+              "type": "image",
+              "_id": "5c823ae0850f37367bfa1bcf"
+            },
+            {
+              "name": "Kolkata Airport-Departure Area Advertising-Digital Pods - Check-in Counter, Security Gates - 65 Inch",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188312/ca8e474051661119226188b793ee0315.jpg",
+              "type": "image",
+              "_id": "5c823ae0850f37367bfa1bce"
+            },
+            {
+              "name": "Kolkata Airport-Departure Area Advertising-Digital Pods - Check-in Counter, Security Gates - 65 Inch",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188312/f7eea5bbfbc6d3b880c54154d64aa950.jpg",
+              "type": "image",
+              "_id": "5c823ae0850f37367bfa1bcd"
+            },
+            {
+              "name": "Kolkata Airport-Departure Area Advertising-Digital Pods - Check-in Counter, Security Gates - 65 Inch",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188312/c00fc4b5a70923d31f25c7d4436d27e1.jpg",
+              "type": "image",
+              "_id": "5c823ae0850f37367bfa1bcc"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions are mentioned in advanced pricing"
+              ],
+              "_id": "5e2eed5bb228423801f8a98b"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5e2eed5bb228423801f8a98a"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR Format",
+              "_id": "5e2eed5bb228423801f8a989"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "Printing and Mounting Charges will be shares at the times of confirmation",
+              "_id": "5e2eed5bb228423801f8a988"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5e2eed5bb228423801f8a987"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 43635,
+              "discountedRate": 39667,
+              "minimumBilling": 396670
+            }
+          },
+          "lastUpdated": "2020-05-04T11:15:05.744Z",
+          "description": "The ad will be displayed on the Media options such as Pylon, Light Box, Digital Walls and Digital Pods installed inside the airport premises. Each screen provides 330 spots per day. The screens operate daily 22 hrs and there is a 2 hrs cooling period from 12 AM to 2 AM every night. 15 Sec video ads will be played on a loop of 4 minutes.",
+          "unit": "Per Package Per Day"
+        },
+        {
+          "_id": "5abb18df98609e38b05ef0a5",
+          "name": "Tarmac Coach - Interior",
+          "type": "Other Media",
+          "_template": "5a5c56720255ef13a35b6642",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "tarmac-coach-interior",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Grab Handles and Static Panels",
+              "name": "Ad Type",
+              "type": "select",
+              "values": [
+                "Grab Handles and Static Panels",
+                "Digital Screen"
+              ],
+              "difference": [],
+              "_id": "5cdcf0c278c4f62068d8517c"
+            },
+            {
+              "defaultValue": "1 Coach",
+              "name": "Number of Coaches",
+              "type": "select",
+              "values": [
+                "1 Coach",
+                "15 Coaches"
+              ],
+              "difference": [],
+              "_id": "5cdcf0c278c4f62068d8517b"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Kolkata Airport-Tarmac Coach Interior Advertising-Grab Handles and Static Panels",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188312/e94728f2fb58eec9ae5e9e9d969e2785.PNG",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ae8c"
+            },
+            {
+              "name": "Kolkata Airport-Tarmac Coach Interior Advertising-Static Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/bc3b43af0c649ea86e36e8bb6cde41cf.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ae8d"
+            },
+            {
+              "name": "Kolkata Airport-Tarmac Coach Interior Advertising-Digital Screen - Tarmac Coach",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/22a01fda5dc44ad9ec01aabda2092146.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ae8e"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions will be given at the time of confirmation",
+                "For Handles and Static Panels - Printing and Mounting charges - Rs 8,000 extra"
+              ],
+              "_id": "5e2eed5bb228423801f8a97a"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5e2eed5bb228423801f8a979"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR",
+              "_id": "5e2eed5bb228423801f8a978"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photograph of the Ad",
+              "_id": "5e2eed5bb228423801f8a977"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 72222,
+              "discountedRate": 65000,
+              "minimumBilling": 65000
+            }
+          },
+          "lastUpdated": "2020-05-04T11:15:14.449Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393083958/bus.png",
+          "description": "Grab Handles and Static Panels : Advertisement will be displayed on 25 - 30 grab handles and 8 static panels inside the tarmac coaches. Digital Screens : A 10 secs video advertisement will be played for 175 times per day on the Digital screen placed at the tarmac coaches. Average time spent by the passengers are 7 to 10 minutes in a coach and average footfall is 600 per day, in Kolkata Airport on 15  Screens the ad will be played.",
+          "unit": "Per Month"
+        },
+        {
+          "_id": "5b02b5edbc979d08ccb50150",
+          "name": "Tarmac Coach - Exterior",
+          "type": "Other Media",
+          "_template": "5b02a065bc979d08ccb50009",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "tarmac-coach-exterior",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "SpiceJet",
+              "name": "Airline",
+              "type": "select",
+              "values": [
+                "SpiceJet"
+              ],
+              "difference": [],
+              "_id": "5cdcf0c278c4f62068d8516e"
+            },
+            {
+              "defaultValue": "Window Wrap",
+              "name": "Ad Type",
+              "type": "select",
+              "values": [
+                "Window Wrap"
+              ],
+              "difference": [],
+              "_id": "5cdcf0c278c4f62068d8516d"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Kolkata Airport-Tarmac Coach Exterior Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/0350ac8ab0f2cb629aa3f6d96b9248dc.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ae92"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "At the time of confirmation"
+              ],
+              "_id": "5e2eed5bb228423801f8a96c"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "2-3 Weeeks",
+              "_id": "5e2eed5bb228423801f8a96b"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Image in CDR Format",
+              "_id": "5e2eed5bb228423801f8a96a"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photograph",
+              "_id": "5e2eed5bb228423801f8a969"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "Rs. 30250 Per Coach",
+              "_id": "5e2eed5bb228423801f8a968"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 111000,
+              "discountedRate": 100000,
+              "minimumBilling": 100000
+            }
+          },
+          "lastUpdated": "2020-05-04T11:15:19.177Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "The advertisement can be put the windows on both sides of the bus and it is wrapped from both the sides and it will be seen for 18 hours",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5c9c9e687cb6810d731738c1",
+          "name": "Outside Area",
+          "type": "Premium Media",
+          "_template": "5b7aa54bef784323c0a88998",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "outside-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "After Exit Toll going towards City",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "After Exit Toll going towards City",
+                "After Arrival Walkway towards Toll Booth",
+                "Near Pick Up Canopy Waiting Area",
+                "Arrival After Pick Up Towards City"
+              ],
+              "difference": [],
+              "_id": "5d282cb4d6a58a401874c7f2",
+              "show": true
+            },
+            {
+              "defaultValue": "20 x 10 Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "20 x 10 Ft",
+                "5 x 8 Ft",
+                "24 x 8 Ft"
+              ],
+              "difference": [],
+              "_id": "5ddb62e9b4579f75c6b278c7",
+              "show": true
+            },
+            {
+              "defaultValue": "Digital Screens",
+              "name": "Media Options",
+              "type": "select",
+              "values": [
+                "Digital Screens",
+                "Digital Flag Poles",
+                "Digital Walls"
+              ],
+              "difference": [],
+              "_id": "5ddb62e9b4579f75c6b278c6",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Kolkata Airport-Outside Area Advertising-Digital Screen - 20 W x 10 H Ft - After Exit Toll Going Towards City",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/0d20d7a9b07793c52918751b26f4fb21.jpg",
+              "type": "image",
+              "_id": "5c9c9e687cb6810d731738c2"
+            },
+            {
+              "name": "Kolkata Airport-Outside Area Advertising-Digital Walls - 24 W x 8 H Ft - Near Pick Up Canopy Waiting Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1574657320890/1_logo.JPG",
+              "type": "image",
+              "_id": "5ddb62e9b4579f75c6b278ca"
+            },
+            {
+              "name": "Kolkata Airport-Outside Area Advertising-Digital Screen - 20 W x 10 H Ft - Arrival After Pickup Towards City",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1574657508770/2_logo.jpg",
+              "type": "image",
+              "_id": "5ddb62e9b4579f75c6b278c9"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions are mentioned in advanced pricing"
+              ],
+              "_id": "5e2eed5bb228423801f8a95e"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5e2eed5bb228423801f8a95d"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR format",
+              "_id": "5e2eed5bb228423801f8a95c"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5e2eed5bb228423801f8a95b"
+            }
+          ],
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2200000,
+              "discountedRate": 1870000,
+              "minimumBilling": 1870000
+            }
+          },
+          "lastUpdated": "2020-05-04T11:23:46.440Z",
+          "description": "Ad will be displayed on different media options such as Digital Screens, Digital Walls and Digital Flag Poles placed outside area of the Airport.",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5ca8861187602723cde94b28",
+          "name": "Lounge",
+          "type": "Premium Media",
+          "_template": "5ca71f9187602723cde91a85",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "lounge",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Domestic Departure T1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Domestic Departure T1",
+                "International Departure T2"
+              ],
+              "difference": [],
+              "_id": "5cdcf0c178c4f62068d8515d"
+            },
+            {
+              "defaultValue": "Travel Club",
+              "name": "Lounge Name",
+              "type": "select",
+              "values": [
+                "Travel Club",
+                "Travel Club Ext",
+                "Domestic Lounge",
+                "International Lounge"
+              ],
+              "difference": [],
+              "_id": "5cdcf0c178c4f62068d8515e"
+            },
+            {
+              "defaultValue": "Digital Vertical Standee (solo ad)",
+              "name": "Media Option",
+              "type": "select",
+              "values": [
+                "Digital Vertical Standee (solo ad)",
+                "Table Top Display (8-12 units)",
+                "Mobile Charging Station",
+                "LCD with sponsored content (solo ad)",
+                "Wifi Landing Page",
+                "Promo Space"
+              ],
+              "difference": [],
+              "_id": "5cdcf0c178c4f62068d8515c"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Kolkata Airport-Lounge Advertising-Digital Vertical Standee",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/911b3b2d3b9a5defcfee3ac612fe38e0.jpg",
+              "type": "image",
+              "_id": "5ca7259c87602723cde91bff"
+            },
+            {
+              "name": "Kolkata Airport-Lounge Advertising-Tabletop Display",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/6c1d1adcc9f2398bd573f939e69d2cec.jpg",
+              "type": "image",
+              "_id": "5ca7259c87602723cde91bfe"
+            },
+            {
+              "name": "Kolkata Airport-Lounge Advertising-Mobile/Laptop Charging Station",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/0d9c94f6c1f3c7fe4cfe13b3eba01753.jpg",
+              "type": "image",
+              "_id": "5ca7259c87602723cde91bfd"
+            },
+            {
+              "name": "Kolkata Airport-Lounge Advertising-LCD with sponsored content",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/8edbba9573dfbf93ae047bd3d65f76e8.jpg",
+              "type": "image",
+              "_id": "5ca7259c87602723cde91bfc"
+            },
+            {
+              "name": "Kolkata Airport-Lounge Advertising-Wifi Landing Page",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1580133690187/Wifi%20Landing_logo.jpg",
+              "type": "image",
+              "_id": "5e2eed5bb228423801f8a951"
+            },
+            {
+              "name": "Kolkata Airport-Lounge Advertising-Promo Space",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1580133697090/promo4_logo.jpg",
+              "type": "image",
+              "_id": "5e2eed5bb228423801f8a950"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimension will be given at the time of confirmation"
+              ],
+              "_id": "5e2eed5bb228423801f8a94a"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5e2eed5bb228423801f8a949"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR format or AI file",
+              "_id": "5e2eed5bb228423801f8a948"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5e2eed5bb228423801f8a947"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 57500,
+              "discountedRate": 50000,
+              "minimumBilling": 50000
+            }
+          },
+          "lastUpdated": "2020-05-04T11:23:52.233Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Ad can be displayed on various media options such as digital vertical standee, tabletop display, LCD with sponsored content, etc. Customized branding can be done as per brand's requirements and the ad rates would vary accordingly.",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5cdcf0c178c4f62068d8514e",
+          "name": "Newspaper Stickers - Times Of India",
+          "type": "Other Media",
+          "_template": "5cdbc22a8f28561c4a01bf43",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "newspaper-stickers-times-of-india",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Weekdays",
+              "name": "Day",
+              "type": "select",
+              "values": [
+                "Weekdays",
+                "Weekends"
+              ],
+              "difference": [],
+              "_id": "5cdbdd3a27a88c0640633207"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Kolkata Airport-Newspaper Stickers - Times Of India",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/9747b621f4478ad7b9b8928b40a8c092.jpg",
+              "type": "image",
+              "_id": "5cdbdd3a27a88c0640633209"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "A4 and A5 Size"
+              ],
+              "_id": "5e2eed5bb228423801f8a938"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5e2eed5bb228423801f8a937"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Self Adhesive Advertisement Stickers",
+              "_id": "5e2eed5bb228423801f8a936"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "Will be INR 1.70 Per Sticker to INR 4 Per Sticker based on Sticker Quantity",
+              "_id": "5e2eed5bb228423801f8a935"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5e2eed5bb228423801f8a934"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 8,
+              "discountedRate": 5.5,
+              "minimumBilling": 8250
+            }
+          },
+          "lastUpdated": "2019-05-15T08:37:38.242Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Advertisement sticker will be pasted on the newspaper.",
+          "unit": "Per Unit Per Day"
+        },
+        {
+          "_id": "5cdcf0c178c4f62068d85147",
+          "name": "Newspaper Stickers - Economic Times",
+          "type": "Other Media",
+          "_template": "5cdbcf008f28561c4a01c1a1",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "newspaper-stickers-economic-times",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Weekdays",
+              "name": "Day",
+              "type": "select",
+              "values": [
+                "Weekdays",
+                "Weekends"
+              ],
+              "difference": [],
+              "_id": "5cdbdd3a27a88c06406331ff"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Kolkata Airport-Newspaper Stickers - Economic Times  Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856188313/538ea1ab5654b8308bc7aa4d8a0b005c.jpg",
+              "type": "image",
+              "_id": "5cdbdd3a27a88c0640633203"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "A4 and A5 Size"
+              ],
+              "_id": "5e2eed5bb228423801f8a92c"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5e2eed5bb228423801f8a92b"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Self Adhesive Advertisement Stickers",
+              "_id": "5e2eed5bb228423801f8a92a"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "Will be INR 1.70 Per Sticker to INR 4 Per Sticker based on Sticker Quantity",
+              "_id": "5e2eed5bb228423801f8a929"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5e2eed5bb228423801f8a928"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 7,
+              "discountedRate": 5,
+              "minimumBilling": 5000
+            }
+          },
+          "lastUpdated": "2019-05-15T09:34:44.583Z",
+          "description": "Advertisement sticker will be pasted on the newspaper.",
+          "unit": "Per Unit Per Day"
+        },
+        {
+          "_id": "6141db73945eb818a1e9346d",
+          "name": "Promotional Space",
+          "type": "Premium Media",
+          "_template": "62bc5d790fec1a3c50aa5761",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "promotional-space",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "6 X 6 Ft.",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "6 X 6 Ft."
+              ],
+              "difference": [],
+              "_id": "6141db73945eb818a1e93470"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Reference Image",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1631705896914/Mumbai%20Airport_logo.JPG",
+              "type": "image",
+              "_id": "6141db73945eb818a1e93471"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "6 W x 6 H Ft."
+              ],
+              "_id": "6141db73945eb818a1e93472"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "6141db73945eb818a1e93473"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Only space will be provided",
+              "_id": "6141db73945eb818a1e93474"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "6141db73945eb818a1e93475"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 80000,
+              "discountedRate": 72000,
+              "minimumBilling": 1080000
+            }
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Promotional Space will be provided for brands inside the airport. These spaces are available for departure area. Extra charges will be applicable for printing and mounting.",
+          "unit": "Per Kiosk Per Day"
+        },
+        {
+          "_id": "6244328d1eae9d19bc3fc5ca",
+          "name": "Digital Screen",
+          "type": "Popular Media",
+          "_template": "62305460b6636e50cdd53775",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photographs"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "5"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)"
+            }
+          ],
+          "urlSlug": "digital-screen",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Arrival",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Arrival",
+                "Departure"
+              ],
+              "difference": [],
+              "_id": "636906ccf3ebf84db5688796"
+            },
+            {
+              "defaultValue": "Check - In & Retail Area",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Check - In & Retail Area",
+                "Arrival exit gate",
+                "Baggage Belt"
+              ],
+              "difference": [],
+              "_id": "6244328d1eae9d19bc3fc5ce"
+            },
+            {
+              "defaultValue": "65 Inches{42 Units}",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "65 Inches{42 Units}",
+                "65 Inches{16 Unit}",
+                "85 Inches{30 Unit}",
+                "16 W X 4 H Ft.{15 Unit}"
+              ],
+              "difference": [],
+              "_id": "6244328d1eae9d19bc3fc5cf"
+            },
+            {
+              "defaultValue": "15 Sec Ad in every 3 Min",
+              "name": "Loop Size",
+              "type": "select",
+              "values": [
+                "15 Sec Ad in every 3 Min",
+                "15 Sec Ad in every 6 Min",
+                "15 Sec Ad in every 2 Min",
+                "15 Sec Ad in every 4 Min"
+              ],
+              "difference": [],
+              "_id": "636906ccf3ebf84db5688799"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Baggage Belt Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1648636136788/BAGGAGE%20BELT_logo.jpg",
+              "type": "image",
+              "_id": "6244328d1eae9d19bc3fc5d4"
+            },
+            {
+              "name": "Check In Hall",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1648636139865/CHECK%20IN%20HALL_logo.jpg",
+              "type": "image",
+              "_id": "6244328d1eae9d19bc3fc5d5"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit?usp=sharing)",
+              "_id": "6244328d1eae9d19bc3fc5d0"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "CDR/AI/PDF",
+              "_id": "6244328d1eae9d19bc3fc5d1"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)",
+              "_id": "6244328d1eae9d19bc3fc5d2"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once",
+              "_id": "6244328d1eae9d19bc3fc5d3"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 440000,
+              "discountedRate": 400000,
+              "minimumBilling": 400000
+            }
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "15 Sec video ad will be played after every 3 minutes on the digital screens (operational for 22 hours) placed at the different locations.",
+          "unit": "Per Month"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45b0/1664447773105/Kolkata%20Airport%20Logo_logo.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45b0/55f09bbf8ead0ec50c8b45b0.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45b0/55f09bbf8ead0ec50c8b45b0.jpg",
+      "views": 9314,
+      "serviceTaxPercentage": 18,
+      "connectivities": [],
+      "note": "The above prices are exclusive of printing and mounting charges if applicable",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>Kolkata Airport Advertisement</strong></h2><p><strong>Kolkata Airport Advertisement </strong>is a relatively new practice compared to other forms of conventional advertising. Through all-day exposure due to extended layovers or travel time, <strong>Airport Advertisements</strong> will target a large-scale audience.</p><p><strong>Kolkata Airport Advertisement</strong> offers companies a wide range of innovative advertising opportunities that promote their products and services. <strong>Airport Advertisement</strong> is the most successful form of advertising. By placing <strong>advertisements in airports</strong>, brands have a captive audience who are likely to be well-off and in need of their product or service.</p><h2><strong>Kolkata Airport Ads</strong></h2><p><strong>Kolkata Airport Ads</strong> are an attractive option for companies looking to improve their visibility. Being inundated with <strong>Airport Ads,</strong> companies look to increase sales and awareness using this marketing strategy.</p><p>With so many people travelling using airports, <strong>Kolkata Airport Ads</strong> are a great way for businesses to promote their brands. <strong>Airport Ads</strong> also improve credibility by being visible throughout the airport where passengers may see them from one end to the other as they move through security, board planes and walk about.\u00a0</p><p>Brands should focus on developing an <strong>airport advertising campaign</strong> that will grab attention but also serve some type of purpose for those viewing it</p><h2><strong>Kolkata Airport Advertising Rates</strong></h2><p><strong>Looking for Airport Advertising Rates</strong>? <strong>Kolkata Airport Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Kolkata Airport Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Kolkata Airport Advertisement Rates</strong></h3><p>Each <strong>Kolkata Airport Branding </strong>media option will have various<strong> Kolkata Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><strong>Kolkata Airport</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Kolkata Airport Advertising</strong> placement options are available at discounted <strong>Kolkata Airport Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Kolkata Airport Advertising Cost</strong></h3><p><strong>Kolkata Airport Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Kolkata Airport Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airport Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airport Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Kolkata Airport Advertising</strong>\u201d page which will include all the media options and <strong>Kolkata Airport Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Kolkata Airport Advertising Agency</strong></h2><p><strong>Want to do Advertising in Kolkata Airport? </strong>The Media Ant is <strong>one of India\u2019s leading airport advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\" target=\"_blank\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\" target=\"_blank\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airport advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> in best possible rates available and flawless execution of your airport advertisement.</p><p>Our <strong>best rates for </strong><a href=\"https://www.themediaant.com/airport\" target=\"_blank\"><strong>advertising in airports\u00a0</strong></a>are available online on our website.\u00a0</p><p>As part of the execution process in <strong>airport advertising</strong>, The Media Ant will provide advertisers with images of the airport advertisement.</p><p><a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Get the best rates to place your Airport Advertising from The Media Ant</strong></a></p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airport in India </strong>through The Media Ant's <strong>airport advertising planning tools</strong>.\u00a0</p><p>You can contact us by Phone or Email, which are mentioned on the contact page. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>\u00a0Kolkata Airport Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airport Advertising</strong>:</p><h4><strong>Why Do Advertising In Kolkata Airport?</strong></h4><p><strong>Airport Advertising </strong>will help your company in building its brand recognition and display its products or services. <strong>Advertising in Kolkata Airport </strong>can be done for various promotional activities.\u00a0</p><ul><li><strong>Advertising to the right target audience: Advertising in Kolkata Airport </strong>is considered the best since Kolkata Airport is the busiest airport in India in terms of passenger traffic. Most\u00a0<strong>Airport Advertising</strong> audiences are of good\u00a0<a href=\"https://blog.themediaant.com/understanding-basics-nccs\" target=\"_blank\"><strong>NCCS </strong></a>socio-economic status and have the highest consumer hold and better education.</li><li><strong>Advertising to a captive audience: Advertising in Kolkata Airport </strong>can act as a crucial marketing tactic that can help various SMEs and businesses.</li><li><strong>Advertising across barriers:</strong> With huge international and national foot traffic, advertising in airports can help businesses with their growth and find new innovative ways to market themselves. <strong>Kolkata Airport Advertising </strong>will include areas like FNB, Baggage Claim, Retail, Security Check-in, and Boarding Gates, which are the most popular advertising areas</li></ul><h4><strong>Who Are Kolkata Airport Advertising Target Audience?</strong></h4><p><strong>Advertising in Kolkata Airport </strong>is considered one of the busiest airports in India, having the most passenger foot traffic. <strong>Kolkata Airport Advertising</strong> will help with the company\u2019s brand recognition and display of its products or services.</p><p><strong>Kolkata Airport Advertising </strong>targets audiences of ages between 21 - 40 years of age. Most audiences who are targeted through <strong>Kolkata Airport Advertising</strong> are mostly affluent and have the luxury of spending an excessive amount on products and services.\u00a0</p><h4><strong>How Much Does It Cost To Advertise in Kolkata Airport?</strong></h4><p>Each <strong>Kolkata Airport Advertising </strong>media option will have various<strong> Kolkata Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor. The Media Ant pricing models for Airport Advertising are some of the best in the market offering companies the best prices for airport advertising deals.</p><h4><strong>How Do You Advertise in Kolkata Airport?</strong></h4><p>The Media Ant is one of India\u2019s leading airport advertising agencies that helps you with marketing and brand recognition needs. We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country.\u00a0</p><p>Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your <strong>airport advertisement</strong>.</p><h4><strong>Are There Any Advertising Restrictions On Airport?</strong></h4><p>Any restrictions related to an\u00a0<strong>advertisement in Airports</strong> will be mentioned on the website. The Media Ant offers you the <strong>best rates in airport advertising</strong> with accurate information. We also help you in planning, buying and executing all your airport advertising campaigns.\u00a0</p><p>Brands will be able to target a receptive audience who comparatively pay more attention in an airport.\u00a0</p><h4><strong>What are some Airport Advertising options available?</strong></h4><p><strong>Airport Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airport Branding </strong>can engage audiences.\u00a0</p><p>Some media options available for <strong>Airport Branding</strong>\u00a0will be displayed in arrival, departure, lounge, and more.\u00a0</p><h4><strong>How Are Airport Advertised?</strong></h4><p><strong>Advertising in Airport</strong> is a form of out-of-home (OOH) marketing strategy, which is most effective because it provides direct and continuous exposure to target audiences in their most receptive state: outside their homes, during leisure time.</p><p><strong>Advertisements in Airports</strong> will give the impression of high-quality of brands to potential customers. These <strong>Airport ads</strong> may be on LED screens and monitors, or even on signs in front of boarding gates. The introduction of <strong>airport branding</strong> has helped many companies make their mark at airports across the country.\u00a0</p><p><strong>Branding in Airport </strong>will leave an impression on the brand and helps build recall. Some people are likely to buy brand products or take up their services immediately after being introduced to them through <strong>advertisements at airport</strong>.</p><h4><strong>How Effective Is Airport Advertising?</strong></h4><p><strong>Advertising in Airports </strong>provides brands with a top-scale identity. The airport industry offers attractive marketing options that cater to a wide range of audiences. Compared to other forms of advertising, brands will have better scope for huge consumer engagement and drive contextually relevant communication through <strong>advertisement in Airports</strong>. With Airports looking for new ways to increase revenues, advertisers have been investing in <b>branding</b>\u00a0<strong>at airports</strong>.\u00a0</p><p><strong>Airport Advertising </strong>provides the perfect opportunity for product placement. The interactive aspect of this marketing campaign has led companies to invest more in <strong>advertisements in Airports </strong>to create a more high impact.\u00a0</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "6347e685b1ee4939057a860c",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John",
+            "reportsTo": "58216864520e910a38419a17",
+            "role": "Category - Manager"
+          },
+          "activity": [
+            {
+              "_id": "639021566861ee230f5a3033",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-12-07T05:15:02.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-10-13T10:20:53.460Z",
+          "updatedAt": "2022-12-07T05:15:02.363Z",
+          "__v": 0
+        }
+      ],
+      "toolName": "airport",
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Kolkata",
+              "short_name": "Kolkata",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "West Bengal",
+              "short_name": "WB",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "Kolkata, West Bengal, India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 23.0083628,
+                "lng": 88.5428696
+              },
+              "southwest": {
+                "lat": 22.3436288,
+                "lng": 88.1165879
+              }
+            },
+            "location": {
+              "lat": 22.572646,
+              "lng": 88.36389500000001
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 23.0083628,
+                "lng": 88.5428696
+              },
+              "southwest": {
+                "lat": 22.3436288,
+                "lng": 88.1165879
+              }
+            }
+          },
+          "place_id": "ChIJZ_YISduC-DkRvCxsj-Yw40M",
+          "types": [
+            "locality",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in_wb_kolkata",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              88.36389500000001,
+              22.572646
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "WD",
+              "hyperLink": ""
+            },
+            {
+              "value": "Avita",
+              "hyperLink": ""
+            },
+            {
+              "value": "Flyblade",
+              "hyperLink": ""
+            },
+            {
+              "value": "ABB",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 80,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 20,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Gender"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Domestic",
+              "value": 97,
+              "hyperLink": ""
+            },
+            {
+              "name": "International",
+              "value": 3,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Type"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Business",
+              "value": 67,
+              "hyperLink": ""
+            },
+            {
+              "name": "Leisure",
+              "value": 33,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Travel Purpose"
+        }
+      ],
+      "_mediaOptions": [],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/kolkata-airport-advertising/media-kit-Kolkata+Airport.pptx",
+      "location": "Kolkata",
+      "locality": "",
+      "city": "Kolkata",
+      "content": "<p><strong>Kolkata Airport Advertising </strong>offers high-volume traffic by targeting captive passengers like tourists, business travellers etc, who spend considerable time in the airport.\u00a0<strong>Kolkata Airport Ads</strong> promote brand visibility through unique advertising options that engage potential customers and deliver high impact to an affluent audience by adding brand value and improving credibility.\u00a0</p>",
+      "relatedMedias": [],
+      "title": "Advertising in Kolkata Airport",
+      "description": "<p>When it comes to getting people to see your product, service or promotion, there\u2019s no better place to advertise than  Airport. With thousands of flights, thousands of employees passing through  Airport terminals, your message is sure to make an impression. With airline travel remaining remarkably consistent throughout the year, passengers are a captive audience as they have to pass through significant holding areas of the airport such as ticketing, security and baggage claim. \u00a0With all passengers following common paths through the terminal, this allows you to target your preferred audience.</p>                            <p> Airport is a haven of style and taste. A place to relax. This is a chance to reach an exclusive audience of premium travellers in a relaxed and receptive mood. Regardless of trip purpose, over 80% of all passengers spend up to 30 minutes in each: ticketing, security and baggage claim. About 90% of all travelers arrive to the airport 1+ hours prior to departure.</p>                            <p>Airport advertising in  delivers your message to business and leisure travelers. Whether you\u2019re trying to raise awareness about your brand, product or service, or encourage point-of-sale, Airport ads are the way to go. Choose from a variety of traditional and experiential displays and locations that are best suited for your campaign.</p>                            <p>There is also a wide variety of innovative advertising opportunities aimed at helping you deliver your marketing objectives. We work with you to design a range of fully integrated campaigns, from the subtlest brochures to interactive digital posters and bespoke experiential opportunities.</p><p></p><h3>Advantages of Kolkata Airport Advertising:</h3><ol>            <li>Targeted reach to corporate professionals, decision makers and household bread winners</li><li>Direct Access to SEC A-B consumers </li><li>Target age group of 25 - 55 years</li><li>High dwell time and uncluttered environment ( According to AC Neilsen Survey, atleast 73% passengers view Airport advertisements ) </li><li>Scope for innovating marketing activities</li></ol><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Kolkata Airport  Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Kolkata Airport Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best  Advertising Agency in ."
+    }
+  },
+  "__N_SSP": true
+}

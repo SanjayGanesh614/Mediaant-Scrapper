@@ -1,0 +1,768 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45a7",
+      "artWorkFormats": [],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "inflight",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "advertise",
+        "advertising",
+        "advertisement",
+        "airline",
+        "airline - air india, india",
+        "all india",
+        "luggage tag",
+        "aircraft wrap",
+        "brochure distribution",
+        "inflight sampling",
+        "inflight announcement",
+        "baggage tag",
+        "Airline - Air India, India",
+        "109",
+        "Yes",
+        "301",
+        "9029",
+        "3",
+        "159",
+        "75.70%",
+        "0.90%",
+        "1.83",
+        "16222",
+        "16.70%",
+        "11,17,795",
+        "India",
+        "Luggage Tag",
+        "Aircraft Wrap",
+        "Brochure Distribution",
+        "Inflight Sampling",
+        "Inflight Announcement",
+        "300",
+        "9008",
+        "78.90%",
+        "0.74%",
+        "1,246,100",
+        "313",
+        "9,390",
+        "84.70%",
+        "0.45%",
+        "1,156,490",
+        "289",
+        "8,972",
+        "82%",
+        "1.08%",
+        "Luggage",
+        "Tags",
+        "Tag",
+        "Overhead Bin Branding",
+        "1,177,504",
+        "9,218",
+        "297",
+        "80.30%",
+        "0.88%",
+        "Overhead Luggage Bin",
+        "1,134,913",
+        "296",
+        "9,171",
+        "78.00%",
+        "1.05%",
+        "Boarding Pass",
+        "10,30,490",
+        "294",
+        "9,117",
+        "71.90%",
+        "1.29%",
+        "1,068,768",
+        "287",
+        "8,887",
+        "75.10%",
+        "1.02%",
+        "1,245,063",
+        "307",
+        "9,524",
+        "81.40%",
+        "1.91%",
+        "12,65,046",
+        "110",
+        "308",
+        "9,536",
+        "1.97%",
+        "10,84,609",
+        "272",
+        "8,445",
+        "2",
+        "79.80%",
+        "Airindia airlines\tair india airlines\tair india flight\tairindia flight",
+        "10,86,116",
+        "279",
+        "8,654",
+        "78.70%",
+        "0.73%",
+        "0.37%",
+        "80.90%",
+        "9,539",
+        "11,97,696",
+        "11,38,882",
+        "9,517",
+        "77.00%",
+        "1.62%",
+        "11,79,933",
+        "320",
+        "9,914",
+        "75.50%",
+        "1.60%",
+        "11,63,026",
+        "305",
+        "9,465",
+        "78.60%",
+        "1.40%",
+        "1.38%",
+        "76.60%",
+        "9,933",
+        "12,16,153",
+        "12,98,442",
+        "322",
+        "9,975",
+        "81.80%",
+        "Seat Back Branding",
+        "114",
+        "13.40%",
+        "13,65,653",
+        "330",
+        "10,242",
+        "83.60%",
+        "84%",
+        "1.07%",
+        "13,33,851",
+        "10,291",
+        "81.7%",
+        "1.15%",
+        "12,38,131",
+        "9,921",
+        "2.72%",
+        "1,255,241",
+        "9,631",
+        "311",
+        "82.90%",
+        "2.84%",
+        "1,265,214",
+        "9,639",
+        "83.10%",
+        "1,276,807",
+        "10,234",
+        "79.40%",
+        "1.85%",
+        "2.74%",
+        "12.40%",
+        "1,418,000",
+        "1,313,600",
+        "10,515",
+        "339",
+        "79.60%",
+        "0.04%",
+        "12.80%",
+        "1,286,834",
+        "9,320",
+        "84.00%",
+        "8.15%",
+        "1,345,336",
+        "331",
+        "10,247",
+        "8.94%",
+        "13.10%",
+        "Head Rest Cover",
+        "IN",
+        "Domestic",
+        "Air Vistara",
+        "Air Vistara India"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Air India",
+      "urlSlug": "air-india-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 2648000,
+          "formatted_value": "2.6M",
+          "icon": "SeatPassenger",
+          "toolTip": "Oct 2024, Source - DGCA , includes Air India express"
+        },
+        {
+          "showName": "Airport Type",
+          "value": "Domestic"
+        },
+        {
+          "showName": "Avg Seats in a Flight",
+          "value": 180,
+          "formatted_value": 180,
+          "toolTip": "DGCA Website"
+        },
+        {
+          "showName": "Market Share",
+          "value": 19.4,
+          "formatted_value": 19.4,
+          "toolTip": "Oct 2024, Source - DGCA , includes Air India express"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airline"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5ac44ee5a4914a36aced8f03",
+          "name": "Seat Back Branding",
+          "type": "Popular Media",
+          "_template": "5ac38173a4914a36aced89a9",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 7,
+              "formatted_value": 7
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec - Seat Back",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 21.75
+                },
+                {
+                  "key": "Height",
+                  "value": 5.35
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PNG/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs.10000 Per Aircraft"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Detail shared by Airline Authority"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "seat-back-branding",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "160 - 165 Per Aircraft"
+              ],
+              "_id": "681dde369b4b4fb2a930d688",
+              "type": "select",
+              "defaultValue": "160 - 165 Per Aircraft",
+              "name": "Quantity (Seat Back)",
+              "difference": []
+            },
+            {
+              "values": [
+                "Inclusive"
+              ],
+              "_id": "62ecae155853b167b1eba9fe",
+              "type": "select",
+              "defaultValue": null,
+              "name": "Printing & Mounting Charges",
+              "difference": []
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "5dcbaa67fb5aee695b591505",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1573628484722/d345df20-6ca2-445d-8fc9-e5afb0995cfc_logo.JPG",
+              "type": "image",
+              "name": "Air India India Airlines-Seat Back  Advertising-Option 1"
+            },
+            {
+              "_id": "5db92dd235a3a534454cabaa",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1572416275512/Picture2_logo.jpg",
+              "type": "image",
+              "name": "Air India India Airlines-Seat Back  Advertising-Option 2"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 231000,
+              "discountedRate": 210000,
+              "minimumBilling": 210000
+            }
+          },
+          "lastUpdated": "2021-06-01T10:41:09.625Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393472974/Seat.png",
+          "description": "Seat Back Branding is displayed on the meal tray installed behind the seats. Branding will be done in approx 160-165 seats available.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "674575eb317091dbcad24bb4",
+          "name": "Inflight Announcement",
+          "type": "Premium Media",
+          "_template": "5db9224f35a3a534454ca7d3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 14,
+              "formatted_value": 14
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "audio",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "Audio File/ Words"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Restrictions",
+              "value": "[Demo- Click here to view](https://youtu.be/VroTLB_UZCA)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Video"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the start of the campaign only"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            }
+          ],
+          "urlSlug": "inflight-announcement",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "800 - 100 Flights"
+              ],
+              "_id": "674573ce0f5fd7dbdc1680b6",
+              "type": "select",
+              "defaultValue": "800 - 100 Flights",
+              "name": "Avg. Flight a Day",
+              "difference": []
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "633bde266eab6906036afcf6",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1664867471182/25432_logo.jpg",
+              "type": "image"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 1500000,
+              "minimumBilling": 1500000,
+              "cardRate": 1650000
+            }
+          },
+          "description": "Promote your brand through Air India Airlines\u2019 in-flight PA system, which is used to communicate with passengers and the cabin crew. Your message will reach a large audience across 2,000\u20132,500 domestic flights every day. Whether through customized or pre-recorded announcements, your brand's message will be heard by passengers just before takeoff, ensuring maximum attention. With flights all over India and a wide fleet covering major cities, this advertising option offers excellent visibility and helps your brand stay top of mind. It\u2019s ideal for reaching business, leisure, and frequent travelers.",
+          "unit": "Per Month"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a7/1565806213812/7b6941d142a84f60443ae33cf8c5e507.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45a7/55f09bbf8ead0ec50c8b45a7.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45a7/55f09bbf8ead0ec50c8b45a7.jpg",
+      "views": 13212,
+      "serviceTaxPercentage": 18,
+      "note": "",
+      "sections": [
+        {
+          "_id": "641855dff378201682ddf883",
+          "heading": "",
+          "contents": [
+            {
+              "_id": "641855dff378201682ddf886",
+              "type": "text",
+              "content": "<p><strong>Air India Advertising</strong> is a marketing strategy that promotes brands to an affluent audience who find credibility through <strong>flight branding</strong>. <strong>Airline Branding</strong> can have a high impact on frequent and first-time travellers through strategic ad placement in areas, people spend high dwell time.\u00a0</p><p>Through interactive media options, <strong>Air India Advertising</strong> targets potential customers from ticket purchases to on-air engagement. <strong>Flight Ads</strong> can help brands showcase new products, services and seasonal offers to a captive audience. <strong>Place Your Airline Branding Now!</strong></p>",
+              "heading": ""
+            },
+            {
+              "_id": "641855dff378201682ddf887",
+              "type": "text",
+              "content": "<h2><strong>Air India Advertisement</strong></h2><p><strong>Air India Advertisement </strong>help companies in increasing customer loyalty and boosting sales by advertising to travellers across the demographic. By targeting travellers, <strong>Airline Advertisement</strong> focuses on boosting brand recall and helps promote new products and services.</p><p><strong>Air India Advertisement </strong>is a relatively new mode of advertising that is a part of large-scale marketing options. Flight advertising is a strategic media buyers technique, that is used for creating advertising schedules</p><h2><strong>Air India Ads</strong></h2><p><strong>Air India Ads</strong> enables companies to attract more customers in a competitive market. India is one of the fastest-growing aviation markets with its domestic passenger traffic forecast to grow by more than 10% annually over the next 20 years. Through <strong>Airline Branding</strong>, companies will be able to increase their consumers\u2019 trust and brand loyalty.\u00a0</p><p><strong>Air India Ads</strong> use the right branding tactics to get better scope for customer engagement.\u00a0</p><h2><strong>Air India Advertising Rates</strong></h2><p><strong>Looking for Airline Advertising Rates</strong>? <strong>Air India Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Air India Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Air India Advertisement Rates</strong></h3><p>Each <strong>Air India Advertising </strong>media option will have various<strong> Air India Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Get the best rates to place your Airline Advertising from The Media Ant</strong></a></p><p><strong>Air India</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Air India Advertising</strong> placement options are available at discounted <strong>Air India Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Air India Advertising Cost</strong></h3><p><strong>Air India Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Air India Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airline Ad options</strong> most relevant to their needs and their brand requirements. Airline Advertising is a recent marketing option that\u00a0</p><p><strong>Looking for Airline Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Air India Advertising</strong>\u201d page which will include all the media options and <strong>Air India Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Air India Advertising Agency</strong></h2><p><strong>Want to do Advertising in Air India? </strong>The Media Ant is <strong>one of India\u2019s leading airline advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\" target=\"_blank\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\" target=\"_blank\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\" target=\"_blank\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airline advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airline advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airline </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your airline advertisement.</p><p><a href=\"https://www.themediaant.com/airport?categories=Airline\" target=\"_blank\"><strong>Our best rates for advertising in airlines are available online on our website.\u00a0</strong></a></p><p>As part of the execution process in <strong>airline advertising</strong>, The Media Ant will provide advertisers with images of the airline advertisement.</p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airline in India </strong>through The Media Ant's <strong>airline advertising planning tools</strong>.\u00a0</p><p>You can contact us by Phone or Email, which are mentioned on the contact page\u00a0to place your <strong>Airline Branding</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "_id": "641855dff378201682ddf888",
+              "type": "text",
+              "content": "<h3><strong>Air India Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Advertising in airliens</strong>:</p><h4><strong>Can you advertise on a plane?</strong></h4><p><strong>Advertising in Airlines</strong> is possible in most airlines that allow it. <strong>Airline Advertising</strong> offers companies an advantage by targeting a wide range of audiences from different demographics.\u00a0</p><p>Through <strong>advertising on Airlines</strong>, companies can captivate their audience and engage them in areas they are likely to spend more time in.\u00a0</p><h4><strong>What are some Airline Advertising options available?</strong></h4><p><strong>Airline Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airline Branding </strong>can engage audiences.\u00a0</p><p>Some media options available for <strong>Airline Advertising</strong> include in-flight sampling, overhead bin panels, cabin ads, and more.\u00a0</p><h4><strong>Why Should you Advertise on Air India Airlines?</strong></h4><p>Below are some reasons why advertising with Air India will help your brand/ company:</p><ul><li><strong>Top Airlines in India: </strong>Air India is one of the best airlines in the Indian air travel industry. They offer various deals and offers, as well as have their own club, which offers limitless advertising modes.</li><li><strong>Advertising to the right target audience: Air India Airlines</strong> does inflight magazines and sampling providing passengers, most of who are travelling for business. Air India carries around passengers on a monthly basis, providing a large-scale promotion for various businesses.</li><li><strong>Advertising to a captive audience: </strong>An average air traveller spends about 2 to 5 hours on the air when they come in contact with advertisements. Booking <strong>ads with Air India,</strong> will provide the brands and companies with the added advantage of increased visibility as well as attracting partners that can expand your businesses.</li></ul><h4><strong>How Are Airline Advertised?</strong></h4><p><strong>Advertising in Airline</strong> is a form of out-of-home (OOH) advertising services. OOH media is an effective marketing strategy because it provides direct and continuous exposure to target audiences in their most receptive state: outside the home, during leisure time.</p><p>Airline travel is often associated with a luxurious lifestyle, and <strong>advertisements in airlines</strong>, give the impression of high quality to brands. These <strong>Airline ads</strong> may be on TV screens and monitors, or even on signs in front of boarding gates. The introduction of <strong>flight branding</strong> has helped many companies make their mark at airports across the country.\u00a0</p><p><strong>Branding in Flights</strong> will leave an impression on the brand and helps build recall. Some people are likely to buy brand products or take up their services immediately after being introduced to them through <strong>advertisements on flights</strong>.</p><h4><strong>How Effective Is Airline Advertising?</strong></h4><p><strong>Advertising in Airlines </strong>provides brands with a top-scale identity. The airline industry offers attractive marketing options that cater to a wide range of audiences. Compared to other forms of advertising, brands will have better scope for huge consumer engagement and drive contextually relevant communication through <strong>advertisement in airlines</strong>.</p><p>With airlines looking for new ways to increase revenues, advertisers have been investing in <strong>advertising at airports</strong>. <strong>Airline Advertising </strong>provides the perfect opportunity for product placement. The interactive aspect of this marketing campaign has led companies to invest more in <strong>advertisements on airlines to create a higher</strong> impact.</p>",
+              "heading": ""
+            }
+          ],
+          "modified": true
+        }
+      ],
+      "toolName": "airport",
+      "categories": [
+        "Airline"
+      ],
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "relatedLinks": [],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Female",
+              "value": 70,
+              "hyperLink": ""
+            },
+            {
+              "name": "Male",
+              "value": 30,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": ">20",
+                  "value": 8
+                },
+                {
+                  "name": "21-35",
+                  "value": 27
+                },
+                {
+                  "name": "36-45",
+                  "value": 35
+                },
+                {
+                  "name": "46-59",
+                  "value": 20
+                },
+                {
+                  "name": "60+",
+                  "value": 10
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Business",
+              "value": 75,
+              "hyperLink": ""
+            },
+            {
+              "name": "Leisure",
+              "value": 25,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger in %",
+          "subTitle": "Travel purpose"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": ">5 lacs",
+                  "value": 5
+                },
+                {
+                  "name": "5-12 lacs",
+                  "value": 25
+                },
+                {
+                  "name": "12-20 lacs",
+                  "value": 28
+                },
+                {
+                  "name": "20-28 lacs",
+                  "value": 34
+                },
+                {
+                  "name": "<28 lacs",
+                  "value": 8
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "NCCS - Income"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Salaried",
+                  "value": 24
+                },
+                {
+                  "name": "SME",
+                  "value": 29
+                },
+                {
+                  "name": "PSU",
+                  "value": 14
+                },
+                {
+                  "name": "Others",
+                  "value": 23
+                },
+                {
+                  "name": "Goverment",
+                  "value": 10
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Other Profiling"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/air-india-advertising/media-kit-media-kit-AIR%20INDIA.pptx",
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "content": "<p>India's flag carrier, Air India is one of the oldest airlines that\u00a0includes both domestic and international travellers. Air India Ads\u00a0allow businesses to target their ads based on specific demographics reaching the right audience. Ads in Air India\u00a0help businesses associate their brand with a reputable and established airline, which can enhance brand image and credibility delivering a high impact.<br/></p>",
+      "relatedMedias": [
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a3",
+          "name": "IndiGo Airlines",
+          "urlSlug": "indigo-airlines-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a3/1565806230600/a449046fdfa4256443afaa79c3167c8d.jpg",
+          "toolName": "airport"
+        },
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a9",
+          "name": "SpiceJet Airlines",
+          "urlSlug": "spicejet-airlines-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a9/1659614464059/logo_logo.png",
+          "toolName": "airport"
+        },
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a8",
+          "name": "Air India Express",
+          "urlSlug": "air-india-express-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a8/1743507066166/Air%20India%20Express%20Logo_logo.jpg",
+          "toolName": "airport"
+        }
+      ],
+      "title": "Advertising in Air India",
+      "description": "<p>Air India advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to  monthly travelers. Using Air India digital and print platforms you can engage and interact with passengers, from trip planning to touch down and beyond.</p><p>Travelling inspires people and removes them from the distractions of their everyday routine. This is the perfect moment for brands to reach and engage with a real audience when they have the time, focus and mind-set to respond.  passengers tend to spend money and make decisions in their local community.  A high level of this highly desirable captive audience are the business decision makers because corporate executives often fly out regardless of the ticket cost \u2013 it is a matter of convenience because time is money!</p><h3>Benefits For Advertisers And Partners</h3><p></p><ul><li>The opportunity to communicate directly with this captive audience: make them taste your product, highlight your special offer and generate direct response.</li><li>Use a premium environment for your campaign: the airline, with no distractions from home life/work. </li><li>Highest brand recall and most effective impact of your advertising campaign without significant stray.</li></ul><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Air India Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Air India  Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best Air India Advertising Agency here."
+    }
+  },
+  "__N_SSP": true
+}

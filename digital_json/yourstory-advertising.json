@@ -1,0 +1,880 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "560489d38ead0ee770f608ff",
+      "artWorkFormats": [],
+      "categories": [
+        "SME And Startup"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "digital",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "cost",
+        "price",
+        "rate",
+        "yourstory",
+        "business and finance",
+        "website",
+        "english",
+        "leaderboard - banner",
+        "leaderboard - banner 1",
+        "banner, center of the page",
+        "banner, 1st fold",
+        "banner, 2nd fold",
+        "YourStory",
+        "Startup",
+        "Website",
+        "English",
+        "2.3 Mn",
+        "Monthly Impressions",
+        "Business and Finance",
+        "Startups and Entrepreneurs",
+        "Impressions/Month",
+        "12 Mn",
+        "Unique Visitors/Month",
+        "Page Views/Month",
+        "20 Mn",
+        "Video",
+        "Banner",
+        "Article",
+        "Banner -  Website",
+        "Banner - Website",
+        "Native Banner & Text - Website",
+        "Your Story",
+        "Native Banner - Website",
+        "Banner - WAP",
+        "Leaderboard - WAP",
+        "Leaderboard - Website",
+        "Banner - Package",
+        "Banner - Mobile Site",
+        "Leaderboard",
+        "Native Banner",
+        "Roadblock Banner",
+        "yourstory.com",
+        "YourStory, Website",
+        "yourstory.in",
+        "India",
+        "Social Media Post",
+        "Monthly Active Users",
+        "RoadBlock",
+        "Interest Based Targeting",
+        22,
+        "0.3%",
+        "Avg CTR",
+        "CPM",
+        "Fixed",
+        "Managed",
+        "IN",
+        "Email and Newsletter",
+        "Geo",
+        "Custom Audience",
+        "Audience",
+        22
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f608ff/1719986696129/Untitled%20design%20%2819%29_logo.png",
+      "thumbnail": "/images/medias/560489d38ead0ee770f608ff/560489d38ead0ee770f608ff.jpg",
+      "imageUrl": "/images/medias/560489d38ead0ee770f608ff/560489d38ead0ee770f608ff.jpg",
+      "views": 25876,
+      "uniqueId": 22,
+      "name": "YourStory",
+      "website": "",
+      "urlSlug": "yourstory-advertising",
+      "about": "",
+      "mediaOptions": [
+        {
+          "_id": "5bffb3bc6dbf6b0d09373dc7",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "1 Mb"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://dl.themediaant.com/drive/63db58d8d7cf1214690b3c9a)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "68c7d842246a5e581b9fd4b6"
+            },
+            {
+              "defaultValue": "Standard Banner",
+              "name": "Banner Type",
+              "type": "select",
+              "values": [
+                "Standard Banner"
+              ],
+              "difference": [],
+              "_id": "68ff3843462afd64c65fd900"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Audience"
+              ],
+              "difference": [],
+              "_id": "5d67b43067fa9326cc459120"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "2 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Audience"
+              ],
+              "difference": [],
+              "_id": "5d67b43067fa9326cc45911f"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "970 W X 250 H - Desktop Site",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665561767006/YOURSTORY%20970X250_logo.png",
+              "type": "image",
+              "_id": "63467e2010e516666dde8c89"
+            },
+            {
+              "name": "320 W X 50 H - Mobile Site",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665561766998/320X50%20YS_logo.png",
+              "type": "image",
+              "_id": "63467e2010e516666dde8c8a"
+            },
+            {
+              "name": "300 W X 250 H - Mobile site",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665561767195/300X250%20YS%20MOBILE_logo.png",
+              "type": "image",
+              "_id": "63467e2010e516666dde8c8b"
+            },
+            {
+              "name": "300 W X250 H - Desktop Site",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665561767001/300X250%20YS_logo.png",
+              "type": "image",
+              "_id": "63467e2010e516666dde8c8c"
+            },
+            {
+              "name": "728 W X 90 H - Desktop Site",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665561767001/728X90%20YS_logo.png",
+              "type": "image",
+              "_id": "63467e2010e516666dde8c8d"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.198,
+              "discountedRate": 0.18,
+              "minimumBilling": 499999.86
+            }
+          },
+          "lastUpdated": "2025-07-14T10:05:49.463Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "Banner ads on YourStory are image-based display ads that appear in high-visibility placements across the website and app, such as the homepage, category pages, or article pages. These ads are shown to YourStory\u2019s audience while they are reading content or browsing stories, helping brands get visibility and clicks. When a user visits the platform, the banner loads instantly along with the content \u2014 so it works on an impression basis (CPM model). The banner can redirect users to a landing page or website when clicked, making it useful for brand awareness as well as driving traffic or leads.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "59883dc0420c3c1917b5f9bf",
+          "name": "Article",
+          "type": "Premium Media",
+          "_template": "590c4ef88ead0ea97af7c595",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Text"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "article",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "50K",
+              "name": "Impressions",
+              "type": "select",
+              "values": [
+                "50K"
+              ],
+              "difference": [],
+              "_id": "62d4f80ef58a0f7614901656"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "YourStory- Article Advertising- Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565858409159/098751ca8ebd30acf635860c48c41eb7.PNG",
+              "type": "image",
+              "_id": "5c36f03d07230d347b00a26c"
+            },
+            {
+              "name": "YourStory- Article Advertising- Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1644833122660/your%20story%20social%20media%20image_logo.jpeg",
+              "type": "image",
+              "_id": "620a2975c7d1dd753333b549"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 192500,
+              "discountedRate": 175000,
+              "minimumBilling": 175000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:05:45.795Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393526977/Sponsored-Content-Image-%26-Text.png",
+          "description": "YourStory Article will highlight a brand's growth story, its products and its future progression. Articles will appear on the main page for 4 hours and thereafter will be live on their respective sections permanently. The Article can be done in the form of Thought Leadership Article, Interview based Article, Guest-Authored article, Brand Article and Press Release.",
+          "unit": "Per Article"
+        },
+        {
+          "_id": "608964d5a59051281d016ef2",
+          "name": "Email and Newsletter",
+          "type": "Popular Media",
+          "_template": "60646f42f953ff5171d3067c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Text"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "email-and-newsletter",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Email Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1656332274362/Email%20Ads_logo_logo.png",
+              "type": "image",
+              "_id": "62b99ff9a044213c3eff650f"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 383900,
+              "discountedRate": 349000,
+              "minimumBilling": 349000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:05:47.816Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Under this option, promotional or transactional articles are sent to registered users' email IDs.",
+          "unit": "Per Newsletter"
+        },
+        {
+          "_id": "59883dc0420c3c1917b5f9bc",
+          "name": "RoadBlock",
+          "type": "Premium Media",
+          "_template": "5d136a249094db71666ad9fa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "On Request"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Restrictions",
+              "value": "#Max File Size 1Mb #Background must be a solid color/image and not transparent # ClickTag and Replay button will be embed on creative"
+            },
+            {
+              "key": "Estimated CTR",
+              "value": "0.1%-0.2%"
+            },
+            {
+              "key": "Other related details",
+              "value": "Impressions - 1800000"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "roadblock",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "1.8 Mn",
+              "name": "Impression",
+              "type": "select",
+              "values": [
+                "1.8 Mn"
+              ],
+              "difference": [],
+              "_id": "63db5997d7cf1214690b3e36"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Skinner - 160 WX 600 H  and small rectangle - 300 W X 250 H",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665561910145/SKINNER%20YS_logo.png",
+              "type": "image",
+              "_id": "63467e2010e516666dde8c9e"
+            },
+            {
+              "name": "Expandable Banner - 1200  WX 90 H Expands  to 1200 W X600 H",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665561910154/EXPANDABLE%20BANNER%20YS_logo.png",
+              "type": "image",
+              "_id": "63467e2010e516666dde8c9f"
+            },
+            {
+              "name": "320 W X 50 H - Mobile Site",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665561910138/320X50%20YS_logo.png",
+              "type": "image",
+              "_id": "63467e2010e516666dde8ca0"
+            },
+            {
+              "name": "300 W X 250 H - Mobile Site",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665561910141/300X250%20YS%20MOBILE_logo.png",
+              "type": "image",
+              "_id": "63467e2010e516666dde8ca1"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Roadblock advertising is one of the most impactful ways to dominate a digital platform. With roadblock ads, your brand takes over an entire platform or its specific sections for a set duration, ensuring 100% share of voice. These ads are ideal for creating a powerful first impression, launching a product, or driving large-scale brand awareness. Whether on websites, apps, or OTT platforms, roadblock advertising guarantees maximum visibility and unmatched attention from your audience.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Roadblock Ads Cost\u00a0</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of {{name}} roadblock ads typically ranges from \u20b91.5 lakhs to \u20b950 lakhs or more. For smaller platforms or niche websites, the cost may start at \u20b91.5 lakhs for a 24-hour takeover. In contrast, premium platforms like high-traffic apps or OTT services may command rates as high as \u20b950 lakhs for the same duration, depending on their audience size and traffic volume\u200b</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">To get a tailored quote for your campaign, </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">contact The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where we ensure you get the best rates and maximize ROI for your roadblock ad campaigns.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Ads Benefits</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>100% Brand Visibility:</b> Roadblock ads give your brand exclusive attention, ensuring that no competing ads distract your audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> With total control over the platform, you can target a broad audience all at once, making it perfect for high-impact campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Boosted Brand Recall:</b> Roadblock ads create a lasting impression, especially during events, product launches, or seasonal sales.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Customizable Formats: </b>From homepage takeovers to app launch screens, roadblock ads offer creative flexibility to match your campaign goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High ROI:</b> With complete dominance of the platform, roadblock ads often yield excellent engagement and conversion rates.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Looking to dominate {{name}} with roadblock ads? Let The Media Ant help you craft and execute a campaign that stands out!</span></p>",
+            "metaTags": {
+              "title": "{{name}} Roadblock  Advertisement | {{name}} Roadblock  Ad Cost",
+              "description": "Advertise on {{name}} with affordable Roadblock  ads. Find the best {{name}} Roadblock  ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Roadblock Ads on {{name}}"
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 383900,
+              "discountedRate": 349000,
+              "minimumBilling": 349000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:05:50.586Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Roadblock Ads are high-impact formats that occupy all ad placements on a platform for 24 hours. This allows advertisers to showcase their creatives prominently on the homepage as well as across the site in multiple dimensions, while preventing ads from other brands from appearing during the campaign period.",
+          "unit": "Per Day"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 10000000,
+          "formatted_value": "10M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: Publisher 2025 Data"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "Fixed"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Managed"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "SME And Startup"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "businessNature": "Information Portal",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>YourStory is India's largest media tech company for startups and entrepreneurs which was founded on 2008. Yourstory is the definitive platform for budding entrepreneurs, innovators, and businesspersons and comprises of content, connections, and communication that can power their brand and business objectives. YourStory Ads are an interactive way to engage users and encourage them to interact with your brand for a long time.\u00a0YourStory Ads improves visibility and targets specific demographics and consumer behaviour. <br/></p><p><strong>YourStory Advertising</strong> offers you access to an audience that drives economic activity and decisions across sectors of the Indian business landscape.\u00a0</p><p>With monthly users of <b>over 2M</b>, <strong>YourStory Advertisement </strong>deeply engages with the Indian youth by delivering them high-quality content. By placing <strong>YourStory Ads</strong>, companies can reach a largescale audience and increase brand recognition and display their products or services.\u00a0</p>",
+              "_id": "62da525d09db31452526c0df",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>YourStory Advertisement</strong></h2><p><strong>YourStory Advertisement </strong>will help companies in showcasing their brand and marketing to the right audience without hindrance. As a platform to showcase the start-up environment, <strong>YourStory Advertising </strong>is a good place for SMEs and startups to build awareness around their products or services.\u00a0</p><p>By fostering a relationship with businesses and entrepreneurs, <strong>YourStory Advertisement</strong> is a good platform for decision-makers to display their products and services.\u00a0</p><h2><strong>YourStory Ads</strong></h2><p><strong>YourStory Ads </strong>will promote brand visibility by being India's no.1 media platform for entrepreneurs, dedicated to passionately championing and promoting the entrepreneurial ecosystem in India. They conceptualize, create, and distribute the best brand experience for startups, inventors, corporates, and government bodies.\u00a0</p><p>YourStory has published close to 60,000 stories of entrepreneurs and helped more than 50,000 entrepreneurs access networking and business funding opportunities connecting startups and talent in the most curated manner. <strong>Looking to Your Own YourStory Advertisement?</strong></p><h2><strong>YourStory Advertising Cost</strong></h2><p><strong>Want to Advertise on YourStory Website? YourStory Advertisement Cost</strong> will depend on the various media ad options chosen by the advertisers. Our pricing models for <strong>YourStory Advertisement Cost</strong> are as per the ad option chosen and the customizations done to the ad options.</p><h3><a href=\"https://www.themediaant.com/ad-campaign-brief\" target=\"_blank\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></h3><p>Our \u201cTop Choice\u201d section on \u201c<strong>YourStory Advertising</strong>\u201d will include all the <a href=\"https://www.themediaant.com/digital\"><strong>digital advertising ad options</strong></a> the companies can choose from according to their requirements.\u00a0</p><h3><strong>YourStory Advertising Rates</strong></h3><p><strong>YourStory Advertising Rates </strong>depend on the various ad options like video ads, banner ads, and more that are chosen by the advertisers. For <strong>YourStory Advertisement</strong>, advertisers can choose from the available option at discounted rates, according to their requirements.</p><p><strong>YourStory Advertisement Rates </strong>can be customized based on the advertiser's choice of media option and adding it to the bag. Advertisers can monitor their <strong>digital ad campaigns</strong> through our online monitoring dashboard on their mobile phones.</p><h3><a href=\"https://www.themediaant.com/mash\" target=\"_blank\"><strong>Check the best rates to advertise on digital platforms in The Media Ant's digital advertising planning tools</strong></a></h3><p>You can check out discounted <strong>YourStory Advertisement Cost</strong> on the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>. Companies can pick the ads option most relevant to their needs.</p><h3><strong>YourStory Advertisement Rates</strong></h3><p><strong>Looking to Advertise in YourStory? YourStory Advertisement Rates </strong>are available for the media option that is chosen by the advertiser and the customization they\u2019ve made to the ad option. <strong>YourStory Advertisement</strong> offers various pricing models for all its media options. <strong>Get the best rates for your digital advertisement by visiting The Media Ant.\u00a0</strong></p><h2><strong>YourStory Advertisement Agency</strong></h2><p><strong>Looking to Place a YourStory Advertisement? </strong>The Media Ant is <strong>India\u2019s leading digital advertising agency</strong> that provides the <strong>best rates for all your digital advertising needs</strong>. Having a presence across India in major cities like Bangalore, Mumbai, and Delhi.</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/ad-campaign-brief\"><strong>digital advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best advertising plans in India</strong> and monitors them to ensure flawless execution and the best performance.\u00a0</p><h3><a href=\"https://www.themediaant.com/digital\" target=\"_blank\"><strong>Our best rates for digital advertising in the market are available online on The Media Ant website</strong></a></h3><p>The Media Ant also measures campaign engagement and provides you with the <strong>best rates for</strong> <strong>digital advertising campaigns</strong>. Get the <strong>best rates to place your </strong><a href=\"https://www.themediaant.com/digital\" target=\"_blank\"><strong>ad on any digital platform</strong></a> on The Media Ant.</p><p>You can monitor your <strong>ad campaigns</strong> on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand on various digital platforms</strong> in The Media Ant's <strong>digital advertising planning</strong> tools.\u00a0</p><p>You can contact us through Whatsapp, Phone, or Email to place a <strong>Your Story Advertisement</strong>. <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p><h4><strong>Who Should Advertise on Your Story?</strong></h4><p><strong>Your Story Advertisement </strong>will help companies looking for a large-scale audience, who are mostly businesses and start-ups YourStory is a new-age, digital-first platform that can power both your brand and business objectives.\u00a0</p><p>With a great reach in top tier cities, <strong>Your Story Advertising </strong>will target the right audience on a national and local level. <strong>Your Story Advertisement</strong> is displayed along with highly engaging content in the YourStory App.</p><h4><strong>Who Does Your Story Advertisement?</strong></h4><p><strong>Your Story Advertisement </strong>can be done by companies looking to increase their brand recognition and boost their visibility. YourStory is a unique service that reaches out to the Indian youth.\u00a0</p><p><strong>YourStory Advertising </strong>will be displayed to business owners or decision makers, which can help attract partners and can directly or indirectly promote and increase business sales. Some past advertisers who have done <strong>YourStory Advertisement</strong> include Tissot, Grofers, Mountain Dew, Mia by Tanishq, Dineout, and more.\u00a0</p><p>Some sectors that do <strong>YourStory Advertisement </strong>include the following:</p><ul><li><strong>E-Commerce:</strong> Companies like Snapdeal, <a href=\"https://www.themediaant.com/digital/amazon-website-advertising\"><strong>Amazon</strong></a>, and more can <strong>advertise on Your Story </strong>to help display their products or services</li><li><strong>Telecommunications Sector</strong>: Companies like Airtel, Vodafone, and more use Your Story Advertisement to showcase new offers and display new services.</li><li><strong>FMCG: </strong>Brands like ITC Ltd, Nestle Ltd, Godrej Consumer Products, and more <strong>advertise on Your Story</strong> to revamp their brand image and build brand recognition as well as boost visibility among the users.</li><li><strong>Electronics</strong>: Companies like OnePlus use <strong>YourStory Advertisement</strong> to target the right audience, which consists mostly of SMEs and start-ups. Through user personalization, <strong>Your Story Advertising </strong>targets business owners and decision-makers.</li></ul><h4><strong>Who Are YourStory Advertisement Target Audience?</strong></h4><p><strong>YourStory Advertisement </strong>has readers who are mostly Investors, Start-up Fans, Entrepreneurs, and more.\u00a0</p><p>According to data, <strong>YourStory Advertising </strong>has user profiles of the following:</p><ul><li>Developers</li><li>Venture Capitalists</li><li>Millennials CXOs</li><li>SMEs Business Owners</li><li>Business Decision Makers</li></ul><p>Given below are the demographics of the target audience you can reach through <strong>YourStory Advertisement</strong>:</p><ul><li>Around 96% of males and 4% of females are major audiences of <strong>Your Story Advertisement</strong> in the app.</li><li>Around 51% of males and 49% of females are major audiences of <strong>Your Story Advertising</strong> on the website.</li><li>Around 52% target audience of <strong>YourStory Advertisement </strong>in the app are aged between 25 - 34 years.</li><li>Around 38% target audience of <strong>YourStory Advertisement</strong> in the website are aged between 25 - 34 years.</li></ul><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What types of ads can I run on YourStory?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">You can run sponsored listings, display ads, video ads, carousel ads, and app install ads on YourStory. Each format caters to specific goals, like increasing brand visibility or driving sales. The Media Ant helps you pick the best type for your needs.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How much does advertising on YourStory cost?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ad costs depend on format, targeting, and budget. PPC ranges from \u20b95\u2013\u20b920 per click, while CPM is \u20b950\u2013\u20b9100 per 1,000 impressions. Daily budgets can start at \u20b9500\u2013\u20b91,000. The Media Ant helps optimize your spend for maximum ROI.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How do I start advertising on YourStory?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Create an account, choose your ad objectives (like boosting sales or website visits), and pick an ad format such as display or video ads. Set your audience and budget, then launch your campaign. The Media Ant offers expert guidance for seamless setup and management.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How to do ads on YourStory?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Choose an ad type (e.g., display, carousel), define your target audience, and create engaging ad creatives. Set your budget and monitor performance to optimize results. The Media Ant assists at every step for effective campaigns.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How do I advertise a new product on YourStory?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Use formats like sponsored listings or carousel ads, highlight your product\u2019s unique features, target the right audience, and track results. The Media Ant helps craft impactful campaigns to boost visibility.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What are the benefits of running ads on YourStory?</b></span></h3><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Increased brand visibility</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Advanced audience targeting options</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Customizable ad formats for specific goals</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Flexible budgeting and cost control</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Comprehensive performance tracking</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Maximized ROI with expert support from The Media Ant</span></p></li></ul>",
+              "_id": "62da525d09db31452526c0e0",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "6082715b0779453ffc41035c",
+          "heading": ""
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h4><b>Your Story Advertisement Execution Steps</b></h4><div>Given below are some ways to <b>advertise on Your Story App</b>:</div><ol><li>Add the media to the bag by clicking &#34;Add to Plan&#34;</li><li>In the bag, use the filters to customize your requirement and click &#34;Save to the Dashboard&#34;</li><li>In the Dashboard select\u00a0 dates and click &#34;Submit for Approval&#34;</li><li>Once approved upload the artwork and make the payment</li></ol><p><b>*Offline help is available once the campaign is approved</b></p><h4><b>Your Story Advertising Execution Proof</b></h4><p>When the campaign is live, you will get a link to the dashboard from where you can track the campaign delivery daily. After the completion of the campaign,\u00a0 <b>YourStory Advertising Campaign</b> final report\u00a0will be shared with you. <b>Your Story Advertisement</b> screenshots will be shared with the advertisers on request, however, since this is done manually and takes time.</p>",
+              "_id": "6082715b0779453ffc410375",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "6082715b0779453ffc410374",
+          "heading": ""
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h4><b>Why Advertise on YourStory?</b></h4><p>With over <b>2 Mn Monthly Active Users</b>, YourStory is India\u2019s premier portal for entrepreneurial stories across large corporates, startups, and SMEs. <b>YourStory Advertisement</b> gives access to a unique audience that allows brands to drive quality online traffic and increase brand awareness.\u00a0Some points to note while <b>advertising on YourStory</b> is given:</p><ul><li><b>YourStory Advertising</b> has no geographical boundaries.</li><li><b>YourStory Advertisement</b> has a great reach.</li><li><b>YourStory Advertisement</b>\u00a0is highly engaging to the audience.\u00a0</li><li><b>YourStory Advertisement</b> allows young entrepreneurs to reach out to their desired audience.\u00a0</li></ul>",
+              "_id": "6082715b0779453ffc410377",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h4><b>How does YourStory Advertising work?</b></h4><p>Some top media options given through YourStory Advertisement include the following:</p><ul><li>Banner Ads: YourStory Advertising Banner Ads run on-site and appear within the content.</li><li>Video Ads: YourStory Advertisement Video Ads that play on the opening of the page.</li><li>Article: An article about the brand is posted on YourStory which includes a minimum of two rounds of social media promotion.\u00a0 Social media push includes posts on Facebook, Twitter, and Linkedin.\u00a0</li></ul>",
+              "_id": "6082715b0779453ffc410378",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h4><b>Who Should Advertise On YourStory?</b></h4><p>YourStory being India's no.1 media platform for entrepreneurs attracts various young audiences. Considering the targeting offered by YourStory below brands can <b><span id=\"selectionBoundary_1658475060392_47835504118385286\" class=\"rangySelectionBoundary\">&#65279;</span>advertise on Your Story<span id=\"selectionBoundary_1658475060392_26396713851480325\" class=\"rangySelectionBoundary\">&#65279;</span></b>:</p><ol><li>Young entrepreneurs looking for recognition.</li><li>Brands looking at awareness and high reach.</li><li>Brands looking at aiming tech enthusiasts.</li><li>Brands that appeal to the masses and those that drive economic activities.\u00a0</li></ol>",
+              "_id": "6082715b0779453ffc410379",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "6082715b0779453ffc410376",
+          "heading": ""
+        }
+      ],
+      "toolName": "digital",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Airtel",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1759999689229-Case%20Study%20Airtel.pdf"
+            },
+            {
+              "value": "Akami",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1759999714572-Case%20Study%20Akami.pdf"
+            },
+            {
+              "value": "Builder AI",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1759999740187-Case%20Study%20Builder%20AI.pdf"
+            },
+            {
+              "value": "Delhivery",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1759999765630-Case%20Study%20Delhivery.pdf"
+            },
+            {
+              "value": "Snowflake",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1759999790916-Case%20Study%20Snowflake.pdf"
+            }
+          ],
+          "title": "Case Study"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/yourstory-advertising/media-kit-YourStory%20-%20Media%20Kit%202025.pdf",
+      "locality": "",
+      "city": "",
+      "categoryName": "SME And Startup",
+      "content": "<p>YourStory is one of the largest media platforms for businesses and entrepreneurs, covering stories, news, interviews, and features on startups, investors, founders, etc. YourStory has highly engaged consumers who are interested in commercial content, making it an ideal platform to promote products/services and reach a targeted audience.\u00a0YourStory Ads get your brand message in front of a wide crowd.</p>",
+      "relatedMedias": [],
+      "title": "YourStory Advertising Cost"
+    },
+    "metaTags": {
+      "title": "YourStory Advertising Cost | YourStory Ads | Advertise On YourStory",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on YourStory at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted YourStory ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

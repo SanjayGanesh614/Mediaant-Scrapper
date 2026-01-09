@@ -1,0 +1,970 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "58ff469a9ab08455e3b40a9e",
+      "artWorkFormats": [],
+      "geography": [],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Instagram",
+        "Social Media Marketing",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "English",
+        "On Request",
+        "Impressions/Month",
+        "Instagram - Photo Ad",
+        "Instagram - Video Ad",
+        "Instagram - Carousel",
+        "Instagram - Canvas",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "App",
+        "Canvas",
+        "Banner",
+        "Video",
+        "Self-serve",
+        "Yes",
+        "Instagram, App",
+        "Others",
+        "Age",
+        "Gender",
+        "Device",
+        "Custom Audience",
+        "Retargeting",
+        "Interest Based Targeting",
+        "Language",
+        "Social Media",
+        "Income",
+        "120mn",
+        "Reach",
+        "Avg CTR",
+        "0.8%",
+        "CPC",
+        "CPI",
+        "Self",
+        "Performance Marketing",
+        "India",
+        "IN",
+        "Carousel",
+        "IGTV",
+        "Stories",
+        "CPM",
+        "Lead Generation",
+        "CPL",
+        "Audience"
+      ],
+      "tables": [],
+      "urlSlug": "instagram-advertising",
+      "name": "Instagram",
+      "isActive": 1,
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 413000000,
+          "formatted_value": "413M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: https://backlinko.com/instagram-users"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPC",
+            "CPM",
+            "CPL",
+            "CPI"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Self"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Social Media",
+            "Performance Marketing"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5aaba38687c4784acf57be8c",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG, PNG"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1762171759021/Other%20Deatilss%20%281%29.xlsx)"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "30 MB"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "Post-1440x1440,Stories/Reel-1440 x 2560 ,"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#\u00a0Summary report\u00a0and Platform (DV360, Media Smart) Reports - which has the daily impressions, clicks, CTR, and all the campaign-related metrics. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots will not be provided. [Click here]( https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1742885623688-1692187462735-Selfserve%20Sample.xlsx) to view the sample summary report",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM",
+                "CPC(Cost Per Click)"
+              ],
+              "difference": [],
+              "_id": "600939fbee45bf6aa54fd450"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic"
+              ],
+              "difference": [],
+              "_id": "683d8fe3ea3cd3d3f22caa8c"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Gender",
+                "Age",
+                "Behaviour",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "600939fbee45bf6aa54fd457"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 2 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Gender",
+                "Age",
+                "Behaviour",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "683d8fe3ea3cd3d3f22caa8e"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730957663040/Screenshot%202024-11-07%20110359_logo.png",
+              "type": "image",
+              "_id": "672c517144bb53c5100321a0"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733745253015/Instagram%20banner_logo.png",
+              "type": "image",
+              "_id": "6756dbe9d3cb72fe6e6df6aa"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.0412,
+              "discountedRate": 0.0375,
+              "minimumBilling": 10000.012499999999
+            }
+          },
+          "lastUpdated": "2025-03-25T07:03:53.039Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "Banner ads on Instagram appear in different areas of the platform, such as a user\u2019s feed or sidebar. These ads typically include an image, a headline, and a short description. Businesses design these ads to target specific audiences using Instagram tools, considering factors like age, gender, interests, or online behavior. The goal of the banner is to grab attention and encourage users to take action, such as clicking on the ad to visit a website, view a product, or learn more",
+          "unit": "Per Impression/Click"
+        },
+        {
+          "_id": "5aaba38687c4784acf57be8d",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "Post-1440 x 1800, Story/Reel- 1440 x 2560"
+                },
+                {
+                  "key": "Format",
+                  "value": ".Mp4, MOV, GIF"
+                },
+                {
+                  "key": "Aspect Ratio",
+                  "value": "Posr-4:5, Story/Reel- 9:16"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1762164141490/Other%20Deatilss.xlsx)"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "4GB"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#\u00a0Summary report\u00a0and Platform (DV360, Media Smart) Reports - which has the daily impressions, clicks, CTR, and all the campaign-related metrics. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots will not be provided. [Click here]( https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1742885623688-1692187462735-Selfserve%20Sample.xlsx) to view the sample summary report",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "600939fbee45bf6aa54fd45f"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic"
+              ],
+              "difference": [],
+              "_id": "683d9091ecf9edfacc0002f5"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Gender",
+                "Age",
+                "Behaviour",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "6756dbca919bc3fe82f9d42b"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 2 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Gender",
+                "Age",
+                "Behaviour",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "683d9091ecf9edfacc0002f7"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Instagram- Video Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1611823890475/video_logo.png",
+              "type": "image",
+              "_id": "60127cdf3745c304ecc7f740"
+            },
+            {
+              "name": "Instagram- Video Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1611823893930/videoo%202_logo.png",
+              "type": "image",
+              "_id": "60127cdf3745c304ecc7f741"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.0825,
+              "discountedRate": 0.075,
+              "minimumBilling": 9999.975
+            }
+          },
+          "lastUpdated": "2025-03-25T07:03:54.873Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "Instagram video ads work by showing short video clips to users as they scroll through their feeds, watch Stories, or browse other parts of the platform. These ads can be created by businesses to promote products, services, or messages in a more engaging way. Instagram uses targeting tools to show the video to specific audiences based on their interests, behaviours, and demographics. If users find the video interesting, they can click on it to learn more, visit a website, or take another action",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "62a879bffd8ac471a0119cf9",
+          "name": "Lead Generation Banner",
+          "type": "Popular Media",
+          "_template": "65f189da7aa06ec1c23ccb50",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#\u00a0Summary report\u00a0and Platform (DV360, Media Smart) Reports - which has the daily impressions, clicks, CTR, and all the campaign-related metrics. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots will not be provided. [Click here]( https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1742885623688-1692187462735-Selfserve%20Sample.xlsx) to view the sample summary report",
+              "required": true
+            }
+          ],
+          "urlSlug": "lead-generation-banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPL(Cost Per Lead)",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPL(Cost Per Lead)"
+              ],
+              "difference": [],
+              "_id": "66d9708ce2debd140ed03fea"
+            },
+            {
+              "defaultValue": "Meta Form",
+              "name": "Call To Action Type",
+              "type": "select",
+              "values": [
+                "Meta Form",
+                "Website Landing Page Link."
+              ],
+              "difference": [],
+              "_id": "6756dd31919bc3fe82f9d960"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733746812082/Lead%20Genration_logo.png",
+              "type": "image",
+              "_id": "6756e0854d04eae857197272"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 550,
+              "discountedRate": 500,
+              "minimumBilling": 10000
+            }
+          },
+          "lastUpdated": "2025-03-25T07:03:56.489Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Instagram lead generation ads offer two call-to-action (CTA) options to help businesses connect with potential customers. The first option, Meta Form, allows businesses to collect user information such as names, email addresses, or phone numbers directly on Instagram using a pre-filled form, making it quick and easy for users to submit their details. The second option, The Click-to-Website Link option directs users to the business's landing page, where they can easily complete a form with their details, including name, email address, or phone number.",
+          "unit": "Per Lead"
+        },
+        {
+          "_id": "645cc6ba04f25473717ee413",
+          "name": "App Install",
+          "type": "Other Media",
+          "_template": "5cecc839146fdf2855442d14",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#\u00a0Summary report\u00a0and Platform (DV360, Media Smart) Reports - which has the daily impressions, clicks, CTR, and all the campaign-related metrics. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots will not be provided. [Click here]( https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1742885623688-1692187462735-Selfserve%20Sample.xlsx) to view the sample summary report",
+              "required": true
+            }
+          ],
+          "urlSlug": "app-install",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPI(Cost Per Install)",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPI(Cost Per Install)"
+              ],
+              "difference": [],
+              "_id": "66d970f633d5a1142075c105"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Gender",
+                "Age",
+                "Interest",
+                "Behaviour"
+              ],
+              "difference": [],
+              "_id": "645cc49a04f25473717edf37"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1733806759035/App%20Install_logo.png",
+              "type": "image",
+              "_id": "6757caaf65b5c9e84435d30d"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time (in days)",
+              "type": "number",
+              "value": 2,
+              "_id": "61d6861e751cc263a0e87e4c"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/16LurfSIwyEcXedS9hm6APZFXH2WuVPradDaEyUjpO6M/edit#gid=1080143528)",
+              "_id": "61d6861e751cc263a0e87e4d"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61d6861e751cc263a0e87e4e"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Daily",
+              "_id": "61d6861e751cc263a0e87e4f"
+            },
+            {
+              "key": "Dimension Width X Height",
+              "type": "string",
+              "value": "[\"1080x1080, 1080x1920\"]",
+              "_id": "61d6960df7e11963b097685c"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "Pixels",
+              "_id": "61d6861e751cc263a0e87e51"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": ".JPG",
+              "_id": "61d6861e751cc263a0e87e52"
+            },
+            {
+              "key": "Estimated Click Through Rate",
+              "type": "string",
+              "value": "0.80%",
+              "_id": "5ff6d858b744802686396f9e"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "61d6861e751cc263a0e87e54"
+            },
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Image",
+              "_id": "61d6861e751cc263a0e87e55"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 37,
+              "discountedRate": 33,
+              "minimumBilling": 10032
+            }
+          },
+          "lastUpdated": "2025-03-25T07:03:58.321Z",
+          "description": "The App Install Ad will be displayed across the platform with a call-to-action (CTA) button that directs users to a landing page, where they can download the app. The rates for this media option may range from \u20b925 to \u20b950, depending on the specific requirements.",
+          "unit": "Per Install"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58ff469a9ab08455e3b40a9e/1719478652427/Insta_logo.png",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p><span style=\"background-color: transparent;font-size: 16pt;\"><b></b></span></p><h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Instagram Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Instagram advertising refers to the use of paid ads on Instagram to promote products, services, or brand messages to a targeted audience. With over 1 billion active monthly users, Instagram\u2019s rich visual nature makes it a powerful platform for businesses aiming to connect with consumers. Instagram ads blend seamlessly with user-generated content, making it less intrusive and more engaging.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Businesses can utilize Instagram\u2019s variety of ad formats to drive their goals, whether it\u2019s increasing website traffic, building brand awareness, or driving sales. The key is to understand how to make Instagram work for your brand by crafting visually captivating ads that resonate with your audience.</span></p><!--EndFragment--><p><br/></p><p><br/></p><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><span style=\"width: 512px;height: 380px;\"><img src=\"https://lh7-rt.googleusercontent.com/docsz/AD_4nXeyX5p8APivllxvgfmAgXR89vRNKIg9b5e60bHoFAbrrHr5RaQX8jPlbqoAoGyx-195XzzXdhT3VKuLHo47k_lkliyw1SBBsPG-kynnGpBs7vA8Bya8opegxmxDfeBchqs9PGLAcQ?key=opLhf6vbcncoTrTDyg2bxyMv\" width=\"512\" height=\"380\"/></span></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"></span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b></b></span></h2><h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Types of Instagram Ads</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Instagram offers various ad formats, each designed to achieve specific business objectives. Whether you aim to increase brand awareness, drive traffic, or boost sales, understanding the different types of ads can help optimize your campaign strategy.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. Banner Ads</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><a href=\"https://www.themediaant.com/digital/instagram-advertising/banner\"><span style=\"font-size: 12pt;color: #0000ff;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Banner ads</span></a><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> are the most basic and widely used form of Instagram advertising. These static image ads appear on users' feeds and stories. They can include a call-to-action (CTA) button that encourages users to learn more or shop directly.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Use case</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> Perfect for brand awareness, showcasing a product, or promoting an offer.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Video Ads</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><a href=\"https://www.themediaant.com/digital/instagram-advertising/video\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Video ads</span></a><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> allow businesses to engage their audience with dynamic content. These ads can be up to 60 seconds long and appear both in the feed and Stories. Videos help capture user attention and are highly effective in demonstrating products or services.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Use case</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>:</b> Best for storytelling, showcasing how-to videos, or product demonstrations.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Lead Generation Ads (Lead Generation Banner)</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><a href=\"https://www.themediaant.com/digital/instagram-advertising/lead-generation-banner\"><span style=\"font-size: 12pt;color: #0000ff;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Lead generation ads on Instagram</span></a><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> are designed to collect user information directly through the ad itself, eliminating the need for users to leave the app. This format is ideal for businesses looking to generate leads, such as newsletter sign-ups or potential customer inquiries.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The </span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Lead Generation Banner</span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> can be added to ads in the feed, stories, and even carousel ads, allowing users to fill in their contact details seamlessly through a form embedded within the ad.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Use case:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Perfect for service-based businesses, events, and educational content looking to capture user details for follow-up.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. App Install Ads</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><a href=\"https://www.themediaant.com/digital/instagram-advertising/app-install\"><span style=\"font-size: 12pt;color: #4a86e8;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">App install ads</span></a><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> are designed to drive downloads of your mobile app directly from Instagram. These ads include a </span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">download button</span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> that prompts users to install the app on their devices immediately. App install ads can appear in various formats like photo, video, carousel, or stories ads, making them versatile and easy to integrate into any campaign.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Use case:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Ideal for app developers, game promotions, and businesses with mobile apps looking to expand their user base.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"></span></h3><h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Instagram Advertising Cost</b></span></h2><!--EndFragment--><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of Instagram ads varies depending on factors like audience targeting, ad format, and industry. Typically, the cost per click (CPC) ranges from \u20b920 to \u20b9200, while cost-per-thousand impressions (CPM) ranges from \u20b9500 to \u20b95000. Highly competitive industries may experience higher rates, while niche markets may see more affordable costs. Monitoring your campaigns and adjusting your budget will help optimize your ROI.</span></p><h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Factors Influencing Instagram Ad Costs</b></span></h2><ol><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Target Audience:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>The more specific and niche your audience, the higher the cost. Highly competitive demographics (e.g., 18-24-year-olds in a major city) can increase bidding rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Ads placed in Instagram Stories may cost more due to their immersive, full-screen format.</span></p></li><li dir=\"ltr\" style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Seasonality:</b></span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> During peak shopping seasons, like Black Friday or the holiday season, ad costs can rise due to higher demand for ad space.</span></p></li></ol><h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 17pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How to Create Effective Instagram Ad Campaigns</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Setting up a successful Instagram ad campaign involves understanding your business objectives, defining your target audience, and creating compelling visuals. Here\u2019s a step-by-step guide to help you get started.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 1: Define Your Campaign Objective</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Instagram offers several campaign objectives, including </span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">brand awareness, traffic, engagement, and conversions</span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">. Your objective will determine how your ads are optimized and what metrics you\u2019ll track.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 2: Choose Your Audience</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Instagram provides advanced targeting options based on location, demographics, interests, behaviors, and even device usage. You can also use </span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">custom audiences</span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> (retarget website visitors) and </span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">lookalike audiences</span><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> (target new users similar to your best customers).</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 3: Set Your Budget & Schedule</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Decide how much you want to spend and set a daily or lifetime budget. Instagram allows flexible budget settings based on your overall goals.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 4: Create Engaging Content</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">High-quality, engaging content is key to the success of your Instagram ad campaign. Use a combination of visuals, clear CTAs, and well-written copy to attract your target audience.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 5: Monitor and Optimize</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 12pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Once your campaign is live, track key metrics such as CTR (click-through rate), conversion rate, and cost-per-result. Use Instagram\u2019s A/B testing feature to optimize your ads based on real-time performance.</span></p><h3 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b></b></span></h3><h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Benefits of Instagram Advertising</b></span></h2><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Instagram advertising is a powerful way to connect with your audience and grow your brand. With its visually engaging platform and massive user base, Instagram has become a must-have tool for businesses. Here\u2019s why:</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. Reach Millions of Active Users</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Instagram is home to over 1.6 billion monthly users who are actively scrolling, exploring, and engaging. No matter your industry, Instagram helps you reach the right people\u2014from fashion enthusiasts to tech geeks, and everyone in between.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Precise Targeting for Your Ideal Audience</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">One of Instagram\u2019s biggest strengths is its targeting options. You can target users based on their age, interests, location, behaviors, or even their previous interactions with your brand. This ensures your ads are shown to people who are most likely to engage with your content or make a purchase.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Visual Storytelling at Its Best</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Instagram thrives on creativity. With photo ads, video ads, Stories, and Reels, you can create stunning visuals and tell your brand story in a way that resonates with your audience. The platform\u2019s focus on aesthetics makes it the perfect place to show off your products or services.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. High Engagement Levels</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Instagram users are highly engaged, interacting with posts, Stories, and ads daily. The platform\u2019s interactive features like polls, swipe-ups, and clickable links make it easy to capture attention and encourage actions like visiting your website or following your profile.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Fits Every Budget</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Whether you\u2019re a small business or a global enterprise, Instagram advertising works for all budgets. With flexible ad formats and pricing models, you can start small and scale up as you see results.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>6. Drive Traffic and Sales</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Instagram ads don\u2019t just boost awareness\u2014they drive real results. With features like shoppable posts and direct links, you can guide users straight to your website, product pages, or app, turning clicks into conversions.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>7. Builds Strong Brand Awareness</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Consistent advertising on Instagram helps businesses stay top-of-mind. Whether it\u2019s promoting a product launch or keeping your audience engaged, Instagram ads ensure your brand stays visible and relevant.</span></p><h3 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>8. Great for Mobile Users</b></span></h3><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Instagram is designed for mobile, making it the perfect platform to engage users who are on their phones. With mobile-first ad formats like Stories and Reels, you can reach your audience where they spend the most time.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Instagram advertising is more than just running ads\u2014it\u2019s about building meaningful connections with your audience while achieving real business results. Want to elevate your Instagram game? Let The Media Ant help you create campaigns that drive impact!</span></p><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Instagram Advertising Agency</b></span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Running successful Instagram ad campaigns isn\u2019t just about hitting the \u201cpromote\u201d button\u2014it takes a solid strategy, creative expertise, and constant optimization. That\u2019s where an agency like </span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> can make a difference. With a deep understanding of Instagram\u2019s tools and audience behavior, they help businesses create ads that don\u2019t just look good but perform well too. From identifying the right audience to managing budgets and tracking results, an experienced agency ensures your campaigns are both efficient and impactful. It\u2019s all about getting the most out of your ad spend while freeing up your time to focus on other priorities.</span></p><h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Frequently Asked Questions</b></span></h2><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1) What is the cost of instagram ads?</b></span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Instagram ad costs vary based on factors like audience targeting, industry, and campaign goals. On average, CPC ranges from \u20b920 to \u20b9200, while CPM (cost per 1000 impressions) is between \u20b9500 and \u20b95000.</span></p><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2) How to do advertising on Instagram?</b></span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Advertising on Instagram is simple and effective with The Media Ant. Start by defining your campaign goals, whether it\u2019s brand awareness, engagement, or conversions. Share your requirements with The Media Ant, and their team will help you design visually compelling ads and craft a strategy tailored to your target audience. They handle everything from selecting the right ad format (like stories, reels, or carousel ads) to optimizing your budget and monitoring campaign performance. With their expertise, you can focus on your business while achieving impactful results on Instagram.</span></p><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3) How is Instagram good for advertising?</b></span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Instagram\u2019s highly visual platform, diverse ad formats, and advanced targeting options help businesses reach engaged audiences. It\u2019s ideal for building brand awareness, driving traffic, and boosting sales.</span></p><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4) Are Instagram ads worth it in 2025?</b></span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Yes, Instagram ads remain highly effective in 2025 due to the platform\u2019s growing user base, robust targeting tools, and the ability to drive measurable results across industries.</span></p><p dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"></span></p>",
+              "_id": "5d822c28f10c7e5e93fac7d4",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "5d822c28f10c7e5e93fac7d2",
+          "heading": ""
+        }
+      ],
+      "views": 40091,
+      "serviceTaxPercentage": 18,
+      "toolName": "digital",
+      "categories": [
+        "Social Media",
+        "Performance Marketing"
+      ],
+      "relatedLinks": [],
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 80,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 20,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users In %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "18-24",
+                  "value": 39
+                },
+                {
+                  "name": "25-34",
+                  "value": 36
+                },
+                {
+                  "name": "35-44",
+                  "value": 18
+                },
+                {
+                  "name": "45-54",
+                  "value": 7
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Delhi",
+                  "value": 6.12
+                },
+                {
+                  "name": "Mumbai",
+                  "value": 6.02
+                },
+                {
+                  "name": "Bangalore",
+                  "value": 4.54
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 3.53
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 3.8
+                },
+                {
+                  "name": "Chennai",
+                  "value": 2.79
+                },
+                {
+                  "name": "Ahmedabad",
+                  "value": 3.13
+                },
+                {
+                  "name": "Kochi",
+                  "value": 1.61
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "City Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Maharashtra",
+                  "value": 16.03
+                },
+                {
+                  "name": "Gujarat",
+                  "value": 9.34
+                },
+                {
+                  "name": "Karnataka",
+                  "value": 8.13
+                },
+                {
+                  "name": "Tamil Nadu",
+                  "value": 7.16
+                },
+                {
+                  "name": "West Bengal",
+                  "value": 6.76
+                },
+                {
+                  "name": "Telangana",
+                  "value": 5.11
+                },
+                {
+                  "name": "Kerala",
+                  "value": 4.24
+                }
+              ]
+            }
+          ],
+          "subTitle": "State Wise Distribution",
+          "title": "Users"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Social Media",
+      "content": "Instagram Ads help reach more people and target consumers using online channels at every sales funnel stage. Instagram Ads are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales. With  413000000  monthly active users, Instagram Ads target a large-scale audience using precision retargeting.",
+      "relatedMedias": [
+        {
+          "_id": "58abc5d0c1bdeb016b218619",
+          "urlSlug": "youtube-advertising",
+          "name": "YouTube",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58abc5d0c1bdeb016b218619/1720163671135/youtube%204_logo.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "58aabb1dc1bdeb016b217dbf",
+          "urlSlug": "facebook-advertising",
+          "name": "Facebook",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58aabb1dc1bdeb016b217dbf/1719989131998/Untitled%20design%20%2826%29_logo.png",
+          "toolName": "digital"
+        },
+        {
+          "_id": "58abc42fc1bdeb016b21860b",
+          "urlSlug": "linkedin-advertising",
+          "name": "LinkedIn",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58abc42fc1bdeb016b21860b/1719988455449/Untitled%20design%20%2824%29_logo.png",
+          "toolName": "digital"
+        }
+      ],
+      "title": "Instagram Advertising Cost",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "Instagram Advertising Cost | Instagram Ads | Advertise On Instagram",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Instagram at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Instagram ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

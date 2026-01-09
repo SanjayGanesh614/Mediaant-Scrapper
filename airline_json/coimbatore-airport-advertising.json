@@ -1,0 +1,1339 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45b9",
+      "artWorkFormats": [],
+      "categories": [
+        "Airport"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "South India",
+          "state": "Tamil Nadu",
+          "city": "Coimbatore"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Coimbatore",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "256665",
+        "Airport",
+        "India",
+        "South India",
+        "Tamil Nadu",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Luggage Trolley",
+        "Tarmac Coach - Interior",
+        "Tarmac Coach - Exterior",
+        "Departure Area",
+        "Arrival Area",
+        "Outside Area",
+        "Lounge",
+        "TN",
+        "IN",
+        "128358",
+        "65821000",
+        "28",
+        "6824000",
+        "124818000",
+        "12",
+        "1",
+        "8"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Coimbatore Airport",
+      "urlSlug": "coimbatore-airport-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 260365,
+          "formatted_value": "260.4K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Domestic Travellers",
+          "value": 236365,
+          "formatted_value": "236.4K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "International Travellers",
+          "value": 24000,
+          "formatted_value": "24K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Number of Terminals",
+          "value": 1,
+          "formatted_value": 1
+        },
+        {
+          "showName": "Airport Type",
+          "value": "International"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airport"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5a0be156c4dffb3d06ad54ef",
+          "name": "Luggage Trolley",
+          "type": "Other Media",
+          "_template": "5ce540afdc63a71f3b0a60b3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "luggage-trolley",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "With Printing",
+              "name": "Printing",
+              "type": "select",
+              "values": [
+                "With Printing"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39bc3",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211054/781e7d7e83eb252e600c55a4342d5f42.jpg",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bd95"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353380115/3_logo.jpg",
+              "type": "image",
+              "_id": "61f3953810c87e29f90c6d7d"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353380126/5_logo.jpg",
+              "type": "image",
+              "_id": "61f3953810c87e29f90c6d7e"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353380169/7_logo.jpg",
+              "type": "image",
+              "_id": "61f3953810c87e29f90c6d7f"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353380207/9_logo.jpg",
+              "type": "image",
+              "_id": "61f3953810c87e29f90c6d80"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353380130/8_logo.jpg",
+              "type": "image",
+              "_id": "61f3953810c87e29f90c6d81"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353380118/1_logo.jpg",
+              "type": "image",
+              "_id": "61f3953810c87e29f90c6d82"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353380206/2_logo.jpg",
+              "type": "image",
+              "_id": "61f3953810c87e29f90c6d83"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353380130/6_logo.jpg",
+              "type": "image",
+              "_id": "61f3953810c87e29f90c6d84"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643353380406/4_logo.jpg",
+              "type": "image",
+              "_id": "61f3953810c87e29f90c6d85"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "[\"On Request\"]"
+              ],
+              "_id": "61fcbd1f2e8a2529e862c0cf"
+            },
+            {
+              "key": "Creative Lead Time In Days",
+              "type": "string",
+              "value": "2",
+              "_id": "61fcbd1f2e8a2529e862c0d0"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)",
+              "_id": "61fcbd1f2e8a2529e862c0d1"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61fcbd1f2e8a2529e862c0d2"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Twice",
+              "_id": "61fcbd1f2e8a2529e862c0d3"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "CDR/AI/PDF",
+              "_id": "61fcbd1f2e8a2529e862c0d4"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit?usp=sharing)",
+              "_id": "61fcbd1f2e8a2529e862c0d5"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "All Inclusive",
+              "_id": "61fcbd1f2e8a2529e862c0d6"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 633,
+              "discountedRate": 570,
+              "minimumBilling": 114000
+            }
+          },
+          "lastUpdated": "2020-05-09T10:18:55.917Z",
+          "description": "Ad will be displayed on the trolley.",
+          "unit": "Per Trolley Per Month"
+        },
+        {
+          "_id": "5a6eb612168b28762bdacda4",
+          "name": "Tarmac Coach - Interior",
+          "type": "Other Media",
+          "_template": "5a5c56720255ef13a35b6642",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "tarmac-coach-interior",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Grab Handles and Static Panels",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211054/7c0f79a2c0be922330109351a282e1ad.PNG",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bdb3"
+            },
+            {
+              "name": "Grab Handles and Static Panels",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211054/fdebafaf71ea26961588e85e61477dcc.PNG",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bdb4"
+            },
+            {
+              "name": "Static Panels",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211054/290a65b7819114443d6b81e56c484c6c.PNG",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bdb5"
+            },
+            {
+              "name": "Static Panels",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/3c2174606ea3b4f55c94bae431760b79.PNG",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bdb6"
+            },
+            {
+              "name": "Static Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/9a8031e87953f816e953910205b203de.jpg",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bdb7"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions will be given at the time of confirmation",
+                "Printing and Mounting charges - Rs 8,000 extra"
+              ],
+              "_id": "5eb3dd568b9541729ba39bc8"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3dd568b9541729ba39bc9"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR",
+              "_id": "5eb3dd568b9541729ba39bca"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photograph of the Ad",
+              "_id": "5eb3dd568b9541729ba39bcb"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 72222,
+              "discountedRate": 65000,
+              "minimumBilling": 65000
+            }
+          },
+          "lastUpdated": "2020-05-09T10:19:13.535Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393083958/bus.png",
+          "description": "Advertisement will be displayed on 25 - 30  grab handles and 8 static panels inside the tarmac coaches.",
+          "unit": "Per Coach Per Month"
+        },
+        {
+          "_id": "5b02ae0cbc979d08ccb50111",
+          "name": "Tarmac Coach - Exterior",
+          "type": "Other Media",
+          "_template": "5b02a065bc979d08ccb50009",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "tarmac-coach-exterior",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "SpiceJet",
+              "name": "Airline",
+              "type": "select",
+              "values": [
+                "SpiceJet"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39bd9",
+              "show": true
+            },
+            {
+              "defaultValue": "Window Wrap",
+              "name": "Ad Type",
+              "type": "select",
+              "values": [
+                "Window Wrap"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39bda",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/e7acd1b419af1b149c2628b1e571e755.jpg",
+              "type": "image",
+              "_id": "5ba0efb3c2b7d53eea85bdb8"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "At the time of confirmation"
+              ],
+              "_id": "5eb3dd568b9541729ba39bd4"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "2-3 Weeks",
+              "_id": "5eb3dd568b9541729ba39bd5"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Images in CDR Format",
+              "_id": "5eb3dd568b9541729ba39bd6"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5eb3dd568b9541729ba39bd7"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "Rs 30250 Per Coach",
+              "_id": "5eb3dd568b9541729ba39bd8"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 83000,
+              "discountedRate": 75000,
+              "minimumBilling": 75000
+            }
+          },
+          "lastUpdated": "2020-05-09T10:19:19.213Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "The advertisement can be put the windows on both sides of the bus and it is wrapped from both the sides and it will be seen for 18 hours",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5c9b654b7201bf2c46ae327a",
+          "name": "Departure Area",
+          "type": "Popular Media",
+          "_template": "5b7a9a80160df0175524db74",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "departure-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "6 x 4 Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "6 x 4 Ft",
+                "15 x 5 Ft",
+                "6 x 12 Ft",
+                "18 x 6 Ft",
+                "3 x 7 Ft"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39beb"
+            },
+            {
+              "defaultValue": "At retail store,  before security check",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "At retail store,  before security check",
+                "Departure main entrance",
+                "Check in area",
+                "Security check area",
+                "Security hold area",
+                "Boarding gates"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39bec"
+            },
+            {
+              "defaultValue": "Back Lit Panel",
+              "name": "Media Option",
+              "type": "select",
+              "values": [
+                "Back Lit Panel"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39bed",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Departure Area - 6 x 4 Ft - At retail store,  before security check - Back Lit Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/3c1e25e1fea5c3aba8086cae68d0d938.jpg",
+              "type": "image",
+              "_id": "5c9b654b7201bf2c46ae3281"
+            },
+            {
+              "name": "Departure Area - 3 x 7 Ft - Boarding gates - Back Lit Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/4dc889eaad1a2200966e8aa513d10f8d.jpg",
+              "type": "image",
+              "_id": "5c9b654b7201bf2c46ae3280"
+            },
+            {
+              "name": "Departure Area - 6 x 4 Ft - Security check area - Back Lit Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/03291fd080b2897bd3450c8a88a208c6.jpg",
+              "type": "image",
+              "_id": "5c9b654b7201bf2c46ae327f"
+            },
+            {
+              "name": "Departure Area - 6 x 12 Ft - Check in area - Back Lit Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/70772c79d3980b90069e7da069b493bf.jpg",
+              "type": "image",
+              "_id": "5c9b654b7201bf2c46ae327e"
+            },
+            {
+              "name": "Departure Area - 6 x 12 Ft - Security hold area - Back Lit Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/42970fa5225f42d7f4765799036a9a1f.jpg",
+              "type": "image",
+              "_id": "5c9b654b7201bf2c46ae327d"
+            },
+            {
+              "name": "Departure Area - 15 x 5 Ft - Departure main entrance - Back Lit Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/3442eec8f3c92eaa831e061bddd141a8.jpg",
+              "type": "image",
+              "_id": "5c9b654b7201bf2c46ae327c"
+            },
+            {
+              "name": "Departure Area- 18 x 6 Ft - Security hold area - Back Lit Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/1badd6999d3ca777b7b2552b04302382.jpg",
+              "type": "image",
+              "_id": "5c9b654b7201bf2c46ae327b"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions are mentioned in advanced pricing"
+              ],
+              "_id": "5eb3dd568b9541729ba39be6"
+            },
+            {
+              "key": "Filter Possible",
+              "type": "string",
+              "value": "6 x 12 Ft (Check in area) - 4 Units",
+              "_id": "5eb3dd568b9541729ba39be7"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3dd568b9541729ba39be8"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative i CDR format",
+              "_id": "5eb3dd568b9541729ba39be9"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5eb3dd568b9541729ba39bea"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 270000,
+              "discountedRate": 225000,
+              "minimumBilling": 225000
+            }
+          },
+          "lastUpdated": "2020-05-09T10:18:26.801Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Ad will be displayed on the Media options like Back Lit Panel and Digital Screen placed at Departure Area.",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5c9b654b7201bf2c46ae3272",
+          "name": "Arrival Area",
+          "type": "Popular Media",
+          "_template": "5bea8cbc3e70e779cd04f79d",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "arrival-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "21 x 7 Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "21 x 7 Ft",
+                "20 x 10 Ft",
+                "55 In"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39c00"
+            },
+            {
+              "defaultValue": "At baggage hall",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "At baggage hall",
+                "At arrival hall domestic and international glass wall",
+                "Arrival corridor & baggage hall"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39c01"
+            },
+            {
+              "defaultValue": "Back Lit Panel",
+              "name": "Media Option",
+              "type": "select",
+              "values": [
+                "Back Lit Panel",
+                "Digital Screen"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39c02"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Arrival Area - 20 x 10 Ft - At Arrival hall domestic and international glass wall - Back Lit Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/09ba86abcb962fa593874986f33ea038.jpg",
+              "type": "image",
+              "_id": "5c9b654b7201bf2c46ae3276"
+            },
+            {
+              "name": "Arrival Area - 21 x 7 Ft - At Baggage Hall - Back Lit Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/ec37778415ec128445da28b2892c600e.jpg",
+              "type": "image",
+              "_id": "5c9b654b7201bf2c46ae3275"
+            },
+            {
+              "name": "Arrival Area - 55 In - Arrival Corridor & Baggage Hall - Digital Screen 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/11b264f61bbd71e17eb398adf3566903.jpg",
+              "type": "image",
+              "_id": "5c9b654b7201bf2c46ae3274"
+            },
+            {
+              "name": "Arrival Area - 55 In - Arrival Corridor & Baggage Hall - Digital Screen",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/0ca89320ac49a37baa14b687ef0a8082.jpg",
+              "type": "image",
+              "_id": "5c9b654b7201bf2c46ae3273"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions are mentioned in advanced pricing"
+              ],
+              "_id": "5eb3dd568b9541729ba39bfb"
+            },
+            {
+              "key": "Filter Possible",
+              "type": "string",
+              "value": "Back Lit Panel ( 20 x 10 Ft) - 2 Units",
+              "_id": "5eb3dd568b9541729ba39bfc"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3dd568b9541729ba39bfd"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative i CDR format",
+              "_id": "5eb3dd568b9541729ba39bfe"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5eb3dd568b9541729ba39bff"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 360000,
+              "discountedRate": 300000,
+              "minimumBilling": 300000
+            }
+          },
+          "lastUpdated": "2020-05-09T10:25:30.647Z",
+          "description": "Ad will be displayed on the media options like back lit panel or digital screens placed at different locations of arrival area.",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5c9b654b7201bf2c46ae3270",
+          "name": "Outside Area",
+          "type": "Premium Media",
+          "_template": "5b7aa54bef784323c0a88998",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "outside-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "20 x 10 Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "20 x 10 Ft"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39c0e"
+            },
+            {
+              "defaultValue": "Exit road from Airport",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Exit road from Airport"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39c0f"
+            },
+            {
+              "defaultValue": "Hoarding",
+              "name": "Media Option",
+              "type": "select",
+              "values": [
+                "Hoarding"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39c10"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Outside Area - 20 x 10 Ft - Exit road from Airport - Hoarding",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856211055/5f3602c7dd9bd60fedbbe860faf9f7d3.jpg",
+              "type": "image",
+              "_id": "5c9b654b7201bf2c46ae3271"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "20 W x 10 H Ft"
+              ],
+              "_id": "5eb3dd568b9541729ba39c0a"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3dd568b9541729ba39c0b"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative i CDR format",
+              "_id": "5eb3dd568b9541729ba39c0c"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5eb3dd568b9541729ba39c0d"
+            }
+          ],
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 540000,
+              "discountedRate": 450000,
+              "minimumBilling": 450000
+            }
+          },
+          "lastUpdated": "2020-05-09T10:19:33.749Z",
+          "description": "Ad can be displayed on the unipole placed out side the airport.",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5ca87e3087602723cde94a10",
+          "name": "Lounge",
+          "type": "Premium Media",
+          "_template": "5ca71f9187602723cde91a85",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "lounge",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Golden Chariot - Domestic Terminal",
+              "name": "Lounge Name",
+              "type": "select",
+              "values": [
+                "Golden Chariot - Domestic Terminal"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39c1d",
+              "showName": "",
+              "show": true
+            },
+            {
+              "defaultValue": "Domestic Terminal",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Domestic Terminal"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39c1e"
+            },
+            {
+              "defaultValue": "Digital Vertical Standee",
+              "name": "Media Option",
+              "type": "select",
+              "values": [
+                "Digital Vertical Standee",
+                "Table Top Display",
+                "Mobile/Laptop Charging Station",
+                "LCD with sponsored Content"
+              ],
+              "difference": [],
+              "_id": "5eb3dd568b9541729ba39c1f"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Digital Vertical Standee",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295414823/911b3b2d3b9a5defcfee3ac612fe38e0.jpg",
+              "type": "image",
+              "_id": "5ca7259c87602723cde91bff"
+            },
+            {
+              "name": "Tabletop Display",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295414823/6c1d1adcc9f2398bd573f939e69d2cec.jpg",
+              "type": "image",
+              "_id": "5ca7259c87602723cde91bfe"
+            },
+            {
+              "name": "Mobile/Laptop Charging Station",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295414824/0d9c94f6c1f3c7fe4cfe13b3eba01753.jpg",
+              "type": "image",
+              "_id": "5ca7259c87602723cde91bfd"
+            },
+            {
+              "name": "LCD with sponsored content",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295414824/8edbba9573dfbf93ae047bd3d65f76e8.jpg",
+              "type": "image",
+              "_id": "5ca7259c87602723cde91bfc"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimension will be given at the time of confirmation"
+              ],
+              "_id": "5eb3dd568b9541729ba39c19"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3dd568b9541729ba39c1a"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR format or AI file",
+              "_id": "5eb3dd568b9541729ba39c1b"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5eb3dd568b9541729ba39c1c"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 34500,
+              "discountedRate": 30000,
+              "minimumBilling": 30000
+            }
+          },
+          "lastUpdated": "2020-05-09T10:19:41.119Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Ad can be displayed on various media options such as digital vertical standee, tabletop display, LCD with sponsored content, etc. Customized branding can be done as per brand's requirements and the ad rates would vary accordingly.",
+          "unit": "Per Unit Per Month"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45b9/1565806226839/a2b943c221dce10a02fa3e8d128694eb.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45b9/55f09bbf8ead0ec50c8b45b9.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45b9/55f09bbf8ead0ec50c8b45b9.jpg",
+      "views": 8993,
+      "serviceTaxPercentage": 18,
+      "connectivities": [],
+      "note": "The above prices are exclusive of printing and mounting charges if applicable.",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>Coimbatore Airport Advertisement</strong></h2><p><strong>Coimbatore Airport Advertisement </strong>is a relatively new practice compared to other forms of conventional advertising. Through all-day exposure due to extended layovers or travel time, <strong>Airport Advertisements</strong> will target a large-scale audience.</p><p><strong>Coimbatore Airport Advertisement</strong> offers companies a wide range of innovative advertising opportunities that promote their products and services. <strong>Airport Advertisement</strong> is the most successful form of advertising. By placing <strong>advertisements in airports</strong>, brands have a captive audience who are likely to be well-off and in need of their product or service.</p><h2><strong>Coimbatore Airport Ads</strong></h2><p><strong>Coimbatore Airport Ads</strong> are an attractive option for companies looking to improve their visibility. Being inundated with <strong>Airport Ads,</strong> companies look to increase sales and awareness using this marketing strategy.</p><p>With so many people travelling using airports, <strong>Coimbatore Airport Ads</strong> are a great way for businesses to promote their brands. <strong>Airport Ads</strong> also improve credibility by being visible throughout the airport where passengers may see them from one end to the other as they move through security, board planes and walk about.\u00a0</p><p>Brands should focus on developing an <strong>airport advertising campaign</strong> that will grab attention but also serve some type of purpose for those viewing it</p><h2><strong>Coimbatore Airport Advertising Rates</strong></h2><p><strong>Looking for Airport Advertising Rates</strong>? <strong>Coimbatore Airport Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Coimbatore Airport Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Coimbatore Airport Advertisement Rates</strong></h3><p>Each <strong>Coimbatore Airport Branding </strong>media option will have various<strong> Coimbatore Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><strong>Coimbatore Airport</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Coimbatore Airport Advertising</strong> placement options are available at discounted <strong>Coimbatore Airport Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Coimbatore Airport Advertising Cost</strong></h3><p><strong>Coimbatore Airport Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Coimbatore Airport Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airport Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airport Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Coimbatore Airport Advertising</strong>\u201d page which will include all the media options and <strong>Coimbatore Airport Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Coimbatore Airport Advertising Agency</strong></h2><p><strong>Want to do Advertising in Coimbatore Airport? </strong>The Media Ant is <strong>one of India\u2019s leading airport advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\" target=\"_blank\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\" target=\"_blank\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airport advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> in best possible rates available and flawless execution of your airport advertisement.</p><p>Our <strong>best rates for </strong><a href=\"https://www.themediaant.com/airport\" target=\"_blank\"><strong>advertising in airports\u00a0</strong></a>are available online on our website.\u00a0</p><p>As part of the execution process in <strong>airport advertising</strong>, The Media Ant will provide advertisers with images of the airport advertisement.</p><p><a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Get the best rates to place your Airport Advertising from The Media Ant</strong></a></p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airport in India </strong>through The Media Ant's <strong>airport advertising planning tools</strong>.\u00a0</p><p>You can contact us by Phone or Email, which are mentioned on the contact page. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>\u00a0Coimbatore Airport Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airport Advertising</strong>:</p><h4><strong>Why Do Advertising In Coimbatore Airport?</strong></h4><p><strong>Airport Advertising </strong>will help your company in building its brand recognition and display its products or services. <strong>Advertising in Coimbatore Airport </strong>can be done for various promotional activities.\u00a0</p><ul><li><strong>Advertising to the right target audience: Advertising in Coimbatore Airport </strong>is considered the best since Coimbatore Airport is the busiest airport in India in terms of passenger traffic. Most\u00a0<strong>Airport Advertising</strong> audiences are of good\u00a0<a href=\"https://blog.themediaant.com/understanding-basics-nccs\" target=\"_blank\"><strong>NCCS </strong></a>socio-economic status and have the highest consumer hold and better education.</li><li><strong>Advertising to a captive audience: Advertising in Coimbatore Airport </strong>can act as a crucial marketing tactic that can help various SMEs and businesses.</li><li><strong>Advertising across barriers:</strong> With huge international and national foot traffic, advertising in airports can help businesses with their growth and find new innovative ways to market themselves. <strong>Coimbatore Airport Advertising </strong>will include areas like FNB, Baggage Claim, Retail, Security Check-in, and Boarding Gates, which are the most popular advertising areas</li></ul><h4><strong>Who Are Coimbatore Airport Advertising Target Audience?</strong></h4><p><strong>Advertising in Coimbatore Airport </strong>is considered one of the busiest airports in India, having the most passenger foot traffic. <strong>Coimbatore Airport Advertising</strong> will help with the company\u2019s brand recognition and display of its products or services.</p><p><strong>Coimbatore Airport Advertising </strong>targets audiences of ages between 21 - 40 years of age. Most audiences who are targeted through <strong>Coimbatore Airport Advertising</strong> are mostly affluent and have the luxury of spending an excessive amount on products and services.\u00a0</p><h4><strong>How Much Does It Cost To Advertise in Coimbatore Airport?</strong></h4><p>Each <strong>Coimbatore Airport Advertising </strong>media option will have various<strong> Coimbatore Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor. The Media Ant pricing models for Airport Advertising are some of the best in the market offering companies the best prices for airport advertising deals.</p><h4><strong>How Do You Advertise in Coimbatore Airport?</strong></h4><p>The Media Ant is one of India\u2019s leading airport advertising agencies that helps you with marketing and brand recognition needs. We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country.\u00a0</p><p>Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your <strong>airport advertisement</strong>.</p><h4><strong>Are There Any Advertising Restrictions On Airport?</strong></h4><p>Any restrictions related to an\u00a0<strong>advertisement in Airports</strong> will be mentioned on the website. The Media Ant offers you the <strong>best rates in airport advertising</strong> with accurate information. We also help you in planning, buying and executing all your airport advertising campaigns.\u00a0</p><p>Brands will be able to target a receptive audience who comparatively pay more attention in an airport.\u00a0</p><h4><strong>What are some Airport Advertising options available?</strong></h4><p><strong>Airport Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airport Branding </strong>can engage audiences.\u00a0</p><p>Some media options available for <strong>Airport Branding</strong>\u00a0will be displayed in arrival, departure, lounge, and more.\u00a0</p><h4><strong>How Are Airport Advertised?</strong></h4><p><strong>Advertising in Airport</strong> is a form of out-of-home (OOH) marketing strategy, which is most effective because it provides direct and continuous exposure to target audiences in their most receptive state: outside their homes, during leisure time.</p><p><strong>Advertisements in Airports</strong> will give the impression of high-quality of brands to potential customers. These <strong>Airport ads</strong> may be on LED screens and monitors, or even on signs in front of boarding gates. The introduction of <strong>airport branding</strong> has helped many companies make their mark at airports across the country.\u00a0</p><p><strong>Branding in Airport </strong>will leave an impression on the brand and helps build recall. Some people are likely to buy brand products or take up their services immediately after being introduced to them through <strong>advertisements at airport</strong>.</p><h4><strong>How Effective Is Airport Advertising?</strong></h4><p><strong>Advertising in Airports </strong>provides brands with a top-scale identity. The airport industry offers attractive marketing options that cater to a wide range of audiences. Compared to other forms of advertising, brands will have better scope for huge consumer engagement and drive contextually relevant communication through <strong>advertisement in Airports</strong>. With Airports looking for new ways to increase revenues, advertisers have been investing in <b>branding</b>\u00a0<strong>at airports</strong>.\u00a0</p><p><strong>Airport Advertising </strong>provides the perfect opportunity for product placement. The interactive aspect of this marketing campaign has led companies to invest more in <strong>advertisements in Airports </strong>to create a more high impact.\u00a0</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "6347e685b1ee4939057a860c",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John",
+            "reportsTo": "58216864520e910a38419a17",
+            "role": "Category - Manager"
+          },
+          "activity": [
+            {
+              "_id": "639021566861ee230f5a3033",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-12-07T05:15:02.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63bff9d12a95fd3ac9f7e40d",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-12T12:15:13.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63d772eae3b7561454e32a74",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-30T07:34:02.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63da5c74e3b7561454e5329c",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-01T12:35:00.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "641ac6014d99061697c4470d",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-03-22T09:10:25.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-10-13T10:20:53.460Z",
+          "updatedAt": "2023-03-22T09:10:25.891Z",
+          "__v": 0
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/airport-coimbatore-advertising/media-kit-Coimbatore%20Airport%20March%202019.pdf",
+      "toolName": "airport",
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Coimbatore",
+              "short_name": "Coimbatore",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Coimbatore",
+              "short_name": "Coimbatore",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Tamil Nadu",
+              "short_name": "TN",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "Coimbatore, Tamil Nadu, India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 11.1166118,
+                "lng": 77.07481589999999
+              },
+              "southwest": {
+                "lat": 10.9068074,
+                "lng": 76.8596541
+              }
+            },
+            "location": {
+              "lat": 11.0168445,
+              "lng": 76.9558321
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 11.1166118,
+                "lng": 77.07481589999999
+              },
+              "southwest": {
+                "lat": 10.9068074,
+                "lng": 76.8596541
+              }
+            }
+          },
+          "place_id": "ChIJtRyXL69ZqDsRgtI-GB7IwS8",
+          "types": [
+            "locality",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in_tn_coimbatore",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              76.9558321,
+              11.0168445
+            ]
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "demographics": [
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Leisure",
+                  "value": 61
+                },
+                {
+                  "name": "Business",
+                  "value": 35
+                },
+                {
+                  "name": "Both",
+                  "value": 4
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Travel purpose"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Salaried Professional",
+                  "value": 52
+                },
+                {
+                  "name": "Businessman/Industrialist",
+                  "value": 14
+                },
+                {
+                  "name": "Student",
+                  "value": 12
+                },
+                {
+                  "name": "Self-Employed Professional",
+                  "value": 9
+                },
+                {
+                  "name": "Housewife",
+                  "value": 8
+                },
+                {
+                  "name": "Others",
+                  "value": 5
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Occupation Classification"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Smart Phone User",
+                  "value": 90
+                },
+                {
+                  "name": "Purchase Online",
+                  "value": 89
+                },
+                {
+                  "name": "Insurance Policies",
+                  "value": 71
+                },
+                {
+                  "name": "Owns 4 Wheelers",
+                  "value": 61
+                },
+                {
+                  "name": "Buy Jewellery Ornaments",
+                  "value": 60
+                },
+                {
+                  "name": "OOT Platform",
+                  "value": 53
+                },
+                {
+                  "name": "Business Class Hotels",
+                  "value": 52
+                },
+                {
+                  "name": "Invest in Mutual funds",
+                  "value": 25
+                },
+                {
+                  "name": "Invest in Real Estates",
+                  "value": 23
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Life Style"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "Coimbatore",
+      "locality": "",
+      "city": "Coimbatore",
+      "content": "<p><strong>Coimbatore Airport Advertising </strong>offers high-volume traffic by targeting captive passengers like tourists, business travellers etc, who spend considerable time in the airport.\u00a0<strong>Coimbatore Airport Ads</strong> promote brand visibility through unique advertising options that engage potential customers and deliver high impact to an affluent audience by adding brand value and improving credibility.\u00a0</p>",
+      "relatedMedias": [],
+      "title": "Advertising in Coimbatore Airport",
+      "description": "<p>When it comes to getting people to see your product, service or promotion, there\u2019s no better place to advertise than  Airport. With thousands of flights, thousands of employees passing through  Airport terminals, your message is sure to make an impression. With airline travel remaining remarkably consistent throughout the year, passengers are a captive audience as they have to pass through significant holding areas of the airport such as ticketing, security and baggage claim. \u00a0With all passengers following common paths through the terminal, this allows you to target your preferred audience.</p>                            <p> Airport is a haven of style and taste. A place to relax. This is a chance to reach an exclusive audience of premium travellers in a relaxed and receptive mood. Regardless of trip purpose, over 80% of all passengers spend up to 30 minutes in each: ticketing, security and baggage claim. About 90% of all travelers arrive to the airport 1+ hours prior to departure.</p>                            <p>Airport advertising in  delivers your message to business and leisure travelers. Whether you\u2019re trying to raise awareness about your brand, product or service, or encourage point-of-sale, Airport ads are the way to go. Choose from a variety of traditional and experiential displays and locations that are best suited for your campaign.</p>                            <p>There is also a wide variety of innovative advertising opportunities aimed at helping you deliver your marketing objectives. We work with you to design a range of fully integrated campaigns, from the subtlest brochures to interactive digital posters and bespoke experiential opportunities.</p><p></p><h3>Advantages of Coimbatore Airport Advertising:</h3><ol>            <li>Targeted reach to corporate professionals, decision makers and household bread winners</li><li>Direct Access to SEC A-B consumers </li><li>Target age group of 25 - 55 years</li><li>High dwell time and uncluttered environment ( According to AC Neilsen Survey, atleast 73% passengers view Airport advertisements ) </li><li>Scope for innovating marketing activities</li></ol><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Coimbatore Airport  Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Coimbatore Airport Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best  Advertising Agency in ."
+    }
+  },
+  "__N_SSP": true
+}

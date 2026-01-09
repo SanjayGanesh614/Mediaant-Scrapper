@@ -1,0 +1,1348 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "5d53df39ed03ca6feee4b5f2",
+      "artWorkFormats": [],
+      "categories": [
+        "eCommerce"
+      ],
+      "geography": [],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Swiggy, App",
+        "App",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "English",
+        "44 MM",
+        "Orders/Month Pan India",
+        "200+",
+        "Cities Reached",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Banner",
+        "swiggy",
+        "zomato",
+        "food delivery",
+        "app orders",
+        "restaurants",
+        "Video",
+        "44 Mn",
+        "Device",
+        "Popular Food Delivery , App",
+        "Food & Beverages",
+        "Premium Audience",
+        "Food, Beverage And Hospitality",
+        "Income",
+        "Food And Beverages",
+        "CPM",
+        "Managed",
+        "Food And Beverage",
+        "India",
+        "IN",
+        "Carousel",
+        "hy",
+        "Geo",
+        "Time Band",
+        "Affluence",
+        "eCommerce",
+        "Scratch Card",
+        "CPC",
+        "Fixed"
+      ],
+      "tables": [],
+      "urlSlug": "swiggy-advertising",
+      "toolName": "digital",
+      "name": "Swiggy",
+      "isActive": 1,
+      "mediaOptions": [
+        {
+          "_id": "5d53e356ed03ca6feee4b84d",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "week"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": "JPG"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "984x408"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "6830213b947a551c50ae8b72"
+            },
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "67332202f6bf94d6b72b366c"
+            },
+            {
+              "defaultValue": "High impact static banner",
+              "name": "Banner Type",
+              "type": "select",
+              "values": [
+                "High impact static banner",
+                "Premium static banner",
+                "Static Banner (Slots 2-5)",
+                "Static Banner (From 6th Slot Onward)"
+              ],
+              "difference": [],
+              "_id": "628f56f00e810c282ff3ea8c"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age",
+                "Gender",
+                "Income",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "628f56f00e810c282ff3ea8d",
+              "showName": ""
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 2 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age",
+                "Gender",
+                "Income",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "6909a49e8968c25363df9535"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Premium static banner( 1slot of Carousel Banner)",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1742452406365/premium%20static%20Banner_logo.png",
+              "type": "image",
+              "_id": "67dbb9bb422c1e20b0c83cb1"
+            },
+            {
+              "name": "High impact Static banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1742452406387/High%20Impact%20static%20banner_logo.png",
+              "type": "image",
+              "_id": "67dbb9bb422c1e20b0c83cb3"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.11,
+              "discountedRate": 0.1,
+              "minimumBilling": 150000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:13:25.192Z",
+          "ribbon": {
+            "color": "mediumblue",
+            "recommended": false,
+            "value": "Just Arrived"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "Swiggy offers multiple ad placement options to help brands engage with consumers during the order journey. High Impact Static Banners appear on the post-order screen, positioned below the scroll, and are shown after the first slot. These banners redirect users to a brand\u2019s website or product page when clicked. Premium Static Banners are displayed in the order tracking scroller, ensuring maximum visibility and high engagement. Standard Static Banners (Slots 2\u20135 and beyond) appear in the subsequent positions within the order tracking screen scroller. All banner formats include a clickable image that directs users to the desired landing page. Ad pricing is slot-based and follows a CPM (Cost Per Impression) model.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "62c408b5830ca75b1ca441ec",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 7,
+              "formatted_value": 7,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "68302156947a551c50ae8e91"
+            },
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "67332251f6bf94d6b72b3939"
+            },
+            {
+              "defaultValue": "10 Sec",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "10 Sec",
+                "20 Sec",
+                "30 Sec"
+              ],
+              "difference": [],
+              "_id": "62c408b5830ca75b1ca441f4"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo"
+              ],
+              "difference": [],
+              "_id": "62c408b5830ca75b1ca441f5"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1742453497538/Video_logo.png",
+              "type": "image",
+              "_id": "67dbbb6f422c1e20b0c8435d"
+            },
+            {
+              "name": "Swiggy - Video Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565783239722/Swiggy%20Video_logo.PNG",
+              "type": "image",
+              "_id": "5d53f814ed03ca6feee4be01"
+            },
+            {
+              "name": "Swiggy - Video Advertising Landscape",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565783241313/sWIGGY%20vIDEO%20lANDSCAPE_logo.PNG",
+              "type": "image",
+              "_id": "5d53f814ed03ca6feee4be00"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.11,
+              "discountedRate": 0.1,
+              "minimumBilling": 150000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:13:26.435Z",
+          "ribbon": {
+            "color": "mediumblue",
+            "recommended": false,
+            "value": "Just Arrived"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "Video ads play automatically after a user completes an order transaction. These non-skippable ads can run for up to 30 seconds and are clickable. Ads can be placed on this platform for maximum visibility. Please refer to the images in the reference section to see how the advertisements appear.",
+          "unit": "Per Impressions"
+        },
+        {
+          "_id": "66b05f92fd7b4f9d96ab4b73",
+          "name": "Map Integration",
+          "type": "Popular Media",
+          "_template": "66b05ed136dae23fd355c523",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            },
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            }
+          ],
+          "urlSlug": "map-integration",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "1city(City wise rate varies)",
+              "name": "Targeting",
+              "type": "select",
+              "values": [
+                "1city(City wise rate varies)",
+                "Pan India"
+              ],
+              "difference": [],
+              "_id": "67b3090ff4e082ba9bc358f1"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729514412382/Screenshot_20240913-103427_logo.png",
+              "type": "image",
+              "_id": "67164bcfd4f681b0ed392d49"
+            },
+            {
+              "name": "Video",
+              "url": "vdsZbYgulDM",
+              "type": "video",
+              "_id": "671b68b076c6be047a8c72db",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1730968045128/vdsZbYgulDM_thumbnail.webp"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729514412381/Screenshot_20240913-103408_logo.png",
+              "type": "image",
+              "_id": "67164bcfd4f681b0ed392d4a"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729514412342/Screenshot_20240913-103358_logo.png",
+              "type": "image",
+              "_id": "67164bcfd4f681b0ed392d4b"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729514412309/Screenshot_20240913-103400_logo.png",
+              "type": "image",
+              "_id": "67164bcfd4f681b0ed392d4c"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 376200,
+              "discountedRate": 342000,
+              "minimumBilling": 342000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:13:27.638Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Map Integration Ads on Swiggy display branded content directly on the in-app map while users track their food deliveries. The brand\u2019s logo, banner, or interactive icon appears on the live-tracking screen, ensuring high visibility. These ads can be clickable, directing users to a landing page, offer details, or a restaurant/store listing. They can also be location-based, with rates varying depending on the selected areas. For a better understanding of how these ads appear, please check the reference image section.",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "67dbbd012497835658064f41",
+          "name": "Scratch Card",
+          "type": "Premium Media",
+          "_template": "673efbc067df5388503dd017",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            },
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            }
+          ],
+          "urlSlug": "scratch-card",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Not Required",
+              "name": "Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo"
+              ],
+              "difference": [],
+              "_id": "67dbee9fcdd7465e56bb4eb1"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1742453940100/scrach%20card_logo.png",
+              "type": "image",
+              "_id": "67dbbd012497835658064f44"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2,
+              "discountedRate": 1.6,
+              "minimumBilling": 150000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:13:29.086Z",
+          "description": "Scratch Card Ads on Swiggy are an interactive way to engage users with a reward-based experience. These ads appear on the post-order confirmation page, where users can scratch the card digitally to reveal offers like discounts, cashback, or special deals. Since users actively participate, it boosts brand recall and increases the chances of redemption. Clicking on the offer redirects them to the brand\u2019s website or product page, making it an effective way to capture attention and drive engagement",
+          "unit": "Per Scratch"
+        },
+        {
+          "_id": "67dbe921f9e350285918a38f",
+          "name": "App Install",
+          "type": "Other Media",
+          "_template": "5cecc839146fdf2855442d14",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            },
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            }
+          ],
+          "urlSlug": "app-install",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Not Required",
+              "name": "Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo"
+              ],
+              "difference": [],
+              "_id": "67dbeed5f9e350285918c11d"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1742465275938/App%20Install_logo.png",
+              "type": "image",
+              "_id": "67dbe921f9e350285918a392"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 11,
+              "discountedRate": 10,
+              "minimumBilling": 150000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:13:30.508Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "The App Install Ad appears on the post-order screen, displaying the brand\u2019s logo. When users click on the logo, they are directed to the app installation page. This ad runs on a Cost Per Click (CPC) model, meaning the brand is charged based on the number of clicks received.",
+          "unit": "Per Click"
+        },
+        {
+          "_id": "67e23f13444b217ecbd374c2",
+          "name": "Innovation",
+          "type": "Premium Media",
+          "_template": "5d1afd94ad046f4cfe6a314c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "innovation",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Gamification Innovation Ads",
+              "name": "Innovation Ad Type",
+              "type": "select",
+              "values": [
+                "Gamification Innovation Ads",
+                "Rating Page Innovation Ads"
+              ],
+              "difference": [],
+              "_id": "67e23f13444b217ecbd374c5"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1742880490580/Gamification%20Ad2_logo.png",
+              "type": "image",
+              "_id": "67e23f13444b217ecbd374c6"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1742880480250/Rating%20page%20Ads_logo.png",
+              "type": "image",
+              "_id": "67e23f13444b217ecbd374c7"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1742880490573/Gamification%20Ad3_logo.png",
+              "type": "image",
+              "_id": "67e23f13444b217ecbd374c8"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1742880490622/Gamification%20Ad1_logo.png",
+              "type": "image",
+              "_id": "67e23f13444b217ecbd374c9"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1742880490627/Gamification%20Ad_logo.png",
+              "type": "image",
+              "_id": "67e23f13444b217ecbd374ca"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 627000,
+              "discountedRate": 570000,
+              "minimumBilling": 570000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:13:31.946Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Swiggy offers two innovative ad options: Gamification Ads and Ratings Page Ads. Gamification Ads appear after an order is placed, allowing brands to engage users through interactive games. The cost mentioned on the site covers only the development of the game, while adding a video or banner within the game will have separate charges based on standard rates. Ratings Page Ads appear on the order rating screen after a delivery is completed. The cost covers setting up the page for a brand, and once it's ready, any ads or campaigns run on it will be charged based on the number of views, similar to other types of ads",
+          "unit": "Per Innovation Ad"
+        }
+      ],
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Swiggy isn\u2019t just a food delivery app\u2014it\u2019s India\u2019s go-to lifestyle enabler. From midnight cravings to festive feasts, from grocery essentials to gourmet indulgence, Swiggy touches millions of lives daily across metros and tier-2 cities alike. For brands, this translates to a golden opportunity: reach a highly active, intent-driven, and mobile-first audience at the exact moment of need.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">At The Media Ant, we understand that advertising on Swiggy is more than just placing banners\u2014it\u2019s about timing, context, and relevance. Whether you're a food brand, beverage giant, FMCG player, or a fintech startup looking to embed yourself in daily routines\u2014Swiggy offers a unique digital shelf to place your brand in the hands of a hungry audience.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What are the Benefits of Swiggy Ads?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Swiggy is where consumer intent meets convenience\u2014and that\u2019s where your brand should be too. Here\u2019s why forward-thinking marketers are turning to Swiggy advertising:</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. High-Intent, Hyper-Local Audience</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Swiggy users aren\u2019t just browsing\u2014they're ordering. Every visit is tied to consumption intent\u2014food, grocery, or lifestyle. With Swiggy Ads, you\u2019re reaching users during peak decision-making moments, increasing the chances of conversions or top-of-mind recall.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Precision Geo & Time-Based Targeting</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Whether you want to target late-night snackers in Koramangala or office-goers in Gurgaon during lunch, Swiggy allows hyper-local and time-slot targeting to ensure your ad reaches the right user at the right moment.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Brand Placement in Purchase Journey</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Swiggy Ads integrate directly within the app journey\u2014during restaurant browsing, search, and even checkout\u2014making your brand a part of the user\u2019s food or grocery decision flow.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Exclusive Visibility During Key Occasions</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">From IPL snack-time to Diwali gifting season, Swiggy sees massive user spikes. Brands can ride these moments through sponsored banners, cashback offers, and category partnerships for maximum visibility and engagement.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Performance + Brand Outcomes</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Unlike traditional platforms, Swiggy offers a dual benefit: direct call-to-actions (like app installs, coupon claims, etc.) along with brand uplift via repeated exposure in high-frequency use cases.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What Types of Ads Can I Run on Swiggy?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Swiggy\u2019s ad ecosystem blends native placements with performance marketing, offering multiple ad formats:</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. In-App Banners</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Placed across search results, restaurant listings, and checkout pages. Great for FMCG, beverages, personal care, and even D2C brands looking for visibility.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Sponsored Listings</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Perfect for food brands or cloud kitchens\u2014your outlet appears higher in listings, boosting order volume.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Targeted Push Notifications</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Sent directly to user devices, timed around lunch, dinner, or custom time windows. Used for reactivation, coupon-based conversion, and festive campaigns.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Instamart Placements</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Swiggy Instamart opens up advertising for CPG, personal care, and home care brands, with banner slots, product listings, and discount tie-ins.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Branded Offers & Cashback Promotions</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Brands can tie up to offer cashback or discounts on orders\u2014driving trial, awareness, and repeat usage.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How Swiggy Ads Work?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Swiggy\u2019s ad engine operates on a performance-meets-branding model, driven by intent, locality, and app activity.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Targeting Capabilities:</b> Location, time, order frequency, cuisine preferences, and past behavior.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement Slots:</b> Ads placed during moments of action (search, order, payment).</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>CPM or CPC Models:</b> Depending on ad type\u2014brands can optimize for impressions or clicks.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Measurable Outcomes:</b> From CTRs and app installs to ROI on cashback tie-ups.</span></p></li></ul><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How Much Does Swiggy Advertising Cost?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Swiggy advertising typically starts from a minimum budget of \u20b92,00,000, with ad rates ranging between \u20b9150 to \u20b9600 CPM or \u20b91 to \u20b93 per notification, depending on the format and targeting. For example, in-app banner ads are priced between \u20b9150\u2013\u20b9350 CPM, Instamart placements range from \u20b9300\u2013\u20b9600 CPM, and push notifications cost around \u20b91\u2013\u20b93 per notification. If you're opting for sponsored restaurant listings, expect daily costs between \u20b92,000 to \u20b95,000, based on visibility and location. Larger brand campaigns or cashback tie-ups have customized pricing, but all formats offer brands a powerful way to reach Swiggy\u2019s highly engaged, intent-driven audience across India.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What Factors Affect Swiggy Ad Costs?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Swiggy ad costs are influenced by several key factors:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b> Interactive formats like Instamart placements or push notifications typically cost more than static in-app banners due to higher engagement potential.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Targeting Precision:</b> The more granular your targeting (e.g., specific pin codes, cuisine preferences, order behavior), the higher the cost\u2014since you're accessing a more curated audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Location & City Tier:</b> Ads targeting metro cities like Mumbai or Bangalore usually cost more than those in Tier 2 or 3 cities due to higher demand and competition.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Time & Occasion:</b> Running ads during peak meal times, weekends, or festive seasons (like IPL, Diwali) can increase rates due to higher traffic and brand competition.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration & Volume:</b> Longer campaigns or higher impression volumes may unlock discounted rates, while short bursts may have higher CPMs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Creative Quality & CTR:</b> Platforms often reward high-performing creatives (better click-through rates) with more efficient pricing.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Understanding these factors helps brands optimize spend while maximizing impact on Swiggy\u2019s high-intent platform.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>How to Book Ads on Swiggy?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Running a campaign on Swiggy with The Media Ant is a breeze. Here\u2019s how we simplify it:</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 1: Consultation & Strategy</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Understand your business goals\u2014brand awareness, product trial, app installs, or sales\u2014and match them to Swiggy\u2019s ad inventory.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 2: Targeting & Planning</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We create a geo-behavioral targeting plan, suggest ideal slots (e.g., lunch-time banner in Pune), and recommend formats best suited for your campaign objective.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 3: Creative Development</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Our team helps you design eye-catching Swiggy-native creatives\u2014banners, GIFs, copy, or coupon tie-ins\u2014aligned to the food-and-grocery context.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 4: Campaign Launch</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We coordinate with Swiggy\u2019s media team for slot booking, ensure real-time monitoring, and implement optimizations based on click and conversion data.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Step 5: Reporting & Optimization</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Receive timely performance reports\u2014CTRs, impressions, installs, and delivery rates\u2014and get insights to improve ROAS or scale future campaigns.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Why Partner with The Media Ant for Swiggy Advertising?</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Access to Swiggy's Premium Inventory</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Hyperlocal Targeting Expertise</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Data-Led Planning & Optimization</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Experience with Top Food, Beverage, FMCG & App-First Brands</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Hassle-Free Execution with Measurable Results</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Let's talk about how we can make your brand a powerhouse on Swiggy. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Get in touch with The Media Ant </span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">today.</span></p>",
+              "_id": "67f4c2205f37438b2f86148a",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>FAQs for Advertising for Swiggy</strong></h3><h4><strong>How Can I Book Slots For Swiggy Advertisement?</strong></h4><p>Brands can book ad slots for <strong>Swiggy Advertisement </strong>by visiting the official website of The Media Ant. Companies can pick and choose their media ad options by logging into the website, selecting their ad option, and customizing it in the bag.\u00a0</p><p>Having a solid fanbase, <strong>advertising on</strong> <strong>Swiggy </strong>will provide brands and companies with a mass target audience. With a wide viewership, <strong>Swiggy</strong> is suitable for most companies and brands looking to launch new products, revamp their brand image and increase their brand awareness.\u00a0</p><h4><strong>Why Should I Advertise Swiggy Ads?</strong></h4><p>With a stronghold, <strong>Advertising for</strong> <strong>Swiggy</strong> is suitable for companies and brands looking to target a mass audience. <strong>Swiggy</strong> has big brand advertisers and sponsors from FMCG, E-Commerce, Wellness, Mobile Accessories, BFSI, Automobiles, and Service Provider backgrounds.\u00a0</p><p><strong>What Do You Get By Placing Swiggy Ads? </strong>Sponsors can find media options that meet all their advertising requirements. <strong>Swiggy Ad Rates</strong> and ad options offered by The Media Ant can help build brand awareness of your company.</p><h4><strong>Who Can Help Me With Swiggy Advertisements?</strong></h4><p><strong>Want to Place Your Digital Advertisement? Advertising for Swiggy </strong>can be advertised by visiting the official website of The Media Ant. Sponsors can select their <strong>Swiggy</strong> <strong>Ads</strong>, add them to the bag, checkout, and pay on the website.\u00a0</p><p>Sponsors can reach out to our in-house digital advertising team for more information on <strong>Swiggy Advertisement </strong><strong>rates</strong>.</p><h4><strong>What Happens After Swiggy Advertisement Is Displayed?</strong></h4><p>After displaying <strong>Swiggy</strong> <strong>Advertisement,</strong> sponsors will receive execution proof. Execution proofs will include screenshots of the ads and campaign reports of their progress over the duration of <strong>Swiggy</strong> <strong>Advertisements</strong>.</p><h4><strong>What Is Swiggy Ad Cost?</strong></h4><p><strong>Swiggy Ad Cost </strong>differs from media option to media option, which the clients can pick and choose from on our official website of The Media Ant. The Media Ant is a leading ad-buying platform that helps you with all your advertising needs. We aim to provide you with the best-discounted rates and have a presence in Bengaluru, Mumbai, and Delhi.</p>",
+              "_id": "67f4c2205f37438b2f86148b",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "67f4c2205f37438b2f861487"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5d53df39ed03ca6feee4b5f2/1719989725980/Untitled%20design%20%2829%29_logo.png",
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 38884381,
+          "formatted_value": "38.9M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: Similarweb(Jan-2025 Data)"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pages per Visit",
+          "value": 6.42,
+          "formatted_value": 6.42,
+          "icon": "Eye",
+          "toolTip": "Source: Similarweb(Aug-2024 Data)"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "Fixed",
+            "CPC",
+            "Others"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Managed"
+        },
+        {
+          "showName": "App Store Rating",
+          "value": 4.3,
+          "formatted_value": 4.3,
+          "toolTip": "Source: Similarweb(Sep-2024 Data)"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "eCommerce"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "website": "",
+      "views": 21271,
+      "serviceTaxPercentage": 18,
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 66,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 34,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "12-15",
+                  "value": 1
+                },
+                {
+                  "name": "16-19",
+                  "value": 24
+                },
+                {
+                  "name": "20-29",
+                  "value": 40
+                },
+                {
+                  "name": "30-39",
+                  "value": 14
+                },
+                {
+                  "name": "40-49",
+                  "value": 10
+                },
+                {
+                  "name": "50+",
+                  "value": 11
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Bangalore",
+                  "value": 4
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 4
+                },
+                {
+                  "name": "Mumbai",
+                  "value": 3
+                },
+                {
+                  "name": "Chennai",
+                  "value": 2
+                },
+                {
+                  "name": "Delhi",
+                  "value": 2
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 1
+                },
+                {
+                  "name": "Ahmedabad",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "City Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "Cities in%",
+              "stats": [
+                {
+                  "name": "Pune",
+                  "value": 2
+                },
+                {
+                  "name": "Gurgaon",
+                  "value": 1
+                },
+                {
+                  "name": "Noida",
+                  "value": 1
+                },
+                {
+                  "name": "Jaipur",
+                  "value": 1
+                },
+                {
+                  "name": "Lucknow",
+                  "value": 1
+                },
+                {
+                  "name": "Chandigarh",
+                  "value": 1
+                },
+                {
+                  "name": "Coimbatore",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "User",
+          "subTitle": "Other Area Covered"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 15
+                },
+                {
+                  "name": "Mid",
+                  "value": 33
+                },
+                {
+                  "name": "Low",
+                  "value": 52
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Income Level Distribution"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Binomo",
+              "hyperLink": ""
+            },
+            {
+              "value": "PlotX",
+              "hyperLink": ""
+            },
+            {
+              "value": "Daoned Pte. Ltd.",
+              "hyperLink": ""
+            },
+            {
+              "value": "Narayana Health",
+              "hyperLink": ""
+            },
+            {
+              "value": "Furlenco",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Kunf Fu Panda 4",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1752212392984/Kung%20fu%20Panda.png"
+            }
+          ],
+          "title": "Case Studies"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/swiggy-advertising/media-kit-Media%20Kit%20Swiggy%202025.1.pdf",
+      "locality": "",
+      "city": "",
+      "categoryName": "eCommerce",
+      "content": "<p><strong></strong></p><p><strong style=\"font-size: 14px;\">Swiggy Ads\u00a0</strong><span style=\"font-size: 14px;float: none;\">help\u00a0reach more people and target consumers using online channels at every sales funnel stage.\u00a0</span><strong style=\"font-size: 14px;\">Swiggy Ads\u00a0</strong><span style=\"font-size: 14px;float: none;\">are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales.\u00a0With  38884381  monthly active users,\u00a0</span><b style=\"font-size: 14px;\">Swiggy Ads</b><span style=\"font-size: 14px;float: none;\">\u00a0target a large-scale audience using precision retargeting.</span><br/><b></b></p><p></p>",
+      "relatedMedias": [
+        {
+          "_id": "5965af3d4ae7890c8f5ec3fb",
+          "urlSlug": "zomato-advertising",
+          "name": "Zomato",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5965af3d4ae7890c8f5ec3fb/1719998473071/Untitled%20design%20%2851%29_logo.png",
+          "toolName": "digital"
+        },
+        {
+          "_id": "597efa57cd3af4117d37bcfb",
+          "urlSlug": "flipkart-advertising",
+          "name": "Flipkart",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/597efa57cd3af4117d37bcfb/1720083490633/Untitled%20design%20%2861%29_logo.png",
+          "toolName": "digital"
+        },
+        {
+          "_id": "5dce7ce07a4c3b3d3ca6bbbe",
+          "urlSlug": "paytm-app-advertising",
+          "toolName": "digital",
+          "name": "Paytm App",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5dce7ce07a4c3b3d3ca6bbbe/1573817254580/paytm-logo-630x336_logo.jpg"
+        }
+      ],
+      "title": "Swiggy Advertising Cost",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "Swiggy Advertising Cost | Swiggy Ads | Advertise On Swiggy",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Swiggy at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Swiggy ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

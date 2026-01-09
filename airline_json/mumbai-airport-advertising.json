@@ -1,0 +1,2379 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45b1",
+      "artWorkFormats": [],
+      "categories": [
+        "Airport"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "West India",
+          "state": "Maharashtra",
+          "city": "Mumbai"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [
+        {
+          "heading": "Digital Screen",
+          "urls": []
+        }
+      ],
+      "rjList": [],
+      "searchKeyWords": [
+        "Airport - Mumbai",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "3900000",
+        "Airport",
+        "India",
+        "West India",
+        "Maharashtra",
+        "Mumbai",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Luggage Trolley",
+        "FIDS",
+        "Tarmac Coach - Interior",
+        "Wifi Package",
+        "Tarmac Coach - Exterior",
+        "Arrival Area",
+        "Departure Area",
+        "Digital Screens",
+        "Lounge",
+        "Newspaper Stickers - Economic Times",
+        "MH",
+        "IN",
+        "14,10,000",
+        "Kiosk",
+        "15,00,000 As On August 2021",
+        "2219950",
+        "1158002500",
+        "51",
+        "2005635000",
+        "310370000",
+        "122",
+        "2",
+        "41",
+        "Static Panel",
+        "Video Wall",
+        "Promotional Space",
+        "Digital Screen",
+        "Lightbox",
+        "Wall Signage",
+        "Totem",
+        "Scroller"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Mumbai Airport",
+      "urlSlug": "mumbai-airport-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 4404133,
+          "formatted_value": "4.4M",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Domestic Travellers",
+          "value": 3125307,
+          "formatted_value": "3.1M",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "International Travellers",
+          "value": 1278826,
+          "formatted_value": "1.3M",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Number of Terminals",
+          "value": 2,
+          "formatted_value": 2
+        },
+        {
+          "showName": "Airport Type",
+          "value": "International"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airport"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5ca2ed71213b6168815751d3",
+          "name": "Digital Screen",
+          "type": "Popular Media",
+          "_template": "62305460b6636e50cdd53775",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 10,
+              "formatted_value": 10,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1744784604301-Mumbai+Airport+Digital+Screen.pptx)"
+                },
+                {
+                  "key": "Format",
+                  "value": ".MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            }
+          ],
+          "urlSlug": "digital-screen",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Digital Pod",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Digital Pod",
+                "Digital Wall",
+                "Digital Panel",
+                "Digital Pole (Double Sided)"
+              ],
+              "difference": [],
+              "_id": "67ff4965cdb2884bcdd93c87"
+            },
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1",
+                "Terminal 2"
+              ],
+              "difference": [],
+              "_id": "671a25ad03ae4f46730253ca"
+            },
+            {
+              "defaultValue": "Both Departure & Arrival",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Departure",
+                "Arrival",
+                "Both Departure & Arrival"
+              ],
+              "difference": [],
+              "_id": "5d428f3ecb85f82acb643fb5"
+            },
+            {
+              "defaultValue": "Departure & Arrival Area",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Departure & Arrival Area",
+                "Common Arrival",
+                "Common Baggage Belt",
+                "Domestic Arrival Corridor",
+                "International Arrivals Corridor",
+                "Departure L3 SHA",
+                "Domestic Departure (L3 Retail Area, Bus Gate at L1)",
+                "Domestic L3 SHA"
+              ],
+              "difference": [],
+              "_id": "63441a5d10e516666dde3668"
+            },
+            {
+              "defaultValue": "55 Inch (Package of 7 Units)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "55 Inch (Package of 7 Units)",
+                "9 W x 12 H ft (Package of 2 Units)",
+                "55 Inch (Package of 56 Units)",
+                "55 Inch (Package of 38 Units)",
+                "65 Inch (Package of 25 Units)",
+                "6 W x 8 H ft (Only 1 Unit)",
+                "55 Inch (Package of 29 Units)",
+                "8.5 W x 7.10 H ft (Package of 2 Units)"
+              ],
+              "difference": [],
+              "_id": "63441a5d10e516666dde3669"
+            },
+            {
+              "defaultValue": "10 Sec In Every 90 Sec",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "10 Sec In Every 90 Sec",
+                "15 Sec In Every 30 Sec",
+                "15 Sec In Every 180 Sec"
+              ],
+              "difference": [],
+              "_id": "5d428f3ecb85f82acb643fb6"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Terminal 1 - Departure & Arrival Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744784120061/Screenshot%202025-04-16%20114418_logo.png",
+              "type": "image",
+              "_id": "67ff4d66cdb2884bcdd95283"
+            },
+            {
+              "name": "Terminal 1 - Departure & Arrival Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729763800236/Screenshot%202024-10-24%20152623_logo.png",
+              "type": "image",
+              "_id": "671a25ad03ae4f46730253d7"
+            },
+            {
+              "name": "Terminal 1 - Departure & Arrival Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744718805401/Screenshot%202025-04-15%20173630_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c8e"
+            },
+            {
+              "name": "Terminal 2 - Common Arrival",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744719307687/Screenshot%202025-04-15%20174424_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c8f"
+            },
+            {
+              "name": "Terminal 2 - Common Arrival",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744719318549/Screenshot%202025-04-15%20174445_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c90"
+            },
+            {
+              "name": "Terminal 2 - Common Baggage Belt",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744720317635/Screenshot%202025-04-15%20180120_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c91"
+            },
+            {
+              "name": "Terminal 2 - Common Baggage Belt",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744720327036/Screenshot%202025-04-15%20180134_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c92"
+            },
+            {
+              "name": "Terminal 2 - Domestic Arrival Corridor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744720760815/Screenshot%202025-04-15%20180855_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c93"
+            },
+            {
+              "name": "Terminal 2 - Domestic Arrival Corridor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744720768660/Screenshot%202025-04-15%20180909_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c94"
+            },
+            {
+              "name": "Terminal 2 - International Arrivals Corridor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744721172583/Screenshot%202025-04-15%20181555_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c95"
+            },
+            {
+              "name": "Terminal 2 - International Arrivals Corridor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744721182936/Screenshot%202025-04-15%20181602_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c96"
+            },
+            {
+              "name": "Terminal 2 - Departure L3 SHA",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744781684786/Screenshot%202025-04-16%20110351_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c97"
+            },
+            {
+              "name": "Terminal 2 - Domestic Departure (L3 Retail Area, Bus Gate at L1)",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744781947115/Screenshot%202025-04-16%20110852_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c98"
+            },
+            {
+              "name": "Terminal 2 - Domestic Departure (L3 Retail Area, Bus Gate at L1)",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744781966936/Screenshot%202025-04-16%20110920_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c99"
+            },
+            {
+              "name": "Terminal 2 - Domestic L3 SHA",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744782645351/Screenshot%202025-04-16%20112011_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c9a"
+            },
+            {
+              "name": "Terminal 2 - Domestic L3 SHA",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744782748601/Screenshot%202025-04-16%20112026_logo.png",
+              "type": "image",
+              "_id": "67ff4965cdb2884bcdd93c9b"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 29335,
+              "discountedRate": 26667,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2025-04-18T11:52:10.500Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "You can book ads on digital screens located inside the airport, with five types of screens available. Digital Pod ads are displayed for 10 seconds in a 90-second loop, Digital Wall ads for 15 seconds in a 30-second loop, and Digital Panel and Digital Pole ads for 15 seconds in a 180-second loop. The screens operate 20 hours a day, ensuring continuous visibility to airport visitors.",
+          "unit": "Per Package Per Day"
+        },
+        {
+          "_id": "62a0345efd8ac471a0114a43",
+          "name": "Lightbox",
+          "type": "Popular Media",
+          "_template": "63621be4a83d9716037ad9e5",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1745476390729-Mumbai+Airport+Light+Box.pptx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            }
+          ],
+          "urlSlug": "lightbox",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1",
+                "Terminal  2"
+              ],
+              "difference": [],
+              "_id": "62a0345efd8ac471a0114a45"
+            },
+            {
+              "defaultValue": "Departure",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Departure",
+                "Arrival"
+              ],
+              "difference": [],
+              "_id": "62a0345efd8ac471a0114a46"
+            },
+            {
+              "defaultValue": "Departure C, Near Female SHA",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Arrivals B, 2nd Site Arriving Passengers",
+                "Departure C, On Top of Ultra Bar",
+                "Departure C, On Top of Coffee Bean",
+                "Departure C, On Top of Security Check",
+                "Departure C, Near Female SHA",
+                "Common Departure L4 Entry Post SHA",
+                "Near Arrival Forecourt",
+                "Depature L4 Entry"
+              ],
+              "difference": [],
+              "_id": "62a0345efd8ac471a0114a47"
+            },
+            {
+              "defaultValue": "17.4 W x 8.5 H ft (Only 1 Unit)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "10.5 W x 9.5 H ft (Only 1 Unit)",
+                "24.7 W x 9.7 H ft (Only 1 Unit)",
+                "17.4 W x 8.5 H ft (Only 1 Unit)",
+                "13.9 W x 7 H ft (Package of 2 Units)",
+                "18.10 W x 9 H ft (Only1 Unit)",
+                "5.5 W x 7.5 H ft - Double Sided (Package of 9 Units)"
+              ],
+              "difference": [],
+              "_id": "62a0345efd8ac471a0114a48"
+            },
+            {
+              "defaultValue": "Back Lit",
+              "name": "Lit Type",
+              "type": "select",
+              "values": [
+                "Back Lit"
+              ],
+              "difference": [],
+              "_id": "67ff5ac5cdb2884bcdd98785"
+            },
+            {
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Exclusive"
+              ],
+              "difference": [],
+              "_id": "67ff5ac5cdb2884bcdd98786"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Terminal 1 - Near Arrival Foodcourt",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744787889112/Screenshot%202025-04-16%20124705_logo.png",
+              "type": "image",
+              "_id": "67ff5ac5cdb2884bcdd98787"
+            },
+            {
+              "name": "Terminal 1 - Near Arrival Foodcourt",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744787889155/Screenshot%202025-04-16%20124720_logo.png",
+              "type": "image",
+              "_id": "67ff5ac5cdb2884bcdd98788"
+            },
+            {
+              "name": "Terminal 1 - Arrivals B, 2nd Site Arriving Passengers",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744789067036/Screenshot%202025-04-16%20130350_logo.png",
+              "type": "image",
+              "_id": "67ff857b47743534368c2671"
+            },
+            {
+              "name": "Terminal 1 - Arrivals B, 2nd Site Arriving Passengers",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744789077435/Screenshot%202025-04-16%20130418_logo.png",
+              "type": "image",
+              "_id": "67ff857b47743534368c2672"
+            },
+            {
+              "name": "Terminal 1 - Departure C, On Top of Ultra Bar",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744789361082/Screenshot%202025-04-16%20131223_logo.png",
+              "type": "image",
+              "_id": "67ff857b47743534368c2673"
+            },
+            {
+              "name": "Terminal 1 - Departure C, On Top of Ultra Bar",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744789369669/Screenshot%202025-04-16%20131232_logo.png",
+              "type": "image",
+              "_id": "67ff857b47743534368c2674"
+            },
+            {
+              "name": "Terminal 1 - Departure C, On Top of Coffee Bean",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744798237289/Screenshot%202025-04-16%20131635_logo.png",
+              "type": "image",
+              "_id": "67ff857b47743534368c2675"
+            },
+            {
+              "name": "Terminal 1 - Departure C, On Top of Coffee Bean",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744798237342/Screenshot%202025-04-16%20131650_logo.png",
+              "type": "image",
+              "_id": "67ff857b47743534368c2676"
+            },
+            {
+              "name": "Terminal 1 - Departure C, On Top of Security Check",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744795002730/Screenshot%202025-04-16%20144538_logo.png",
+              "type": "image",
+              "_id": "67ff857b47743534368c2677"
+            },
+            {
+              "name": "Terminal 1 - Departure C, On Top of Security Check",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744795013670/Screenshot%202025-04-16%20144552_logo.png",
+              "type": "image",
+              "_id": "67ff857b47743534368c2678"
+            },
+            {
+              "name": "Terminal 1 - Departure C, Near Female SHA",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744795668531/Screenshot%202025-04-16%20145715_logo.png",
+              "type": "image",
+              "_id": "67ff857b47743534368c2679"
+            },
+            {
+              "name": "Terminal 1 - Departure C, Near Female SHA",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744795682436/Screenshot%202025-04-16%20145735_logo.png",
+              "type": "image",
+              "_id": "67ff857b47743534368c267a"
+            },
+            {
+              "name": "Terminal 2 - Common Departure L4 Entry Post SHA",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744796935969/Screenshot%202025-04-16%20110159_logo.png",
+              "type": "image",
+              "_id": "67ff857b47743534368c267b"
+            },
+            {
+              "name": "Terminal 2 - Common Departure L4 Entry Post SHA",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744796952291/Screenshot%202025-04-16%20110217_logo.png",
+              "type": "image",
+              "_id": "67ff857b47743534368c267c"
+            },
+            {
+              "name": "Terminal 2 - Depature L4 Entry",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1752838559707/Screenshot%202025-07-18%20170542_logo.png",
+              "type": "image",
+              "_id": "687a31bd531109884c10b98b"
+            },
+            {
+              "name": "Terminal 2 - Depature L4 Entry",
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1752838559687/Screenshot%202025-07-18%20165717_logo.png",
+              "type": "image",
+              "_id": "687a31bd531109884c10b98c"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 51400,
+              "discountedRate": 46700,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2025-04-18T11:26:29.274Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Lightbox Advertising is an interactive display ad that will showcase brand promotion on backlit screens. These lightbox ads are customizable ads available in different dimensions across the airport in arrival and departure areas and more.",
+          "unit": "Per Package Per Day"
+        },
+        {
+          "_id": "68009fbfe7bf8541e8b9a961",
+          "name": "Wall Signage",
+          "type": "Popular Media",
+          "_template": "63639c2ea74d0415f085cd7b",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1745476430146-Mumbai+Airport+Wall+Signage.pptx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "wall-signage",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Wall Signage",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Panel (Double Sided)",
+                "Wall Signage"
+              ],
+              "difference": [],
+              "_id": "68009fbfe7bf8541e8b9a966"
+            },
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1",
+                "Terminal 2"
+              ],
+              "difference": [],
+              "_id": "68009fbfe7bf8541e8b9a967"
+            },
+            {
+              "defaultValue": "Departure",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Departure"
+              ],
+              "difference": [],
+              "_id": "68009fbfe7bf8541e8b9a968"
+            },
+            {
+              "defaultValue": "Departures B, Overhead Check in Hall to SHA 2",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Departures C, Panels adjacent to Retail Outlets",
+                "Departures B, Inside SHA on Left Wall",
+                "Departures B, Overhead Check in Hall to SHA 2",
+                "Departures B, Check in Hall Outside Reserve",
+                "L4, Enroute to Security Check"
+              ],
+              "difference": [],
+              "_id": "68009fbfe7bf8541e8b9a969"
+            },
+            {
+              "defaultValue": "37.2 W x 13.7 H ft (Only 1 Unit)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "11.2 W x 2.8 H ft (Package of 12 Units)",
+                "57 W x 14.4 H ft (Only 1 Unit)",
+                "37.2 W x 13.7 H ft (Only 1 Unit)",
+                "10.1 W x 22.4 H ft (Only 1 Unit)",
+                "37.6 W x 13.7 H ft (Only 1 Unit)",
+                "37.5 W x 13.7 H ft (Only 1 Unit)"
+              ],
+              "difference": [],
+              "_id": "68009fbfe7bf8541e8b9a96a"
+            },
+            {
+              "defaultValue": "Ambient Lit",
+              "name": "Lit Type",
+              "type": "select",
+              "values": [
+                "Ambient Lit",
+                "Front Lit"
+              ],
+              "difference": [],
+              "_id": "68009fbfe7bf8541e8b9a96b"
+            },
+            {
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Exclusive"
+              ],
+              "difference": [],
+              "_id": "68009fbfe7bf8541e8b9a96c"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Terminal 1 - Departures, Panels adjacent to Retail Outlets",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744869731560/Screenshot%202025-04-16%20160159_logo.png",
+              "type": "image",
+              "_id": "68009fbfe7bf8541e8b9a96d"
+            },
+            {
+              "name": "Terminal 1 - Departures, Panels adjacent to Retail Outlets",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744869731533/Screenshot%202025-04-16%20160216_logo.png",
+              "type": "image",
+              "_id": "68009fbfe7bf8541e8b9a96e"
+            },
+            {
+              "name": "Terminal 1 - Departures Inside SHA on Left Wall",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744870779535/Screenshot%202025-04-17%20114907_logo.png",
+              "type": "image",
+              "_id": "68009fbfe7bf8541e8b9a96f"
+            },
+            {
+              "name": "Terminal 1 - Departures Inside SHA on Left Wall",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744870793297/Screenshot%202025-04-17%20114915_logo.png",
+              "type": "image",
+              "_id": "68009fbfe7bf8541e8b9a970"
+            },
+            {
+              "name": "Terminal 1 - Departures B, Overhead Check in Hall to SHA 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744873206448/Screenshot%202025-04-17%20120354_logo.png",
+              "type": "image",
+              "_id": "6800d0e2909f3d5d654f7d2c"
+            },
+            {
+              "name": "Terminal 1 - Departures B, Overhead Check in Hall to SHA 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744873216035/Screenshot%202025-04-17%20120406_logo.png",
+              "type": "image",
+              "_id": "6800d0e2909f3d5d654f7d2d"
+            },
+            {
+              "name": "Terminal 1 - Departures B, Check in Hall Outside Reserve",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744873635453/Screenshot%202025-04-17%20123643_logo.png",
+              "type": "image",
+              "_id": "6800d0e2909f3d5d654f7d2e"
+            },
+            {
+              "name": "Terminal 1 - Departures B, Check in Hall Outside Reserve",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744873645596/Screenshot%202025-04-17%20123703_logo.png",
+              "type": "image",
+              "_id": "6800d0e2909f3d5d654f7d2f"
+            },
+            {
+              "name": "Terminal 2 - L4, Enroute to Security Check",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744875134968/Screenshot%202025-04-17%20130123_logo.png",
+              "type": "image",
+              "_id": "6800d0e2909f3d5d654f7d30"
+            },
+            {
+              "name": "Terminal 2 - L4, Enroute to Security Check",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744875143632/Screenshot%202025-04-17%20130134_logo.png",
+              "type": "image",
+              "_id": "6800d0e2909f3d5d654f7d31"
+            },
+            {
+              "name": "Terminal 2 - L4, Enroute to Security Check",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744875802373/Screenshot%202025-04-17%20131231_logo.png",
+              "type": "image",
+              "_id": "6800d0e2909f3d5d654f7d32"
+            },
+            {
+              "name": "Terminal 2 - L4, Enroute to Security Check",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744875814363/Screenshot%202025-04-17%20131307_logo.png",
+              "type": "image",
+              "_id": "6800d0e2909f3d5d654f7d33"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 44000,
+              "discountedRate": 40000
+            }
+          },
+          "lastUpdated": "2025-04-18T11:26:10.907Z",
+          "description": "Ads are displayed as banner ads that are mounted on the entire wall. These ads will display brand creatives in various areas inside the airport.",
+          "unit": "Per Package Per Day"
+        },
+        {
+          "_id": "6800d82a909f3d5d654f95aa",
+          "name": "Totem",
+          "type": "Premium Media",
+          "_template": "680b6399f8757ce8c8961da3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 3.8
+                },
+                {
+                  "key": "Height",
+                  "value": 9
+                },
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                },
+                {
+                  "key": "Total Area",
+                  "value": "34.2 sqft"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "7"
+            }
+          ],
+          "urlSlug": "totem",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Totem (Double Sided)",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Totem (Double Sided)"
+              ],
+              "difference": [],
+              "_id": "6800d82a909f3d5d654f95af"
+            },
+            {
+              "defaultValue": "Terminal 2",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 2"
+              ],
+              "difference": [],
+              "_id": "6800d82a909f3d5d654f95b0"
+            },
+            {
+              "defaultValue": "Departure",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Departure"
+              ],
+              "difference": [],
+              "_id": "6800d82a909f3d5d654f95b1"
+            },
+            {
+              "defaultValue": "Domestic Departure Check In L4 Entry",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Domestic Departure Check In L4 Entry"
+              ],
+              "difference": [],
+              "_id": "6800d82a909f3d5d654f95b2",
+              "show": false
+            },
+            {
+              "defaultValue": "3.8 W x 9 H ft (Package of 6 Units)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "3.8 W x 9 H ft (Package of 6 Units)"
+              ],
+              "difference": [],
+              "_id": "6800d82a909f3d5d654f95b3"
+            },
+            {
+              "defaultValue": "Back Lit",
+              "name": "Lit Type",
+              "type": "select",
+              "values": [
+                "Back Lit"
+              ],
+              "difference": [],
+              "_id": "6800d82a909f3d5d654f95b4"
+            },
+            {
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Exclusive"
+              ],
+              "difference": [],
+              "_id": "6800d82a909f3d5d654f95b5"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Terminal 2 - Domestic Departure Check In L4 Entry",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744885362059/Screenshot%202025-04-17%20154712_logo.png",
+              "type": "image",
+              "_id": "6800d82a909f3d5d654f95b6"
+            },
+            {
+              "name": "Terminal 2 - Domestic Departure Check In L4 Entry",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744885362057/Screenshot%202025-04-17%20155022_logo.png",
+              "type": "image",
+              "_id": "6800d82a909f3d5d654f95b7"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 121000,
+              "discountedRate": 110000
+            }
+          },
+          "lastUpdated": "2025-04-18T11:23:10.842Z",
+          "description": "Totem Advertising is a cylindrical-shaped display ad showcasing brand promotion as double-sided advertising, which can be used effectively. Totem Ads can be customized and are available in different dimensions across the airport in both departure and arrival areas.",
+          "unit": "Per Package Per Day"
+        },
+        {
+          "_id": "6800d82ce7bf8541e8ba5995",
+          "name": "Scroller",
+          "type": "Premium Media",
+          "_template": "65c4dd9114eae2ec0dd19959",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 3.8
+                },
+                {
+                  "key": "Height",
+                  "value": 9
+                },
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                },
+                {
+                  "key": "Total Area",
+                  "value": "34.2 sqft"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "scroller",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1"
+              ],
+              "difference": [],
+              "_id": "6800d82ce7bf8541e8ba599b"
+            },
+            {
+              "defaultValue": "Arrival",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Arrival"
+              ],
+              "difference": [],
+              "_id": "6800d82ce7bf8541e8ba599c"
+            },
+            {
+              "defaultValue": "Arrival B Conveyor Belt",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Arrival B Conveyor Belt"
+              ],
+              "difference": [],
+              "_id": "6800d82ce7bf8541e8ba599d"
+            },
+            {
+              "defaultValue": "12 W x 3 H ft (Package of 5 Units)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "12 W x 3 H ft (Package of 5 Units)"
+              ],
+              "difference": [],
+              "_id": "6800d82ce7bf8541e8ba599e"
+            },
+            {
+              "defaultValue": "10 Sec In Every 60 Sec",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "10 Sec In Every 60 Sec"
+              ],
+              "difference": [],
+              "_id": "6800dd4b909f3d5d654fba03"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Terminal 1 Arrival B Conveyor Belt",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744887046036/Screenshot%202025-04-17%20162021_logo.png",
+              "type": "image",
+              "_id": "6800dd4b909f3d5d654fba04"
+            },
+            {
+              "name": "Terminal 1 Arrival B Conveyor Belt",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744887046050/Screenshot%202025-04-17%20162030_logo.png",
+              "type": "image",
+              "_id": "6800dd4b909f3d5d654fba05"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 47700,
+              "discountedRate": 43400
+            }
+          },
+          "lastUpdated": "2025-04-18T11:13:27.724Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393470268/Scroll.png",
+          "description": "Ads will be played on the Backlit Scrollers placed at Inside the Airport.",
+          "unit": "Per Package Per Day"
+        },
+        {
+          "_id": "5a1d316d1179ca0cefb8149a",
+          "name": "Luggage Trolley",
+          "type": "Other Media",
+          "_template": "5ce540afdc63a71f3b0a60b3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec - Luggage Trolley",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "AI/PDF/CDR"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1673340695713/Mumbai+Airport+Trolleys.pptx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "luggage-trolley",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Front - Top & Bottom and Back Side",
+              "name": "Ad Visibility",
+              "type": "select",
+              "values": [
+                "Front - Top & Bottom and Back Side"
+              ],
+              "difference": [],
+              "_id": "67ff524ecdb2884bcdd96c35"
+            },
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "67ff524ecdb2884bcdd96c36"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Luggage Trolley",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744785575754/Screenshot%202025-04-16%20120927_logo.png",
+              "type": "image",
+              "_id": "67ff524ecdb2884bcdd96c37"
+            },
+            {
+              "name": "Luggage Trolley",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199405/6b5550a09794a735d8014b8a2a4e9b51.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ae93"
+            },
+            {
+              "name": "Luggage Trolley",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199405/d7663d6c2967f7430fcaaea64741e4dd.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ae94"
+            },
+            {
+              "name": "Luggage Trolley",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352943793/6_logo.jpg",
+              "type": "image",
+              "_id": "61f3937d10c87e29f90c6a10"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2900,
+              "discountedRate": 2600,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2025-04-18T11:15:03.427Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Advertisements will be displayed on the luggage trolley at Mumbai Airport. A minimum of 100 trolleys must be booked by the advertisers.",
+          "unit": "Per Trolley Per Month"
+        },
+        {
+          "_id": "6899c2dbbeada9c596dcde17",
+          "name": "Printing & Mounting",
+          "type": "Other Media",
+          "_template": "660e80b621d48515986d5dfd",
+          "attributes": [],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "printing-and-mounting",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1754907276118/Printing%20%26%20Mounting%20-%20Reference_logo_logo.jpg",
+              "type": "image",
+              "_id": "6899c28dbeada9c596dcce64"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {}
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Only printing and Mounting work will be done."
+        }
+      ],
+      "logo": "https://tma-live.s3.amazonaws.com/medias/55f09bbf8ead0ec50c8b45b1/1668660038079/DHRJ_logo.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45b1/55f09bbf8ead0ec50c8b45b1.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45b1/55f09bbf8ead0ec50c8b45b1.jpg",
+      "views": 27489,
+      "serviceTaxPercentage": 18,
+      "connectivities": [],
+      "note": "",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>Mumbai Airport Advertisement</strong></h2><p><strong>Mumbai Airport Advertisement </strong>is a relatively new practice compared to other forms of conventional advertising. Through all-day exposure due to extended layovers or travel time, <strong>Airport Advertisements</strong> will target a large-scale audience.</p><p><strong>Mumbai Airport Advertisement</strong> offers companies a wide range of innovative advertising opportunities that promote their products and services. <strong>Airport Advertisement</strong> is the most successful form of advertising. By placing <strong>advertisements in airports</strong>, brands have a captive audience who are likely to be well-off and in need of their product or service.</p><h2><strong>Mumbai Airport Ads</strong></h2><p><strong>Mumbai Airport Ads</strong> are an attractive option for companies looking to improve their visibility. Being inundated with <strong>Airport Ads,</strong> companies look to increase sales and awareness using this marketing strategy.</p><p>With so many people travelling using airports, <strong>Mumbai Airport Ads</strong> are a great way for businesses to promote their brands. <strong>Airport Ads</strong> also improve credibility by being visible throughout the airport where passengers may see them from one end to the other as they move through security, board planes and walk about.\u00a0</p><p>Brands should focus on developing an <strong>airport advertising campaign</strong> that will grab attention but also serve some type of purpose for those viewing it</p><h2><strong>Mumbai Airport Advertising Rates</strong></h2><p><strong>Looking for Airport Advertising Rates</strong>? <strong>Mumbai Airport Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Mumbai Airport Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Mumbai Airport Advertisement Rates</strong></h3><p>Each <strong>Mumbai Airport Branding </strong>media option will have various<strong> Mumbai Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><strong>Mumbai Airport</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Mumbai Airport Advertising</strong> placement options are available at discounted <strong>Mumbai Airport Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Mumbai Airport Advertising Cost</strong></h3><p><strong>Mumbai Airport Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Mumbai Airport Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airport Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airport Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Mumbai Airport Advertising</strong>\u201d page which will include all the media options and <strong>Mumbai Airport Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Mumbai Airport Advertising Agency</strong></h2><p><strong>Want to do Advertising in Mumbai Airport? </strong>The Media Ant is <strong>one of India\u2019s leading airport advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\" target=\"_blank\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\" target=\"_blank\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airport advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> in best possible rates available and flawless execution of your airport advertisement.</p><p>Our <strong>best rates for </strong><a href=\"https://www.themediaant.com/airport\" target=\"_blank\"><strong>advertising in airports\u00a0</strong></a>are available online on our website.\u00a0</p><p>As part of the execution process in <strong>airport advertising</strong>, The Media Ant will provide advertisers with images of the airport advertisement.</p><p><a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Get the best rates to place your Airport Advertising from The Media Ant</strong></a></p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airport in India </strong>through The Media Ant's <strong>airport advertising planning tools</strong>.\u00a0</p><p>You can contact us by Phone or Email, which are mentioned on the contact page. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>\u00a0Mumbai Airport Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airport Advertising</strong>:</p><h4><strong>Why Do Advertising In Mumbai Airport?</strong></h4><p><strong>Airport Advertising </strong>will help your company in building its brand recognition and display its products or services. <strong>Advertising in Mumbai Airport </strong>can be done for various promotional activities.\u00a0</p><ul><li><strong>Advertising to the right target audience: Advertising in Mumbai Airport </strong>is considered the best since Mumbai Airport is the busiest airport in India in terms of passenger traffic. Most\u00a0<strong>Airport Advertising</strong> audiences are of good\u00a0<a href=\"https://blog.themediaant.com/understanding-basics-nccs\" target=\"_blank\"><strong>NCCS </strong></a>socio-economic status and have the highest consumer hold and better education.</li><li><strong>Advertising to a captive audience: Advertising in Mumbai Airport </strong>can act as a crucial marketing tactic that can help various SMEs and businesses.</li><li><strong>Advertising across barriers:</strong> With huge international and national foot traffic, advertising in airports can help businesses with their growth and find new innovative ways to market themselves. <strong>Mumbai Airport Advertising </strong>will include areas like FNB, Baggage Claim, Retail, Security Check-in, and Boarding Gates, which are the most popular advertising areas</li></ul><h4><strong>Who Are Mumbai Airport Advertising Target Audience?</strong></h4><p><strong>Advertising in Mumbai Airport </strong>is considered one of the busiest airports in India, having the most passenger foot traffic. <strong>Mumbai Airport Advertising</strong> will help with the company\u2019s brand recognition and display of its products or services.</p><p><strong>Mumbai Airport Advertising </strong>targets audiences of ages between 21 - 40 years of age. Most audiences who are targeted through <strong>Mumbai Airport Advertising</strong> are mostly affluent and have the luxury of spending an excessive amount on products and services.\u00a0</p><h4><strong>How Much Does It Cost To Advertise in Mumbai Airport?</strong></h4><p>Each <strong>Mumbai Airport Advertising </strong>media option will have various<strong> Mumbai Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor. The Media Ant pricing models for Airport Advertising are some of the best in the market offering companies the best prices for airport advertising deals.</p><h4><strong>How Do You Advertise in Mumbai Airport?</strong></h4><p>The Media Ant is one of India\u2019s leading airport advertising agencies that helps you with marketing and brand recognition needs. We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country.\u00a0</p><p>Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your <strong>airport advertisement</strong>.</p><h4><strong>Are There Any Advertising Restrictions On Airport?</strong></h4><p>Any restrictions related to an\u00a0<strong>advertisement in Airports</strong> will be mentioned on the website. The Media Ant offers you the <strong>best rates in airport advertising</strong> with accurate information. We also help you in planning, buying and executing all your airport advertising campaigns.\u00a0</p><p>Brands will be able to target a receptive audience who comparatively pay more attention in an airport.\u00a0</p><h4><strong>What are some Airport Advertising options available?</strong></h4><p><strong>Airport Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airport Branding </strong>can engage audiences.\u00a0</p><p>Some media options available for <strong>Airport Branding</strong>\u00a0will be displayed in arrival, departure, lounge, and more.\u00a0</p><h4><strong>How Are Airport Advertised?</strong></h4><p><strong>Advertising in Airport</strong> is a form of out-of-home (OOH) marketing strategy, which is most effective because it provides direct and continuous exposure to target audiences in their most receptive state: outside their homes, during leisure time.</p><p><strong>Advertisements in Airports</strong> will give the impression of high-quality of brands to potential customers. These <strong>Airport ads</strong> may be on LED screens and monitors, or even on signs in front of boarding gates. The introduction of <strong>airport branding</strong> has helped many companies make their mark at airports across the country.\u00a0</p><p><strong>Branding in Airport </strong>will leave an impression on the brand and helps build recall. Some people are likely to buy brand products or take up their services immediately after being introduced to them through <strong>advertisements at airport</strong>.</p><h4><strong>How Effective Is Airport Advertising?</strong></h4><p><strong>Advertising in Airports </strong>provides brands with a top-scale identity. The airport industry offers attractive marketing options that cater to a wide range of audiences. Compared to other forms of advertising, brands will have better scope for huge consumer engagement and drive contextually relevant communication through <strong>advertisement in Airports</strong>. With Airports looking for new ways to increase revenues, advertisers have been investing in <b>branding</b>\u00a0<strong>at airports</strong>.\u00a0</p><p><strong>Airport Advertising </strong>provides the perfect opportunity for product placement. The interactive aspect of this marketing campaign has led companies to invest more in <strong>advertisements in Airports </strong>to create a more high impact.\u00a0</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "6347e685b1ee4939057a860c",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John",
+            "reportsTo": "58216864520e910a38419a17",
+            "role": "Category - Manager"
+          },
+          "activity": [
+            {
+              "_id": "639021566861ee230f5a3033",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-12-07T05:15:02.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63bff9d12a95fd3ac9f7e40d",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-12T12:15:13.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63d772eae3b7561454e32a74",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-30T07:34:02.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63da5c74e3b7561454e5329c",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-01T12:35:00.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "641ac6014d99061697c4470d",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-03-22T09:10:25.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-10-13T10:20:53.460Z",
+          "updatedAt": "2023-03-22T09:10:25.891Z",
+          "__v": 0
+        }
+      ],
+      "toolName": "airport",
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Mumbai",
+              "short_name": "Mumbai",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Mumbai",
+              "short_name": "Mumbai",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Maharashtra",
+              "short_name": "MH",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "Mumbai, Maharashtra, India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 19.2716339,
+                "lng": 72.9864994
+              },
+              "southwest": {
+                "lat": 18.8928676,
+                "lng": 72.7758729
+              }
+            },
+            "location": {
+              "lat": 19.0759837,
+              "lng": 72.8776559
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 19.2716339,
+                "lng": 72.9864994
+              },
+              "southwest": {
+                "lat": 18.8928676,
+                "lng": 72.7758729
+              }
+            }
+          },
+          "place_id": "ChIJwe1EZjDG5zsRaYxkjY_tpF0",
+          "types": [
+            "locality",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in_mh_mumbai",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              72.8776559,
+              19.0759837
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "WD",
+              "hyperLink": ""
+            },
+            {
+              "value": "Avita",
+              "hyperLink": ""
+            },
+            {
+              "value": "Flyblade",
+              "hyperLink": ""
+            },
+            {
+              "value": "ABB",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 56,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 44,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Domestic",
+              "value": 86,
+              "hyperLink": ""
+            },
+            {
+              "name": "International",
+              "value": 14,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Type"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Leisure",
+              "value": 60,
+              "hyperLink": ""
+            },
+            {
+              "name": "Business",
+              "value": 40,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Travel purpose"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in Minutes",
+              "stats": [
+                {
+                  "name": "Check in & Boarding",
+                  "value": 29
+                },
+                {
+                  "name": "Lounging",
+                  "value": 17
+                },
+                {
+                  "name": "Dining",
+                  "value": 17
+                },
+                {
+                  "name": "Shopping",
+                  "value": 12
+                },
+                {
+                  "name": "Security & Immigration",
+                  "value": 12
+                },
+                {
+                  "name": "Promo Kiosks",
+                  "value": 9
+                },
+                {
+                  "name": "Ads",
+                  "value": 5
+                }
+              ]
+            }
+          ],
+          "title": "Departure",
+          "subTitle": "Passenger Lingering Time"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in Minutes",
+              "stats": [
+                {
+                  "name": "Dining",
+                  "value": 22
+                },
+                {
+                  "name": "Lounging",
+                  "value": 19
+                },
+                {
+                  "name": "Shopping",
+                  "value": 15
+                },
+                {
+                  "name": "Baggage Belt",
+                  "value": 14
+                },
+                {
+                  "name": "Cab Booking",
+                  "value": 13
+                },
+                {
+                  "name": "Promo Kiosks",
+                  "value": 10
+                },
+                {
+                  "name": "Ads",
+                  "value": 7
+                }
+              ]
+            }
+          ],
+          "title": "Arrival",
+          "subTitle": "Passenger Lingering Time"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "1-2 Hours",
+                  "value": 37
+                },
+                {
+                  "name": "2-3 Hours",
+                  "value": 27
+                },
+                {
+                  "name": "Less Than 1 Hours",
+                  "value": 24
+                },
+                {
+                  "name": "3-4 Hours",
+                  "value": 6
+                },
+                {
+                  "name": "More Than 4 hours",
+                  "value": 6
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Time Spent at Departure Terminal"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in Hours",
+              "stats": [
+                {
+                  "name": "Terminal-1(Domestic)",
+                  "value": 1.42
+                },
+                {
+                  "name": "Terminal-2 (International)",
+                  "value": 2.18
+                },
+                {
+                  "name": "Terminal-2 (Domestic)",
+                  "value": 1.54
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Average Time Spent at Terminal"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "18-25",
+                  "value": 24
+                },
+                {
+                  "name": "25-35",
+                  "value": 30
+                },
+                {
+                  "name": "36-45",
+                  "value": 23
+                },
+                {
+                  "name": "46-55",
+                  "value": 23
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Officers/Executives/Businessman",
+                  "value": 60
+                },
+                {
+                  "name": "Mumbai Residents",
+                  "value": 51
+                },
+                {
+                  "name": "Solo Travllers",
+                  "value": 49
+                },
+                {
+                  "name": "Homemakers",
+                  "value": 21
+                },
+                {
+                  "name": "Students",
+                  "value": 16
+                },
+                {
+                  "name": "Others",
+                  "value": 3
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Profiling"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Food & Beverages",
+                  "value": 65
+                },
+                {
+                  "name": "Travel",
+                  "value": 60
+                },
+                {
+                  "name": "Health &  Fitness",
+                  "value": 56
+                },
+                {
+                  "name": "Music & Dance",
+                  "value": 45
+                },
+                {
+                  "name": "TV Shows",
+                  "value": 41
+                },
+                {
+                  "name": "Movies",
+                  "value": 40
+                },
+                {
+                  "name": "Books",
+                  "value": 33
+                },
+                {
+                  "name": "Sports",
+                  "value": 32
+                },
+                {
+                  "name": "Photography",
+                  "value": 31
+                },
+                {
+                  "name": "Theatre",
+                  "value": 26
+                },
+                {
+                  "name": "Wildlife",
+                  "value": 25
+                },
+                {
+                  "name": "Gaming",
+                  "value": 23
+                },
+                {
+                  "name": "Arts",
+                  "value": 21
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Online Behaviour"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "NCCS A",
+                  "value": 97
+                },
+                {
+                  "name": "Others",
+                  "value": 3
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Income -  NCCS"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Luxury Hotel",
+                  "value": 81
+                },
+                {
+                  "name": "Others",
+                  "value": 19
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Lodging"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Uber/Ola",
+                  "value": 40
+                },
+                {
+                  "name": "Public Transport",
+                  "value": 31
+                },
+                {
+                  "name": "Private Vehicle",
+                  "value": 29
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Commute"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Whatsapp",
+                  "value": 98
+                },
+                {
+                  "name": "Facebook",
+                  "value": 87
+                },
+                {
+                  "name": "Instagram",
+                  "value": 53
+                },
+                {
+                  "name": "Twitter",
+                  "value": 25
+                },
+                {
+                  "name": "Snapchat",
+                  "value": 12
+                },
+                {
+                  "name": "Linkedin",
+                  "value": 8
+                },
+                {
+                  "name": "Pinterest",
+                  "value": 3
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Social Media App"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Youtube",
+                  "value": 71
+                },
+                {
+                  "name": "Hotstar",
+                  "value": 51
+                },
+                {
+                  "name": "Netflix",
+                  "value": 45
+                },
+                {
+                  "name": "Amazon Prime",
+                  "value": 21
+                },
+                {
+                  "name": "Voot",
+                  "value": 18
+                },
+                {
+                  "name": "Jio Tv",
+                  "value": 18
+                },
+                {
+                  "name": "Sony LIV",
+                  "value": 14
+                },
+                {
+                  "name": "Zee5",
+                  "value": 11
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Streaming App"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Shopping",
+                  "value": 89
+                },
+                {
+                  "name": "Cab Booking",
+                  "value": 85
+                },
+                {
+                  "name": "Payment Wallet",
+                  "value": 85
+                },
+                {
+                  "name": "Travel Booking",
+                  "value": 84
+                },
+                {
+                  "name": "Food Ordering",
+                  "value": 82
+                },
+                {
+                  "name": "News Reading",
+                  "value": 74
+                },
+                {
+                  "name": "Banking",
+                  "value": 69
+                },
+                {
+                  "name": "Job Seekers",
+                  "value": 48
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "App Usage"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Life Insurance",
+                  "value": 55
+                },
+                {
+                  "name": "Health Insurance",
+                  "value": 28
+                },
+                {
+                  "name": "Motor Insurance",
+                  "value": 13
+                },
+                {
+                  "name": "General Insurance",
+                  "value": 4
+                },
+                {
+                  "name": "Home Insurance",
+                  "value": 4
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Insurance Owned"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Purchased Apparels",
+                  "value": 79
+                },
+                {
+                  "name": "Fashion Assessories",
+                  "value": 78
+                },
+                {
+                  "name": "Consumer Durable",
+                  "value": 63
+                },
+                {
+                  "name": "Jewellery",
+                  "value": 55
+                },
+                {
+                  "name": "Luxury Watches",
+                  "value": 43
+                },
+                {
+                  "name": "Luxury Apparels",
+                  "value": 42
+                },
+                {
+                  "name": "Luxury Fragrances",
+                  "value": 38
+                },
+                {
+                  "name": "Premium Cars",
+                  "value": 25
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Life Style"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Notice Advertisements",
+                  "value": 60
+                },
+                {
+                  "name": "Brand Trust",
+                  "value": 47
+                },
+                {
+                  "name": "Try New Things",
+                  "value": 80
+                },
+                {
+                  "name": "Recalls at Least One Brand",
+                  "value": 98
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Brand Engagement"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "Domestic (in %)",
+              "stats": [
+                {
+                  "name": "2-4 Trips",
+                  "value": 39
+                },
+                {
+                  "name": "5-7 Trips",
+                  "value": 22
+                },
+                {
+                  "name": "8-10 Trips",
+                  "value": 8
+                },
+                {
+                  "name": "10+ Trips",
+                  "value": 8
+                }
+              ]
+            },
+            {
+              "heading": "International (in %)",
+              "stats": [
+                {
+                  "name": "2-4 Trips",
+                  "value": 25
+                },
+                {
+                  "name": "5-7 Trips",
+                  "value": 10
+                },
+                {
+                  "name": "8-10 Trips",
+                  "value": 9
+                },
+                {
+                  "name": "10+",
+                  "value": 2
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Avid Travelers"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Young & Dynamic Audience",
+                  "value": 76
+                },
+                {
+                  "name": "Healthy Activity",
+                  "value": 71
+                },
+                {
+                  "name": "Natural & Herbal",
+                  "value": 70
+                },
+                {
+                  "name": "Health & Fitness Engagement",
+                  "value": 56
+                },
+                {
+                  "name": "Fitness Gears",
+                  "value": 37
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Health Enthusiasts"
+        }
+      ],
+      "_mediaOptions": [],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/mumbai-airport-advertising/media-kit-Mumbai+Airport.pptx",
+      "location": "Mumbai",
+      "locality": "",
+      "city": "Mumbai",
+      "content": "<p><strong>Mumbai Airport Advertising </strong>offers high-volume traffic by targeting captive passengers like tourists, business travellers etc, who spend considerable time in the airport.\u00a0<strong>Mumbai Airport Ads</strong> promote brand visibility through unique advertising options that engage potential customers and deliver high impact to an affluent audience by adding brand value and improving credibility.\u00a0</p>",
+      "relatedMedias": [],
+      "title": "Advertising in Mumbai Airport",
+      "description": "<p>When it comes to getting people to see your product, service or promotion, there\u2019s no better place to advertise than  Airport. With thousands of flights, thousands of employees passing through  Airport terminals, your message is sure to make an impression. With airline travel remaining remarkably consistent throughout the year, passengers are a captive audience as they have to pass through significant holding areas of the airport such as ticketing, security and baggage claim. \u00a0With all passengers following common paths through the terminal, this allows you to target your preferred audience.</p>                            <p> Airport is a haven of style and taste. A place to relax. This is a chance to reach an exclusive audience of premium travellers in a relaxed and receptive mood. Regardless of trip purpose, over 80% of all passengers spend up to 30 minutes in each: ticketing, security and baggage claim. About 90% of all travelers arrive to the airport 1+ hours prior to departure.</p>                            <p>Airport advertising in  delivers your message to business and leisure travelers. Whether you\u2019re trying to raise awareness about your brand, product or service, or encourage point-of-sale, Airport ads are the way to go. Choose from a variety of traditional and experiential displays and locations that are best suited for your campaign.</p>                            <p>There is also a wide variety of innovative advertising opportunities aimed at helping you deliver your marketing objectives. We work with you to design a range of fully integrated campaigns, from the subtlest brochures to interactive digital posters and bespoke experiential opportunities.</p><p></p><h3>Advantages of Mumbai Airport Advertising:</h3><ol>            <li>Targeted reach to corporate professionals, decision makers and household bread winners</li><li>Direct Access to SEC A-B consumers </li><li>Target age group of 25 - 55 years</li><li>High dwell time and uncluttered environment ( According to AC Neilsen Survey, atleast 73% passengers view Airport advertisements ) </li><li>Scope for innovating marketing activities</li></ol><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Mumbai Airport  Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Mumbai Airport Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best  Advertising Agency in ."
+    }
+  },
+  "__N_SSP": true
+}

@@ -1,0 +1,807 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "58abc539c1bdeb016b218614",
+      "artWorkFormats": [],
+      "categories": [
+        "Performance Marketing"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Google Ads (SEM)",
+        "Communication",
+        "Google",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "English",
+        "Google Ads - SEM Package",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "package",
+        "campaign",
+        "adwords",
+        "On Request",
+        "Impressions/Month",
+        "GoogleAds(SEM)",
+        "GoogleAds",
+        "Social Media Marketing",
+        "Google - Search",
+        "Google - Display",
+        "Google - Shopping",
+        "Google -  App Search",
+        "Google - App Display",
+        "Website",
+        "Search Engine",
+        "Google Search (SEM)",
+        "Google Search",
+        "Search Ad",
+        "Shopping Ad",
+        "Packages",
+        "Yes",
+        "Self-serve",
+        "Social",
+        "Social Media",
+        "Google Search, Website",
+        "India",
+        "Others",
+        "Pincode",
+        "Age",
+        "Gender",
+        "Custom Audience",
+        "Device",
+        "Retargeting",
+        "Interest Based Targeting",
+        "Language",
+        "Hyperlocal",
+        "Income",
+        "ImpressionsMonth",
+        "5%",
+        "Avg CTR",
+        "CPC",
+        "Self",
+        "Performance Marketing",
+        "IN",
+        "Keywords",
+        "Call Only",
+        "Lead Generation",
+        "CPL",
+        "Banner",
+        "CPM",
+        "Google Search,Website",
+        "Audience"
+      ],
+      "tables": [],
+      "urlSlug": "google-search-advertising",
+      "name": "Google Search",
+      "isActive": 1,
+      "attributes": [
+        {
+          "showName": "Medium",
+          "value": "Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPC",
+            "CPM"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Self"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Performance Marketing"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58abc539c1bdeb016b218614/1613470260496/google%20search_logo.png",
+      "mediaOptions": [
+        {
+          "_id": "59a5546c361a9e74f99f1fed",
+          "name": "Search Ad",
+          "type": "Popular Media",
+          "_template": "594a059260a64c5d1aed33dc",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "text",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Max Character Length",
+                  "value": 90
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Summary report and Platform (DV360, Media Smart) Reports - which has the daily impressions, clicks, CTR, and all the campaign-related metrics. # Reports will be provided after 2 working days once the campaign goes live. # Screenshots will not be provided. [Click here]( https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx)  to view the sample summary report",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "search-ad",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPC",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPC"
+              ],
+              "difference": [],
+              "_id": "6003dc4f40ad1637b37b29ed"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic"
+              ],
+              "difference": [],
+              "_id": "68da2610e0a25e00cb7c237a"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Interest",
+                "Age",
+                "Gender"
+              ],
+              "difference": [],
+              "_id": "68da2610e0a25e00cb7c237b"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Google Search",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1610956075067/Search%20Ad%20image_logo.png",
+              "type": "image",
+              "_id": "6005491218282b2dd8379e18"
+            },
+            {
+              "name": "Google Search",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1602748947286/njadskml_logo.PNG",
+              "type": "image",
+              "_id": "5f880632c1c1b473cad45472"
+            },
+            {
+              "name": "Google Search",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1602749024508/22%20PM_logo.jpeg",
+              "type": "image",
+              "_id": "5f880632c1c1b473cad45473"
+            },
+            {
+              "name": "Google Search",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1602749024516/22%20PM%20%281%29_logo.jpeg",
+              "type": "image",
+              "_id": "5f880632c1c1b473cad45474"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Text",
+              "_id": "5ea82111992f180c6f01d5b3"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "tags",
+              "value": [
+                "3 Headlines (30 Characters Each)",
+                "2 Descriptions (90 Characters Each)",
+                "URL of the Website"
+              ],
+              "_id": "5f7310d1dc644b399502d6a8"
+            },
+            {
+              "key": "Estimated Click Through Rate",
+              "type": "string",
+              "value": "5%",
+              "_id": "5f7310d1dc644b399502d6a9"
+            },
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "1200x1200, 1200x628 ( Image Extension)"
+              ],
+              "_id": "613752fd945eb818a1e81055"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 92,
+              "discountedRate": 84,
+              "minimumBilling": 10080
+            }
+          },
+          "lastUpdated": "2025-03-25T07:03:43.906Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393483968/Classified-Ads.png",
+          "description": "Search ads appear next to Google search results when people look for products and services.",
+          "unit": "Per Click"
+        },
+        {
+          "_id": "5f72fd06dc644b399502d027",
+          "name": "Smart Campaign",
+          "type": "Other Media",
+          "_template": "5f72f8889069e639871139d6",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            },
+            {
+              "key": "Estimated CTR",
+              "value": "1%"
+            },
+            {
+              "key": "Need to Provide",
+              "value": "[\"3 Headline (30 Characters Each)\",\"2 Descriptions (90 Characters Each)\",\"URL of the Page\"]"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Summary report and Platform (DV360, Media Smart) Reports - which has the daily impressions, clicks, CTR, and all the campaign-related metrics. # Reports will be provided after 2 working days once the campaign goes live. # Screenshots will not be provided. [Click here]( https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx)  to view the sample summary report",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "smart-campaign",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPC",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPC"
+              ],
+              "difference": [],
+              "_id": "6003dc4f40ad1637b37b29f9"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic"
+              ],
+              "difference": [],
+              "_id": "68da28982b7a810fad731190"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Interest",
+                "Age",
+                "Gender"
+              ],
+              "difference": [],
+              "_id": "68da28982b7a810fad731191"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Google Search- Smart Campaign Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1601371359148/Smart%20Ads_logo.PNG",
+              "type": "image",
+              "_id": "5f72fd06dc644b399502d029"
+            },
+            {
+              "name": "Google Search- Smart Campaign Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1610967397898/Dynamic%20search%20ad_logo.png",
+              "type": "image",
+              "_id": "6005697218282b2dd837a499"
+            },
+            {
+              "name": "Google Search- Smart Campaign Advertising-Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1602749070352/njadskml_logo.PNG",
+              "type": "image",
+              "_id": "5f880632c1c1b473cad4547f"
+            }
+          ],
+          "executionDetails": [],
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 41,
+              "discountedRate": 38,
+              "minimumBilling": 10032
+            }
+          },
+          "lastUpdated": "2025-03-25T07:03:45.726Z",
+          "description": "Smart Campaigns automatically show ads to locals in your area to drive website visits, online sales, and offline store visits.",
+          "unit": "Per Click"
+        },
+        {
+          "_id": "6005491218282b2dd8379e3d",
+          "name": "Dynamic Search Ad",
+          "type": "Premium Media",
+          "_template": "6005336e18282b2dd83799e3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Summary report and Platform (DV360, Media Smart) Reports - which has the daily impressions, clicks, CTR, and all the campaign-related metrics. # Reports will be provided after 2 working days once the campaign goes live. # Screenshots will not be provided. [Click here]( https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx)  to view the sample summary report",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "dynamic-search-ad",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPC",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPC"
+              ],
+              "difference": [],
+              "_id": "6005491218282b2dd8379e3f",
+              "show": false
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic"
+              ],
+              "difference": [],
+              "_id": "68da4b2e2b7a810fad771e51"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Google Search- Dynamic Search Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1610958622228/Dynamic%20search%20ad_logo.png",
+              "type": "image",
+              "_id": "6005491218282b2dd8379e44"
+            }
+          ],
+          "executionDetails": [],
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 92,
+              "discountedRate": 84,
+              "minimumBilling": 10080
+            }
+          },
+          "lastUpdated": "2025-03-25T07:03:50.147Z",
+          "description": "Dynamic Search Ads use your website content to target your ads. Dynamic Search Ad headlines and landing pages are generated using content from your website, which keeps your ads relevant all the time.",
+          "unit": "Per Click"
+        },
+        {
+          "_id": "62aad7bc0d5d836c44aea907",
+          "name": "Store Visit Campaign",
+          "type": "Popular Media",
+          "_template": "62aad111fbfc186c563fe6f3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Summary report and Platform (DV360, Media Smart) Reports - which has the daily impressions, clicks, CTR, and all the campaign-related metrics. # Reports will be provided after 2 working days once the campaign goes live. # Screenshots will not be provided. [Click here]( https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx)  to view the sample summary report",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "store-visit-campaign",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "62aaf54275a9167da674bfb1"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic"
+              ],
+              "difference": [],
+              "_id": "68da4b2e2b7a810fad771e56"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1655363511295/google%20store%20visist_logo.png",
+              "type": "image",
+              "_id": "62aad7bc0d5d836c44aea909"
+            }
+          ],
+          "executionDetails": [],
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.165,
+              "discountedRate": 0.15,
+              "minimumBilling": 10000.05
+            }
+          },
+          "lastUpdated": "2025-03-25T07:03:51.612Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Store Visit Campaigns are advertisements displayed as Video and Banner ads to users, targeting a local audience. Each Ad will have a button that will redirect the users to the map with directions to the same store. With this campaign, advertisers will gain impressions, which can then turn into leads.",
+          "unit": "Per Impression"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "businessNature": "Directory/ Search Engine",
+      "views": 54147,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2 style=\"text-align: center;\"><strong>Google Advertising</strong></h2><p>In today\u2019s fast-paced digital world, businesses are increasingly relying on <a href=\"https://www.themediaant.com/digital\">online advertising</a> to reach customers at the right time and place. Among the various advertising platforms available, Google Advertising stands out as one of the most powerful and cost-effective tools for promoting your business. With over 3.5 billion searches conducted on Google each day, the platform offers an incredible opportunity to connect with users actively searching for products or services like yours.</p><p>Whether you\u2019re a small business looking to generate leads or a large enterprise striving for brand visibility, Google Advertising can help you achieve your marketing goals. In this article, we\u2019ll delve deep into the world of Google Advertising, exploring its different forms, how it works, best practices, and how you can leverage this tool to drive traffic, increase conversions, and outperform competitors.</p><h2 style=\"text-align: center;\"><strong>What is Google Search Advertising?</strong></h2><p>Google Advertising, specifically Google Search Ads, refers to the paid ads that appear on Google\u2019s search engine results pages (SERPs) when users search for specific keywords related to your products, services, or business. These ads are highly targeted, ensuring that your message reaches people who are actively looking for something you offer.</p><p>Google Search Ads are part of Google Ads, a platform that allows businesses to create ad campaigns based on a variety of targeting factors such as keywords, location, demographics, and more. The platform operates on a pay-per-click (PPC) model, meaning that advertisers only pay when a user clicks on their ad. This cost-efficient model makes Google Advertising accessible for businesses of all sizes, allowing even small businesses to compete with larger players in the market.</p><h2 style=\"text-align: center;\"><strong>Why Google Search Advertising is Essential for Your Business?</strong></h2><p>When it comes to digital marketing, Google Search Advertising offers unparalleled advantages for businesses looking to expand their online presence. Here are some compelling reasons why you should incorporate Google Advertising into your marketing strategy:</p><h3 style=\"text-align: center;\"><strong>1. Targeted Reach</strong></h3><p>Google Ads provides you with the ability to reach highly targeted audiences. Through keyword targeting, your ads will only be displayed when users search for specific terms related to your business. This precision ensures that your ads are shown to people who are already interested in your offerings, maximizing your chances of converting them into customers.</p><p>Moreover, Google Ads offers several other targeting options, such as location targeting, device targeting, and demographic targeting. For instance, if your business only operates in a specific region, you can ensure that your ads are shown only to users in that geographical area. This allows you to focus your marketing efforts on those most likely to engage with your brand.</p><h3 style=\"text-align: center;\"><strong>2. Cost-Effectiveness</strong></h3><p>One of the biggest advantages of Google Advertising is its <a href=\"https://www.themediaant.com/blog/how-much-does-google-ads-cost/\">cost-effectiveness</a>. With Google Ads, you have complete control over your advertising budget. You can set a daily or monthly budget and adjust it based on your goals and performance. Additionally, the platform uses a bidding system, where you pay based on the cost-per-click (CPC) of your selected keywords. You\u2019re only charged when a user clicks on your ad, ensuring that your budget is spent on actual engagement.</p><p>Furthermore, the ability to track and measure the performance of your ads allows you to optimize your campaigns over time, ensuring that every penny of your budget is being spent effectively. By fine-tuning your ads and targeting, you can achieve a high return on investment (ROI) and drive quality traffic to your website without breaking the bank.</p><h3 style=\"text-align: center;\"><strong>3. Instant Results</strong></h3><p>Unlike organic search engine optimization (SEO), which can take months to show results, Google Search Ads provide instant visibility. Once your ad campaign is live, your ads will appear at the top of Google\u2019s search results, driving immediate traffic to your site. This is especially valuable for businesses that need quick results or are launching a time-sensitive product or service.</p><h3 style=\"text-align: center;\"><strong>4. Measurable and Data-Driven</strong></h3><p><a href=\"https://www.themediaant.com/blog/how-to-craft-high-converting-google-ads-campaigns/\">Google Ads</a> offers detailed reporting and analytics, allowing you to track the performance of your campaigns in real-time. You can measure key metrics such as impressions, clicks, click-through rate (CTR), and conversions. This data is invaluable for understanding how well your ads are performing and where you need to make improvements.</p><p>By using Google Analytics in conjunction with Google Ads, you can gain insights into customer behavior on your website, such as which pages they visit and how long they stay. This information allows you to adjust your strategy, optimize your ads, and ultimately improve your overall marketing efforts.</p><h2 style=\"text-align: center;\"><strong>Types of Google Search Ads</strong></h2><p>Google Advertising offers various ad formats, each designed to serve different business needs. Let\u2019s explore the most common types of Google Search Ads:</p><h3 style=\"text-align: center;\"><strong>1. Text Ads</strong></h3><p>Text ads are the most basic and commonly used ad format in Google Search Advertising. They consist of a headline, a description, and a display URL. These ads appear at the top or bottom of Google\u2019s search results when users search for specific keywords. Text ads are ideal for businesses looking to drive website traffic or generate leads.</p><h3 style=\"text-align: center;\"><strong>2. Shopping Ads</strong></h3><p>For e-commerce businesses, Google Shopping Ads are a powerful tool. These ads display your product image, title, price, and business name directly in the search results, making them more visually appealing and informative than text ads. Shopping Ads are particularly effective for driving sales and attracting customers who are ready to purchase.</p><h3 style=\"text-align: center;\"><strong>3. Call-Only Ads</strong></h3><p>Call-Only Ads are designed to encourage users to call your business directly from the search results. These ads are particularly useful for businesses that rely on phone calls, such as service-based industries (e.g., plumbers, electricians, medical professionals). The ad format includes a phone number and a call-to-action to prompt users to dial.</p><h3 style=\"text-align: center;\"><strong>4. Smart Campaigns</strong></h3><p>Smart Campaigns are automated ad campaigns designed for small business owners with little to no experience in online advertising. Google automates the targeting, bidding, and ad creation process, making it easy for business owners to get started with minimal effort. While Smart Campaigns are convenient, they offer less customization and control than other ad formats.</p><h3 style=\"text-align: center;\"><strong>5. Dynamic Search Ads</strong></h3><p>Dynamic Search Ads automatically generate headlines and landing pages based on the content of your website. These ads are useful for businesses with large inventories or rapidly changing products, as Google automatically updates the ads to reflect your website\u2019s content.</p><h2 style=\"text-align: center;\"><strong>How Does Google Search Advertising Work?</strong></h2><p>Google Search Advertising operates through a process called the <strong>Google Ads Auction</strong>. Here\u2019s a step-by-step breakdown of how it works:</p><h3 style=\"text-align: center;\"><strong>1) Keyword Selection</strong></h3><p>First, you choose the keywords you want to target. These are the words or phrases that potential customers will search for when looking for products or services similar to yours.</p><h3 style=\"text-align: center;\"><strong>2) Ad Rank Calculation</strong></h3><p>When a user conducts a search, Google runs an auction to determine which ads will appear and in which order. Google calculates your Ad Rank based on several factors, including your bid amount, the quality of your ad, and the relevance of your keywords.</p><h3 style=\"text-align: center;\"><strong>3) Bid and Cost</strong></h3><p>In Google Ads, you set a maximum bid for each keyword, which represents the amount you're willing to pay for each click. However, your actual cost per click may be lower than your bid amount, depending on your ad rank and competition.</p><h3 style=\"text-align: center;\"><strong>4) Ad Placement</strong></h3><p>The highest-ranking ads appear at the top of the search results, while lower-ranking ads appear further down or on the next page. However, it\u2019s important to note that Google doesn\u2019t just consider bid amount when determining ad placement; ad relevance and quality are also key factors.</p><h3 style=\"text-align: center;\"><strong>5) Optimization</strong></h3><p>Once your ad campaign is live, it\u2019s essential to monitor and optimize its performance. Google Ads provides detailed reports that help you understand which keywords and ads are driving the most traffic and conversions. By adjusting your targeting, keywords, and ad copy, you can improve your campaign's performance and ensure better results.</p><h2 style=\"text-align: center;\"><strong>Best Practices for Google Advertising</strong></h2><p>To maximize the effectiveness of your Google Ads campaign, it\u2019s important to follow some best practices:</p><h3 style=\"text-align: center;\"><strong>1. Create Relevant and Engaging Ad Copy</strong></h3><p>Your ad copy is your first impression on potential customers. Ensure that your ad headline and description clearly convey the benefits of your product or service. Use action-oriented language and include a strong call-to-action (CTA), such as &#34;Buy Now&#34; or &#34;Contact Us Today.&#34;</p><h3 style=\"text-align: center;\"><strong>2. Use Keyword Variations and Negative Keywords</strong></h3><p>To avoid wasting your budget on irrelevant clicks, it\u2019s important to use a variety of keyword variations. For example, instead of just targeting \u201cGoogle Advertising,\u201d try \u201cadvertise on Google,\u201d \u201cGoogle Ads for business,\u201d or \u201cGoogle PPC advertising.\u201d Additionally, use negative keywords to exclude irrelevant search queries and prevent your ads from appearing in front of the wrong audience.</p><h3 style=\"text-align: center;\"><strong>3. Optimize Landing Pages</strong></h3><p>Ensure that the landing page users are directed to after clicking on your ad is relevant and user-friendly. The page should load quickly, feature clear messaging, and contain a visible call-to-action. A seamless user experience will increase the chances of conversions and improve your Quality Score.</p><h3 style=\"text-align: center;\"><strong>4. Track and Measure Performance</strong></h3><p>Google Ads offers a wide range of metrics to track and measure your campaign\u2019s performance, including impressions, clicks, CTR, and conversions. Use these metrics to identify which keywords, ads, and targeting strategies are working best, and optimize accordingly.</p><h3 style=\"text-align: center;\"><strong>5. Test and Experiment</strong></h3><p>Continuous testing is key to improving your Google Ads campaigns. Try A/B testing different ad variations, headlines, and CTAs to see what resonates best with your audience. Testing helps you identify the most effective elements of your ads and refine your approach over time.</p><p>Google Advertising is an invaluable tool for businesses looking to increase their online visibility, drive targeted traffic, and boost conversions. By understanding how Google Ads works, implementing best practices, and continuously optimizing your campaigns, you can maximize the impact of your advertising efforts. Whether you\u2019re a small business just starting or an established brand looking to scale, Google Advertising offers the flexibility and reach needed to succeed in today\u2019s competitive online landscape.</p><p>Start leveraging the power of Google Ads today, and watch your business grow!</p><h2 style=\"text-align: center;\"><strong>FAQs Related to Google Advertising</strong></h2><h3 style=\"text-align: center;\"><strong>What is Google Advertising?</strong></h3><p>Google Advertising (Google Ads) is an online advertising platform where businesses create ads that appear on Google search results, websites, and other Google platforms. It uses a pay-per-click (PPC) model, where advertisers pay when users click on their ads.</p><h3 style=\"text-align: center;\"><strong>How much does it cost to advertise on Google?</strong></h3><p>The cost of Google Ads depends on factors like keyword competition, target audience, and your bidding strategy. Costs are usually measured by cost-per-click (CPC), and you can set daily or monthly budgets to control spending.</p><h3 style=\"text-align: center;\"><strong>How do I start Google advertising?</strong></h3><p>To start Google advertising, create a Google Ads account, choose your campaign goal, set a budget, select keywords, write ad copy, and launch your campaign. Google will guide you through the setup process with easy-to-follow steps.</p><h3 style=\"text-align: center;\"><strong>Is Google a good way to advertise?</strong></h3><p>Yes, Google is one of the most effective ways to advertise, offering precise targeting, instant results, cost control, and measurable performance, making it ideal for businesses of all sizes looking to drive traffic and generate leads.</p>",
+              "_id": "5f880632c1c1b473cad4545c",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "5f880632c1c1b473cad4545b",
+          "heading": ""
+        }
+      ],
+      "toolName": "digital",
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/google-sem-google-advertising/media-kit-Advertising%20on%20Google.pptx",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Performance Marketing",
+      "content": "<p><span style=\"font-size: 14px;float: none;\">Google Search Ads help reach more people and target consumers using online channels at every sales funnel stage. Google Search Ads are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales. With  monthly active users, Google Search Ads target a large-scale audience using precision retargeting.</span><!--EndFragment--><br/><br/><br/></p>",
+      "relatedMedias": [
+        {
+          "_id": "596386fba5feec10a3e03aec",
+          "urlSlug": "google-display-advertising",
+          "name": "Google Display",
+          "logo": "https://tma-live.s3.amazonaws.com/medias/596386fba5feec10a3e03aec/1720164543844/DISPLAY%20NETWORK_logo.png",
+          "toolName": "digital"
+        },
+        {
+          "_id": "59314be8f4ff29423d1b8566",
+          "urlSlug": "amazon-website-advertising",
+          "name": "Amazon, Website",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/59314be8f4ff29423d1b8566/1565810422265/ca74b93b8a2040fba8f9f6bd9eb138eb.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "5b0e941e244d0516710028ee",
+          "urlSlug": "google-app-install-advertising",
+          "name": "Google App Install",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5b0e941e244d0516710028ee/1613646374245/google%20play%20store_logo.jpg",
+          "toolName": "digital"
+        }
+      ],
+      "title": "Google Search Advertising Cost",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "Google Search Advertising Cost | Google Search Ads | Advertise On Google Search",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Google Search at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Google Search ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

@@ -1,0 +1,1250 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "58abc42fc1bdeb016b21860b",
+      "artWorkFormats": [],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "LinkedIn",
+        "Communication",
+        "Social Media",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "English",
+        "LinkedIn Package",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Campaign",
+        "package",
+        "On Request",
+        "Impressions/Month",
+        "Linked In Package",
+        "Sponsored Content - LinkedIn",
+        "Social Media Marketing",
+        "LinkedIn - Sponsored Content",
+        "LinkedIn - Text Ad",
+        "LinkedIn - InMail",
+        "Website",
+        "Text Ad",
+        "InMail",
+        "Sponsored",
+        "Packages",
+        "Self-serve",
+        "Yes",
+        "LinkedIn, Website",
+        "Post",
+        "Video ad",
+        "India",
+        "Others",
+        "Video",
+        "Age Device",
+        "Retargeting",
+        "Interest Based Targeting",
+        "Age",
+        "Device",
+        "linked in",
+        "Income",
+        "ImpressionsMonth",
+        "Avg CTR",
+        "0.5%",
+        "CPCV",
+        "CPM",
+        "CPC",
+        "Self",
+        "Performance Marketing",
+        "IN",
+        "Banner",
+        "Lead Generation",
+        "Job Ad",
+        "Spotlight AD",
+        "Carousel",
+        "CPL"
+      ],
+      "tables": [],
+      "urlSlug": "linkedin-advertising",
+      "name": "LinkedIn",
+      "isActive": 1,
+      "attributes": [
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "CPC",
+            "CPL"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Self"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Performance Marketing"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58abc42fc1bdeb016b21860b/1719988455449/Untitled%20design%20%2824%29_logo.png",
+      "mediaOptions": [
+        {
+          "_id": "5bffb3f86dbf6b0d0937419c",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative spec",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "1280x720,720x1280,1920x1080, 1080x1920"
+                },
+                {
+                  "key": "Format",
+                  "value": ".mp4"
+                },
+                {
+                  "key": "Aspect Ratio",
+                  "value": "16:9, 9:16"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "500 MB"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "600a9f743745c304ecc7a3a9"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic"
+              ],
+              "difference": [],
+              "_id": "68d4ef37207787fe67a374bb"
+            },
+            {
+              "defaultValue": "10 Sec",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "10 Sec",
+                "15 Sec"
+              ],
+              "difference": [],
+              "_id": "68da6e0de0a25e00cb8549aa"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo"
+              ],
+              "difference": [],
+              "_id": "68d4ef37207787fe67a374bc"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "LinkedIn-Video Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856661486/11aaed5fad61adc5a5b305ef9821af14.jpg",
+              "type": "image",
+              "_id": "5beaa0dd3e70e779cd04f92c"
+            },
+            {
+              "name": "LinkedIn-Video Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856661486/62de39c23b779660273e0b5d98215b0c.jpg",
+              "type": "image",
+              "_id": "5beaa0dd3e70e779cd04f92b"
+            },
+            {
+              "name": "LinkedIn-Video Advertising-Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1604053104661/02%20PM%20%284%29_logo.jpeg",
+              "type": "image",
+              "_id": "5f9beaf7681d1b7c9cd0ca5f"
+            },
+            {
+              "name": "LinkedIn-Video Advertising-Option 4",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1604053104688/02%20PM%20%285%29_logo.jpeg",
+              "type": "image",
+              "_id": "5f9beaf7681d1b7c9cd0ca60"
+            },
+            {
+              "name": "LinkedIn-Video Advertising-Option 5",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1604053341344/45%20PM_logo.jpeg",
+              "type": "image",
+              "_id": "5f9beaf7681d1b7c9cd0ca61"
+            },
+            {
+              "name": "LinkedIn-Video Advertising-Option 6",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1604053341348/33%20PM_logo.jpeg",
+              "type": "image",
+              "_id": "5f9beaf7681d1b7c9cd0ca62"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.55,
+              "discountedRate": 0.5,
+              "minimumBilling": 10427.5
+            }
+          },
+          "lastUpdated": "2025-07-14T10:09:40.032Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "A video ad can be placed on the LinkedIn platform.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "5f49b9e5baa5e3527022d851",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG, PNG,GIF"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "200 KB"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1737545606562-1736495398872-Ad_Specifications%20%281%29.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "5f9beaf7681d1b7c9cd0ca68"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic"
+              ],
+              "difference": [],
+              "_id": "68da6e0de0a25e00cb8549b6"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age",
+                "Gender"
+              ],
+              "difference": [],
+              "_id": "68da6e0de0a25e00cb8549b7"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "LinkedIn-Banner Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1611718889767/CTA_logo.PNG",
+              "type": "image",
+              "_id": "6010e1033745c304ecc7e372"
+            },
+            {
+              "name": "LinkedIn-Banner Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1604052899910/02%20PM%20%283%29_logo.jpeg",
+              "type": "image",
+              "_id": "5f9beaf7681d1b7c9cd0ca73"
+            },
+            {
+              "name": "LinkedIn-Banner Advertising-Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1604052899945/02%20PM_logo.jpeg",
+              "type": "image",
+              "_id": "5f9beaf7681d1b7c9cd0ca74"
+            },
+            {
+              "name": "LinkedIn-Banner Advertising-Option 4",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1611300706463/Screenshot_20210122-123646_logo.jpg",
+              "type": "image",
+              "_id": "600a8f3b248c4f04fe183dc0"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.48,
+              "discountedRate": 0.44,
+              "minimumBilling": 10000.32
+            }
+          },
+          "lastUpdated": "2025-07-14T10:09:41.364Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "Banner is an image-based ad format on this platform. It offers multiple ad options in various dimensions, allowing advertisers to target specific placements. The pricing is based on CPM basis and can vary depending on the campaign requirements.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "5f9bef47681d1b7c9cd0cbbe",
+          "name": "Sponsored InMail",
+          "type": "Other Media",
+          "_template": "5f9beaf1f6a8027c8ce1ca3d",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Text"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "text",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Max Character Length",
+                  "value": 100
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "sponsored-inmail",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPC",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPC"
+              ],
+              "difference": [],
+              "_id": "66d975dee2debd140ed04fd3"
+            },
+            {
+              "defaultValue": "Specific",
+              "name": "Job Function",
+              "type": "select",
+              "values": [
+                "Specific",
+                "Any"
+              ],
+              "difference": [],
+              "_id": "5f49b9e5baa5e3527022d855"
+            },
+            {
+              "defaultValue": "Specific",
+              "name": "Industry",
+              "type": "select",
+              "values": [
+                "Specific",
+                "Any"
+              ],
+              "difference": [],
+              "_id": "5f49b9e5baa5e3527022d856"
+            },
+            {
+              "defaultValue": "Specific",
+              "name": "Job Seniority",
+              "type": "select",
+              "values": [
+                "Specific",
+                "Any"
+              ],
+              "difference": [],
+              "_id": "5f49b9e5baa5e3527022d857"
+            },
+            {
+              "defaultValue": "Specific",
+              "name": "Company Name",
+              "type": "select",
+              "values": [
+                "Specific",
+                "Any"
+              ],
+              "difference": [],
+              "_id": "5f49b9e5baa5e3527022d858"
+            },
+            {
+              "defaultValue": "Specific",
+              "name": "Company Size",
+              "type": "select",
+              "values": [
+                "Specific",
+                "Any"
+              ],
+              "difference": [],
+              "_id": "5f49b9e5baa5e3527022d859"
+            },
+            {
+              "defaultValue": "Specific",
+              "name": "Age",
+              "type": "select",
+              "values": [
+                "Specific",
+                "Any"
+              ],
+              "difference": [],
+              "_id": "5f49b9e5baa5e3527022d85a"
+            },
+            {
+              "defaultValue": "Specific",
+              "name": "Gender",
+              "type": "select",
+              "values": [
+                "Specific",
+                "Any"
+              ],
+              "difference": [],
+              "_id": "5f49b9e5baa5e3527022d85b"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "LinkedIn-Sponserd Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1604054047284/36%20PM_logo.jpeg",
+              "type": "image",
+              "_id": "5f9bef47681d1b7c9cd0cbc9"
+            },
+            {
+              "name": "LinkedIn-Sponserd Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1604054047281/25%20PM_logo.jpeg",
+              "type": "image",
+              "_id": "5f9bef47681d1b7c9cd0cbca"
+            },
+            {
+              "name": "LinkedIn-Sponserd Advertising-Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1611306810517/Message%20ADS_logo.PNG",
+              "type": "image",
+              "_id": "600a9b72248c4f04fe1841c9"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Email Body - 1000 characters including spaces"
+              ],
+              "_id": "5f9bef47681d1b7c9cd0cbc0"
+            },
+            {
+              "key": "Estimated Click Through Rate",
+              "type": "string",
+              "value": "0.5%",
+              "_id": "600aafd63745c304ecc7a77f"
+            }
+          ],
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 66,
+              "discountedRate": 60,
+              "minimumBilling": 20000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:09:42.853Z",
+          "description": "LinkedIn Sponsored InMail allows you to reach out to your target audience through LinkedIn\u2019s private messaging system.",
+          "unit": "Per Click"
+        },
+        {
+          "_id": "5f9bef47681d1b7c9cd0cbcb",
+          "name": "Lead Generation",
+          "type": "Other Media",
+          "_template": "5ced1aacd2532c1002e77e70",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "lead-generation",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "LinkedIn-Lead Generation Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1604054355251/32%20PM_logo.jpeg",
+              "type": "image",
+              "_id": "5f9bef47681d1b7c9cd0cbd5"
+            },
+            {
+              "name": "LinkedIn-Lead Generation Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1604054355306/40%20PM_logo.jpeg",
+              "type": "image",
+              "_id": "5f9bef47681d1b7c9cd0cbd6"
+            },
+            {
+              "name": "LinkedIn-Lead Generation Advertising-Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1604054355286/51%20PM_logo.jpeg",
+              "type": "image",
+              "_id": "5f9bef47681d1b7c9cd0cbd7"
+            },
+            {
+              "name": "LinkedIn-Lead Generation Advertising-Option 4",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1604054269268/02%20PM%20%283%29_logo.jpeg",
+              "type": "image",
+              "_id": "5f9bef47681d1b7c9cd0cbd8"
+            },
+            {
+              "name": "LinkedIn-Lead Generation Advertising-Option 5",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1604054269264/02%20PM%20%281%29_logo.jpeg",
+              "type": "image",
+              "_id": "5f9bef47681d1b7c9cd0cbd9"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2600,
+              "discountedRate": 2400,
+              "minimumBilling": 24000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:09:44.323Z",
+          "description": "Lead Generation campaign streamline the process for you, with a combination of properties such as Display, Video, SMS and e-mail for promotion.",
+          "unit": "Per Lead"
+        },
+        {
+          "_id": "600a5f14b0619a7158fd5234",
+          "name": "Spotlight AD",
+          "type": "Other Media",
+          "_template": "600a5ec0b169ee7148cd6624",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".jpg"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "spotlight-ad",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "600a9b72248c4f04fe1841e0"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic"
+              ],
+              "difference": [],
+              "_id": "68da6e0de0a25e00cb8549d6"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Interest",
+                "Age",
+                "Gender"
+              ],
+              "difference": [],
+              "_id": "68da6e0de0a25e00cb8549d7"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "LinkedIn-Spotlight Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1611307740323/spotlight%201_logo.PNG",
+              "type": "image",
+              "_id": "600a9b72248c4f04fe1841e1"
+            },
+            {
+              "name": "LinkedIn-Spotlight Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1611307740313/spot%3Blight%203_logo.PNG",
+              "type": "image",
+              "_id": "600a9b72248c4f04fe1841e2"
+            }
+          ],
+          "executionDetails": [],
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.165,
+              "discountedRate": 0.15,
+              "minimumBilling": 10000.05
+            }
+          },
+          "lastUpdated": "2025-07-14T10:09:45.971Z",
+          "description": "Launch campaigns quickly using automatically and individually populated Dynamic Ads throughout the LinkedIn desktop.",
+          "unit": "Per Impressions"
+        },
+        {
+          "_id": "600a7293b169ee7148cd6927",
+          "name": "Carousel",
+          "type": "Premium Media",
+          "_template": "590c4ef28ead0ea97af7c481",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".jpg"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1737545606562-1736495398872-Ad_Specifications%20%281%29.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "carousel",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "600a9b72248c4f04fe1841e7"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic"
+              ],
+              "difference": [],
+              "_id": "68da6e0de0a25e00cb8549de"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Interest",
+                "Age",
+                "Gender"
+              ],
+              "difference": [],
+              "_id": "68da6e0de0a25e00cb8549df"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "LinkedIn-Carousel Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1611296926190/carousal%20linkedin_logo.PNG",
+              "type": "image",
+              "_id": "600a715ab169ee7148cd68c8"
+            },
+            {
+              "name": "LinkedIn-Carousel Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1611300630354/Screenshot_20210122-123547_logo.jpg",
+              "type": "image",
+              "_id": "600a8f3b248c4f04fe183deb"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.34,
+              "discountedRate": 0.31,
+              "minimumBilling": 10000.289999999999
+            }
+          },
+          "lastUpdated": "2025-07-14T10:09:47.455Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393519195/Carousel.png",
+          "description": "Carousal ads have a number of rectangular images lined next to each other left to right. These can be scrolled on the screen in either direction.",
+          "unit": "Per Impressions"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "businessNature": "Forum/Blog",
+      "views": 24452,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>About LinkedIn Advertising\u00a0</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">In today\u2019s fast-paced digital world, businesses need to leverage platforms that offer the best targeting, visibility, and engagement. LinkedIn Advertising is one such powerhouse that can take your marketing strategy to new heights. Whether you\u2019re a startup, an established business, or an enterprise, LinkedIn ads provide a goldmine of opportunities to connect with your target audience.</span></p><h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Benefits of LinkedIn Ads</b></span></h2><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. Target the Right Audience with Precision</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">One of the biggest strengths of LinkedIn Ads is the platform\u2019s advanced targeting options. Unlike other platforms, LinkedIn allows you to drill down into highly specific criteria, ensuring your ads are seen by the people who matter most to your business. Here are just a few targeting parameters you can take advantage of:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Industry:</b> Reach professionals in specific industries like healthcare, technology, finance, education, and more.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Job Title & Seniority:</b> Advertise to key decision-makers, from entry-level employees to C-suite executives, ensuring your message lands in front of those with the power to make purchasing decisions.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Company Size:</b> Whether you want to target large enterprises or small businesses, LinkedIn lets you tailor your campaign to the size of the company you want to reach.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Skills & Education: </b>LinkedIn\u2019s skill and educational targeting options enable you to reach individuals with the right expertise and qualifications for your products or services.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">This ability to finely tune your audience means that LinkedIn Ads deliver higher engagement and relevance, ensuring your marketing dollars are well-spent.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Drive High-Quality Leads</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">LinkedIn is a professional platform where users engage with content, build connections, and make important career decisions. Because of its professional nature, LinkedIn generates high-intent leads\u2014individuals who are actively looking for industry solutions, career opportunities, or business collaborations.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With LinkedIn\u2019s ad formats, you can easily capture interest through lead generation forms, offering content like eBooks, whitepapers, or case studies that are valuable to your target audience. The platform's focus on professional development and business growth makes it ideal for B2B businesses to connect with potential clients, partners, and candidates.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Boost Brand Awareness</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With over 700 million members, LinkedIn gives your brand the exposure it needs to get in front of decision-makers, influencers, and top-tier talent across the globe. Whether you are running Sponsored Content, Carousel Ads, or Video Ads, LinkedIn offers multiple creative ways to showcase your products, services, and company culture.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">By using engaging ad formats that appear directly in users' feeds, your content gains high visibility in a professional setting, which in turn helps boost brand recognition. The more your brand is seen by the right audience, the more likely they are to engage with your company, sign up for your newsletter, or inquire about your services.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Enhance Credibility & Trust</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">LinkedIn is widely regarded as a trusted platform for professionals. As your business showcases its expertise through content-driven ads, users begin to perceive your brand as a credible authority in your industry. This is particularly valuable for industries like finance, healthcare, and technology, where establishing trust is crucial.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">LinkedIn\u2019s professional environment fosters a sense of reliability and professionalism, which makes ads here stand out from those on more casual social media platforms. When your business is seen in the context of industry-relevant content, it enhances your credibility and positions you as a trusted solution provider.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Leverage Multiple Ad Formats for Diverse Goals</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">LinkedIn provides a wide range of ad formats to achieve various business objectives. From raising brand awareness to capturing leads, there\u2019s an ad type for every goal:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Sponsored Content:</b> Native ads that blend into users' feeds, perfect for sharing thought leadership, blog posts, and company updates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Text Ads:</b> Simple and effective, these ads appear on the side panel of the LinkedIn homepage and are great for driving traffic to your website or landing page.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Sponsored InMail: </b>Personalized messages that go directly to users' inboxes, ideal for events, offers, or one-on-one engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Dynamic Ads: </b>Highly personalized ads that adapt to each user\u2019s profile, delivering relevant messages and improving interaction rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Video Ads:</b> Capture your audience\u2019s attention with engaging video content that tells your brand story or showcases your products in action.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Carousel Ads:</b> A multi-image ad format that allows you to tell a story or showcase different products, offering users an interactive experience.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These diverse ad formats allow businesses to tailor their approach based on campaign objectives, whether it's increasing brand visibility, generating leads, or driving website traffic.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>6. Measure Performance with Robust Analytics</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">LinkedIn Ads provide detailed analytics that allow you to track the effectiveness of your campaigns in real-time. From impressions and clicks to conversions and engagement rates, you can gain valuable insights into how your ads are performing.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With this data, you can continuously refine and optimize your campaigns to improve performance. LinkedIn\u2019s powerful advertising dashboard offers customizable reports, allowing you to measure ROI and make data-driven decisions that maximize your marketing spend.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>7. Seamless Integration with Other Marketing Channels</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">LinkedIn Ads work well in tandem with other marketing efforts. Whether you\u2019re running email campaigns, hosting webinars, or using retargeting ads on other platforms, LinkedIn allows you to create a comprehensive and cohesive strategy. For example, you can retarget website visitors on LinkedIn or continue nurturing leads through Sponsored Content after an initial email outreach.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">By integrating LinkedIn Ads with your broader marketing strategy, you ensure a consistent and effective approach that drives conversions at every touchpoint.</span></p><h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Types of LinkedIn Ads</b></span></h2><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><span style=\"width: 624px;height: 405px;\"><img src=\"https://lh7-rt.googleusercontent.com/docsz/AD_4nXfITgfkgywVnuZFSyjMl-_omnoEFVA8Iw9YonS5stTDq-8hkm9SKigsoD8SSDxqjpA7GuKVszN4e9lOGxw9YNrCyZ55-ASPnHwmCB2Gm07EA1BGJSfP1vVpvz51h-Mmb8CknBSr?key=qWj-7zbGtEXevp90ddgdZFZL\" width=\"624\" height=\"405\"/></span></span></p><ol><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Sponsored Content:</b> </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These are native ads that appear directly in your audience\u2019s feed, offering a seamless and engaging experience. Sponsored Content is perfect for sharing blog posts, whitepapers, case studies, or videos.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Text Ads:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> These ads appear on the right side of the LinkedIn homepage. With a simple, concise format, they are designed to grab attention with their straightforward messaging.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Sponsored InMail:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> This is an effective way to directly message your target audience\u2019s inbox. Sponsored InMail allows you to send personalized messages with a call-to-action, making it ideal for lead generation or event invitations.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Dynamic Ads:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>LinkedIn\u2019s dynamic ads size and targeting features let you create personalized ads that adjust based on your audience\u2019s profile, improving engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Video Ads:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is powerful, and with LinkedIn advertising dimensions, you can showcase your brand story in a captivating way. These ads appear in the feed, grabbing attention and encouraging users to interact.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Carousel Ads:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Carousel ads are a fantastic way to tell a story or highlight multiple products or services within one ad unit. These ads give your audience the ability to swipe through different images, increasing interaction and engagement.</span></p></li></ol><h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>LinkedIn Ads Size and Dimensions</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">When creating LinkedIn Ads, it\u2019s essential to pay attention to the LinkedIn advertising dimensions for each ad type to ensure your content is optimized for the best user experience. Here are some key ad sizes to keep in mind:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Sponsored Content: </b>1200 x 627 pixels (ideal for feed posts)</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Text Ads:</b> 100 x 100 pixels for the image, 25 characters for the headline</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Video Ads:</b> 256 x 144 pixels minimum resolution (ideal for engaging video content)</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Carousel Ads:</b> 1080 x 1080 pixels per image</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">By adhering to these dimensions, you ensure your ad displays correctly and looks professional on desktop and mobile views.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"></span></h2><h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>LinkedIn Ads Targeting Options</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The magic of LinkedIn Ads lies in its advanced targeting capabilities. LinkedIn lets you pinpoint your audience with exceptional accuracy, ensuring your ads reach the people who matter most. You can use the following targeting options:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Industry:</b> Reach professionals in your specific industry, whether you\u2019re in finance, healthcare, tech, or marketing.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Job Title & Seniority:</b> Tailor your ads to people with specific job titles, ensuring your message resonates with decision-makers.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Company Size & Name:</b> Target businesses of a particular size, or even specific companies, to get your products in front of the right potential clients.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Skills & Education:</b> Advertise to individuals based on their skills, qualifications, or level of education, ensuring your products align with their professional goals.</span></p></li></ul><h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>LinkedIn Advertising Cost in India</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of LinkedIn advertising in India can vary depending on several factors, including your campaign objectives, targeting options, bidding strategy, and ad format. However, here's a general overview:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-per-Click (CPC):</b> LinkedIn\u2019s CPC in India typically ranges between \u20b970 to \u20b9150. This means you only pay when someone clicks on your ad, making it a performance-based advertising model.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-per-Impression (CPM):</b> For campaigns optimized for impressions, the cost can range from \u20b9200 to \u20b9500 per 1,000 impressions, depending on your audience targeting and competition in your industry.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Sponsored Content: </b>LinkedIn Sponsored Content, which includes image, video, and carousel ads, is one of the most popular ad formats. Prices here typically start at \u20b9100 per click, but can go higher based on targeting and the bidding model you choose.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>LinkedIn Text Ads & Sponsored InMail:</b> Text ads on LinkedIn may cost between \u20b950 to \u20b9100 per click, while LinkedIn Sponsored InMail ads, which land directly in the recipient\u2019s inbox, may cost \u20b9500 to \u20b91,500 per send, depending on your targeting criteria.</span></p></li></ul><h2 dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Why Choose a LinkedIn Advertising Agency?</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">When it comes to LinkedIn Advertising, working with an experienced agency can be a game-changer. At </span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, we specialize in helping businesses harness the power of LinkedIn to achieve their marketing goals. Whether you're looking to increase brand awareness, generate high-quality leads, or boost engagement, our team is here to guide you every step of the way.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Here\u2019s why you should consider partnering with a LinkedIn advertising agency like The Media Ant:</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. Expertise & Experience</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Running successful LinkedIn ad campaigns requires more than just understanding the platform\u2014it requires expertise in targeting, creative strategies, and optimization. At The Media Ant, our team has years of experience working with businesses across various industries, helping them achieve results with LinkedIn Ads. We know the ins and outs of LinkedIn\u2019s advertising types, ad sizes, and targeting options, ensuring your campaigns are set up for success.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Tailored Campaign Strategy</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Every business is unique, and so are its marketing needs. That\u2019s why we don\u2019t believe in one-size-fits-all solutions. When you partner with The Media Ant, we take the time to understand your goals, target audience, and overall business strategy. Based on this, we create customized LinkedIn advertising campaigns that are specifically designed to help you achieve your objectives\u2014whether it\u2019s lead generation, recruitment, or simply growing your brand\u2019s presence.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Maximizing ROI</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We know that every advertising dollar counts, and we\u2019re committed to making sure your investment in LinkedIn Ads delivers maximum returns. Our team focuses on optimizing your campaigns for the best possible results, from fine-tuning your targeting to testing different ad formats. We monitor the performance of your ads closely and make data-driven adjustments to improve ROI, ensuring your business gets the most out of every campaign.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Comprehensive Reporting & Insights</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">At The Media Ant, we believe in transparency and clear communication. That\u2019s why we provide detailed reports and insights on how your LinkedIn ads are performing. Our robust analytics help you understand what\u2019s working, what\u2019s not, and where there\u2019s room for improvement. We\u2019ll make sure you\u2019re always in the loop with performance metrics and actionable recommendations to further optimize your campaigns.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Creative & Engaging Content</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Creating ads that capture attention is an art, and we\u2019ve mastered it. Our team of creative professionals will work with you to design visually appealing and engaging LinkedIn ads that resonate with your target audience. Whether it\u2019s sponsored content, carousel ads, or video ads, we know how to craft messages that drive action and elevate your brand on LinkedIn.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>6. Save Time & Focus on What You Do Best</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Managing LinkedIn Ads can be time-consuming, especially if you\u2019re juggling multiple tasks and campaigns. By working with The Media Ant, you can focus on running your business while we take care of your LinkedIn advertising. Our team handles everything from ad creation and targeting to optimization and reporting, freeing you up to focus on what matters most\u2014growing your business.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>7. End-to-End Solutions</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We offer full-service LinkedIn advertising solutions. From setting up and managing campaigns to analyzing results and tweaking strategies, we handle it all. Our approach ensures that your LinkedIn ads are continually optimized for the best possible outcomes, giving you peace of mind that your campaigns are in good hands.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">At The Media Ant, we\u2019re passionate about helping businesses succeed on LinkedIn. Whether you're new to the platform or want to improve the performance of your existing campaigns, we\u2019ve got the expertise and tools to make it happen. Let\u2019s connect and discuss how we can help you create LinkedIn advertising campaigns that drive real results for your business.</span></p><p dir=\"ltr\"><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Reach out to us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to get started!</span></p><p><br/></p>",
+              "_id": "67bd6382ad9e737945c853d9",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>FAQs for Advertising for LinkedIn</strong></h3><h4><strong>How Can I Book Slots For LinkedIn Advertisement?</strong></h4><p>Brands can book ad slots for <strong>LinkedIn Advertisement </strong>by visiting the official website of The Media Ant. Companies can pick and choose their media ad options by logging into the website, selecting their ad option, and customizing it in the bag.\u00a0</p><p>Having a solid fanbase, <strong>advertising on</strong> <strong>LinkedIn </strong>will provide brands and companies with a mass target audience. With a wide viewership, <strong>LinkedIn</strong> is suitable for most companies and brands looking to launch new products, revamp their brand image and increase their brand awareness.\u00a0</p><h4><strong>Why Should I Advertise LinkedIn Ads?</strong></h4><p>With a stronghold, <strong>Advertising for</strong> <strong>LinkedIn</strong> is suitable for companies and brands looking to target a mass audience. <strong>LinkedIn</strong> has big brand advertisers and sponsors from FMCG, E-Commerce, Wellness, Mobile Accessories, BFSI, Automobiles, and Service Provider backgrounds.\u00a0</p><p><strong>What Do You Get By Placing LinkedIn Ads? </strong>Sponsors can find media options that meet all their advertising requirements. <strong>LinkedIn Ad Rates</strong> and ad options offered by The Media Ant can help build brand awareness of your company.</p><h4><strong>Who Can Help Me With LinkedIn Advertisements?</strong></h4><p><strong>Want to Place Your Digital Advertisement? Advertising for LinkedIn </strong>can be advertised by visiting the official website of The Media Ant. Sponsors can select their <strong>LinkedIn</strong> <strong>Ads</strong>, add them to the bag, checkout, and pay on the website.\u00a0</p><p>Sponsors can reach out to our in-house digital advertising team for more information on <strong>LinkedIn Advertisement </strong><strong>rates</strong>.</p><h4><strong>What Happens After LinkedIn Advertisement Is Displayed?</strong></h4><p>After displaying <strong>LinkedIn</strong> <strong>Advertisement,</strong> sponsors will receive execution proof. Execution proofs will include screenshots of the ads and campaign reports of their progress over the duration of <strong>LinkedIn</strong> <strong>Advertisements</strong>.</p><h4><strong>What Is LinkedIn Ad Cost?</strong></h4><p><strong>LinkedIn Ad Cost </strong>differs from media option to media option, which the clients can pick and choose from on our official website of The Media Ant. The Media Ant is a leading ad-buying platform that helps you with all your advertising needs. We aim to provide you with the best-discounted rates and have a presence in Bengaluru, Mumbai, and Delhi.</p>",
+              "_id": "67bd6382ad9e737945c853da",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "67bd6382ad9e737945c853d8"
+        }
+      ],
+      "toolName": "digital",
+      "categories": [
+        "Performance Marketing"
+      ],
+      "relatedLinks": [],
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Performance Marketing",
+      "content": "LinkedIn Ads help reach more people and target consumers using online channels at every sales funnel stage. LinkedIn Ads are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales. With  monthly active users, LinkedIn Ads target a large-scale audience using precision retargeting.",
+      "relatedMedias": [
+        {
+          "_id": "58abc5d0c1bdeb016b218619",
+          "urlSlug": "youtube-advertising",
+          "name": "YouTube",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58abc5d0c1bdeb016b218619/1720163671135/youtube%204_logo.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "58aabb1dc1bdeb016b217dbf",
+          "urlSlug": "facebook-advertising",
+          "name": "Facebook",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58aabb1dc1bdeb016b217dbf/1719989131998/Untitled%20design%20%2826%29_logo.png",
+          "toolName": "digital"
+        },
+        {
+          "_id": "58ff469a9ab08455e3b40a9e",
+          "urlSlug": "instagram-advertising",
+          "name": "Instagram",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58ff469a9ab08455e3b40a9e/1719478652427/Insta_logo.png",
+          "toolName": "digital"
+        }
+      ],
+      "title": "LinkedIn Advertising Cost",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "LinkedIn Advertising Cost | LinkedIn Ads | Advertise On LinkedIn",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on LinkedIn at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted LinkedIn ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

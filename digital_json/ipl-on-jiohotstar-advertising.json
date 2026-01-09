@@ -1,0 +1,1783 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "5e16d2be2aa2c73361fea3a0",
+      "artWorkFormats": [],
+      "categories": [
+        "Gaming and Sports"
+      ],
+      "geography": [],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [
+        {
+          "heading": "Check out advertising on IPL 2021 on Hotstar",
+          "urls": []
+        }
+      ],
+      "rjList": [],
+      "searchKeyWords": [
+        "IPL 2020 on Hotstar, App",
+        "App",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Video",
+        "Banner",
+        "In-Feed Ads",
+        "IPL",
+        "IPL2020",
+        "English",
+        "400 Million",
+        "Reach",
+        "100 Mn +",
+        "New Audiences",
+        "Gaming and Sports",
+        "Entertainment, Fashion and Lifestyle",
+        "200 Million",
+        "250 Million",
+        "Managed",
+        "Lifestyle",
+        "India",
+        "IN",
+        "CPM",
+        "Connected TV",
+        "Fixed",
+        "Squeeze Ups",
+        "Exclusive SMB Package",
+        "Feature Packages",
+        "Scorecard Partner",
+        "Branded Tabs",
+        "Highlights Partner",
+        "Associate Partner PPL Package",
+        "VOD Package",
+        "PPL Partner Packages",
+        "Telugu",
+        "Tamil",
+        "Marathi",
+        "Malyalam",
+        "Kannada",
+        "Gujarati",
+        "Bhojpuri",
+        "Punjabi",
+        "Bengali",
+        "Oriya",
+        "SpotBuys Package",
+        "CTV+HHWeb on Language Feed",
+        "CTV on Language Feed",
+        "HHweb on Language feed",
+        "CTV- Live + PPL + CTL",
+        "CTV Other Language Feed",
+        "Haryanvi",
+        "CTV on Regional Language Feed",
+        "Malayalam",
+        "Jio Bharat Partner Packages",
+        "2025",
+        "Official Partner Package",
+        "HHWeb Squeeze  - Live",
+        "HHWeb Squeeze  - PPL",
+        "CTV Squeeze - Live",
+        "CTV Squeeze - PPL",
+        "CTV - Live + PPL + CTL",
+        "2026"
+      ],
+      "tables": [],
+      "urlSlug": "ipl-on-jiohotstar-advertising",
+      "toolName": "digital",
+      "name": "IPL On JioHotstar",
+      "isActive": 1,
+      "mediaOptions": [
+        {
+          "_id": "5e16f6adf989f258a5eb6e3f",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 74,
+              "formatted_value": 74,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": "jpg"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Targeting Cohort](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950585/Cohort%20IPL.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Android",
+              "name": "Device Type",
+              "type": "select",
+              "values": [
+                "iOS",
+                "Android",
+                "50K+ Devices"
+              ],
+              "difference": [],
+              "_id": "676927c4929dd3acbb399308"
+            },
+            {
+              "defaultValue": "Frame",
+              "name": "Banner Type",
+              "type": "select",
+              "values": [
+                "Frame",
+                "Fence",
+                "Social Banner",
+                "Scorecard Banner"
+              ],
+              "difference": [],
+              "_id": "65896fbab0978ce21e5c8232"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Income",
+                "25K+ Devices",
+                "<15K Devices",
+                "35 Yrs+",
+                "<35 Yrs",
+                "Gender",
+                "Region",
+                "States",
+                "Cities",
+                "Cross tabs",
+                "15K+ Device"
+              ],
+              "difference": [],
+              "_id": "676a4176929dd3acbb3a671c"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "2 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Income",
+                "25K+ Devices",
+                "<15K Devices",
+                "35 Yrs+",
+                "<35 Yrs",
+                "Gender",
+                "Region",
+                "States",
+                "Cities",
+                "Cross tabs",
+                "15K+ Device"
+              ],
+              "difference": [],
+              "_id": "676a4176929dd3acbb3a671d"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Expendable Fence",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1735802013054/Expendable%20fence_logo.jpg",
+              "type": "image",
+              "_id": "67763cd3c2012e728a708548"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1735121453738/Scorecard%20Banner_logo.png",
+              "type": "image",
+              "_id": "676bda47246e73f686e1b2eb"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1735121454157/Social%20Banner_logo.png",
+              "type": "image",
+              "_id": "676bda47246e73f686e1b2ec"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1735121454034/Famce1_logo.png",
+              "type": "image",
+              "_id": "676bda47246e73f686e1b2ed"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1735121453703/Vod_logo.png",
+              "type": "image",
+              "_id": "676bda47246e73f686e1b2ef"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1734944853184/HH%20web%20banner1_logo.jpg",
+              "type": "image",
+              "_id": "67692da6441912adb94f09a1"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1708495035985/University%20of%20bath%201%20%281%29_logo.jpeg",
+              "type": "image",
+              "_id": "65d5910d85bd6637a5ff30da"
+            },
+            {
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1708491103507/fence_logo.png",
+              "type": "image",
+              "_id": "65d5910d85bd6637a5ff30db"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1708491103501/frame_logo.png",
+              "type": "image",
+              "_id": "65d5910d85bd6637a5ff30dc"
+            },
+            {
+              "name": "Squueze Up Ad on jio cinema",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1672130684637/Squeeze%20Up%20ad_logo.png",
+              "type": "image",
+              "_id": "63aac76172af9a2a0dfa30e0"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1734944853174/HH%20Web%20Banner_logo.jpg",
+              "type": "image",
+              "_id": "67692da6441912adb94f09a6"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1735110621087/banner_logo.png",
+              "type": "image",
+              "_id": "676bafe1b782fcacce029c26"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": null,
+              "discountedRate": null,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2025-07-14T10:13:56.116Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "This advertising campaign is currently On Request.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "67693380441912adb94f10b8",
+          "name": "HHWeb Video",
+          "type": "Popular Media",
+          "_template": "676932ea441912adb94f1084",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 74,
+              "formatted_value": 74,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".MP4"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Targeting Cohort](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950585/Cohort%20IPL.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "hhweb-video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "HHWeb VODs - Midroll/ Preroll",
+              "name": "Video Type",
+              "type": "select",
+              "values": [
+                "HHWeb LIVE - Midroll/ Preroll",
+                "HHWeb VODs - Midroll/ Preroll"
+              ],
+              "difference": [],
+              "_id": "67694b08441912adb94f85c7"
+            },
+            {
+              "defaultValue": "10 Sec",
+              "name": "Video Length",
+              "type": "select",
+              "values": [
+                "10 Sec",
+                "15 Sec",
+                "20 Sec",
+                "30 Sec"
+              ],
+              "difference": [],
+              "_id": "67694b08441912adb94f85c8"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "25K+ Devices",
+                "<15K Devices",
+                "35 Yrs+",
+                "<35 Yrs",
+                "Gender",
+                "Region",
+                "Cross tabs",
+                "Income",
+                "States",
+                "Cities",
+                "15K+ Device"
+              ],
+              "difference": [],
+              "_id": "67694b08441912adb94f85c9"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "2 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "25K+ Devices",
+                "<15K Devices",
+                "35 Yrs+",
+                "<35 Yrs",
+                "Gender",
+                "Region",
+                "States",
+                "Cities",
+                "Cross tabs",
+                "Income",
+                "15K+ Device"
+              ],
+              "difference": [],
+              "_id": "67694b08441912adb94f85ca"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1735119635968/58b65813-ac4e-4efb-99ff-3adaf77f7e69_logo.jpg",
+              "type": "image",
+              "_id": "676bd80c499aa3f699d82f26"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1735119666602/29bfe8a1-c876-4347-8b44-9faf245e0d58_logo.jpg",
+              "type": "image",
+              "_id": "676bd80c499aa3f699d82f27"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1735120902903/Vod_logo.png",
+              "type": "image",
+              "_id": "676bd80c499aa3f699d82f28"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": null,
+              "discountedRate": null
+            }
+          },
+          "lastUpdated": "2025-07-14T10:13:58.126Z",
+          "description": "This advertising campaign is currently On Request.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "6769336f929dd3acbb39cbaa",
+          "name": "Connected TV",
+          "type": "Popular Media",
+          "_template": "6731d6b20a7b81c5635ea49c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 74,
+              "formatted_value": 74,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".MP4"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Targeting Cohort](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950585/Cohort%20IPL.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "connected-tv",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CTV-VODs - Midroll/ Preroll",
+              "name": "Video Type",
+              "type": "select",
+              "values": [
+                "CTV-LIVE - Midroll",
+                "CTV-VODs - Midroll/ Preroll"
+              ],
+              "difference": [],
+              "_id": "67694dc8b782fcacce00cd9e"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Southern States",
+                "Top 10 metros",
+                "1 Mn + Towns",
+                "HSM"
+              ],
+              "difference": [],
+              "_id": "67694dc8b782fcacce00cda0"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Video",
+              "url": "IxfsqYi_O_s",
+              "type": "video",
+              "_id": "676a76f2929dd3acbb3adeed",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1735030259805/IxfsqYi_O_s_thumbnail.webp"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Connected TV Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Connected TV (CTV) advertising is a game-changer for brands looking to engage with today\u2019s streaming-savvy audiences. People are moving away from traditional cable and flocking to OTT platforms like Netflix, Amazon Prime Video, Disney+, and more. This gives you an incredible opportunity to advertise directly on their screens, in an environment where viewers are already engaged and watching content they love. Whether you're looking to boost brand awareness or drive a specific call-to-action, Connected TV ads offer a unique way to reach your audience in a more dynamic and immersive way.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Connected TV Ads Cost\u00a0</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">So, how much does it cost to advertise on {{name}} Connected TV platforms? Well, the pricing can vary, but generally, it ranges from \u20b92 lakhs for smaller, niche streaming platforms to \u20b920 lakhs or more for premium services with massive reach, like Netflix or Amazon Prime. Of course, the cost depends on the platform's audience size, the duration of your campaign, and the type of ad format you're going for\u2014whether it's a full-screen video ad, interactive content, or something else.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">If you're wondering exactly how much your campaign would cost, don\u2019t worry! The Media Ant can work with you to create a custom quote tailored to your campaign goals, ensuring you get the best bang for your buck.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Connected TV Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">There are so many reasons why advertising on Connected TV is worth it. Here are some of the big ones:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With more people cutting the cord, streaming platforms now have a huge, diverse audience. So, you\u2019re not just getting eyeballs, you're getting relevant eyeballs!</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Engaged Viewers:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> People watching on CTV are really engaged\u2014after all, they\u2019re choosing what to watch, when to watch it, and often even watching ads. This makes them more receptive to your message.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Targeting Power:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> CTV offers fantastic targeting options, from demographics to viewing habits, so you can ensure your ads are being shown to the right people at the right time.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Immersive Experience:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Ads on large screens have a bigger impact, and with the interactive elements that CTV offers, your brand can engage the viewer in ways traditional TV just can't match.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Higher ROI:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Because the audience is highly engaged and your targeting is spot on, CTV ads typically offer higher conversion rates, which means you get more value for your investment.</span></p></li></ul><p><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">If you're ready to tap into the power of {{name}} Connected TV advertising,</span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The Media Ant</span></a><font color=\"#1155cc\"><u>\u00a0</u></font><span style=\"background-color: transparent;font-size: 11pt;\">is here to guide you through the process. We\u2019ll help you set up your campaign, choose the right platforms, and ensure you get the best possible results. Get in touch with us, and let\u2019s create something impactful together!</span></p>"
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": null,
+              "discountedRate": null
+            }
+          },
+          "lastUpdated": "2025-07-14T10:14:00.200Z",
+          "description": "This advertising campaign is currently On Request.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "658a66a5a2e797e2325bde86",
+          "name": "Feature Packages",
+          "type": "Premium Media",
+          "_template": "6729ee3e44bb53c51001db6f",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 74,
+              "formatted_value": 74,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": "jpg"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Targeting Cohort](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950585/Cohort%20IPL.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click Here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735101943750/Feature%20package.xlsx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "feature-packages",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Half Tournament",
+              "name": "Tournament Type",
+              "type": "select",
+              "values": [
+                "Full Tournament",
+                "Half Tournament"
+              ],
+              "difference": [],
+              "_id": "658a66a5a2e797e2325bde88"
+            },
+            {
+              "defaultValue": "Milestones",
+              "name": "Package Type",
+              "type": "select",
+              "values": [
+                "Super 4s",
+                "Super 6s",
+                "Action Replay",
+                "Fall of wicket",
+                "Milestones",
+                "DRS"
+              ],
+              "difference": [],
+              "_id": "658a66a5a2e797e2325bde89"
+            },
+            {
+              "defaultValue": "HHWeb",
+              "name": "Device",
+              "type": "select",
+              "values": [
+                "HHWeb",
+                "CTV"
+              ],
+              "difference": [],
+              "_id": "658a66a5a2e797e2325bde8a"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1708495719795/new_logo.png",
+              "type": "image",
+              "_id": "65d594c3d4706c3bc646c55c"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1708495719807/super%204%20s%20new_logo.png",
+              "type": "image",
+              "_id": "65d594c3d4706c3bc646c55d"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1708495719815/DRS_logo.png",
+              "type": "image",
+              "_id": "65d594c3d4706c3bc646c55e"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1708495719848/Milestone_logo.png",
+              "type": "image",
+              "_id": "65d594c3d4706c3bc646c55f"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1708495719843/Quick%20runs_logo.png",
+              "type": "image",
+              "_id": "65d594c3d4706c3bc646c560"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1708495719803/winning%20moment_logo.png",
+              "type": "image",
+              "_id": "65d594c3d4706c3bc646c561"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1708495719855/Fall%20of%20wicket_logo.png",
+              "type": "image",
+              "_id": "65d594c3d4706c3bc646c562"
+            },
+            {
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1735119535535/Screenshot%20%28571%29%20%281%29_logo.png",
+              "type": "image",
+              "_id": "676bd3a5499aa3f699d824ed"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": null,
+              "discountedRate": null
+            }
+          },
+          "lastUpdated": "2025-07-14T10:14:07.131Z",
+          "description": "This advertising campaign is currently On Request.",
+          "unit": "Per Package"
+        },
+        {
+          "_id": "67b6ef2c50112ddfcee73b59",
+          "name": "Official Partner Package",
+          "type": "Other Media",
+          "_template": "65d8247188dc94c24cf1f8e4",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 74,
+              "formatted_value": 74,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Deliverables](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1740043347864/Deliverables...xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "official-partner-package",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Gujarat Titans",
+              "name": "Team Name",
+              "type": "select",
+              "values": [
+                "Gujarat Titans"
+              ],
+              "difference": [],
+              "_id": "67b6ef2c50112ddfcee73b5c"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1740041972906/%20The%20design%20features%20a%20sleek%2C%20minimalistic%20style%20with%20a%20combination%20of%20gold%20and%20navy%20blue%20_logo.webp",
+              "type": "image",
+              "_id": "67b6ef2c50112ddfcee73b5d"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": null,
+              "discountedRate": null
+            }
+          },
+          "lastUpdated": "2025-07-14T10:14:11.168Z",
+          "ribbon": {
+            "color": "ribbon-gray",
+            "recommended": true
+          },
+          "description": "This advertising campaign is currently On Request.",
+          "unit": "Per Package"
+        },
+        {
+          "_id": "658a601e3b276eebe6431dc6",
+          "name": "CTV - Live + PPL + CTL",
+          "type": "Other Media",
+          "_template": "65d59f233ccd64513f8e5814",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 74,
+              "formatted_value": 74,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "Mp4"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Targeting Cohort](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950585/Cohort%20IPL.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "ctv-live-ppl-ctl",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Video",
+              "name": "Ad Type",
+              "type": "select",
+              "values": [
+                "Video"
+              ],
+              "difference": [],
+              "_id": "658aadefbc9170ebd5d50acf"
+            },
+            {
+              "defaultValue": "CTV - PPL",
+              "name": "Display Type",
+              "type": "select",
+              "values": [
+                "CTV - Live",
+                "CTV - PPL",
+                "CTV - CTL - break 2",
+                "CTV - CTL - break 1,3,4"
+              ],
+              "difference": [],
+              "_id": "658a601e3b276eebe6431dce"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1708498928733/CTVf_logo.png",
+              "type": "image",
+              "_id": "65d59ff885bd6637a5ff6649"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1708498868560/ctv_logo_logo.avif",
+              "type": "image",
+              "_id": "65d59ff885bd6637a5ff6648"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": null,
+              "discountedRate": null,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2025-07-14T10:14:16.585Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "This advertising campaign is currently On Request.",
+          "unit": "Per Spot"
+        },
+        {
+          "_id": "67e100b4f9e35028591ce6be",
+          "name": "CTV Squeeze Ups- Live",
+          "type": "Other Media",
+          "_template": "67e0fe3ecdd7465e56bf157f",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 74,
+              "formatted_value": 74,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Targeting Cohort](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950585/Cohort%20IPL.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "ctv-squeeze-ups-live",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1742800536019/CTV%20Live_logo.png",
+              "type": "image",
+              "_id": "67e1069ccdd7465e56bf7385"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": null,
+              "discountedRate": null
+            }
+          },
+          "lastUpdated": "2025-07-14T10:14:24.525Z",
+          "description": "This advertising campaign is currently On Request.",
+          "unit": "Per Exposure"
+        },
+        {
+          "_id": "65d5a0d6d4706c3bc647024e",
+          "name": "CTV Squeeze Ups- PPL",
+          "type": "Other Media",
+          "_template": "65d5a019d4706c3bc6470191",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 74,
+              "formatted_value": 74,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": "jpg"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Targeting Cohort](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950585/Cohort%20IPL.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "ctv-squeeze-ups-ppl",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Squeeze up",
+              "url": "0jD7Hymbd6A",
+              "type": "video",
+              "_id": "65d5a0d6d4706c3bc6470253",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1708499883130/0jD7Hymbd6A_thumbnail.webp"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1735119699992/2ND%20SPOT%202ND%20INN_logo.png",
+              "type": "image",
+              "_id": "676bd3a5499aa3f699d82514"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": null,
+              "discountedRate": null,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2025-07-14T10:14:26.861Z",
+          "description": "This advertising campaign is currently On Request.",
+          "unit": "Per Exposure"
+        }
+      ],
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h3>IPL Ad Budget Calculator<br/><!--StartFragment--><p style=\"font-size: 14px;\"><strong><a href=\"https://www.themediaant.com/ipl-ad-budget-calculator\" target=\"_blank\" style=\"background-color: transparent;\"><img src=\"https://tma-live.s3.ap-south-1.amazonaws.com/users/62a80ce8c4b443e75ce372d6/Fri%20Feb%2002%202024%2011%3A40%3A16%20GMT%2B0000%20%28Coordinated%20Universal%20Time%29IPL%202024%20Advertising%20Tool.jpg\" style=\"vertical-align: middle;font-size: 14px;\"/></a><br/></strong><span style=\"background-color: transparent;font-size: 16pt;\"><br/></span></p><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>Why Should Brands Advertise on IPL 2026 on JioHotstar?</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">IPL 2026 on JioHotstar is expected to be the largest digital cricket event in India, with record-breaking viewership across Connected TV, mobile, and regional audiences. With free streaming + 12 languages + national accessibility, brands get unmatched visibility at scale.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Brands should advertise on IPL 2026 on JioHotstar to reach 600M+ viewers, premium CTV audiences, and highly engaged regional users across India.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Here\u2019s why advertisers prioritise IPL on JioHotstar:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mass India Reach:</b> Over 600+ million digital viewers expected across metros, Tier-1, Tier-2, and rural markets.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium CTV Surge: </b>More than 35\u201340% of the total viewership projected on Connected TVs, giving brands high-impact, TV-like visibility with digital-level precision.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Multi-Language Appeal: </b>Streams across 12 languages help brands target regional markets with hyper-local precision.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement During Live Moments:</b> Live cricket drives the highest ad recall, with users actively watching instead of passive scrolling.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Brand-Safe Environment: </b>JioHotstar's verified publishers and premium streaming infrastructure create a safe, reliable environment for advertisers.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Pan-India Accessibility: </b>No geo-barriers \u2192 brands reach audiences in every Indian city, from metro hubs to emerging Bharat markets.</span></p></li></ul><b style=\"background-color: transparent;font-size: 16pt;\">Advertising Formats for IPL 2026 on JioHotstar</b></h3><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">IPL 2026 offers video, display, in-stream, CTV, and high-impact takeover ad formats suitable for all budgets.</span></p><div dir=\"ltr\" style=\"font-size: 14px;text-align: left;\"><table style=\"background-color: transparent;text-align: center;\"><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format</b></span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Where It Appears</b></span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Why It\u2019s Effective</b></span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Best For</b></span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Pre-Roll Ads</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Before the live stream begins</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">High awareness; guaranteed visibility at the start of viewing</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">All brands looking for top-funnel impact</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Mid-Roll Ads</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">During breaks, timeouts, and innings transitions</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Highest engagement; viewers actively watching during key match moments</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">National campaigns, high-visibility brands</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">CTV Video Ads (Premium)</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Full-screen ads on Connected TVs</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">TV-like impact + premium household reach; unskippable</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">BFSI, Auto, Consumer Durables, Tech</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">L-Band Overlay Ads</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Small overlay on match screen</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Continuous non-intrusive branding; high recall</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">FMCG, Retail, E-commerce, Apps</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Branded Slates / Static Screens</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Between overs, innings, or interruptions</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Strong recall at a cost-efficient rate</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Mass branding, tier-2/3 targeting</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">In-App Display Banners</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Homepage, live-match tiles, app browsing</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Targeted discovery via geography, interests, and language</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Regional brands, app installs, quick recall</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Skin / Takeover Ads</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Full app interface domination</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">High-impact branding; ideal for launches and bursts</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Product launches, festive campaigns, national brands</span></p></td></tr></tbody></table></div><h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Profile for IPL 2026 Streaming on JioHotstar</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The IPL 2026 audience on\u00a0</span><a href=\"https://www.themediaant.com/digital/jiohotstar-advertising\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">JioHotstar</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0is 600M+, mobile + CTV mixed, male-skewed, youth-heavy, and spread across urban and Bharat markets.</span></p><div dir=\"ltr\" style=\"font-size: 14px;text-align: left;\"><table style=\"background-color: transparent;text-align: center;\"><colgroup><col/><col/></colgroup><tbody><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Metric</b></span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>IPL 2026 Projection</b></span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Total Digital Reach</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">600\u2013650 Million Viewers</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Connected TV (CTV) Share</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">35\u201340%</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Mobile Viewership</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">60\u201365%</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Gender Split</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">62% Male \u2022 38% Female</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Metro + Tier 1 Cities</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">48%</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Tier 2 + Tier 3 + Rural</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">52%</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Age 18\u201334</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">55%</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Age 35\u201344</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">27%</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Age 45+</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">18%</span></p></td></tr><tr><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Languages Available</span></p></td><td style=\"text-align: center;vertical-align: top;\"><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">12 (Hindi, English, Tamil, Telugu, Kannada, Malayalam, Bangla, Marathi, Gujarati, Bhojpuri, Punjabi, Haryanvi)</span></p></td></tr></tbody></table></div><h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>What are the IPL Advertising Rates in 2026?</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">IPL 2026 advertising rates on JioHotstar start from approximately \u20b9180\u2013\u20b9200 CPM for mobile pre-roll and mid-roll inventory, going up to \u20b9340\u2013\u20b9360 CPM for premium high-demand matches. Standard display and banner ads typically range from \u20b975 to \u20b9150 CPM depending on geo/language targeting. Connected TV (CTV) inventory commands a premium, starting around \u20b9450\u2013\u20b9500 CPM and reaching \u20b9650\u2013\u20b9750 CPM for prime matches and playoff days. For fixed 10-second CTV spot buys, brands can expect a range of \u20b95\u20138 lakhs at the low end and \u20b98\u201310 lakhs (or more) for marquee matches, while high-impact formats like app takeovers or skins usually begin at \u20b915\u201320 lakhs and may extend up to \u20b935 lakhs depending on frequency and placement depth. These ranges vary by demand, match type, inventory availability, and target audience selections.</span></p><h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>IPL Advertising Agency</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">If you\u2019re planning to advertise during IPL 2026, The Media Ant makes the entire process simple, transparent, and high-impact. With teams across Mumbai, Delhi, and Bangalore, we help brands of all sizes plan, buy, and run IPL campaigns seamlessly on JioHotstar and other digital platforms.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Our performance specialists closely track your Connected TV campaigns to ensure strong delivery and engagement. From creative placements to real-time optimizations, you get complete support and measurable outcomes.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">As a leading digital advertising partner, we offer competitive IPL 2026 ad rates and smooth execution\u2014backed by our in-house monitoring tools. You can view the latest rates for IPL advertising directly on our platform and even track your campaign performance from your phone through our live dashboard.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Whether you want high-impact reach, precise audience targeting, or a full-funnel campaign approach, our digital planning tool helps you compare platforms and choose the right mix.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">To get started, simply reach out to us via chat, phone, or email\u2014details are available in the\u00a0</span><a href=\"https://www.themediaant.com/contact-us\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact Us</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0section on our website.</span></p><h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>How Can You Easily Book IPL 2026 Ads Through The Media Ant?</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><b><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Step 1: Share Your Goals & Budget</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><br/></span></b><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Tell us your target audience, objectives, and budget so we can identify the best IPL ad options.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Step 2: Get a Custom IPL Media Plan</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><br/></span></b><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">We create a tailored plan with recommended formats (CTV, pre-roll, mid-roll, L-band), match selection, reach estimates, and pricing.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Step 3: Confirm Inventory & Final Costs</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><br/></span></b><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">We check live availability with JioHotstar and share the updated rate card and best-value slots.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Step 4: Submit Your Ad Creatives</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><br/></span></b><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Provide your video or display assets \u2014 and if needed, we help optimize or design them.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Step 5: Launch & Track Your Campaign</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><br/></span></b><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Your ads go live during IPL matches, and we monitor delivery, pacing, and performance in real time.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">If you want your brand to stand out during India\u2019s biggest digital sporting event, now is the time to lock in your IPL 2026 advertising strategy. Partnering with The Media Ant gives you access to transparent pricing, dedicated campaign support, and the widest range of JioHotstar IPL ad formats\u2014backed by real-time monitoring and hands-on execution. Whether you're aiming for national visibility or deep regional reach, we\u2019ll help you plan a high-performing campaign that delivers measurable impact. Connect with us today and secure the best IPL 2026 ad spots before premium inventory fills up. Your audience will be watching\u2014make sure your brand is too.</span></p><h2 style=\"font-size: 30px;\"><strong>Know more about IPL Advertising</strong></h2><div style=\"font-size: 14px;\"><a href=\"https://www.themediaant.com/blog/ipl-2024-advertising-guide-on-jiocinema-and-star-sports/\" target=\"\" style=\"background-color: transparent;\"><img src=\"https://tma-live.s3.ap-south-1.amazonaws.com/users/62a80ce8c4b443e75ce372d6/Mon%20Feb%2012%202024%2012%3A03%3A31%20GMT%2B0000%20%28Coordinated%20Universal%20Time%29IPL%20Advertising%202024%20A%20Complete%20Guide.jpg\" style=\"vertical-align: middle;\"/></a></div><!--EndFragment--><p><strong style=\"font-size: 24px;\">FAQs\u00a0</strong></p><h3 dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. How much does it cost to advertise during IPL 2026 on JioHotstar?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">IPL 2026 ads start from around \u20b9180\u2013\u20b9200 CPM for mobile and go higher for premium matches and CTV inventory.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Is advertising on IPL 2026 expensive?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">It depends on format and match type\u2014entry budgets start around \u20b95 lakhs, while premium slots cost more.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. What are the ad options available on JioHotstar for IPL 2026?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Mobile video, CTV video, display banners, app takeovers, regional/language feeds, and moment-based ads.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Can I target specific states or languages during IPL 2026?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Yes, JioHotstar supports geo-targeting and 12+ language feeds for region-specific campaigns.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Which IPL ad format gives the highest recall?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">10\u201320 second CTV video ads and mid-roll placements usually deliver the highest recall</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> because they appear during peak attention moments on a large screen.</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><br/></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Mobile mid-rolls also perform strongly, but CTV consistently achieves higher brand lift due to long watch time and limited ad clutter.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>6. Are CTV ads better than mobile ads during IPL 2026?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">For </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">brand building and premium visibility</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, yes \u2014 CTV ads generally outperform mobile ads.</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><br/></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> CTV offers:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Large-screen HD impact</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Higher-income household reach</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Lower distraction and ad-skipping</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Better attention and recall</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Mobile, however, is better for </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">scale and cost efficiency</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">.</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><br/></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Most brands use a </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">mix of both</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> for best results.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 13pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>7. Which industries benefit the most from IPL advertising?</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Categories that gain the strongest results from IPL include:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Fintech</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> (UPI apps, credit cards, loans)</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">E-commerce & Quick Commerce</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Food delivery & FMCG</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Auto & EV brands</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">OTT, apps, gaming & fantasy sports</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">BFSI</span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> (insurance, investments)</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Consumer electronics & smartphones</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Any brand targeting mass India or premium CTV audiences tends to benefit from IPL visibility.</span></p><p></p>",
+              "_id": "63c4faab2a95fd3ac9f94c83",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "6398731fdbdc3042f8ec55e9",
+          "heading": ""
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5e16d2be2aa2c73361fea3a0/1740043557848/Cap_logo.png",
+      "views": 34494,
+      "attributes": [
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "Fixed"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Managed"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English",
+            "Hindi",
+            "Telugu",
+            "Tamil",
+            "Marathi",
+            "Kannada",
+            "Gujarati",
+            "Bhojpuri",
+            "Punjabi",
+            "Bengali",
+            "Haryanvi",
+            "Malayalam"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Gaming and Sports"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Contact Us",
+              "hyperLink": "https://www.themediaant.com/contact-us"
+            }
+          ],
+          "title": "Interested?"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Shriram Finance(View)",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1703737752469-Shriram%20finance.pptx"
+            },
+            {
+              "value": "NIVA BUPA(View)",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1703737787135-Nibapuva.pptx"
+            }
+          ],
+          "title": "Previous Years' Case Study"
+        },
+        {
+          "type": "cardList",
+          "data": [
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950677/Spinny.png",
+              "heading": "Brand-Spinny",
+              "subHeading": "Industry- Automobile",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950617/L%26T%20Finance.png",
+              "heading": "Brand - L&T Finance",
+              "subHeading": "Industry - Finance",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1735800031573-Agilus.png",
+              "heading": "Brand-Agilus Diagnostics",
+              "subHeading": "Industry-Healthcare",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950677/Shriram.png",
+              "heading": "Brand-Shriram Finance",
+              "subHeading": "Industry-Finance",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950641/Movado.png",
+              "heading": "Brand-Movado",
+              "subHeading": "Industry- Shopping & Retail",
+              "description": "",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1703679519142-all%20adviser.pptx"
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735118066717/Freemans.png",
+              "heading": "Brand-Freemans Group",
+              "subHeading": "Industry- Service",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950585/Crex.png",
+              "heading": "Brand - Crex",
+              "subHeading": "Industry -Gaming",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735118067143/koinpark.png",
+              "heading": "Brand-Koinpark",
+              "subHeading": "Industry-Finance",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950623/Loradsmed.png",
+              "heading": "Brand - LordsMed",
+              "subHeading": "Industry - Healthcare",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950642/Mudrex.png",
+              "heading": "Brand-Mudrex",
+              "subHeading": "Industry-Finance",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735118067182/Minimalist.png",
+              "heading": "Brand-Minimalist",
+              "subHeading": "Industry-Fashion & Lifestyle",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735902926744/image%20%2826%29%20%282%29.png",
+              "heading": "Brand-Manitou",
+              "subHeading": "Industry-Engineering",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735118067340/Vibgyor.png",
+              "heading": "Brand-Vibgyor",
+              "subHeading": "Industry-Education",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950605/Cult%20Fit.png",
+              "heading": "Brand - Cult Fit",
+              "subHeading": "Industry - Fitness & Health",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950623/Lego.png",
+              "heading": "Brand - Lego",
+              "subHeading": "Industry - Shopping & Retail",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950641/Moglix.png",
+              "heading": "Brand - Moglix",
+              "subHeading": "Industry - Shopping & Retail",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950641/Motul%20Motoer.png",
+              "heading": "Brand- Motul",
+              "subHeading": "Industry - Automobile",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950636/Meghalaya.png",
+              "heading": "Brand - Meghalaya Tourism",
+              "subHeading": "Industry - Travel & Tourism",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1735800086839-NBT.png",
+              "heading": "Brand-Navbharat Times",
+              "subHeading": "Industry-Media",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735118067198/Plaeto.png",
+              "heading": "Brand-Plaeto",
+              "subHeading": "Industry-Fashion & Lifestyle",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950660/popeye.png",
+              "heading": "Brand-Popeyes India",
+              "subHeading": "Industry-Food & Restaurant",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950700/ZoomCar.png",
+              "heading": "Brand-ZoomCar",
+              "subHeading": "Industry-Automobile",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950660/Red%20Fm.png",
+              "heading": "Brand-Red Fm",
+              "subHeading": "Industry-Entertainment",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950660/Royaloak.png",
+              "heading": "Brand-Royaloak",
+              "subHeading": "Industry-Home Decor & Construction",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950660/Sangetha.png",
+              "heading": "Brand-Sangeetha Mobiles",
+              "subHeading": "Industry-Shopping & Retail",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735118067282/Soulflower.png",
+              "heading": "Brand-Soulflower",
+              "subHeading": "Industry-Shopping & Retail",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950677/Spencer.png",
+              "heading": "Brand- Spencer's Retail",
+              "subHeading": "Industry- Shopping & Retail",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1735801229652-Technocrats.png",
+              "heading": "Brand-Technocrats Institutions",
+              "subHeading": "Industry-Education",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735118067303/unicorn.png",
+              "heading": "Brand-Unicorn",
+              "subHeading": "Industry-Shopping & Retail",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735118067303/Univercity%20of%20bath.png",
+              "heading": "Brand-University of Bath",
+              "subHeading": "Industry-Education",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735118067319/Vantage.png",
+              "heading": "Brand-Vantage",
+              "subHeading": "Industry-Finance",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950688/Vasy.png",
+              "heading": "Brand-VasyERP",
+              "subHeading": "Industry-IT Product & Services",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1735800064032-Venus.png",
+              "heading": "Brand-Venus Home Appliances",
+              "subHeading": "Industry-Consumer Durables",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950688/Wellman.png",
+              "heading": "Brand-Wellman",
+              "subHeading": "Industry-Healthcae",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950570/Bajaj%20Finserve.png",
+              "heading": "Brand - Bajaj Finserve",
+              "subHeading": "Industry - Finance",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950579/Capdeal.png",
+              "heading": "Brand -  Capdeal",
+              "subHeading": "Industry -  Real Estate",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950688/The%20new%20shop.png",
+              "heading": "Brand- The new shop",
+              "subHeading": "Industry-Shopping & Retail",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735028950701/Aptech.png",
+              "heading": "Brand-Aptech",
+              "subHeading": "Industry-Education",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735118066690/2ohi.png",
+              "heading": "Brand-2.Oh!",
+              "subHeading": "Industry-Shopping & Retail",
+              "description": ""
+            },
+            {
+              "value": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1735118066691/Foodio.png",
+              "heading": "Brand-Foodio.fit",
+              "subHeading": "Industry-Food & Restaurant",
+              "description": ""
+            }
+          ],
+          "title": "Top Advertisers"
+        }
+      ],
+      "_mediaOptions": [],
+      "season": "2026",
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Gaming and Sports",
+      "content": "<p><span style=\"font-size: 14px;float: none;\">IPL On JioHotstar Ads help reach more people and target consumers using online channels at every sales funnel stage. IPL On JioHotstar Ads are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales. With  monthly active users, IPL On JioHotstar Ads target a large-scale audience using precision retargeting.</span><!--EndFragment--><br/><br/><br/></p>",
+      "relatedMedias": [
+        {
+          "_id": "5746808a9f37c5b65638e487",
+          "urlSlug": "cricbuzz-advertising",
+          "name": "Cricbuzz",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5746808a9f37c5b65638e487/1719996732860/Untitled%20design%20%2846%29_logo.png",
+          "toolName": "digital"
+        },
+        {
+          "_id": "58d9efc9badb710ff6440d0c",
+          "urlSlug": "espn-cricinfo-advertising",
+          "name": "ESPN Cricinfo",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58d9efc9badb710ff6440d0c/1652352387780/%2Cuk%2Ck%2Ck%2C_logo.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "560489d38ead0ee770f60931",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f60931/1720085851091/Untitled%20design%20%2875%29_logo.png",
+          "name": "Sportskeeda",
+          "urlSlug": "sportskeeda-advertising",
+          "toolName": "digital"
+        }
+      ],
+      "title": "IPL On JioHotstar Advertising Cost",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "IPL On JioHotstar Advertising Cost | IPL On JioHotstar Ads | Advertise On IPL On JioHotstar",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on IPL On JioHotstar at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted IPL On JioHotstar ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

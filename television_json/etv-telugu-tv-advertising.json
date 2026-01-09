@@ -1,0 +1,850 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55fb00a28ead0e79178b5ccb",
+      "artWorkFormats": [],
+      "categories": [
+        "Entertainment"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        },
+        {
+          "country": "India",
+          "region": "South India",
+          "state": "Telangana"
+        },
+        {
+          "country": "India",
+          "region": "South India",
+          "state": "Andhra Pradesh"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "tv",
+        "television",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "all india",
+        "etv telugu",
+        "entertainment",
+        "telugu",
+        "ETV Telugu",
+        "Entertainment",
+        "Telugu",
+        "No",
+        "India",
+        "All India",
+        "Mixed Time",
+        "07:00-09:00",
+        "09:00-12:00",
+        "12:00-19:00",
+        "19:00-20:00",
+        "20:00-22:00",
+        "22:00-22:30",
+        "07:00-08:30, Mon-Sun",
+        "09:00-14:00, Mon-Sat",
+        "14:00-16:00, Mon-Sat",
+        "16:00-18:00, Mon-Sat",
+        "18:00-19:00, Mon-Sat",
+        "19:00-19:30, Mon-Sat",
+        "19:30-20:30, Mon-Sat",
+        "20:30-21:30, Mon-Sun",
+        "21:30-23:00, Mon-Tue",
+        "21:30-23:00, Wed",
+        "21:30-23:00, Thu-Fri",
+        "21:30-23:00, Sat-Sun",
+        "23:00-24:00, Mon-Sun",
+        "09:00-10:30, Sun",
+        "10:30-12:00, Sun",
+        "12:00-16:30, Sun",
+        "16:30-18:00, Sun",
+        "18:00-21:00, Sun",
+        "ETVTelugu",
+        "South India",
+        "Telengana",
+        "Andhra Pradesh",
+        "Trial",
+        "Popular",
+        "High Impact",
+        "0",
+        "Packages",
+        "Video Ad",
+        "Telangana",
+        "tele vision",
+        "IN",
+        "Hyderabad",
+        "TG",
+        "AP"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "ETV Telugu",
+      "urlSlug": "etv-telugu-tv-advertising",
+      "about": "Traditional airtime advertising is the most cost effective way to reach large audiences at a time when they are relaxed, receptive and enjoying some time watching their favorite programmes.ETV Telugu is the premier provider of real-world entertainment, offering a signature mix of compelling, high-end production values and vivid cinematography that consistently represent quality for viewers. ETV Telugu advertising unrivalled ability to create business profit, sales and numerous other positive effects were enjoyed by many new or returning brands to Television channels last year. However, for first-timers wanting to make the step up to Television channel advertising, it can seem a little daunting, which is why we\u2019ve put together this section of the website to guide you through it all.Whatever your budget: gain inspiration from other advertisers who have dipped their toes in the TV waters with great success; be able to get to grips with some of that ETV Telugu advertising jargon, and a whole lot more besides.Whatever your budget: gain inspiration from other advertisers who have dipped their toes in the TV waters with great success; be able to get to grips with some of that ETV Telugu advertising jargon, and a whole lot more besides.Before launching into this toothsome section, let\u2019s remind ourselves of some of the reasons why ETV Telugu Television advertising is so brilliant at creating success for brands and businesses both in the short-term and the long-term.",
+      "programs": [],
+      "mediaOptions": [
+        {
+          "_id": "59ad536fcefafc5afb72a2f1",
+          "name": "Video Ad",
+          "type": "Popular Media",
+          "_template": "599aa82f8ead0e29240e55a0",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684479638059-ETV%20Telugu%20SD%20%2B%20HD.docx)"
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1688968759983-TV.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#[Telecast Certificate](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1683004442823-Sample%20Telecast%20Certificate.pdf) will be provided within 15 working days of campaign completion",
+              "required": true
+            },
+            {
+              "key": "Documents Required",
+              "value": "#Address Proof, #GST Certificate, #Certificate of Incorporation / Business License, #PAN Card"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video-ad",
+          "variablePricingUnits": [
+            {
+              "name": "Second",
+              "type": "number",
+              "values": [],
+              "difference": [],
+              "_id": "64251b60b3eda81d3de38681",
+              "min": 10,
+              "max": 90,
+              "step": 5
+            },
+            {
+              "defaultValue": "Mixed Time",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed Time",
+                "Prime Time"
+              ],
+              "difference": [],
+              "_id": "64251b60b3eda81d3de38682"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "IXIGO TV Commercial",
+              "url": "qwjaHbbQ7gA",
+              "type": "video",
+              "_id": "5db1771f7959f3720991d347",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659593107765/qwjaHbbQ7gA_thumbnail.webp"
+            },
+            {
+              "name": "Cred TV Commercial",
+              "url": "bvZrdyWpXIw",
+              "type": "video",
+              "_id": "5db1771f7959f3720991d346",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659593107814/bvZrdyWpXIw_thumbnail.webp"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time",
+              "type": "string",
+              "value": "2",
+              "_id": "61ee749810c87e29f90c031d"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Approximate Ad Timings](https://docs.google.com/spreadsheets/d/1ZEmAx2rLAXwVok-oBF4ODO5zo3_tHpqhpq-1elbv2R4/edit#gid=1398269478), [Daily Report](https://docs.google.com/spreadsheets/d/1V1JdogcQWlsDY4FT12pZUze807HdOd1UZNZFXHPdkUU/edit#gid=354188164), [Weekly Report](https://docs.google.com/spreadsheets/d/1z43Y42NZ1uiVxLZic7nsAURpXv31rDaMhY1VDq2HCNQ/edit#gid=354188164)",
+              "_id": "61ee749810c87e29f90c031e"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61ee749810c87e29f90c031f"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Once",
+              "_id": "61ee749810c87e29f90c0320"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "Video",
+              "_id": "61ee749810c87e29f90c0321"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "61ee749810c87e29f90c0322"
+            },
+            {
+              "key": "Ad Type",
+              "type": "string",
+              "value": "Video",
+              "_id": "61ee749810c87e29f90c0323"
+            },
+            {
+              "key": "Documents Required",
+              "type": "tags",
+              "value": [
+                "Address Proof",
+                "GST Certificate",
+                "Certificate of Incorporation / Business License",
+                "PAN Card"
+              ],
+              "_id": "5e61d05ac46f8012dec96b68"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 2884,
+              "discountedRate": 2622,
+              "minimumBilling": 524400
+            }
+          },
+          "lastUpdated": "2024-10-17T10:19:07.203Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393486814/time.png",
+          "description": "Video ads are telecasted during ad breaks. The minimum duration for a video ad is 10 seconds and increases by a factor of 5. Click on \"Add to Bag\" and enter the ad duration in seconds, number of days, frequency per day and the timeband to know the cost of the campaign.",
+          "unit": "Per Second"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a28ead0e79178b5ccb/1565806472306/55fb00a28ead0e79178b5ccb.jpg",
+      "thumbnail": "/images/medias/55fb00a28ead0e79178b5ccb/55fb00a28ead0e79178b5ccb.jpg",
+      "imageUrl": "/images/medias/55fb00a28ead0e79178b5ccb/55fb00a28ead0e79178b5ccb.jpg",
+      "views": 24219,
+      "serviceTaxPercentage": 18,
+      "attributes": [
+        {
+          "showName": "Monthly Cume Reach",
+          "value": 71068560,
+          "formatted_value": "71.1M",
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "Telugu"
+          ],
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Prime Time",
+          "value": "18:00 - 24:00",
+          "icon": "ClockOutline"
+        },
+        {
+          "showName": "Metro Share (%)",
+          "value": 11.01,
+          "formatted_value": 11.01,
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Monthly AMA",
+          "value": 4515877650,
+          "formatted_value": "4.5B",
+          "icon": "ChartBoxOutline",
+          "toolTip": "November 2025 BARC"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Entertainment"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "isHD": false,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>ETV Telugu is an Indian Telugu television channel that covers various entertainment content.\u00a0<b>Advertising on ETV Telugu\u00a0</b>will help brands to reach out to the various age group since it carries different sets of programs and it appeals to almost everyone in the family. Through ETV Telugu Ads, advertisers can connect with a larger audience. Place your\u00a0<b>ETV Telugu Advertisement Now!</b></p>",
+              "_id": "63845a12208fc118e9a610ec",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p><strong>ETV Telugu Advertising</strong> is one of the most common and effective forms of marketing that offers a large reach during a short span of time. <strong>Television Advertising</strong> has a high impact on viewers and attracts loyal viewers. <strong>TV Advertising </strong>conveys the brand message with sight, sound, and motion, providing brand products or services with instant trustworthiness.</p><p>With <strong>over 4515877650 monthly AMA</strong>, <strong>ETV Telugu Advertising</strong> will target a wide range of audiences and ensures a boost in visibility.\u00a0<strong>Advertising on TV</strong> is a reliable tool that gives your brand a personality and is effective for businesses that rely on repeated advertising. <strong>Place Your TV Ads Now!</strong></p>",
+              "heading": "Advertisement on ETV Telugu",
+              "_id": "63845a12208fc118e9a610ed"
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>ETV Telugu Advertisement</strong></h2><p><strong>ETV Telugu Advertisement </strong>ensures companies with visibility of their products and services. ETV Telugu is a Telugu language 24-hr TV Channel that has garnered a large following among the people. With a massive fan following, <strong>Advertising on TV</strong> will build brand position and nurture proper leads.\u00a0</p><p><strong>ETV Telugu Advertisement</strong> significantly raises the chance of targeted marketing among the right audiences and helps boost sales. Airing commercials on TV will help boost awareness and improves brand recognition among potential customers.\u00a0</p><h2><strong>ETV Telugu Ads</strong></h2><p><strong>With a reach of 71068560, ETV Telugu Ads</strong> will help advertisers ensure maximum visibility for their brand and help bring in new customers and retain old ones. People trust TVs so <strong>advertising in TV</strong> can drive market shares and improve the brand image.\u00a0</p><p><strong>ETV Telugu Ads</strong> will showcase various advertising options like pre-roll, mid-roll, and post-roll video <strong>TV ads</strong>. <strong>Television Ads</strong> will help companies establish their brand position and funnel sales using demand generation.\u00a0</p><h2><strong>ETV Telugu Advertising Cost</strong></h2><p><strong>Want to Get Television Advertising Cost? ETV Telugu Advertisement Cost </strong>may vary depending on the time slot chosen by the brands. Our pricing models for <strong>ETV Telugu Advertising Cost</strong> are according to the media options selected by the advertisers.</p><p>Advertisers can choose to play their <strong>ETV Telugu Advertisement </strong>during their favourite show as pre-roll, mid-roll, and post-roll video ads. Advertisement in Television is helpful to reach a vast audience.</p><h3><strong>ETV Telugu Advertising Rates</strong></h3><p><strong>ETV Telugu Advertising Rates </strong>will depend on the media option the client chooses, the total seconds of the ad\u2019s airtime, and the frequency of ads per day. Each television advertising option will include various options for <strong>ETV Telugu Advertising </strong>like pre-roll and mid-roll ads and promotional videos.\u00a0</p><p><strong>ETV Telugu Advertising Rates </strong>will depend on the media options the advertisers have selected based on their requirements.\u00a0</p><p><a href=\"https://www.themediaant.com/mash\"><strong>Check ETV Telugu Advertising Rates offered by The Media Ant</strong></a></p><h3><strong>ETV Telugu Advertisement Rates</strong></h3><p><strong>ETV Telugu Advertisement Rates</strong> will range according to the timeframe of the video ad, its timeslot, and more. <strong>ETV Telugu Advertisement Rates</strong> are available at discounted rates, from which brands and companies can select their timeslot according to their requirements and availability.</p><p>To find the best rates for TV Advertising can be found in the \u201cTop Choice\u201d section on \u201c<strong>Advertising on ETV Telugu</strong>\u201d page which will include all the <a href=\"https://www.themediaant.com/television\"><strong>television advertising</strong></a> media ad options and their rates where you can choose from according to their requirements.\u00a0</p><p>You can check out discounted <strong>Television Advertisement Rates </strong>on the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>. Companies can pick the ad options most relevant to their needs.</p><h2><strong>Television Advertisement Agency</strong></h2><p><strong>Looking to Place Your Ads in TV? </strong><a href=\"https://www.themediaant.com/\"><strong>The Media Ant </strong></a>is <strong>one of India\u2019s leading television advertising agencies</strong> that helps you with advertising and brand recognition needs.\u00a0</p><p>With a presence across top Indian cities like <strong>Bangalore</strong>, <strong>Mumbai</strong>, and <strong>Delhi</strong>, The Media Ant ensures you a one-stop solution for all your outdoor advertising needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <strong>television advertising campaigns</strong> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>TV </strong><strong>Adverts plans</strong> at the best possible rates available and flawless execution of the advertising in skywalk.</p><p>Our <strong>best rates for advertising on TV platforms</strong> are available online on our website. As part of the execution process in <strong>television advertising</strong>, The Media Ant will provide advertisers with broadcast certificates.</p><p>You can contact us through , Phone, or Email for all your <strong>ads in TV</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "_id": "63845a12208fc118e9a610ee",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>ETV Telugu Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>ETV Telugu Advertisement</strong>:</p><h4><strong>Who Should Do ETV Telugu Advertising?</strong></h4><p><strong>ETV Telugu Advertisement </strong>is done by various companies looking to create a major impact by targeting a large-scale audience.\u00a0</p><ul><li><strong>Home Products:</strong> Home Product Companies like Lizol, Unilever, and more have been doing <strong>advertisements in television</strong> for a long time. Over the years we have seen an <strong>increase</strong> <strong>in ad volumes</strong> for home products, the sector will continue to thrive by<strong> Advertising in television.</strong></li><li><strong><strong>Automobiles: </strong></strong>Companies like Hyundai Motors, Mahindra & Mahindra, and more have been using<strong> <strong>advertisement in television </strong></strong>to showcase new products and services they are to provide. Most consumers being exposed to<strong> <strong>Ads in tv, </strong></strong>being from<strong> <a href=\"https://blog.themediaant.com/understanding-basics-nccs\"><strong>varied NCCS socio-economic backgrounds</strong></a> </strong>are an excellent audience to target such brands.</li><li><strong>Consumer Durables</strong>: Recently, consumer durable companies like Bajaj Electricals Ltd, Blue Star Ltd, Whirlpool, and more have had a <strong>6% increase in ad volumes</strong> through <strong>Advertising in TV</strong>.\u00a0</li><li><strong>Women Products</strong>: Companies like Nykaa, and Johnson & Johnson have been doing <strong>ETV Telugu Advertisements</strong> for a long time. Recently around 22% of ad volumes were spent only on <strong>TV Advertising</strong>.</li><li><strong>E-commerce:</strong> Companies like Snapdeal, Flipkart, <a href=\"https://www.themediaant.com/digital/amazon-website-advertising\"><strong>Amazon</strong></a>, and more have used <strong>ETV Telugu Advertising </strong>slots to market their products and services.</li><li><strong>FMCG</strong>: Companies like Hindustan Lever Ltd, ITC Ltd, Nestle Ltd, Godrej Consumer Products, and more have been some brands that have successfully done <strong>ETV Telugu Ads</strong>. With <strong>ad volume growth of over 22%</strong> in 2021, FMCG products have been dominating <a href=\"https://www.themediaant.com/television\"><strong>TV Advertising</strong></a> market in recent years, making <strong>ETV Telugu Ads</strong> a good option for them.</li></ul><h4><strong>Why Should I Do ETV Telugu Advertisement?</strong></h4><p><strong>ETV Telugu Advertising </strong>has strong viewership and a good reputation among its fans, making it a good option for advertisers. <strong>ETV Telugu Advertisement </strong>will help companies in building strong relationships with their viewers through innovative advertising and will help bring in new customers.</p><p><strong>ETV Telugu Advertising </strong>will also help advertisers in showcasing their products and services in an authentic way.</p><h4><strong>How Does TV Advertising Work?</strong></h4><p>TV Adverts have a large-scale viewership with a loyal audience. The popularity of television advertising is understandable because it can be effective and necessary. Television Advertising has a high impact on viewers and attracts loyal viewers.</p><p>Ads on TV allow for quick responses from customers by following up on advertisements in real-time as they are being aired or streamed live online. Advertising on TV is a reliable tool that gives your brand a personality and is effective for businesses</p><h4><strong>How Much Does TV Advertising Cost?</strong></h4><p>Television Advertisement Rates will range according to the timeframe of the video ad, its timeslot, and more. Advertisement Rates on TV are available at discounted rates, from which brands and companies can select their timeslot according to their requirements and availability.</p><p>To get the best rates for advertisement on TV visit The Media Ant website.\u00a0</p><h4><strong>How Will Customers Engage With TV Ads?</strong></h4><p>Advertising on TV will convey the brand message with sight, sound, and motion, providing brand products or services with instant trustworthiness. Advertisement on TV will target a wide range of audiences and ensures a boost in visibility for brands or companies looking to sell their product/service.</p><p>Through advertisements in TV, brands will be able to engage the audience and build awareness about the brand as well as build recall.\u00a0</p>",
+              "_id": "63845a12208fc118e9a610ef",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "modified": true,
+          "_id": "63845a12208fc118e9a610ea"
+        }
+      ],
+      "toolName": "television",
+      "channelNetwork": "ETV Network",
+      "geos": [
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 19.1669129,
+                "lng": 84.7614637
+              },
+              "southwest": {
+                "lat": 12.624011,
+                "lng": 76.7605691
+              }
+            },
+            "location": {
+              "lat": 15.9128998,
+              "lng": 79.7399875
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 19.1669129,
+                "lng": 84.7614637
+              },
+              "southwest": {
+                "lat": 12.624011,
+                "lng": 76.7605691
+              }
+            }
+          },
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ],
+          "search_terms": [
+            "andhra pradesh",
+            "Andhra Pradesh",
+            "ChIJf9STrvhGNToRg82tlb670TM",
+            "andhra+pradesh",
+            "{\"state\":\"Andhra Pradesh\",\"region\":\"South India\",\"country\":\"India\"}",
+            "{\"city\":\"Chennai\",\"state\":\"Tamil Nadu\",\"region\":\"South India\",\"country\":\"India\"}",
+            "{\"state\":\"Telangana\",\"region\":\"South India\",\"country\":\"India\"}",
+            "{\"city\":\"Mumbai\",\"state\":\"Maharashtra\",\"region\":\"West India\",\"country\":\"India\"}",
+            "{\"state\":\"Andhra Pradesh\",\"region\":\"South India\",\"country\":\"India\"}",
+            "{\"state\":\"Telangana\",\"region\":\"South India\",\"country\":\"India\"}",
+            "{\"state\":\"Karnataka\",\"region\":\"South India\",\"country\":\"India\"}",
+            "{\"state\":\"Tamil Nadu\",\"region\":\"South India\",\"country\":\"India\"}",
+            "andhra pradesh ",
+            "Andhra Pradesh\u00a0",
+            "ANDHRA PRADESH",
+            "56 bhog Andhra Pradesh"
+          ],
+          "_id": "61e045c2c32bc3e2a95e01c3",
+          "place_id": "ChIJf9STrvhGNToRg82tlb670TM",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "664b32d680553e297798f6d9",
+              "long_name": "Andhra Pradesh",
+              "short_name": "AP"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "664b32d680553e297798f6da",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T15:31:14.583Z",
+          "formatted_address": "Andhra Pradesh, India",
+          "updatedAt": "2024-05-20T11:24:06.012Z",
+          "partial_match": true,
+          "hash": "in_ap",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              79.7399875,
+              15.9128998
+            ]
+          }
+        },
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 19.9167149,
+                "lng": 81.807589
+              },
+              "southwest": {
+                "lat": 15.83535,
+                "lng": 77.23791299999999
+              }
+            },
+            "location": {
+              "lat": 18.1124372,
+              "lng": 79.01929969999999
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 19.9167149,
+                "lng": 81.807589
+              },
+              "southwest": {
+                "lat": 15.83535,
+                "lng": 77.23791299999999
+              }
+            }
+          },
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ],
+          "search_terms": [
+            "Telangana",
+            "ChIJQ-0plNtQMzoRWUBZQad772M",
+            "Telangana, India",
+            "Andhra Pradesh & Telangana",
+            "North Telangana",
+            "AP and Telangana",
+            "Andhra Pradesh + Telangana",
+            "South Telangana",
+            "Telangana and Andhra Pradesh",
+            "Telangana, ",
+            "Mumbai, Telangana",
+            "Mumbai, Telangana"
+          ],
+          "_id": "61e43b26c32bc3e2a97242bf",
+          "place_id": "ChIJQ-0plNtQMzoRWUBZQad772M",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "634f838fd5eb03510586885a",
+              "long_name": "Telangana",
+              "short_name": "TG"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "634f838fd5eb03510586885b",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-16T15:35:02.583Z",
+          "formatted_address": "Telangana, India",
+          "updatedAt": "2022-10-19T04:56:47.181Z",
+          "partial_match": true,
+          "hash": "in_tg",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              79.01929969999999,
+              18.1124372
+            ]
+          }
+        },
+        {
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 17.6078088,
+                "lng": 78.6561694
+              },
+              "southwest": {
+                "lat": 17.2168886,
+                "lng": 78.1599217
+              }
+            },
+            "location": {
+              "lat": 17.406498,
+              "lng": 78.47724389999999
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 17.6078088,
+                "lng": 78.6561694
+              },
+              "southwest": {
+                "lat": 17.2168886,
+                "lng": 78.1599217
+              }
+            }
+          },
+          "types": [
+            "locality",
+            "political"
+          ],
+          "search_terms": [
+            "ChIJx9Lr6tqZyzsRwvu6koO3k64",
+            "Hyderabad,Telangana,India",
+            "Hyderabad,Telangana,India",
+            "Hyderabad, Telangana, India",
+            "hyderabad",
+            "Hyderabad",
+            "hyderabad, telangana, india",
+            "Hyderabad,Rangareddy,Medak",
+            "{\"city\":\"Hyderabad\",\"state\":\"Telangana\",\"region\":\"South India\",\"country\"",
+            "Hyderabad, Telangana, India'nvOpzp; AND 1=1 OR (<'\">iKO)),",
+            "%7B%22locality%22%3A%22RTC%20%E2%80%9CX%E2%80%9D%20Road%22%2C%22pincode%22%3A%22500020%22%2C%22city%22%3A%22Hyderabad%22%2C%22state%22%3A%22Telangana%22%2C%22region%22%3A%22South%20India%22%2C%22country%22%3A%",
+            "Hyderabad,Telangana,India'A=0",
+            "hyderabad,telangana,india",
+            "Hyderabad Upcountry",
+            "hyderabad upcountry",
+            "Hyderabad, Ranga Reddy, Medak, Mahabubnagar & Nalgonda",
+            "Hyderabad'[0]",
+            "Hyderabad, Telangana, India and locationId=ChIJx9Lr6tqZyzsRwvu6koO3k64",
+            "Hyderabad,Telangana,India'",
+            "Hyderabad,Telangana,India'[0]",
+            "Hyderabad, Telangana",
+            "HYD to VGA highway, Hyderabad"
+          ],
+          "_id": "61dfe451c32bc3e2a95bcda0",
+          "place_id": "ChIJx9Lr6tqZyzsRwvu6koO3k64",
+          "__v": 0,
+          "address_components": [
+            {
+              "types": [
+                "locality",
+                "political"
+              ],
+              "_id": "65dc215f87446172015ef511",
+              "long_name": "Hyderabad",
+              "short_name": "Hyderabad"
+            },
+            {
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ],
+              "_id": "65dc215f87446172015ef512",
+              "long_name": "Telangana",
+              "short_name": "TG"
+            },
+            {
+              "types": [
+                "country",
+                "political"
+              ],
+              "_id": "65dc215f87446172015ef513",
+              "long_name": "India",
+              "short_name": "IN"
+            }
+          ],
+          "createdAt": "2022-01-13T08:35:29.627Z",
+          "formatted_address": "Hyderabad, Telangana, India",
+          "updatedAt": "2024-02-26T05:27:59.265Z",
+          "partial_match": true,
+          "hash": "in_tg_hyderabad",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.47724389999999,
+              17.406498
+            ]
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "For the cost mentioned on the site how many times would my ad be shown?",
+          "answer": "<p>Shared rate for Television is per second. Let me explain this through an example.\u00a0</p><p>Rate Star Plus - Rs 2,000 per sec</p><p>Length of your ad - 20 seconds</p><p>So every time your ad gets played, you would need to pay Rs 2000 X 20 = Rs 40,000</p><p><br/></p><p>Now, if you play this ad 10 times it would cost Rs 40,000 X 10 = Rs 400,000</p>"
+        }
+      ],
+      "demographics": [
+        {
+          "subTitle": "Gender Distribution",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 48
+            },
+            {
+              "name": "Female",
+              "value": 52
+            }
+          ]
+        },
+        {
+          "subTitle": "Prime vs Non Prime",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "PT",
+              "value": 63
+            },
+            {
+              "name": "NPT",
+              "value": 37
+            }
+          ]
+        },
+        {
+          "subTitle": "Urban vs Rural",
+          "title": "Pan India Viewership Profile in %",
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Urban",
+              "value": 37
+            },
+            {
+              "name": "Rural",
+              "value": 63
+            }
+          ]
+        },
+        {
+          "subTitle": "Age Distribution",
+          "title": "Pan India Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "12 - 15",
+                  "value": 7
+                },
+                {
+                  "name": "16 - 19",
+                  "value": 17
+                },
+                {
+                  "name": "20 - 29",
+                  "value": 21
+                },
+                {
+                  "name": "30 - 39",
+                  "value": 20
+                },
+                {
+                  "name": "40 - 49",
+                  "value": 15
+                },
+                {
+                  "name": "50+",
+                  "value": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "NCCS Data",
+          "title": "Pan India Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 15
+                },
+                {
+                  "name": "Mid",
+                  "value": 29
+                },
+                {
+                  "name": "Low",
+                  "value": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "City Wise Distribution",
+          "title": "Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Hyderabad",
+                  "value": 9.39
+                },
+                {
+                  "name": "Bangalore",
+                  "value": 1.29
+                },
+                {
+                  "name": "Mumbai",
+                  "value": 0.18
+                },
+                {
+                  "name": "Chennai",
+                  "value": 0.14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subTitle": "State Wise Distribution",
+          "title": "Viewership Profile",
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Andhra Pradesh / Telangana",
+                  "value": 93.5
+                },
+                {
+                  "name": "Karnataka",
+                  "value": 4.63
+                },
+                {
+                  "name": "Tamil Nadu / Pondicherry",
+                  "value": 0.75
+                },
+                {
+                  "name": "Maharashtra / Goa",
+                  "value": 0.55
+                },
+                {
+                  "name": "West Bengal",
+                  "value": 0.02
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "Andhra Pradesh",
+      "locality": "",
+      "city": "",
+      "content": "<p>Every week a new story and every story with a new dimension, ETV Telugu is the general entertainment channel that keeps its viewers hooked to its content. It has made a spot in every Telugu-speaking person and is highly influential.  Advertising with them scales up your brand's credibility and boosts visibility among its viewers.<br/></p>",
+      "relatedMedias": [
+        {
+          "_id": "55fb00a28ead0e79178b5cd4",
+          "name": "STAR Maa",
+          "urlSlug": "star-maa-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a28ead0e79178b5cd4/1565806461803/cd7191806a638addb5ef3a815eedb146.jpg",
+          "toolName": "television"
+        },
+        {
+          "_id": "55fb00a28ead0e79178b5cbf",
+          "name": "Zee Telugu",
+          "urlSlug": "zee-telugu-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a28ead0e79178b5cbf/1665990196624/zee%20telugu%20recent%20logo_logo.png",
+          "toolName": "television"
+        },
+        {
+          "_id": "5da828539dfd4c7d4250280e",
+          "urlSlug": "gemini-tv-tv-advertising",
+          "toolName": "television",
+          "name": "Gemini TV",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5da828539dfd4c7d4250280e/1571301765864/Gemini-TV-Head-Office_logo.jpg"
+        }
+      ],
+      "title": "Advertising in ETV Telugu"
+    },
+    "metaTags": {
+      "title": "ETV Telugu Advertising Rates | ETV Telugu Advertising",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Reach a wider audience with ETV Telugu Advertising through The Media Ant. Discover the best rates and book your TV ad campaign today!"
+    }
+  },
+  "__N_SSP": true
+}

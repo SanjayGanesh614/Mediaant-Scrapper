@@ -1,0 +1,1164 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45a4",
+      "artWorkFormats": [],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "inflight",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "advertise",
+        "advertising",
+        "advertisement",
+        "airline",
+        "airline - go air, india",
+        "all india",
+        "boarding pass",
+        "luggage tag",
+        "overhead luggage bin",
+        "baggage tag",
+        "Airline - Go Air, India",
+        "19",
+        "Yes",
+        "144",
+        "4308",
+        "8",
+        "176",
+        "86.30%",
+        "0.21%",
+        "1.8",
+        "7560",
+        "8.30%",
+        "6,76,012",
+        "India",
+        "Boarding Pass",
+        "Luggage Tag",
+        "Overhead Luggage Bin",
+        "Head Rest",
+        "145",
+        "4349",
+        "87.80%",
+        "0.11%",
+        "700,766",
+        "4,490",
+        "150",
+        "88.60%",
+        "0.16%",
+        "663,991",
+        "4,431",
+        "143",
+        "84.60%",
+        "0.25%",
+        "Luggage",
+        "Tag",
+        "Tags",
+        "Inflight Sampling",
+        "Water Cup",
+        "Airline - GoAir, India",
+        "716,125",
+        "4,507",
+        "90.30%",
+        "0.02%",
+        "674,131",
+        "4,449",
+        "86.00%",
+        "0.09%",
+        "6,88,261",
+        "4,651",
+        "84.40%",
+        "0.36%",
+        "719,566",
+        "151",
+        "4,674",
+        "87.30%",
+        "1.60%",
+        "780,622",
+        "158",
+        "4,886",
+        "90.70%",
+        "0.79%",
+        "7,88,337",
+        "24",
+        "160",
+        "4,945",
+        "7",
+        "90.80%",
+        "1.75%",
+        "7,49,352",
+        "4,673",
+        "6",
+        "90.90%",
+        "0.49%",
+        "E-Ticket",
+        "Go Business Lounge Cards",
+        "Bus Screen Advertising",
+        "Meal Tray Graphics",
+        "Over Head Bins",
+        "Inflight Announcement",
+        "Grab Handles",
+        "go air airlines\tgoair airlines\tgo air flight\tgoair flight",
+        "7,39,401",
+        "161",
+        "5,005",
+        "84.70%",
+        "0.64%",
+        "E- Ticket",
+        "0.37%",
+        "93.00%",
+        "5,334",
+        "172",
+        "8,17,288",
+        "7,67,968",
+        "166",
+        "5,155",
+        "89.40%",
+        "0.27%",
+        "7,03,764",
+        "165",
+        "5,113",
+        "82.50%",
+        "0.47%",
+        "8,08,539",
+        "167",
+        "5,165",
+        "88.50%",
+        "0.60%",
+        "0.07%",
+        "87.60%",
+        "5,930",
+        "191",
+        "9,24,189",
+        "10,80,481",
+        "213",
+        "6,601",
+        "9",
+        "92.00%",
+        "0.87%",
+        "Seat Back Branding",
+        "Head Rest Cover",
+        "Over Head Luggage Bin",
+        "10,39,974",
+        "214",
+        "6,641",
+        "88.00%",
+        "0.75%",
+        "9.00%",
+        "32",
+        "89.5%",
+        "0.13%",
+        "go air",
+        "Go Airlines",
+        "10,34,197",
+        "211",
+        "6,542",
+        "89.20%",
+        "0.71%",
+        "1,054,793",
+        "215",
+        "6,663",
+        "0.91%",
+        "1,026,758",
+        "2.01%",
+        "87.20%",
+        "6,537",
+        "1,014,015",
+        "0.30%",
+        "216",
+        "6687",
+        "1,047,651",
+        "0.28%",
+        "84.10%",
+        "223",
+        "6,902",
+        "1,019,000",
+        "0.15%",
+        "8.8%",
+        "1,111,770",
+        "6,853",
+        "221",
+        "0.04%",
+        "47",
+        "9%",
+        "1,026,676",
+        "6,037",
+        "195",
+        "4",
+        "92.60%",
+        "0.61%",
+        "1,148,587",
+        "6,862",
+        "5",
+        "91.40%",
+        "9.90%",
+        "IN",
+        "Domestic"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Go First Airlines",
+      "urlSlug": "go-first-airlines-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 870277,
+          "formatted_value": "870.3K",
+          "icon": "SeatPassenger",
+          "toolTip": "Aug 2022, Source - DGCA"
+        },
+        {
+          "showName": "Total Operating Destinations",
+          "value": 35,
+          "formatted_value": 35,
+          "toolTip": "Domestic, July 2022,Source - ch-aviation.com"
+        },
+        {
+          "showName": "Airport Type",
+          "value": "Domestic"
+        },
+        {
+          "showName": "Avg Seats in a Flight",
+          "value": 180,
+          "formatted_value": 180,
+          "toolTip": "2022, Source - flygofirst"
+        },
+        {
+          "showName": "Occupancy Rate",
+          "value": 91,
+          "formatted_value": 91
+        },
+        {
+          "showName": "Fleet Size",
+          "value": 57,
+          "formatted_value": 57,
+          "toolTip": "2022, Source - flygofirst"
+        },
+        {
+          "showName": "Avg Journey Time (Hrs)",
+          "value": 1.8,
+          "formatted_value": 1.8
+        },
+        {
+          "showName": "Departures Per Day",
+          "value": 221,
+          "formatted_value": 221
+        },
+        {
+          "showName": "Market Share",
+          "value": 8.4,
+          "formatted_value": 8.4,
+          "toolTip": "Jan 2023, Source - livemint"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airline"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5ac4543ba4914a36aced8f42",
+          "name": "Meal Tray Branding",
+          "type": "Popular Media",
+          "_template": "5ac37259a4914a36aced87cc",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 28,
+              "formatted_value": 28
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 14.4
+                },
+                {
+                  "key": "Height",
+                  "value": 5.8
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1666845524438-GO%20AIR%20MEAL%20TRAY_OUTER%20TEMPLATE_33.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs 1,30,000 Per Aircraft"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            },
+            {
+              "key": "Documents Required",
+              "value": "NA"
+            },
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            }
+          ],
+          "urlSlug": "meal-tray-branding",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Exclusive"
+              ],
+              "_id": "62ecaaac969445679cb982a0",
+              "type": "select",
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "difference": []
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "624c3d891eae9d19bc404e25",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1649158093153/1_logo.jpg",
+              "type": "image"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Does not Exist",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 275000,
+              "discountedRate": 250000,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2021-06-01T07:27:07.781Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393470280/Meal%20Tray.png",
+          "description": "The advertising space does not exist at the moment. We are continuously updating our options to provide the best opportunities for your campaigns. Alternatively, you can explore other available options or any other airlines on our website.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "5ac4543ba4914a36aced8f41",
+          "name": "Head Rest Cover",
+          "type": "Popular Media",
+          "_template": "5ac452aca4914a36aced8f2b",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 28,
+              "formatted_value": 28
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs 20,000 Per Aircraft"
+            }
+          ],
+          "sop": [
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            },
+            {
+              "key": "Documents Required",
+              "value": "NA"
+            },
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            }
+          ],
+          "urlSlug": "head-rest-cover",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Exclusive"
+              ],
+              "_id": "63738568292309388b6929ba",
+              "type": "select",
+              "defaultValue": "Exclusive",
+              "name": "Printing and Mounting",
+              "difference": []
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "624c3d891eae9d19bc404e2e",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1649158511790/2_logo.jpg",
+              "type": "image"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Does not Exist",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 110000,
+              "discountedRate": 100000,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2021-06-01T07:33:47.626Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393472942/Headrest.png",
+          "description": "The advertising space does not exist at the moment. We are continuously updating our options to provide the best opportunities for your campaigns. Alternatively, you can explore other available options or any other airlines on our website.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "5dedddabb6504d7fb58b3e34",
+          "name": "Inflight Announcement",
+          "type": "Premium Media",
+          "_template": "5db9224f35a3a534454ca7d3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 14,
+              "formatted_value": 14
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "Audio File/Words"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Other related details",
+              "value": "[Demo-Click here to view](https://dl.themediaant.com/drive/6287304b78dac82fb50c5fac)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            },
+            {
+              "key": "Proof Of Execution",
+              "value": "Video"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            }
+          ],
+          "urlSlug": "inflight-announcement",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "_id": "6412f1eff378201682dc8a5e",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1678961895786/announcement_logo_logo.avif",
+              "type": "image"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Does not Exist",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 1500000,
+              "cardRate": 1650000,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2021-06-01T07:36:16.932Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "The advertising space does not exist at the moment. We are continuously updating our options to provide the best opportunities for your campaigns. Alternatively, you can explore other available options or any other airlines on our website.",
+          "unit": "Per Month"
+        },
+        {
+          "_id": "624c3d891eae9d19bc404e3f",
+          "name": "Inflight Sampling",
+          "type": "Premium Media",
+          "_template": "5ac37657a4914a36aced8830",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 14,
+              "formatted_value": 14
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Other related details",
+              "value": "[Need to Know](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1665149157313-Inflight%20Sample%20info.docx)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            },
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            }
+          ],
+          "urlSlug": "inflight-sampling",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "_id": "6437b9f8085e8606353c6637",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1681373671424/sample_logo.jpg",
+              "type": "image"
+            },
+            {
+              "_id": "624c3d891eae9d19bc404e40",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1649158743984/3_logo.jpg",
+              "type": "image"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Does not Exist",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 4,
+              "discountedRate": 3,
+              "minimumBilling": 300000
+            }
+          },
+          "description": "The advertising space does not exist at the moment. We are continuously updating our options to provide the best opportunities for your campaigns. Alternatively, you can explore other available options or any other airlines on our website.",
+          "unit": "Per Unit"
+        },
+        {
+          "_id": "628b126cf0daad2fc7b50feb",
+          "name": "E-Boarding Pass & E-Ticket",
+          "type": "Popular Media",
+          "_template": "628247e78404c765a5d9d0b5",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 10,
+              "formatted_value": 10
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 702
+                },
+                {
+                  "key": "Height",
+                  "value": 135
+                },
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Other related details",
+              "value": "[Demo-Click here to view](https://dl.themediaant.com/drive/62872e3178dac82fb50c5fa6)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            },
+            {
+              "key": "Proof Of Execution",
+              "value": "Details shared by Airline Authority"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            }
+          ],
+          "urlSlug": "eboarding-pass-and-eticket",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "E-Boarding Pass",
+                "E-Ticket",
+                "Combo"
+              ],
+              "_id": "628247e78404c765a5d9d0b7",
+              "type": "select",
+              "defaultValue": "E-Ticket",
+              "name": "Media Type",
+              "difference": []
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "628b126cf0daad2fc7b50fee",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1653023155605/1_logo.jpg",
+              "type": "image",
+              "name": "E-Ticket"
+            },
+            {
+              "_id": "628b126cf0daad2fc7b50fef",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1653023308475/2_logo.jpg",
+              "type": "image",
+              "name": "E-Boarding-Mobile View"
+            },
+            {
+              "_id": "628b126cf0daad2fc7b50ff0",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1653023308518/3_logo.jpg",
+              "type": "image",
+              "name": "E-Boarding-Website View"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Does not Exist",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 1.75,
+              "cardRate": 1.92,
+              "minimumBilling": 525000
+            }
+          },
+          "description": "The advertising space does not exist at the moment. We are continuously updating our options to provide the best opportunities for your campaigns. Alternatively, you can explore other available options or any other airlines on our website.",
+          "unit": "Per Passenger"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a4/1665050976473/-1x-1_logo.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45a4/55f09bbf8ead0ec50c8b45a4.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45a4/55f09bbf8ead0ec50c8b45a4.jpg",
+      "views": 8630,
+      "serviceTaxPercentage": 18,
+      "note": "",
+      "sections": [
+        {
+          "_id": "63524d9579bf9307b523c4c3",
+          "heading": "",
+          "contents": [
+            {
+              "_id": "63524d9579bf9307b523c4c5",
+              "type": "text",
+              "content": "<p>GoFirst Airlines is a low-cost airline that operates in approx. 35 domestic locations in India. <strong>Go First Advertising</strong> will deliver high impact and align the marketing needs of the brand to ensure sales. GoFirst Airlines offers economic flights and caters to a wide range of affluent audiences who spend a high dwell time.\u00a0</p><p>With <b>approx. 870K monthly passengers</b>, <b>GoFirst Airline Advertising</b> will engage the potential customers and targets a captive audience.</p>",
+              "heading": ""
+            },
+            {
+              "_id": "63524d9579bf9307b523c4c6",
+              "type": "text",
+              "content": "<p><strong>Go First Airlines Advertising</strong> is a marketing strategy is an overall business plan that aims to reach prospective consumers and turn them into customers. <strong>Airline Branding</strong> can promote companies using their brand logo or message on various advertising options.</p><p>Through interactive means, <strong>Go First Airlines Advertising</strong> targets a wide audience who travel on air and engages them using innovative methods. <strong>Place Your Airline Branding Now!</strong></p>",
+              "heading": "Advertise on Go First"
+            },
+            {
+              "_id": "63524d9579bf9307b523c4c7",
+              "type": "text",
+              "content": "<h2><strong>Go First Airlines Advertisement</strong></h2><p><strong>Go First Airlines Advertisement </strong>help companies in increasing customer loyalty and boosting sales by advertising to travellers across the demographic. By targeting travellers, <strong>Airline Advertisement</strong> focuses on boosting brand recall and helps promote new products and services.</p><p><strong>Go First Airlines Advertisement </strong>is a relatively new mode of advertising that is a part of large-scale marketing options.</p><h2><strong>Go First Airlines Ads</strong></h2><p><strong>Go First Airlines Ads</strong> enables companies to attract more customers in a competitive market. India is one of the fastest growing aviation markets with its domestic passenger traffic forecast to grow by more than 10% annually over the next 20 years. Through <strong>Airline Branding</strong>, companies will be able to increase their consumers\u2019 trust and brand loyalty.\u00a0</p><p><strong>Go First Airlines Ads</strong> use the right branding tactics to get better scope for customer engagement.\u00a0</p><h2><strong>Go First Airlines Advertising Rates</strong></h2><p><strong>Looking for Airline Advertising Rates</strong>? <strong>Go First Airlines Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Go First Airlines Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Go First Airlines Advertisement Rates</strong></h3><p>Each <strong>Go First Airlines Advertising </strong>media option will have various<strong> Go First Airlines Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><a href=\"https://www.themediaant.com/roas-calculator\"><strong>Get the best rates to place your Airline Advertising from The Media Ant</strong></a></p><p><strong>Go First Airlines</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Go First Airlines Advertising</strong> placement options are available at discounted <strong>Go First Airlines Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Go First Airlines Advertising Cost</strong></h3><p><strong>Go First Airlines Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Go First Airlines Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airline Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airline Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Go First Airlines Advertising</strong>\u201d page which will include all the media options and <strong>Go First Airlines Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Go First Airlines Advertising Agency</strong></h2><p><strong>Want to do Advertising in Go First Airlines? </strong>The Media Ant is <strong>one of India\u2019s leading airline advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airline advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airline advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airline </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your airline advertisement.</p><p><a href=\"https://www.themediaant.com/airport?categories=Airline\"><strong>Our best rates for advertising in airlines are available online on our website.\u00a0</strong></a></p><p>As part of the execution process in <strong>airline advertising</strong>, The Media Ant will provide advertisers with images of the airline advertisement.</p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airline in India </strong>through The Media Ant's <strong>airline advertising planning tools</strong>.\u00a0</p><p>You can contact us through , Phone, or Email to place your <strong>Airline Branding</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><h3><strong>Go First Airlines Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airline Advertising</strong>:</p><h4><strong>Can you advertise on a plane?</strong></h4><p><strong>Advertising in Airlines</strong> is possible in most airlines that allow it. <strong>Airline Advertising</strong> offers companies an advantage over their competitors by targeting a wide range of audiences from different demographics.\u00a0</p><p>Through <strong>advertising on Airlines</strong>, companies can captivate their audience and engage them in areas they are likely to spend more time in.\u00a0</p><h4><strong>What are some Airline Advertising options available?</strong></h4><p><strong>Airline Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airline Branding </strong>can engage audiences.\u00a0\u00a0Some media options available for <strong>Airline Advertising</strong> include in-flight sampling, overhead bin panels, cabin ads, and more.</p>",
+              "heading": ""
+            }
+          ],
+          "modified": true
+        }
+      ],
+      "toolName": "airport",
+      "relatedLinks": [
+        {
+          "heading": "Magazine Options",
+          "urls": [
+            {
+              "name": "Go Getter - Go Air Inflight Magazine",
+              "hyperlink": "/magazine/go-getter-go-air-inflight-magazine-advertising"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        "Airline"
+      ],
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 66,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 34,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": ">20",
+                  "value": 10
+                },
+                {
+                  "name": "21-35",
+                  "value": 25
+                },
+                {
+                  "name": "36-45",
+                  "value": 40
+                },
+                {
+                  "name": "46-59",
+                  "value": 20
+                },
+                {
+                  "name": "60+",
+                  "value": 5
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Business",
+              "value": 65,
+              "hyperLink": ""
+            },
+            {
+              "name": "Leisure",
+              "value": 35,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger in %",
+          "subTitle": "Travel purpose"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "<5 lacs",
+                  "value": 5
+                },
+                {
+                  "name": "5-12 lacs",
+                  "value": 45
+                },
+                {
+                  "name": "13-20 lacs",
+                  "value": 28
+                },
+                {
+                  "name": "21-28 lacs",
+                  "value": 16
+                },
+                {
+                  "name": ">28 lacs",
+                  "value": 6
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "NCCS - Income"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "SME",
+                  "value": 29
+                },
+                {
+                  "name": "Corporate",
+                  "value": 25
+                },
+                {
+                  "name": "PSU",
+                  "value": 11
+                },
+                {
+                  "name": "Govt",
+                  "value": 7
+                },
+                {
+                  "name": "Others",
+                  "value": 28
+                }
+              ]
+            }
+          ],
+          "title": "Passenger",
+          "subTitle": "Other Profiling"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/go-first-airlines-advertising/media-kit-Go%20Air%20Media%20Kit.pptx",
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "content": "<p>Recognised as the best low-cost airline in India for five consecutive years, Go First attracts a diverse crowd of travellers\u00a0from various backgrounds, professions, and interests. By putting passengers first as its tagline suggests, GoFirst is a great way for brands to target frequent travellers. Go First Airlines Ads provide high visibility for your brand, leading to increased brand awareness and customer engagement.</p>",
+      "relatedMedias": [
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a3",
+          "name": "IndiGo Airlines",
+          "urlSlug": "indigo-airlines-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a3/1565806230600/a449046fdfa4256443afaa79c3167c8d.jpg",
+          "toolName": "airport"
+        },
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a9",
+          "name": "SpiceJet Airlines",
+          "urlSlug": "spicejet-airlines-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a9/1659614464059/logo_logo.png",
+          "toolName": "airport"
+        },
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a8",
+          "name": "Air India Express",
+          "urlSlug": "air-india-express-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a8/1743507066166/Air%20India%20Express%20Logo_logo.jpg",
+          "toolName": "airport"
+        }
+      ],
+      "title": "Advertising in Go First Airlines",
+      "description": "<p>Go First Airlines advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to  monthly travelers. Using Go First Airlines digital and print platforms you can engage and interact with passengers, from trip planning to touch down and beyond.</p><p>Travelling inspires people and removes them from the distractions of their everyday routine. This is the perfect moment for brands to reach and engage with a real audience when they have the time, focus and mind-set to respond.  passengers tend to spend money and make decisions in their local community.  A high level of this highly desirable captive audience are the business decision makers because corporate executives often fly out regardless of the ticket cost \u2013 it is a matter of convenience because time is money!</p><h3>Benefits For Advertisers And Partners</h3><p></p><ul><li>The opportunity to communicate directly with this captive audience: make them taste your product, highlight your special offer and generate direct response.</li><li>Use a premium environment for your campaign: the airline, with no distractions from home life/work. </li><li>Highest brand recall and most effective impact of your advertising campaign without significant stray.</li></ul><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Go First Airlines Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Go First Airlines  Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best Go First Airlines Advertising Agency here."
+    }
+  },
+  "__N_SSP": true
+}

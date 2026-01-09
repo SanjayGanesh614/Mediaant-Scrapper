@@ -1,0 +1,1203 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45b5",
+      "artWorkFormats": [],
+      "categories": [
+        "Airport"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "North India",
+          "state": "Punjab",
+          "city": "Amritsar"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Airport - Amritsar",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "190000",
+        "Airport",
+        "India",
+        "North India",
+        "Punjab",
+        "Amritsar",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Arrival Area",
+        "Departure Area",
+        "Luggage Trolley",
+        "Newspaper Stickers - Economic Times",
+        "PB",
+        "IN",
+        "210316",
+        "71039500",
+        "26",
+        "102803000",
+        "39276000",
+        "20",
+        "1",
+        "9",
+        "Signage",
+        "Static Panel"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Amritsar Airport",
+      "urlSlug": "amritsar-airport-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 214732,
+          "formatted_value": "214.7K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Domestic Travellers",
+          "value": 132451,
+          "formatted_value": "132.5K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "International Travellers",
+          "value": 82281,
+          "formatted_value": "82.3K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Number of Terminals",
+          "value": 1,
+          "formatted_value": 1
+        },
+        {
+          "showName": "Airport Type",
+          "value": "International"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airport"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5b03eda1d3136d2593c63b31",
+          "name": "Arrival Area",
+          "type": "Popular Media",
+          "_template": "5bea8cbc3e70e779cd04f79d",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "arrival-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "International Arrivals Above Duty Free",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "International Arrivals Above Duty Free",
+                "Arrivals Common Exit",
+                "Domestic Baggage Belt",
+                "International Baggage Belt 1",
+                "International Baggage Belt 2"
+              ],
+              "difference": [],
+              "_id": "5ea967200a116a1777fa081f",
+              "show": true
+            },
+            {
+              "defaultValue": "Back Lit Panel",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Back Lit Panel",
+                "Non Lit Boards",
+                "Back Lit Scroller"
+              ],
+              "difference": [],
+              "_id": "5ea967200a116a1777fa0820",
+              "show": true
+            },
+            {
+              "defaultValue": "30 W x 6 H Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "30 W x 6 H Ft",
+                "60 W x 6 H Ft",
+                "16 W x 7 H Ft",
+                "12 W x 4 H Ft"
+              ],
+              "difference": [],
+              "_id": "5ea967200a116a1777fa0821",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "International Arrivals - Back  Lit Signage",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1588154162767/int_logo.jpg",
+              "type": "image",
+              "_id": "5ea967200a116a1777fa0822"
+            },
+            {
+              "name": "Arrivals - Non Lit Board",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565858318729/d1797d5830a0e39caaad3bf216e42d9e.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85aeff"
+            },
+            {
+              "name": "International Arrivals - Back Lit Signage",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565858318729/51797b8d13ea944e1d6d3c4c17e8afc4.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85af02"
+            },
+            {
+              "name": "Domestic Arrivals - Conveyor Belt",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1588155602333/Amr%201_logo.jpg",
+              "type": "image",
+              "_id": "5ea967200a116a1777fa0825"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1588155952237/Amr%202_logo.jpg",
+              "type": "image",
+              "_id": "5ea967200a116a1777fa0826"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1588155959896/5_logo.jpg",
+              "type": "image",
+              "_id": "5ea967200a116a1777fa0827"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions are mentioned in advanced pricing"
+              ],
+              "_id": "5ea967200a116a1777fa081b"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR format",
+              "_id": "5ea967200a116a1777fa081c"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5ea967200a116a1777fa081d"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "3 Working Days",
+              "_id": "5ea967200a116a1777fa081e"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 370000,
+              "discountedRate": 330000,
+              "minimumBilling": 330000
+            }
+          },
+          "lastUpdated": "2020-04-29T11:37:56.390Z",
+          "description": "Advertisement  will be displayed Digital Panel and Digital Wall which are placed at conveyor belts and canopy area at the airport.",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5b03eda1d3136d2593c63b21",
+          "name": "Departure Area",
+          "type": "Popular Media",
+          "_template": "5b7a9a80160df0175524db74",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "departure-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Domestic And International Check In Counter",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Domestic And International Check In Counter",
+                "Domestic And International SHA"
+              ],
+              "difference": [],
+              "_id": "5ea967200a116a1777fa0832",
+              "show": true
+            },
+            {
+              "defaultValue": "Back Lit Panel",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Back Lit Panel"
+              ],
+              "difference": [],
+              "_id": "5ea967200a116a1777fa0833",
+              "show": true
+            },
+            {
+              "defaultValue": "8 W x 4 H Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "8 W x 4 H Ft",
+                "12 W x 4 H Ft"
+              ],
+              "difference": [],
+              "_id": "5ea967200a116a1777fa0834",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Domestic & International Check-Ins 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1588159967748/Picture1_logo.jpg",
+              "type": "image",
+              "_id": "5ea967200a116a1777fa0835"
+            },
+            {
+              "name": "Domestic & International Check-Ins 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1588160053959/Picture2_logo.jpg",
+              "type": "image",
+              "_id": "5ea967200a116a1777fa0836"
+            },
+            {
+              "name": "Domestic & International Security Hold Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1588160077466/Amr%204_logo.jpg",
+              "type": "image",
+              "_id": "5ea967200a116a1777fa0837"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions are mentioned in advanced pricing"
+              ],
+              "_id": "5ea967200a116a1777fa082e"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR format",
+              "_id": "5ea967200a116a1777fa082f"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5ea967200a116a1777fa0830"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "03 Working Days",
+              "_id": "5ea967200a116a1777fa0831"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 300000,
+              "discountedRate": 250000,
+              "minimumBilling": 250000
+            }
+          },
+          "lastUpdated": "2020-04-29T11:36:44.853Z",
+          "description": "Ad can be displayed on the Back Lit Panels at departure area",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5ea9767c5e8a261785590b7c",
+          "name": "Luggage Trolley",
+          "type": "Other Media",
+          "_template": "5ce540afdc63a71f3b0a60b3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "luggage-trolley",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "With Printing",
+              "name": "Printing",
+              "type": "select",
+              "values": [
+                "With Printing"
+              ],
+              "difference": [],
+              "_id": "5cda933a8f28561c4a0133f4"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352658533/8_logo.jpg",
+              "type": "image",
+              "_id": "61f3929010c87e29f90c69bf"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352658503/9_logo.jpg",
+              "type": "image",
+              "_id": "61f3929010c87e29f90c69c0"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352658537/3_logo.jpg",
+              "type": "image",
+              "_id": "61f3929010c87e29f90c69c1"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352658516/5_logo.jpg",
+              "type": "image",
+              "_id": "61f3929010c87e29f90c69c2"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352658533/7_logo.jpg",
+              "type": "image",
+              "_id": "61f3929010c87e29f90c69c3"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352658534/4_logo.jpg",
+              "type": "image",
+              "_id": "61f3929010c87e29f90c69c4"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352658512/6_logo.jpg",
+              "type": "image",
+              "_id": "61f3929010c87e29f90c69c5"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199405/6b5550a09794a735d8014b8a2a4e9b51.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ae93"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199405/d7663d6c2967f7430fcaaea64741e4dd.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ae94"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199405/f69272c9982b5380e152ed271c779135.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ae95"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199405/a060c06a87929de6fa703d624c4959f3.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ae96"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856199405/577bb37b87737bdee8390642d0ce79d5.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ae97"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352658588/1_logo.jpg",
+              "type": "image",
+              "_id": "61f3929010c87e29f90c69bd"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643352658499/2_logo.jpg",
+              "type": "image",
+              "_id": "61f3929010c87e29f90c69be"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "[\"On Request\"]"
+              ],
+              "_id": "61fcbb7510c87e29f90d199b"
+            },
+            {
+              "key": "Creative Lead Time In Days",
+              "type": "string",
+              "value": "2",
+              "_id": "61fcbb7510c87e29f90d199c"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)",
+              "_id": "61fcbb7510c87e29f90d199d"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61fcbb7510c87e29f90d199e"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Twice",
+              "_id": "61fcbb7510c87e29f90d199f"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "CDR/AI/PDF",
+              "_id": "61fcbb7510c87e29f90d19a0"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit?usp=sharing)",
+              "_id": "61fcbb7510c87e29f90d19a1"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "All Inclusive",
+              "_id": "61fcbb7510c87e29f90d19a2"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 1722,
+              "discountedRate": 1450,
+              "minimumBilling": 435000
+            }
+          },
+          "lastUpdated": "2019-05-23T07:27:51.216Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Ad will be displayed on the trolley.",
+          "unit": "Per Trolley Per Month"
+        },
+        {
+          "_id": "5ea9767c5e8a261785590ba3",
+          "name": "Newspaper Stickers - Times Of India",
+          "type": "Other Media",
+          "_template": "5cdbc22a8f28561c4a01bf43",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "newspaper-stickers-times-of-india",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Monday",
+              "name": "Day",
+              "type": "select",
+              "values": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+              ],
+              "difference": [],
+              "_id": "5cdbdd3a27a88c0640633207"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295424252/9747b621f4478ad7b9b8928b40a8c092.jpg",
+              "type": "image",
+              "_id": "5cdbdd3a27a88c0640633209"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "A4 and A5 Size"
+              ],
+              "_id": "5e2ab6ec245758337859e6c1"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5e2ab6ec245758337859e6c0"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Self Adhesive Advertisement Stickers",
+              "_id": "5e2ab6ec245758337859e6bf"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "Will be INR 1.70 Per Sticker to INR 4 Per Sticker based on Sticker Quantity",
+              "_id": "5e2ab6ec245758337859e6be"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5e2ab6ec245758337859e6bd"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 10,
+              "discountedRate": 7,
+              "minimumBilling": 32900
+            }
+          },
+          "lastUpdated": "2019-05-15T08:37:38.242Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Advertisement sticker will be pasted on the newspaper.",
+          "unit": "Per Unit Per Day"
+        },
+        {
+          "_id": "5ea9767c5e8a261785590bae",
+          "name": "Newspaper Stickers - Economic Times",
+          "type": "Other Media",
+          "_template": "5cdbcf008f28561c4a01c1a1",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "newspaper-stickers-economic-times",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Monday",
+              "name": "Day",
+              "type": "select",
+              "values": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+              ],
+              "difference": [],
+              "_id": "5cdbdd3a27a88c06406331ff"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566295424252/538ea1ab5654b8308bc7aa4d8a0b005c.jpg",
+              "type": "image",
+              "_id": "5cdbdd3a27a88c0640633203"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "A4 and A5 Size"
+              ],
+              "_id": "5e2ab6ec245758337859e6b6"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5e2ab6ec245758337859e6b5"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Self Adhesive Advertisement Stickers",
+              "_id": "5e2ab6ec245758337859e6b4"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "Will be INR 1.70 Per Sticker to INR 4 Per Sticker based on Sticker Quantity",
+              "_id": "5e2ab6ec245758337859e6b3"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5e2ab6ec245758337859e6b2"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 5,
+              "discountedRate": 3,
+              "minimumBilling": 7500
+            }
+          },
+          "lastUpdated": "2019-05-15T09:34:44.583Z",
+          "description": "Advertisement sticker will be pasted on the newspaper.",
+          "unit": "Per Unit Per Day"
+        },
+        {
+          "_id": "626fa89e18fad21de8a267dc",
+          "name": "Static Panel",
+          "type": "Popular Media",
+          "_template": "62316e98b6636e50cdd54760",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "CDR/AI/PDF"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "\u20b9 30 Per Sq. Ft"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)"
+            }
+          ],
+          "urlSlug": "static-panel",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Domestic",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Domestic",
+                "International"
+              ],
+              "difference": [],
+              "_id": "626fa89e18fad21de8a267de"
+            },
+            {
+              "defaultValue": "Arrival Exit Area",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Arrival Exit Area",
+                "Arrival Baggage Belt Area",
+                "Arrival Hall Area",
+                "Departure Check In Hall",
+                "Departure Entry Area"
+              ],
+              "difference": [],
+              "_id": "626fa89e18fad21de8a267df"
+            },
+            {
+              "defaultValue": "Arrival Exit",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Arrival Exit",
+                "Arrival",
+                "Baggage Belt 2 (Front Side)",
+                "Baggage Belt 2 (Back Side)",
+                "Departure Atrium",
+                "Check In Counter",
+                "Domestic Exit Wall 1",
+                "Domestic Exit Wall 2",
+                "Baggage Belt (Front Side)",
+                "Baggage Belt (Back Side)"
+              ],
+              "difference": [],
+              "_id": "626fa89e18fad21de8a267e0"
+            },
+            {
+              "defaultValue": "16 W x 7 H Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "16 W x 7 H Ft",
+                "14 W x 5 H Ft",
+                "15 W x 4 H Ft",
+                "20 W x 8 H Ft",
+                "10 W x 5 H Ft",
+                "3 W x 6 H Ft",
+                "40 W x 10 H Ft",
+                "13 W x 5 H Ft"
+              ],
+              "difference": [],
+              "_id": "626fa89e18fad21de8a267e1"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Domestic-Arrival Exit Area, Arrival Exit 16 W x 7 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651475850065/1_logo.jpg",
+              "type": "image",
+              "_id": "626fa89e18fad21de8a267e2"
+            },
+            {
+              "name": "Domestic-Arrival Exit Area, Arrival -14 W x 5 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651475925958/2_logo.jpg",
+              "type": "image",
+              "_id": "626fa89e18fad21de8a267e3"
+            },
+            {
+              "name": "Domestic-Baggage Belt Area, Baggage Belt 2 (Front)  -15 W x 4 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651475994945/3_logo.jpg",
+              "type": "image",
+              "_id": "626fa89e18fad21de8a267e4"
+            },
+            {
+              "name": "Domestic-Baggage Belt Area, Baggage Belt 2 (Back)  -15 W x 4 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651476099665/4_logo.jpg",
+              "type": "image",
+              "_id": "626fa89e18fad21de8a267e5"
+            },
+            {
+              "name": "Domestic- Departure Entry Area, Departure Atrium- 20 W x 8 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651476116409/5_logo.jpg",
+              "type": "image",
+              "_id": "626fa89e18fad21de8a267e6"
+            },
+            {
+              "name": "Domestic-Departure Check In Hall, Check in counter, 10 W x 5 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651476409329/6_logo.jpg",
+              "type": "image",
+              "_id": "626fa89e18fad21de8a267e7"
+            },
+            {
+              "name": "Domestic- Arrival Hall Area- Arrival-3 W x 6 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651831414892/1_logo.jpg",
+              "type": "image",
+              "_id": "62750288905f7866fe6c9869"
+            },
+            {
+              "name": "Domestic- Arrival Exit Area-Domestic Exit Wall 1-40 W x 10 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651832462728/2_logo.jpg",
+              "type": "image",
+              "_id": "62750288905f7866fe6c986a"
+            },
+            {
+              "name": "Domestic- Arrival Exit Area-Domestic Exit Wall 2- 13 W x 5 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651832546642/3_logo.jpg",
+              "type": "image",
+              "_id": "62750288905f7866fe6c986b"
+            },
+            {
+              "name": "Domestic- Arrival Baggage Belt Area-Baggage Belt (Front Side)- 15 W x 4 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651833661508/4_logo.jpg",
+              "type": "image",
+              "_id": "62750288905f7866fe6c986c"
+            },
+            {
+              "name": "Domestic- Arrival Baggage Belt Area- Baggage Belt (Back Side)- 15 W x 4 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651833917099/5_logo.jpg",
+              "type": "image",
+              "_id": "62750288905f7866fe6c986d"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 144375,
+              "discountedRate": 131250,
+              "minimumBilling": 131250
+            }
+          },
+          "description": "Ad will be displayed on the Panel with different dimensions placed at the different locations of the airport",
+          "unit": "Per Month"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45b5/1565806430116/11fe8929054f7f996baeef9e35696c9c.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45b5/55f09bbf8ead0ec50c8b45b5.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45b5/55f09bbf8ead0ec50c8b45b5.jpg",
+      "views": 8801,
+      "serviceTaxPercentage": 18,
+      "note": "The above prices are exclusive of Printing and Mounting charges, if applicable",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>Total Annual Passengers Traffic in the Year 2018 - 2019-2.28 million. (Source: AAI)<br/><br/><br/>Traveler profile:<br/><br/>Male: 71%<br/><br/>Female: 29%<br/></p>",
+              "_id": "607e5726d92652400e4890a2",
+              "heading": ""
+            }
+          ],
+          "heading": "Reach",
+          "modified": true,
+          "_id": "607e5726d92652400e4890a1"
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>Not Available<br/></p>",
+              "_id": "607e5726d92652400e4890a4",
+              "heading": ""
+            }
+          ],
+          "heading": "Other Media Facts",
+          "modified": true,
+          "_id": "607e5726d92652400e4890a3"
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>Not Available</p>",
+              "_id": "607e5726d92652400e4890a6",
+              "heading": ""
+            }
+          ],
+          "heading": "Performance Data",
+          "modified": true,
+          "_id": "607e5726d92652400e4890a5"
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>Top Airport Advertisements in Kolkata Airport for 2020:<br/></p><ul><li>\u200bHotstar</li><li>Skybags</li><li>Nissan</li><li>Amazon</li><li>Flipkart</li></ul>",
+              "_id": "607e5726d92652400e4890a8",
+              "heading": ""
+            }
+          ],
+          "heading": "Past Advertisers",
+          "modified": true,
+          "_id": "607e5726d92652400e4890a7"
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>Not Available</p>",
+              "_id": "607e5726d92652400e4890aa",
+              "heading": ""
+            }
+          ],
+          "heading": "View Media Live",
+          "modified": true,
+          "_id": "607e5726d92652400e4890a9"
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>The accepted format is PDF/AI/CDR<br/></p>",
+              "_id": "607e5726d92652400e4890ac",
+              "heading": ""
+            }
+          ],
+          "heading": "Artwork Related",
+          "modified": true,
+          "_id": "607e5726d92652400e4890ab"
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<div class=\"MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12\" style=\"font-size: medium;\"><div class=\"mar-top-20 line-height-25\"><p style=\"font-size: 14px;\"><b><i><u>Steps in Execution</u></i></b></p><ol style=\"font-size: 14px;\"><li>Add the media to the bag by clicking &#34;Add to Plan&#34;</li><li>In the bag, use the filters to customize your requirement and click &#34;Save to the Dashboard&#34;</li><li>In the Dashboard select dates and click &#34;Submit for Approval&#34;</li><li>Once approved upload the artwork and make the payment</li></ol><p style=\"font-size: 14px;\"><b>*Offline help is available once the campaign is approved</b></p></div></div><div class=\"MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12\" style=\"font-size: medium;\"><div class=\"mar-top-20 line-height-25\"><p style=\"font-size: 14px;\"><b><i><u>Proof of Execution</u></i></b></p><p style=\"font-size: 14px;\">Images are provided at the start of the campaign as proof of execution.</p><p style=\"font-size: 14px;\">End date images are shared for a fee</p></div></div>",
+              "_id": "607e5726d92652400e4890ae",
+              "heading": ""
+            }
+          ],
+          "heading": "Execution Details",
+          "modified": true,
+          "_id": "607e5726d92652400e4890ad"
+        },
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p><b><u><i>The rate for advertising in Amritsar Airport</i></u></b><br/></p><p>The rate for advertising in Amritsar Airport is available in the Media Option and Pricing tab of this page. Pricing for different advertising options at Amritsar airport can be found there. Do note that the ad cost at Amritsar airport is updated periodically and one should check for the latest price before planning the campaign.<br/></p><p><b><u><i>How to select the right agency for advertising in Amritsar Airport</i></u></b><br/></p><p>We are a one-stop airport ad agency for all advertising requirements at Amritsar Airport. There are multiple agencies with rights to one or more media at the Amritsar Airport. The Media Ant is a specialist agency in Airport Advertising and works across multiple vendors to ensure a one-stop solution for all your advertising requirements at the Amritsar airport.<br/>The Media Ant provides a data research-backed plan and ensures that you get the best rates for advertising at the Amritsar airport. In case you need any help with planning, please contact Help@TheMediaAnt.com.<br/></p><p><b><u><i>Why should You Advertise In Amritsar Airport?</i></u></b><br/></p><p>Following are a few reasons why Amritsar Airport advertising would work the best for your brand:<br/><br/>1. Advertise to a captive audience: An average air traveler spends about 3 hours following a fixed path for checking in, security check, and boarding. The majority of this time is spent waiting in a queue. The only engagement for passengers during this time is to watch advertisements<br/>2. Advertise to a young, urban audience with high purchasing power: About 95% of air travelers in India belong to NCCS A and 70% of the passengers are millennials with high purchasing power. Hence, targeting air travelers in Amritsar Airport can increase your chances of conversion.<br/></p><p><b><u><i>How Does Airport Advertising Works?</i></u></b><br/></p><p>While planning to advertise in the Airport, one should consider the following 2 important factors :<br/><br/><b>i)Strategic Area: </b>Whether one should advertise in departure or arrival area should be based on the dwell time of passengers in each location. Normally passengers spend more time in the departure area than arrival, so advertising in the departure area is most preferred by brands.<br/><b>ii) Duration: </b>Although most brands prefer to book any media for a minimum duration of 1 month but based on budget 1-week campaign can also be booked. In such cases rate is being calculated on a pro-rata basis.<br/></p><p><b><u><i>Who Should Advertise?</i></u></b></p><p><b><u><!--StartFragment--></u></b></p><p style=\"font-size: 14px;\">Brands with the following applicable factors should advertise<br/></p><table xmlns=\"http://www.w3.org/1999/xhtml\" cellspacing=\"0\" cellpadding=\"0\" dir=\"ltr\" border=\"1\" style=\"text-align: center;font-size: 10pt;width: 0px;\"><colgroup><col width=\"100\"/><col width=\"242\"/><col width=\"119\"/></colgroup><tbody><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\"><b>No.</b></td><td style=\"text-align: center;vertical-align: bottom;\"><b>Factors</b></td><td style=\"text-align: center;vertical-align: bottom;\"><b>Applicability</b></td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">1</td><td style=\"text-align: center;vertical-align: bottom;\">Long term brand building</td><td style=\"text-align: center;vertical-align: bottom;\">Yes</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">2</td><td style=\"text-align: center;vertical-align: bottom;\">Premium Audience</td><td style=\"text-align: center;vertical-align: bottom;\">Yes</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">3</td><td style=\"text-align: center;vertical-align: bottom;\">Frequent Flyers</td><td style=\"text-align: center;vertical-align: bottom;\">Yes</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">4</td><td style=\"text-align: center;vertical-align: bottom;\">Key Business Decision Makers</td><td style=\"text-align: center;vertical-align: bottom;\">Yes</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">5</td><td style=\"text-align: center;vertical-align: bottom;\">Travel Related Brands</td><td style=\"text-align: center;vertical-align: bottom;\">Yes</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">6</td><td style=\"text-align: center;vertical-align: bottom;\">Luxury Product Launch</td><td style=\"text-align: center;vertical-align: bottom;\">Yes</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">7</td><td style=\"text-align: center;vertical-align: bottom;\">National Reach</td><td style=\"text-align: center;vertical-align: bottom;\">No</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">8</td><td style=\"text-align: center;vertical-align: bottom;\">City Reach</td><td style=\"text-align: center;vertical-align: bottom;\">No</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">9</td><td style=\"text-align: center;vertical-align: bottom;\">Hyperlocal Reach</td><td style=\"text-align: center;vertical-align: bottom;\">No</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">10</td><td style=\"text-align: center;vertical-align: bottom;\">Short Term Performance</td><td style=\"text-align: center;vertical-align: bottom;\">No</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">11</td><td style=\"text-align: center;vertical-align: bottom;\">Low budget</td><td style=\"text-align: center;vertical-align: bottom;\">No</td></tr><tr style=\"height: 21px;\"><td style=\"text-align: center;vertical-align: bottom;\">12</td><td style=\"text-align: center;vertical-align: bottom;\">Frequency</td><td style=\"text-align: center;vertical-align: bottom;\">No</td></tr></tbody></table><!--EndFragment--><p><br/></p><p><b><i><u>Execution Process Flow</u></i></b></p><p><b>Step 1:Planning and Availability Check:\u00a0</b>Select the location, media option, number of units, duration and send the details to help@themediaant.com with the start date. We will check and confirm availability within 6 working hours.</p><p><b>Step 2: Artwork and Payment:\u00a0</b>Once availability is confirmed then we will share Proforma Invoice with final payable details. The brand needs to submit the artwork and also need to make the payment in advance.</p><p><b>Step 3: Execution:\u00a0</b>We will share a jpeg of the artwork for approval and based on approval we will proceed with printing and mounting. Once mounting is done then start and end dated images will be shared with a newspaper.</p><p><b><u><i>Top Amritsar Airport Advertising Options</i></u></b><br/></p><p>Following are popular Amritsar airport advertising options:</p><ul style=\"font-size: 14px;\"><li><b><u>Departure Area Advertising</u></b>: Ad will be displayed on the Media options such as Standee, Back Lit Scroller or Signage placed at the Departure Area.</li><li><b><u>Arrival Area Advertising</u></b>: Ad will be displayed on the Media options such as Standee, Back Lit Scroller or Signage placed at the Arrival Area.</li><li><b><u>Newspaper sticker Advertising:</u></b>\u00a0In the airport, there are newspaper stands that carry newspapers for free for the passengers to read. Advertisers can place their ads as stickers on the newspaper.</li><li><b><u>Luggage Trolley Advertising:</u></b>\u00a0Ads would be pasted on the luggage trolley.</li></ul>",
+              "_id": "607e5726d92652400e4890b0",
+              "heading": ""
+            }
+          ],
+          "heading": "Other Information",
+          "modified": true,
+          "_id": "607e5726d92652400e4890af"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/airport-amritsar-advertising/media-kit-Amritsar+Airport+Media+Kit+PDF.pdf",
+      "toolName": "airport",
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Amritsar",
+              "short_name": "Amritsar",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Amritsar",
+              "short_name": "Amritsar",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Punjab",
+              "short_name": "PB",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "Amritsar, Punjab, India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 31.6897959,
+                "lng": 74.965961
+              },
+              "southwest": {
+                "lat": 31.5772924,
+                "lng": 74.7742796
+              }
+            },
+            "location": {
+              "lat": 31.6339793,
+              "lng": 74.8722642
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 31.6897959,
+                "lng": 74.965961
+              },
+              "southwest": {
+                "lat": 31.5772924,
+                "lng": 74.7742796
+              }
+            }
+          },
+          "place_id": "ChIJVXOeVqpkGTkRfe-E7ltgou4",
+          "types": [
+            "locality",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in_pb_amritsar",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              74.8722642,
+              31.6339793
+            ]
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "Amritsar",
+      "locality": "",
+      "city": "Amritsar",
+      "content": "<p>Amritsar Airport, officially known as Sri Guru Ram Dass Jee International Airport is one of the busiest airports in the northern region of  India with two separate terminals catering to both domestic and international passengers.  Advertising in areas like Retails & FNB, Baggage claim, Security Check-in, Boarding Gates, etc are most popular as dwell time of passengers in these locations is very high.<br/></p>",
+      "relatedMedias": [],
+      "title": "Advertising in Amritsar Airport",
+      "description": "<p>When it comes to getting people to see your product, service or promotion, there\u2019s no better place to advertise than  Airport. With thousands of flights, thousands of employees passing through  Airport terminals, your message is sure to make an impression. With airline travel remaining remarkably consistent throughout the year, passengers are a captive audience as they have to pass through significant holding areas of the airport such as ticketing, security and baggage claim. \u00a0With all passengers following common paths through the terminal, this allows you to target your preferred audience.</p>                            <p> Airport is a haven of style and taste. A place to relax. This is a chance to reach an exclusive audience of premium travellers in a relaxed and receptive mood. Regardless of trip purpose, over 80% of all passengers spend up to 30 minutes in each: ticketing, security and baggage claim. About 90% of all travelers arrive to the airport 1+ hours prior to departure.</p>                            <p>Airport advertising in  delivers your message to business and leisure travelers. Whether you\u2019re trying to raise awareness about your brand, product or service, or encourage point-of-sale, Airport ads are the way to go. Choose from a variety of traditional and experiential displays and locations that are best suited for your campaign.</p>                            <p>There is also a wide variety of innovative advertising opportunities aimed at helping you deliver your marketing objectives. We work with you to design a range of fully integrated campaigns, from the subtlest brochures to interactive digital posters and bespoke experiential opportunities.</p><p></p><h3>Advantages of Amritsar Airport Advertising:</h3><ol>            <li>Targeted reach to corporate professionals, decision makers and household bread winners</li><li>Direct Access to SEC A-B consumers </li><li>Target age group of 25 - 55 years</li><li>High dwell time and uncluttered environment ( According to AC Neilsen Survey, atleast 73% passengers view Airport advertisements ) </li><li>Scope for innovating marketing activities</li></ol><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Amritsar Airport  Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Amritsar Airport Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best  Advertising Agency in ."
+    }
+  },
+  "__N_SSP": true
+}

@@ -1,0 +1,980 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "58abc5d0c1bdeb016b218619",
+      "artWorkFormats": [],
+      "categories": [
+        "Social Media",
+        "Performance Marketing",
+        "Top 5 Video Platforms",
+        "Entertainment"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "YouTube",
+        "Communication",
+        "Google",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "English",
+        "YouTube Package",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "package",
+        "campaign",
+        "videos",
+        "On Request",
+        "Impressions/Month",
+        "www.youtube.com",
+        "You Tube Package",
+        "YouTube - Display Ads",
+        "YouTube - Overlay Ad",
+        "YouTube - Display Ad",
+        "YouTube - Skippable Video Ad",
+        "YouTube - Non-Skippable Video Ad",
+        "YouTube - Bumper Ad",
+        "YouTube - Sponsored Card",
+        "YouTube - Masthead Ad",
+        "Social Media Marketing",
+        "Website",
+        "Search Engine",
+        "YouTube - Video Ad",
+        "Overlay Banner",
+        "Banner",
+        "Video",
+        "Sponsored",
+        "Masthead Video",
+        "Packages",
+        "Skippable Video Ad",
+        "Non Skippable Video Ad",
+        "Self-serve",
+        "Yes",
+        "Social",
+        "Social Media",
+        "YouTube, Website",
+        "India",
+        "Pincode",
+        "Age",
+        "Gender",
+        "Custom Audience",
+        "Device",
+        "Retargeting",
+        "Interest Based Targeting",
+        "Language",
+        "Hyperlocal",
+        "Income",
+        "265mn+",
+        "Monthly active users",
+        "Avg CTR",
+        "0.5%",
+        "Performance Marketing",
+        "IN",
+        "Masthead",
+        "Discovery",
+        "Fixed",
+        "CPCV",
+        "CPC",
+        "Connected TV",
+        "CPM",
+        "Catalogue Sale",
+        "Self",
+        "Audience",
+        "You Tube",
+        "Catalog Sale"
+      ],
+      "tables": [],
+      "urlSlug": "youtube-advertising",
+      "name": "YouTube",
+      "isActive": 1,
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 491000000,
+          "formatted_value": "491M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: https://datareportal.com/reports/digital-2025-india"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "CPCV"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Self"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Social Media",
+            "Performance Marketing",
+            "Top 5 Video Platforms",
+            "Entertainment"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58abc5d0c1bdeb016b218619/1720163671135/youtube%204_logo.jpg",
+      "mediaOptions": [
+        {
+          "_id": "5982f1f1420c3c1917b5e2df",
+          "name": "Masthead Banner",
+          "type": "Premium Media",
+          "_template": "5a7046525f23a7106983d09e",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".jpg"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "Note: In-depth artwork details may be missing but can be provided upon request and after campaign approval."
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#\u00a0Summary report\u00a0and Platform (DV360, Media Smart) Reports - which has the daily impressions, clicks, CTR, and all the campaign-related metrics. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots will not be provided. [Click here]( https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1742885623688-1692187462735-Selfserve%20Sample.xlsx) to view the sample summary report",
+              "required": true
+            }
+          ],
+          "urlSlug": "masthead-banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Not Required",
+              "name": "Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo"
+              ],
+              "difference": [],
+              "_id": "600825c0b541d1565462f90e",
+              "showName": ""
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1566296545214/1e66b5bc9b1f2eda624277d617e0af85.jpg",
+              "type": "image",
+              "_id": "5ba0904ff0af5d36dc6f0f3d"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1627551459282/masth%20head_logo.png",
+              "type": "image",
+              "_id": "610276ff8a0786185c9aa556"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1627551476198/Youtubeads9_logo.png",
+              "type": "image",
+              "_id": "610276ff8a0786185c9aa557"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": ".MOV and .JPG",
+              "_id": "5ea82104992f180c6f01d58f"
+            },
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Video",
+              "_id": "5ea82104992f180c6f01d590"
+            },
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Video > 20 Sec"
+              ],
+              "_id": "5f96b75ceb55a40ab255d97f"
+            },
+            {
+              "key": "Click Through Rate",
+              "type": "string",
+              "value": "1%",
+              "_id": "5f96b75ceb55a40ab255d980"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<p dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Masthead-Banner Advertising</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Masthead-banner advertising is one of the most eye-catching and high-impact ad formats available. These banners typically appear at the top of a webpage, instantly grabbing the user\u2019s attention when they visit a site. They\u2019re large, visually striking, and perfect for creating immediate brand awareness. Whether you\u2019re launching a new product, promoting a special offer, or simply aiming to boost your brand\u2019s visibility, a masthead-banner ad can help you reach your target audience in a bold and impactful way. With this prime real estate on the page, your ad is hard to miss and ensures that your message stands out.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Masthead-Banner Ads Cost</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">When it comes to masthead-banner ads, the cost can vary quite a bit based on the platform, how long you want the campaign to run, and the specific audience you're aiming to target. On average, you might be looking at anywhere between \u20b91 lakh to \u20b910 lakhs for a 24-hour campaign. For smaller websites or niche platforms, you might find the rates starting around \u20b91 lakh, but if you're advertising on popular, high-traffic sites, especially those catering to a larger, more diverse audience, the price can easily go up to \u20b910 lakhs or more. This is part of the broader world of </span><a href=\"https://www.themediaant.com/digital\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">online advertising in India</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where factors like ad placement, design, and your targeted demographic can influence the final cost. If you're unsure about the best approach or need something that fits your brand\u2019s specific needs, The Media Ant is here to provide you with a personalized quote, ensuring you get the best value and reach for your campaign.</span></p><h3 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Masthead-Banner Ads Benefits</b></span></h3><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Masthead-banner ads come with several powerful benefits:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Maximum Visibility:</b> </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Positioned at the top of a page, masthead ads have prime visibility. They\u2019re impossible to ignore, making them perfect for big announcements or brand awareness campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>These large, prominent ads tend to attract more attention, leading to higher engagement rates. Users are more likely to notice and interact with your brand.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Creative Flexibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Masthead banners offer great creative freedom. Whether you choose an image, video, or animation, the format allows for vibrant, interactive, and engaging visuals that align with your campaign\u2019s goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Brand Recognition:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> The striking position and format of masthead ads help build strong brand recall. Users who see your ad regularly will start associating your brand with quality and visibility.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Wide Reach:</b> </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Masthead-banner ads on popular platforms can help you reach a broad audience, increasing your brand\u2019s exposure to new potential customers.<span id=\"selectionBoundary_1732698955532_9807324802298873\" class=\"rangySelectionBoundary\">&#65279;</span></span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">If you're looking to take your advertising game to the next level, Masthead-banner ads on high-traffic websites are an excellent option. </span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> is here to help you create and manage a campaign that\u2019s tailored to your brand\u2019s needs and delivers the best results. Get in touch with us today, and let\u2019s get started!</span></p>"
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.096,
+              "discountedRate": 0.0875,
+              "minimumBilling": 1199999.9375
+            }
+          },
+          "lastUpdated": "2025-03-25T07:03:37.625Z",
+          "description": "It is a banner ad embedded with video on the top of webpage.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "5bffb39a6dbf6b0d09373b9b",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative spec",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "1280 x 720, 720 x 1280, 1920 x 1080, 1080 x 1920"
+                },
+                {
+                  "key": "Format",
+                  "value": "You need to provide the MP4 youtube video link for uploading to YouTube."
+                },
+                {
+                  "key": "Aspect Ratio",
+                  "value": "16:9, 9:16"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "500 MB"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#\u00a0Summary report\u00a0and Platform (DV360, Media Smart) Reports - which has the daily impressions, clicks, CTR, and all the campaign-related metrics. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots will not be provided. [Click here]( https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1742885623688-1692187462735-Selfserve%20Sample.xlsx) to view the sample summary report",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM",
+                "CPV(Cost Per View)"
+              ],
+              "difference": [],
+              "_id": "625fce44ba873863f2f06e7b"
+            },
+            {
+              "defaultValue": "Skippable",
+              "name": "Type: Skippable/Non Skippable",
+              "type": "select",
+              "values": [
+                "Skippable",
+                "Non Skippable"
+              ],
+              "difference": [],
+              "_id": "625fce44ba873863f2f06e7c"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic"
+              ],
+              "difference": [],
+              "_id": "682c7509947a551c50aa265a"
+            },
+            {
+              "defaultValue": "6 Sec",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "15 Sec",
+                "6 Sec",
+                "6 Sec Bumper Ad"
+              ],
+              "difference": [],
+              "_id": "675aaa8b8ddbcd19b12c6e3d"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age",
+                "Gender",
+                "Device",
+                "Interest",
+                "Language",
+                "Hyperlocal",
+                "Income",
+                "Retargeting"
+              ],
+              "difference": [],
+              "_id": "600825c0b541d1565462f922"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 2 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age",
+                "Gender",
+                "Device",
+                "Interest",
+                "Language",
+                "Hyperlocal",
+                "Income",
+                "Retargeting"
+              ],
+              "difference": [],
+              "_id": "682c7509947a551c50aa265d"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Youtube- Video Advertising-Option 3",
+              "url": "YaIOxW595MM",
+              "type": "video",
+              "_id": "600a9d343745c304ecc7a07b",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1661246137571/YaIOxW595MM_thumbnail.webp"
+            },
+            {
+              "name": "Youtube- Video Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1610969611385/Youtube%20Video_logo.png",
+              "type": "image",
+              "_id": "6005722f73de242de6e9d3ec"
+            },
+            {
+              "name": "Youtube- Video Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1611144629187/Youtube%20Video_logo.png",
+              "type": "image",
+              "_id": "600825c0b541d1565462f929"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Video dimension -1920x1080 should be uploaded on Youtube channel"
+              ],
+              "_id": "61079d13b903856d6173d4a2"
+            },
+            {
+              "key": "Click Through Rate",
+              "type": "string",
+              "value": "Skippable Video > 20 Sec - 0.8%",
+              "_id": "5f96b75ceb55a40ab255d98a"
+            },
+            {
+              "key": "Click Through Rate",
+              "type": "string",
+              "value": "Non - Skippable Video 6 Sec - 0.2%",
+              "_id": "5f96b75ceb55a40ab255d98b"
+            },
+            {
+              "key": "Click Through Rate",
+              "type": "string",
+              "value": "Non-Skippable Video 6-15 Sec - 0.5%",
+              "_id": "5f96b75ceb55a40ab255d98c"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.11,
+              "discountedRate": 0.1,
+              "minimumBilling": 50000
+            }
+          },
+          "lastUpdated": "2025-03-25T07:03:39.724Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "YouTube offers three types of video ad formats: Skippable Video Ads, which allow viewers to skip the ad after 5 seconds; Non-Skippable Video Ads, which must be watched in full before the content can be viewed, typically lasting 15 or 20 seconds depending on regional standards; and Bumper Ads, which are short, non-skippable ads of up to 6 seconds that must be watched before the video.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "6731d7ea0a7b81c5635ea740",
+          "name": "Connected TV",
+          "type": "Popular Media",
+          "_template": "6731d6b20a7b81c5635ea49c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 1920
+                },
+                {
+                  "key": "Height",
+                  "value": 1080
+                },
+                {
+                  "key": "Format",
+                  "value": ".MP4"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "Video has to be on YouTube and we need the link"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "#\u00a0Summary report\u00a0and Platform (DV360, Media Smart) Reports - which has the daily impressions, clicks, CTR, and all the campaign-related metrics. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots will not be provided. [Click here]( https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1742885623688-1692187462735-Selfserve%20Sample.xlsx) to view the sample summary report"
+            }
+          ],
+          "urlSlug": "connected-tv",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Video",
+              "name": "Ad Format",
+              "type": "select",
+              "values": [
+                "Video"
+              ],
+              "difference": [],
+              "_id": "6822d9f1544ee4c4966d2351"
+            },
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM"
+              ],
+              "difference": [],
+              "_id": "6822d9f1544ee4c4966d2352"
+            },
+            {
+              "defaultValue": "Non Skippable",
+              "name": "Type: Skippable/Non Skippable",
+              "type": "select",
+              "values": [
+                "Non Skippable",
+                "Skippable"
+              ],
+              "difference": [],
+              "_id": "6731d7ea0a7b81c5635ea746"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic"
+              ],
+              "difference": [],
+              "_id": "681095528f81240cb75a022d"
+            },
+            {
+              "defaultValue": "6 Sec",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "6 Sec",
+                "7-15 Sec",
+                "10-30 Sec"
+              ],
+              "difference": [],
+              "_id": "681095528f81240cb75a022e"
+            },
+            {
+              "defaultValue": "Infeed",
+              "name": "Ad Placement",
+              "type": "select",
+              "values": [
+                "Infeed"
+              ],
+              "difference": [],
+              "_id": "681095528f81240cb75a022f"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age",
+                "Gender",
+                "Income",
+                "Geo",
+                "Genre",
+                "Language",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "6731d7ea0a7b81c5635ea747"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 2 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age",
+                "Gender",
+                "Income",
+                "Geo",
+                "Genre",
+                "Language",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "681095528f81240cb75a0231"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 3 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Age",
+                "Gender",
+                "Income",
+                "Geo",
+                "Genre",
+                "Language",
+                "Interest"
+              ],
+              "difference": [],
+              "_id": "681095528f81240cb75a0232"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1731319756930/CTV%20Ads_logo_logo_logo%20%281%29_logo.jfif",
+              "type": "image",
+              "_id": "6731d7ea0a7b81c5635ea748"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Connected TV Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Connected TV (CTV) advertising is a game-changer for brands looking to engage with today\u2019s streaming-savvy audiences. People are moving away from traditional cable and flocking to OTT platforms like Netflix, Amazon Prime Video, Disney+, and more. This gives you an incredible opportunity to advertise directly on their screens, in an environment where viewers are already engaged and watching content they love. Whether you're looking to boost brand awareness or drive a specific call-to-action, Connected TV ads offer a unique way to reach your audience in a more dynamic and immersive way.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Connected TV Ads Cost\u00a0</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">So, how much does it cost to advertise on {{name}} Connected TV platforms? Well, the pricing can vary, but generally, it ranges from \u20b92 lakhs for smaller, niche streaming platforms to \u20b920 lakhs or more for premium services with massive reach, like Netflix or Amazon Prime. Of course, the cost depends on the platform's audience size, the duration of your campaign, and the type of ad format you're going for\u2014whether it's a full-screen video ad, interactive content, or something else.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">If you're wondering exactly how much your campaign would cost, don\u2019t worry! The Media Ant can work with you to create a custom quote tailored to your campaign goals, ensuring you get the best bang for your buck.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Connected TV Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">There are so many reasons why advertising on Connected TV is worth it. Here are some of the big ones:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With more people cutting the cord, streaming platforms now have a huge, diverse audience. So, you\u2019re not just getting eyeballs, you're getting relevant eyeballs!</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Engaged Viewers:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> People watching on CTV are really engaged\u2014after all, they\u2019re choosing what to watch, when to watch it, and often even watching ads. This makes them more receptive to your message.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Targeting Power:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> CTV offers fantastic targeting options, from demographics to viewing habits, so you can ensure your ads are being shown to the right people at the right time.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Immersive Experience:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Ads on large screens have a bigger impact, and with the interactive elements that CTV offers, your brand can engage the viewer in ways traditional TV just can't match.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Higher ROI:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Because the audience is highly engaged and your targeting is spot on, CTV ads typically offer higher conversion rates, which means you get more value for your investment.</span></p></li></ul><p><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">If you're ready to tap into the power of {{name}} Connected TV advertising,</span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The Media Ant</span></a><font color=\"#1155cc\"><u>\u00a0</u></font><span style=\"background-color: transparent;font-size: 11pt;\">is here to guide you through the process. We\u2019ll help you set up your campaign, choose the right platforms, and ensure you get the best possible results. Get in touch with us, and let\u2019s create something impactful together!</span></p>"
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.11,
+              "discountedRate": 0.1,
+              "minimumBilling": 10000
+            }
+          },
+          "lastUpdated": "2025-03-25T07:03:41.721Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Connected TV advertising, or CTV advertising, allows brands to reach their audience on smart TVs and OTT devices.",
+          "unit": "Per Impression"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "businessNature": "Online Streaming",
+      "views": 95624,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h1 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 27pt;color: #000000;background-color: transparent;vertical-align: baseline;\"></span></h1><h1 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 27pt;color: #555555;background-color: transparent;vertical-align: baseline;\"><b></b></span></h1><h1 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 27pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b></b></span></h1><h2 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Youtube Advertising</b></span></h2><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">YouTube isn\u2019t just another video platform\u2014it\u2019s the third most visited website in India (right after Google.com and Google.co.in). With 265 million monthly users, it covers nearly 80% of India's internet population. That\u2019s a massive audience just waiting to discover your brand!</span></p><p dir=\"ltr\" style=\"text-align: center;\"></p><p><span style=\"background-color: transparent;font-size: 11pt;\">Whether you're looking to boost brand awareness, drive website traffic, or generate leads, YouTube ads offer powerful targeting options and cost-effective pricing. You can reach the right people based on their interests, demographics, and even the videos they watch.</span></p><p><br/></p><p></p><h2 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>What is Youtube Advertising?\u00a0</b></span></h2><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">YouTube advertising is where businesses run paid ads on YouTube to promote their products, services, or brand. As the second-largest search engine and the most popular video-sharing platform, YouTube allows advertisers to reach a vast audience through targeted video and display ads.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">YouTube ads operate on a pay-per-click (PPC) or cost-per-thousand-impressions (CPM) model, making it a cost-effective marketing solution for businesses of all sizes. Additionally, advanced targeting options like demographics, interests, location, device type, and remarketing help brands connect with the right audience at the right time.</span></p><h2 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Types of Youtube Ads</b></span></h2><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\">YouTube offers a variety of ad formats to help businesses reach their target audience effectively. Whether you're looking to showcase your brand, drive traffic, or boost conversions, there's a YouTube ad format that fits your goals. Explore the different types of YouTube ads below:</span></p><h3 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 18pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Video Ads</b></span></h3><p dir=\"ltr\" style=\"text-align: left;\"><a href=\"https://www.themediaant.com/digital/youtube-advertising/video\"><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Video ads on YouTube</span></a><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> are among the most popular and versatile advertising formats. They can appear before, during, or after a video, as well as in search results and on the YouTube homepage. Video ads can range from short skippable ads to longer, more immersive experiences. These ads allow you to tell your brand's story through compelling visuals and engaging content, making them an excellent choice for building brand awareness and engagement.</span></p><h3 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 18pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Banner Ads</b></span></h3><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><u></u>Banner Ads in Youtube are displayed prominently on the desktop and tablet homepage. These are static image ads that can include your brand's logo, a call-to-action, and a background image. Banner ads are a great way to create brand visibility and drive traffic to your website. They are designed to capture users' attention and encourage them to click through to learn more about your products or services.</span></p><h3 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 18pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Masthead Ads</b></span></h3><p dir=\"ltr\" style=\"text-align: left;\"><a href=\"https://www.themediaant.com/digital/youtube-advertising/masthead\"><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Masthead ads</span></a><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, also known as YouTube's &#34;Masthead takeover,&#34; are premium ad placements that appear at the top of the YouTube homepage. These ads are highly visible and can have a significant impact on brand awareness. They are typically large, autoplaying video ads that run for a brief duration. Masthead ads offer unparalleled reach and can be an excellent choice for product launches, major promotions, or special events.</span></p><h3 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Connected TV Ads</b></span></h3><p dir=\"ltr\" style=\"text-align: left;\"><a href=\"https://www.themediaant.com/digital/youtube-advertising/connected-tv\"><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Connected TV (CTV) ads</span></a><span style=\"font-size: 10.5pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> allow you to reach viewers on their smart TVs and other streaming devices. With the rise of streaming services, CTV advertising has become an essential part of YouTube's advertising ecosystem. These ads enable you to engage with a more targeted audience while they enjoy their favorite content on the big screen. Whether it's pre-roll ads on YouTube TV or through partnerships with streaming apps, CTV advertising is a powerful way to extend your reach.</span></p><h2 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Youtube Ad Placements</b></span></h2><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">YouTube offers multiple ad placements to help businesses reach their target audience effectively. The right placement ensures maximum visibility, engagement, and conversions. Here\u2019s where your ads can appear:</span></p><h3 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. In-Stream Ads (Before, During, or After Videos)</b></span></h3><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These video ads play before, during, or after a YouTube video.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Skippable In-Stream Ads: Viewers can skip after 5 seconds. You only pay if they watch 30 seconds or interact with the ad.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Non-Skippable In-Stream Ads: 15-20 seconds long, ensuring full message delivery but costing more.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Best for: Brand awareness, product promotions, and engagement.</span></p><h3 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. In-Feed Video Ads (Formerly Discovery Ads)</b></span></h3><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These appear in YouTube search results, watch pages, and the homepage feed.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Users see a thumbnail and text and must click to watch.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Best for: Driving traffic and increasing video views.</span></p><h3 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. YouTube Masthead Ads (Homepage Placement)</b></span></h3><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These premium ads appear at the top of YouTube\u2019s homepage, autoplaying on mute.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Offers massive reach and high visibility.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Best for: Big-budget campaigns, product launches, and major events.</span></p><h3 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Bumper Ads (6-Second Non-Skippable Ads)</b></span></h3><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Short, impactful ads that run before, during, or after videos.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Best for: Quick brand messaging and recall.</span></p><h3 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Overlay Ads (Desktop Only)</b></span></h3><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Semi-transparent ads appearing at the bottom of a video (desktop users only).</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Best for: Driving clicks and website traffic.</span></p><h3 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>6. Sponsored Cards</b></span></h3><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Small, clickable pop-ups that promote related products or videos during a video.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Best for: E-commerce promotions and increasing watch time.</span></p><h3 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>7. Connected TV (CTV) Ads</b></span></h3><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Ads played on smart TVs and streaming devices when users watch YouTube on a big screen.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Best for: Reaching premium audiences and families.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Choosing the right YouTube ad placement depends on your marketing goals. Whether you want to boost brand awareness, drive engagement, or increase sales, The Media Ant helps brands get the best placements at competitive rates.</span></p><h2 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Youtube Ad Dimensions</b></span></h2><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Choosing the right YouTube ad dimensions ensures your ads display perfectly across devices, maximizing visibility and engagement. Whether it\u2019s skippable ads, bumper ads, masthead ads, or in-feed video ads, each format has specific size requirements for optimal performance.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Skippable & Non-Skippable Video Ads: 16:9, 1920x1080 (Full HD)</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Bumper Ads: 16:9, 1280x720 (HD), max 6 seconds</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Masthead Ads: 970x250 (Desktop), 640x360 (Mobile), 1920x1080 (TV)</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Overlay Ads: 480x70 pixels (Desktop-only banner)</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Sponsored Cards: 300x250 pixels, interactive pop-ups</span></p><h2 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Benefits of Youtube Advertising</b></span></h2><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">YouTube isn\u2019t just for watching funny cat videos or movie trailers\u2014it\u2019s a marketing powerhouse that helps brands connect with their audience like never before. Here\u2019s why YouTube ads should be part of your marketing strategy:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> With over 2.5 billion monthly active users and 265 million users in India alone, YouTube gives your brand a front-row seat to one of the largest audiences online.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Super Targeted Advertising: </b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">You don\u2019t just throw your ad out there and hope for the best. YouTube lets you target by age, location, interests, and even specific video content, ensuring your message reaches the right people.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Higher Engagement:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> People love watching videos! YouTube\u2019s autoplay feature keeps users engaged, making them more likely to watch, remember, and act on your ad.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Multiple Ad Formats for Maximum Impact:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> YouTube offers a variety of ad formats to match different marketing goals. Whether you want to boost brand awareness, drive traffic, or increase conversions, there\u2019s an ad type for you. Skippable and non-skippable video ads let you tell your brand story, while Discovery ads help you appear in search results. For high visibility, Masthead ads dominate YouTube\u2019s homepage, and Connected TV ads put your brand in front of premium audiences on smart TVs. With so many options, you can create a strategy that maximizes engagement and impact!</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Data-Driven Campaigns:</b> </span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">YouTube provides detailed analytics so you can track views, clicks, conversions, and even watch time. That means you can tweak your ads for better ROI and never waste your budget.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Boosts Brand Awareness:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Whether you\u2019re a startup or an established brand, YouTube ads put you in front of millions\u2014on mobile, desktop, and even smart TVs. More visibility = more brand recognition!</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Effective Marketing: </b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">YouTube advertising works for all budgets, whether you're a small business or a big brand. With CPC (\u20b95-\u20b96 for Discovery & Banner ads) and CPM (\u20b930 per 1,000 views for Video ads), you can reach thousands of potential customers without overspending. Want premium visibility? Masthead ads cost \u20b925,00,000 per day, but they ensure massive reach. You only pay for results\u2014whether it\u2019s views, clicks, or impressions\u2014making YouTube one of the most cost-efficient digital advertising platforms.</span></p></li></ul><h2 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>YouTube Advertising Cost in India</b></span></h2><p dir=\"ltr\" style=\"text-align: center;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">YouTube advertising costs in India start at \u20b90.03 to \u20b90.15 per impression for skippable and non-skippable video ads, making them an affordable option for engagement. Banner and Discovery ads follow a Cost-Per-Click (CPC) model, typically ranging from \u20b95 to \u20b910 per click, ideal for driving traffic. If brand awareness is the goal, CPM (Cost Per 1,000 Impressions) ads range between \u20b930 to \u20b9150, ensuring broad visibility.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">For premium exposure, YouTube Masthead ads, which appear on the homepage, cost between \u20b925,00,000 to \u20b950,00,000 per day, delivering unparalleled reach. Additionally, Connected TV (CTV) ads, shown on smart TVs, are priced at \u20b90.20 to \u20b90.40 per impression, allowing brands to engage a high-value audience.</span></p><h2 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>YouTube Ad Examples</b></span></h2><div><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b></b></span><div style=\"text-align: left;\"><b style=\"background-color: transparent;font-size: 16pt;\"><b id=\"docs-internal-guid-09e8e359-7fff-282b-51d5-71dd8875ac9d\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><span style=\"width: 624px;height: 463px;\"><img src=\"https://lh7-rt.googleusercontent.com/docsz/AD_4nXdNjJns_v2dIgZO6LNUm4w1O2T7HXYYUiskO0W-WVm54WLPDc3kLARGWihiPmdXIMahG6Y1fmKyOczgJIsnzJj1AgZeGYTE5buUttFs-QiW8nPfWuXlmIf8ddcCkbfSDViKrmN0?key=R2v0zO6dkvYAezp_V7pihS5e\" width=\"624\" height=\"463\"/></span></span></b></b></div><!--StartFragment--><span style=\"background-color: transparent;font-size: 11pt;text-align: center;\"></span><div style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">YouTube isn\u2019t just a video platform\u2014it\u2019s a massive advertising powerhouse where brands connect with their audience through compelling visuals. Whether it\u2019s a skippable in-stream ad that pops up before your favorite music video or a non-skippable bumper ad during a trending movie trailer, YouTube ensures brands get noticed.</span></div></div><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">E-commerce brands, food delivery services, and fintech apps often use YouTube Shorts ads to create quick, engaging promotions that feel like native content. Meanwhile, TrueView ads let brands pay only when viewers actually engage\u2014making every ad impression count. With hyper-personalized targeting, brands ensure their message reaches the right people at the right time.</span></p><h2 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Youtube Advertising Agency</b></span></h2><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With over 2.5 billion monthly users, YouTube is one of the most powerful platforms for businesses looking to reach their target audience through engaging video content. Whether you want to build brand awareness, drive website traffic, or boost conversions, YouTube advertising provides a wide range of ad formats and advanced targeting options to help you achieve your marketing goals.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">However, simply running ads on YouTube isn\u2019t enough\u2014you need a well-planned strategy, the right ad format, and budget optimization to ensure your campaign delivers maximum ROI. This is where working with a specialized YouTube Advertising Agency can make all the difference.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">At The Media Ant, we help brands create, manage, and optimize YouTube ad campaigns for higher reach, better engagement, and improved results. As a leading YouTube Advertising Agency, we offer end-to-end ad solutions, from selecting the best ad placements and crafting compelling video content to fine-tuning audience targeting and optimizing ad spend.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Whether you're a startup or an established brand, partnering with a trusted YouTube Advertising Agency like The Media Ant ensures that your ads are not only seen but also drive real business impact. Get in touch today to run high-performing YouTube ad campaigns at the best rates!\u00a0</span></p><h3 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Why Choose The Media Ant for YouTube Advertising?</b></span></h3><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">At </span><a href=\"https://www.themediaant.com/\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, we provide end-to-end YouTube advertising solutions, ensuring your brand gets maximum visibility, engagement, and ROI. Here\u2019s how we help:</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1. Customized YouTube Ad Strategy</b></span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Every brand is unique, and so should be its ad strategy. We analyze your business goals, audience, and competitors to craft a custom YouTube advertising plan tailored for success.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2. Selecting the Right YouTube Ad Formats</b></span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We help you choose the best ad format based on your objective:</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Skippable In-Stream Ads \u2013 Cost-effective with a pay-per-view model.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Non-Skippable In-Stream Ads \u2013 Ensures 100% ad viewership.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Bumper Ads \u2013 Short, impactful, and ideal for brand recall.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">In-Feed Video Ads \u2013 Appears in YouTube search results or watch pages.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Overlay & Display Ads \u2013 Increases brand awareness on desktops.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3. Advanced Audience Targeting</b></span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We ensure your ads reach the right audience by using:</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Demographic Targeting \u2013 Age, gender, location, and language.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Interest-Based Targeting \u2013 Users interested in related content.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Behavioral Targeting \u2013 Based on past YouTube interactions.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Custom & Lookalike Audiences \u2013 Reaching users similar to your existing customers.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4. Budget Optimization for Maximum ROI</b></span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">We manage your ad spend effectively, ensuring you get the lowest cost per view (CPV) and highest conversions within your budget.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>5. Performance Tracking & Analytics</b></span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With real-time tracking and detailed analytics, we provide insights on:</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Ad Impressions & Views</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Click-Through Rate (CTR)</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Audience Engagement</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Conversion Metrics</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">This helps us continuously optimize your campaign for better results.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>6. Hassle-Free Ad Management</b></span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">From campaign setup to optimization and reporting, The Media Ant handles everything, ensuring a smooth advertising experience for you.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">YouTube has strict advertising policies to ensure a high-quality user experience while protecting advertisers and viewers. Understanding these policies is crucial for running a successful campaign without facing ad disapprovals or account restrictions. A YouTube advertising agency like The Media Ant can help navigate these guidelines, ensuring your ads comply and perform effectively.</span></p><h3 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 13.999999999999998pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Key YouTube Advertising Policies</b></span></h3><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Prohibited Content</b> \u2013 YouTube does not allow ads that promote harmful, misleading, or illegal content, including hate speech, adult content, and dangerous products.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Restricted Content</b> \u2013 Certain topics, such as alcohol, gambling, and pharmaceuticals, have specific restrictions and may require age gating.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Ad Format Compliance</b> \u2013 Your ad must meet technical specifications and content guidelines, including video resolution, duration limits, and appropriate disclosures.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Targeting & Privacy Rules</b> \u2013 Advertisers must follow YouTube\u2019s audience targeting policies, ensuring no violation of user privacy or misleading claims.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Copyright & Trademark Rules </b>\u2013 Ads must not infringe on copyrighted material, and all creative elements should be licensed properly.</span></p></li></ul><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">A YouTube advertising agency like The Media Ant helps businesses align their campaigns with these policies, ensuring smooth approvals and maximum ad reach. From content creation to compliance checks, expert agencies streamline the process while optimizing performance. Whether you need assistance with ad strategy, audience targeting, or policy adherence, partnering with a specialized YouTube advertising agency ensures your campaigns stay effective and policy-compliant.</span></p><!--EndFragment--><h2 dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Frequently Asked Questions</b></span></h2><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>1) How much does it cost to ad on YouTube?</b></span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">YouTube advertising costs typically range from \u20b91 to \u20b93 per view in India, depending on factors like audience targeting and ad format. The minimum daily budget for campaigns starts at around \u20b9500.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>2) What is YouTube advertising?</b></span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">YouTube advertising involves running paid ads on YouTube to promote products, services, or content. These ads appear before, during, or after videos, as well as in search results or the homepage, targeting specific audiences based on interests, demographics, and viewing behavior.</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>3) What are the 6 types of YouTube ads?</b></span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The 6 types of YouTube ads are:</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Skippable In-Stream Ads (viewers can skip after 5 seconds)</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Non-Skippable In-Stream Ads (must watch the full ad, typically 15\u201320 seconds)</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Bumper Ads (6-second non-skippable ads)</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Overlay Ads (banner ads on the video player for desktop)</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Discovery Ads (appear in search results and video recommendations)</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"background-color: transparent;font-size: 11pt;\">Masthead Ads (premium ad space on YouTube\u2019s homepage).</span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>4) What is youtube advertising views?</b></span></p><p dir=\"ltr\" style=\"text-align: left;\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">YouTube advertising views refer to the number of times your ad is watched by users. For most formats, a view is counted when a user watches at least 30 seconds of the ad or interacts with it, whichever comes first. Views are a key metric to measure the reach and effectiveness of your ad campaigns.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"></span></p>",
+              "heading": "",
+              "_id": "5d5e7d3cc3ab7e785b1a77d5"
+            }
+          ],
+          "modified": true,
+          "_id": "5cdbb24f8f28561c4a01bb8e",
+          "heading": ""
+        }
+      ],
+      "toolName": "digital",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "website": "https://www.youtube.com/",
+      "demographics": [
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 79,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 21,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users In %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "18-24",
+                  "value": 32
+                },
+                {
+                  "name": "25-34",
+                  "value": 36
+                },
+                {
+                  "name": "35-44",
+                  "value": 21
+                },
+                {
+                  "name": "45-54",
+                  "value": 10
+                },
+                {
+                  "name": "55+",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "subTitle": "Age Distribution",
+          "title": "Users"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Delhi",
+                  "value": 3.57
+                },
+                {
+                  "name": "Mumbai",
+                  "value": 2.64
+                },
+                {
+                  "name": "Bangalore",
+                  "value": 1.99
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 1.59
+                },
+                {
+                  "name": "Chennai",
+                  "value": 0.84
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 0.69
+                }
+              ]
+            }
+          ],
+          "subTitle": "City Wise Distribution",
+          "title": "Users"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Maharashtra",
+                  "value": 9.52
+                },
+                {
+                  "name": "Tamil Nadu",
+                  "value": 5.09
+                },
+                {
+                  "name": "Gujarat",
+                  "value": 5.04
+                },
+                {
+                  "name": "Karnataka",
+                  "value": 4.26
+                },
+                {
+                  "name": "Telangana",
+                  "value": 2.68
+                },
+                {
+                  "name": "Kerala",
+                  "value": 2.47
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "State Wise Distribution"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Social Media",
+      "content": "YouTube Ads help reach more people and target consumers using online channels at every sales funnel stage. YouTube Ads are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales. With  491000000  monthly active users, YouTube Ads target a large-scale audience using precision retargeting.",
+      "relatedMedias": [
+        {
+          "_id": "5666da978ead0e497d8b457b",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5666da978ead0e497d8b457b/1739876101088/logo_logo.png",
+          "name": "JioHotstar",
+          "urlSlug": "jiohotstar-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "58aabb1dc1bdeb016b217dbf",
+          "urlSlug": "facebook-advertising",
+          "name": "Facebook",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58aabb1dc1bdeb016b217dbf/1719989131998/Untitled%20design%20%2826%29_logo.png",
+          "toolName": "digital"
+        },
+        {
+          "_id": "58ff469a9ab08455e3b40a9e",
+          "urlSlug": "instagram-advertising",
+          "name": "Instagram",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58ff469a9ab08455e3b40a9e/1719478652427/Insta_logo.png",
+          "toolName": "digital"
+        }
+      ],
+      "title": "YouTube Advertising Cost",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "YouTube Advertising Cost | YouTube Ads | Advertise On YouTube",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on YouTube at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted YouTube ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

@@ -1,0 +1,1864 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45b6",
+      "artWorkFormats": [],
+      "categories": [
+        "Airport"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "South India",
+          "state": "Karnataka",
+          "city": "Bengaluru"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Airport - Bangalore",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "2833335",
+        "Airport",
+        "India",
+        "South India",
+        "Karnataka",
+        "Bengaluru",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Luggage Trolley",
+        "Tarmac Coach - Interior",
+        "Wifi Package",
+        "Tarmac Coach - Exterior",
+        "Newspaper Stickers - Economic Times",
+        "Lounge",
+        "Bangalore Urban",
+        "KA",
+        "IN",
+        "5,12,000  +",
+        "Kiosk",
+        "1622580",
+        "870379000",
+        "2",
+        "113650000",
+        "75",
+        "1",
+        "Digital Screen",
+        "Static Panel",
+        "Video Wall",
+        "Scroller",
+        "Promotional Space",
+        "Lightbox",
+        "Totem",
+        "Wall Signage"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Bangalore Airport",
+      "urlSlug": "bangalore-airport-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 3435700,
+          "formatted_value": "3.4M",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Domestic Travellers",
+          "value": 2870357,
+          "formatted_value": "2.9M",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "International Travellers",
+          "value": 565343,
+          "formatted_value": "565.3K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Number of Terminals",
+          "value": 2,
+          "formatted_value": 2
+        },
+        {
+          "showName": "Airport Type",
+          "value": "International"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airport"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "628b842ba07b307e2206cae5",
+          "name": "Digital Screen",
+          "type": "Popular Media",
+          "_template": "62305460b6636e50cdd53775",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 10,
+              "formatted_value": 10,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1745474812391-Bangalore+Airport+Digital+Screen+%282%29.pptx)"
+                },
+                {
+                  "key": "Format",
+                  "value": ".MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Layout",
+              "value": "[Click Here To View](https://dl.themediaant.com/drive/6290cbb50020d82abea32e4d)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "digital-screen",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Digital Pole (Single Sided)",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Digital Wall",
+                "Digital TV",
+                "Digital Gantry",
+                "Digital Pole (Double Sided)",
+                "Digital Pole (Single Sided)",
+                "Digital Rotating LED 360\u00b0"
+              ],
+              "difference": [],
+              "_id": "67fe21e0b7850e3fdf3df80e"
+            },
+            {
+              "defaultValue": "Terminal 2",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1",
+                "Terminal 2"
+              ],
+              "difference": [],
+              "_id": "671a2b48e7e199e99ec5f7c3"
+            },
+            {
+              "defaultValue": "Departure",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Departure",
+                "Arrival"
+              ],
+              "difference": [],
+              "_id": "628b842ba07b307e2206cae7"
+            },
+            {
+              "defaultValue": "International Retail Area",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Check in Hall",
+                "Domestic Retail Zone",
+                "Domestic Arrival Corridors",
+                "Domestic Arrival Baggage Reclaim Area",
+                "Landside Departing Passengers",
+                "Boarding lounge",
+                "International Retail Area",
+                "International Boarding Area",
+                "Arrival Exit",
+                "Domestic Baggage Reclaim Area",
+                "International Arrival Baggage Reclaim Area"
+              ],
+              "difference": [],
+              "_id": "628b842ba07b307e2206cae8"
+            },
+            {
+              "defaultValue": "85 Inch (Package of 4 Units)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "20 W x 10 H ft (Package of 2 Units)",
+                "20 W x 10 H ft (Only 1 Unit)",
+                "55 Inch (Package of 8 Units)",
+                "8 W x 7 H ft (Package of 2 Units)",
+                "53 W x 13 H ft (Only 1 Unit)",
+                "9.8 W x 14.7 H ft (Only 1 Unit)",
+                "70 Inch (Package of 3 Units)",
+                "85 Inch (Package of 8 Units)",
+                "85 Inch (Package of 3 Units)",
+                "85 Inch (Package of 6 Units)",
+                "85 Inch (Package of 4 Units)",
+                "85 Inch (Package of 2 Units)",
+                "100 Inch (Package of 4 Units)",
+                "6 W x 3 H ft (Only 1 Unit)",
+                "100 Inch (Package of 7 Units)"
+              ],
+              "difference": [],
+              "_id": "628b842ba07b307e2206cae9"
+            },
+            {
+              "defaultValue": "10 Sec In Every 1 Min.",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "15 Sec In Every 1 Min.",
+                "10 Sec In Every 1 Min."
+              ],
+              "difference": [],
+              "_id": "67fe21e0b7850e3fdf3df813"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Digital Media",
+              "url": "ZywwGTel3dk",
+              "type": "video",
+              "_id": "67fe21e0b7850e3fdf3df814",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744717686825/ZywwGTel3dk_thumbnail.webp"
+            },
+            {
+              "name": "Terminal 1 - Check in Hall",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744628323472/Screenshot%202025-04-14%20162820_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df815"
+            },
+            {
+              "name": "Terminal 1 - Check in Hall",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744628358094/Screenshot%202025-04-14%20162900_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df816"
+            },
+            {
+              "name": "Terminal 2 - Domestic Retail Zone",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744629335505/Screenshot%202025-04-14%20164506_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df817"
+            },
+            {
+              "name": "Terminal 2 - Domestic Retail Zone",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744629468203/Screenshot%202025-04-14%20164727_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df818"
+            },
+            {
+              "name": "Terminal 1 - Domestic Arrival Corridors",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744632862160/Screenshot%202025-04-14%20174350_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df819"
+            },
+            {
+              "name": "Terminal 1 - Domestic Arrival Corridors",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744632862137/Screenshot%202025-04-14%20174411_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df81a"
+            },
+            {
+              "name": "Terminal 1 - Domestic Arrival Baggage Reclaim Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744633415636/Screenshot%202025-04-14%20175310_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df81b"
+            },
+            {
+              "name": "Terminal 1 - Domestic Arrival Baggage Reclaim Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744633423062/Screenshot%202025-04-14%20175320_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df81c"
+            },
+            {
+              "name": "Terminal 2 - Landside Departing Passengers",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744633926958/Screenshot%202025-04-14%20175426_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df81d"
+            },
+            {
+              "name": "Terminal 2 - Landside Departing Passengers",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744633946249/Screenshot%202025-04-14%20180219_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df81e"
+            },
+            {
+              "name": "Terminal 1 - Check in Hall",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744634638491/Screenshot%202025-04-14%20181334_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df81f"
+            },
+            {
+              "name": "Terminal 1 - Check in Hall",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744634643990/Screenshot%202025-04-14%20181347_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df820"
+            },
+            {
+              "name": "Terminal 2 - Check in Hall",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744694090487/Screenshot%202025-04-14%20182313_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df821"
+            },
+            {
+              "name": "Terminal 2 - Check in Hall",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744694107393/Screenshot%202025-04-14%20182333_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df822"
+            },
+            {
+              "name": "Terminal 2 - Domestic Retail Zone",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744694286519/Screenshot%202025-04-14%20182444_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df823"
+            },
+            {
+              "name": "Terminal 2 - Domestic Retail Zone",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744694298374/Screenshot%202025-04-14%20182456_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df824"
+            },
+            {
+              "name": "Terminal 2 - Boarding lounge",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744694465759/Screenshot%202025-04-14%20182508_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df825"
+            },
+            {
+              "name": "Terminal 2 - Boarding lounge",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744694465914/Screenshot%202025-04-14%20182520_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df826"
+            },
+            {
+              "name": "Terminal 2 - International Retail Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744698056899/Screenshot%202025-04-14%20182529_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df827"
+            },
+            {
+              "name": "Terminal 2 - International Retail Area",
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1744698056809/Screenshot%202025-04-14%20182540_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df828"
+            },
+            {
+              "name": "Terminal 2 - International Retail Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744698247325/Screenshot%202025-04-14%20182556_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df829"
+            },
+            {
+              "name": "Terminal 2 - International Retail Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744698247311/Screenshot%202025-04-14%20182613_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df82a"
+            },
+            {
+              "name": "Terminal 2 - Arrival Exit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744698689245/Screenshot%202025-04-14%20182628_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df82b"
+            },
+            {
+              "name": "Terminal 2 - Arrival Exit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744698689239/Screenshot%202025-04-14%20182642_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df82c"
+            },
+            {
+              "name": "Terminal 2 - Domestic Baggage Reclaim Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744698840002/Screenshot%202025-04-14%20182650_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df82d"
+            },
+            {
+              "name": "Terminal 2 - Domestic Baggage Reclaim Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744698853319/Screenshot%202025-04-14%20182657_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df82e"
+            },
+            {
+              "name": "Terminal 2 - Check in Hall",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744699422581/Screenshot%202025-04-15%20121316_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df82f"
+            },
+            {
+              "name": "Terminal 2 - Check in Hall",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744699432458/Screenshot%202025-04-15%20121326_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df830"
+            },
+            {
+              "name": "Terminal 2 - Domestic Arrival Corridors",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744699926426/Screenshot%202025-04-15%20121946_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df831"
+            },
+            {
+              "name": "Terminal 2 - Domestic Arrival Corridors",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744699938778/Screenshot%202025-04-15%20121956_logo.png",
+              "type": "image",
+              "_id": "67fe21e0b7850e3fdf3df832"
+            },
+            {
+              "name": "Terminal 2 - International Arrival Baggage Reclaim Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1752840460410/Screenshot%202025-07-18%20173718_logo.png",
+              "type": "image",
+              "_id": "687a3930887276413d38bf1f"
+            },
+            {
+              "name": "Terminal 2 - International Arrival Baggage Reclaim Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1752840470757/Screenshot%202025-07-18%20173724_logo.png",
+              "type": "image",
+              "_id": "687a3930887276413d38bf20"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 33000,
+              "discountedRate": 30000,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2025-04-21T06:17:35.748Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "You can book ads on digital screens located inside and outside the airport, with 7 types of screens available. Ads are displayed for either 10 or 15 seconds in a 1-minute loop, appearing 1,440 times daily and operating 24 hours a day to ensure continuous visibility to passengers during both arrival and departure.",
+          "unit": "Per Package Per Day"
+        },
+        {
+          "_id": "628b842ba07b307e2206caf5",
+          "name": "Hoarding",
+          "type": "Premium Media",
+          "_template": "680b627149c594c7665f5aaf",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications - Terminal 1",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 10.2
+                },
+                {
+                  "key": "Height",
+                  "value": 7.5
+                },
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                },
+                {
+                  "key": "Total Area",
+                  "value": "76.5 Sqft"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Creative Specifications - Terminal 2",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 60
+                },
+                {
+                  "key": "Height",
+                  "value": 20
+                },
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                },
+                {
+                  "key": "Total Area",
+                  "value": "1200 Sqft"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "hoarding",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1",
+                "Terminal 2"
+              ],
+              "difference": [],
+              "_id": "67fce80ee1eb5bfb592e0fea"
+            },
+            {
+              "defaultValue": "Departure Area",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Departure Area",
+                "Arrival Area"
+              ],
+              "difference": [],
+              "_id": "628b842ba07b307e2206caf7"
+            },
+            {
+              "defaultValue": "Main Approach Road",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Main Approach Road",
+                "South Access Road"
+              ],
+              "difference": [],
+              "_id": "628b842ba07b307e2206caf8"
+            },
+            {
+              "defaultValue": "10.2 W x 7.5 H ft (Package of 3 Units)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "10.2 W x 7.5 H ft (Package of 3 Units)",
+                "60 W x 20 H ft (Only 1 Unit)"
+              ],
+              "difference": [],
+              "_id": "628b842ba07b307e2206caf9"
+            },
+            {
+              "defaultValue": "Back Lit",
+              "name": "Lit Type",
+              "type": "select",
+              "values": [
+                "Back Lit",
+                "Front Lit"
+              ],
+              "difference": [],
+              "_id": "6818642b470af9fecba9a125"
+            },
+            {
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Exclusive"
+              ],
+              "difference": [],
+              "_id": "67fce80ee1eb5bfb592e0fee"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Terminal 1 - Main Approach Road",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744625552532/Screenshot%202025-04-14%20150253_logo.png",
+              "type": "image",
+              "_id": "67fce80ee1eb5bfb592e0fef"
+            },
+            {
+              "name": "Terminal 1 - Main Approach Road",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744625552531/Screenshot%202025-04-14%20152641_logo.png",
+              "type": "image",
+              "_id": "67fce80ee1eb5bfb592e0ff0"
+            },
+            {
+              "name": "Terminal 2 - South Access Road",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744627372708/Screenshot%202025-04-14%20161243_logo.png",
+              "type": "image",
+              "_id": "67fce80ee1eb5bfb592e0ff1"
+            },
+            {
+              "name": "Terminal 2 - South Access Road",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744627398445/Screenshot%202025-04-14%20161307_logo.png",
+              "type": "image",
+              "_id": "67fce80ee1eb5bfb592e0ff2"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 66000,
+              "discountedRate": 60000,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2025-04-18T11:10:51.562Z",
+          "description": "In Bangalore Airport, advertisements will be displayed on Hoardings that are available within the premises of the airport. Hoardings will be displayed on the entry/exit road of the airport.",
+          "unit": "Per Package Per Day"
+        },
+        {
+          "_id": "628b842ba07b307e2206cb0a",
+          "name": "Wall Signage",
+          "type": "Popular Media",
+          "_template": "63639c2ea74d0415f085cd7b",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 19
+                },
+                {
+                  "key": "Height",
+                  "value": 5.4
+                },
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                },
+                {
+                  "key": "Total Area",
+                  "value": "102.6 Sqft"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "wall-signage",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Terminal 2",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 2"
+              ],
+              "difference": [],
+              "_id": "67fe4779cdb2884bcdd8c58d"
+            },
+            {
+              "defaultValue": "Departure",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Departure"
+              ],
+              "difference": [],
+              "_id": "628b842ba07b307e2206cb0c"
+            },
+            {
+              "defaultValue": "Domestic Retail Area",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Domestic Retail Area"
+              ],
+              "difference": [],
+              "_id": "628b842ba07b307e2206cb0d"
+            },
+            {
+              "defaultValue": "19 W x 5 .4H ft (Only 1 Unit)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "19 W x 5 .4H ft (Only 1 Unit)"
+              ],
+              "difference": [],
+              "_id": "628b842ba07b307e2206cb0e"
+            },
+            {
+              "defaultValue": "Ambient Lit",
+              "name": "Lit Type",
+              "type": "select",
+              "values": [
+                "Ambient Lit"
+              ],
+              "difference": [],
+              "_id": "67fe4779cdb2884bcdd8c591"
+            },
+            {
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Exclusive"
+              ],
+              "difference": [],
+              "_id": "67fe4779cdb2884bcdd8c592"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Terminal 2 - Domestic Retail Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744714799918/Screenshot%202025-04-15%20162947_logo.png",
+              "type": "image",
+              "_id": "67fe4779cdb2884bcdd8c593"
+            },
+            {
+              "name": "Terminal 2 - Domestic Retail Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744714818292/Screenshot%202025-04-15%20163010_logo.png",
+              "type": "image",
+              "_id": "67fe4779cdb2884bcdd8c594"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 80700,
+              "discountedRate": 73400,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2025-04-18T11:11:05.850Z",
+          "description": "Ads are displayed as banner ads that are mounted on the entire wall. These ads will display brand creatives in various areas inside the airport.",
+          "unit": "Per Unit Per Day"
+        },
+        {
+          "_id": "63624041a83d9716037aecf5",
+          "name": "Lightbox",
+          "type": "Popular Media",
+          "_template": "63621be4a83d9716037ad9e5",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1745475448067-Bangalore%20Airport%20Light%20Box.pptx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "lightbox",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Terminal 2",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1",
+                "Terminal 2"
+              ],
+              "difference": [],
+              "_id": "66d5b6f77aef6dba30748ae3"
+            },
+            {
+              "defaultValue": "Arrival",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Departure",
+                "Arrival"
+              ],
+              "difference": [],
+              "_id": "63624041a83d9716037aecf7"
+            },
+            {
+              "defaultValue": "International Arrival Corridor",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Domestic Arrival West Corridor",
+                "International Arrival Corridor",
+                "Domestic Arrival Corridor"
+              ],
+              "difference": [],
+              "_id": "63624041a83d9716037aecf8"
+            },
+            {
+              "defaultValue": "19.6 W x 6.8 H ft (Only 1 Unit)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "19.7 W x 6.8 H ft (Only 1 Unit)",
+                "19.6 W x 6.8 H ft (Only 1 Unit)",
+                "19.6 W x 6.8 H ft (Max 2 Units)"
+              ],
+              "difference": [],
+              "_id": "63624041a83d9716037aecf9"
+            },
+            {
+              "defaultValue": "Back Lit",
+              "name": "Lit Type",
+              "type": "select",
+              "values": [
+                "Back Lit"
+              ],
+              "difference": [],
+              "_id": "67fe2a714492b0284f31dc8f"
+            },
+            {
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Exclusive"
+              ],
+              "difference": [],
+              "_id": "67fe2a714492b0284f31dc90"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Terminal 1 - Domestic Arrival West Corridor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744709492804/Screenshot%202025-04-15%20145939_logo.png",
+              "type": "image",
+              "_id": "67fe2a714492b0284f31dc91"
+            },
+            {
+              "name": "Terminal 1 - Domestic Arrival West Corridor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744709492758/Screenshot%202025-04-15%20145952_logo.png",
+              "type": "image",
+              "_id": "67fe2a714492b0284f31dc92"
+            },
+            {
+              "name": "Terminal 2 - International Arrival Corridor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744709492763/Screenshot%202025-04-15%20150014_logo.png",
+              "type": "image",
+              "_id": "67fe2a714492b0284f31dc93"
+            },
+            {
+              "name": "Terminal 2 - International Arrival Corridor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744709492802/Screenshot%202025-04-15%20150023_logo.png",
+              "type": "image",
+              "_id": "67fe2a714492b0284f31dc94"
+            },
+            {
+              "name": "Terminal 2 - Domestic Arrival Corridor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744709510600/Screenshot%202025-04-15%20150035_logo.png",
+              "type": "image",
+              "_id": "67fe2a714492b0284f31dc95"
+            },
+            {
+              "name": "Terminal 2 - Domestic Arrival Corridor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744709510629/Screenshot%202025-04-15%20150047_logo.png",
+              "type": "image",
+              "_id": "67fe2a714492b0284f31dc96"
+            },
+            {
+              "name": "Terminal 2 - Domestic Arrival Corridor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744709510711/Screenshot%202025-04-15%20150103_logo.png",
+              "type": "image",
+              "_id": "67fe2a714492b0284f31dc97"
+            },
+            {
+              "name": "Terminal 2 - Domestic Arrival Corridor",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744709510675/Screenshot%202025-04-15%20150113_logo.png",
+              "type": "image",
+              "_id": "67fe2a714492b0284f31dc98"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 40400,
+              "discountedRate": 36700,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2025-04-18T11:11:19.314Z",
+          "description": "Lightbox Advertising is an interactive display ad that will showcase brand promotion on backlit screens. These lightbox ads are customizable ads available in different dimensions across the airport in arrival and departure areas and more.",
+          "unit": "Per Package Per Day"
+        },
+        {
+          "_id": "63624aa1a74d0415f08562a9",
+          "name": "Totem",
+          "type": "Premium Media",
+          "_template": "680b6399f8757ce8c8961da3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "AI/PDF/CDR"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1744714490370-Bangalore+Airport+Totem.pptx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "totem",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Totem",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Mini Totem",
+                "Totem",
+                "Rotating Column (3 Side Display)"
+              ],
+              "difference": [],
+              "_id": "67fe4779cdb2884bcdd8c5b0"
+            },
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1",
+                "Terminal  2"
+              ],
+              "difference": [],
+              "_id": "67fe4779cdb2884bcdd8c5b1"
+            },
+            {
+              "defaultValue": "Arrival",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Departure",
+                "Arrival"
+              ],
+              "difference": [],
+              "_id": "63624aa1a74d0415f08562ab"
+            },
+            {
+              "defaultValue": "Common Arrival Hall",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Domestic Boarding Lounge",
+                "Common Arrival Hall",
+                "Common Arrival Exit"
+              ],
+              "difference": [],
+              "_id": "63624aa1a74d0415f08562ac"
+            },
+            {
+              "defaultValue": "7.5 W x 17.3 H ft (Only 1 Unit)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "4.8 W x 10.4 H ft (Package of 2 Units)",
+                "4.8 W x 10.4 H ft (Package of 7 Units)",
+                "7.5 W x 17.3 H ft (Only 1 Unit)",
+                "4 W x 12 H ft (Package of 2 Units)"
+              ],
+              "difference": [],
+              "_id": "63624aa1a74d0415f08562ad"
+            },
+            {
+              "defaultValue": "Back Lit",
+              "name": "Lit Type",
+              "type": "select",
+              "values": [
+                "Back Lit"
+              ],
+              "difference": [],
+              "_id": "67fe4779cdb2884bcdd8c5b5"
+            },
+            {
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Exclusive"
+              ],
+              "difference": [],
+              "_id": "67fe4779cdb2884bcdd8c5b6"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Terminal 1 - Domestic Boarding Lounge",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744712750091/Screenshot%202025-04-15%20155323_logo.png",
+              "type": "image",
+              "_id": "67fe4779cdb2884bcdd8c5b7"
+            },
+            {
+              "name": "Terminal 1 - Domestic Boarding Lounge",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744712750011/Screenshot%202025-04-15%20155339_logo.png",
+              "type": "image",
+              "_id": "67fe4779cdb2884bcdd8c5b8"
+            },
+            {
+              "name": "Terminal 2 - Domestic Boarding Lounge",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744712750098/Screenshot%202025-04-15%20155352_logo.png",
+              "type": "image",
+              "_id": "67fe4779cdb2884bcdd8c5b9"
+            },
+            {
+              "name": "Terminal 2 - Domestic Boarding Lounge",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744712750132/Screenshot%202025-04-15%20155410_logo.png",
+              "type": "image",
+              "_id": "67fe4779cdb2884bcdd8c5ba"
+            },
+            {
+              "name": "Terminal 2 - Common Arrival Hall",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744712750129/Screenshot%202025-04-15%20155429_logo.png",
+              "type": "image",
+              "_id": "67fe4779cdb2884bcdd8c5bb"
+            },
+            {
+              "name": "Terminal 2 - Common Arrival Hall",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744712750097/Screenshot%202025-04-15%20155441_logo.png",
+              "type": "image",
+              "_id": "67fe4779cdb2884bcdd8c5bc"
+            },
+            {
+              "name": "Terminal 2 - Common Arrival Exit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744712750131/Screenshot%202025-04-15%20155518_logo.png",
+              "type": "image",
+              "_id": "67fe4779cdb2884bcdd8c5bd"
+            },
+            {
+              "name": "Terminal 2 - Common Arrival Exit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1744712749982/Screenshot%202025-04-15%20155532_logo.png",
+              "type": "image",
+              "_id": "67fe4779cdb2884bcdd8c5be"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 73400,
+              "discountedRate": 66700,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2025-04-18T11:11:36.779Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Totem Advertising is a cylindrical-shaped display ad showcasing brand promotion as double-sided advertising, which can be used effectively. Totem Ads can be customized and are available in different dimensions across the airport in both departure and arrival areas.",
+          "unit": "Per Package Per Day"
+        },
+        {
+          "_id": "628b842ba07b307e2206cb11",
+          "name": "Scroller",
+          "type": "Premium Media",
+          "_template": "65c4dd9114eae2ec0dd19959",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 15,
+              "formatted_value": 15,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 4
+                },
+                {
+                  "key": "Height",
+                  "value": 6
+                },
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "4 W x 6 H ft (Package of 22 Units)"
+                },
+                {
+                  "key": "Total Area",
+                  "value": "24 Sqft"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "scroller",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1"
+              ],
+              "difference": [],
+              "_id": "687a36df72e73f0414e37828"
+            },
+            {
+              "defaultValue": "Departure",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Departure"
+              ],
+              "difference": [],
+              "_id": "628b842ba07b307e2206cb13",
+              "showName": ""
+            },
+            {
+              "defaultValue": "Domestic Departure  Boarding Lounge",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Domestic Departure  Boarding Lounge"
+              ],
+              "difference": [],
+              "_id": "628b842ba07b307e2206cb14"
+            },
+            {
+              "defaultValue": "4 W x 6 H ft (Package of 22 Units)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "4 W x 6 H ft (Package of 22 Units)"
+              ],
+              "difference": [],
+              "_id": "628b842ba07b307e2206cb15"
+            },
+            {
+              "defaultValue": "15 Sec In Every 1 Min.",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "15 Sec In Every 1 Min."
+              ],
+              "difference": [],
+              "_id": "687a36df72e73f0414e3782d"
+            },
+            {
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Exclusive"
+              ],
+              "difference": [],
+              "_id": "687a36df72e73f0414e3782e"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Domestic Departure Boarding Lounge",
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1752839565494/Screenshot%202025-07-18%20172221_logo.png",
+              "type": "image",
+              "_id": "687a36df72e73f0414e3782f"
+            },
+            {
+              "name": "Domestic Departure Boarding Lounge",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1752839595232/Screenshot%202025-07-18%20172305_logo.png",
+              "type": "image",
+              "_id": "687a36df72e73f0414e37830"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 62400,
+              "discountedRate": 56700,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2025-04-18T11:12:04.550Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393470268/Scroll.png",
+          "description": "Ads will be played on the Backlit Scrollers placed at Inside the Airport.",
+          "unit": "Per Package Per Day"
+        },
+        {
+          "_id": "6899c262beada9c596dcbc60",
+          "name": "Printing & Mounting",
+          "type": "Other Media",
+          "_template": "660e80b621d48515986d5dfd",
+          "attributes": [],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "printing-and-mounting",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1754907276118/Printing%20%26%20Mounting%20-%20Reference_logo_logo.jpg",
+              "type": "image",
+              "_id": "6899c28dbeada9c596dcce64"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {}
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Only printing and Mounting work will be done."
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45b6/1667483318078/GFHNNGDE_logo.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45b6/55f09bbf8ead0ec50c8b45b6.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45b6/55f09bbf8ead0ec50c8b45b6.jpg",
+      "views": 14840,
+      "serviceTaxPercentage": 18,
+      "connectivities": [],
+      "note": "",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p>The Bangalore Airport named Kempegowda International Airport is one of the third busiest airports in India. Brands advertising in Bangalore Airport helps your brand create awareness and gives assured visibility and reach by targeting a wide range of travellers of varied demographic, who spend considerable time at the airport.</p>",
+              "_id": "6347e90eb1ee4939057a8cec",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p>Kempagowda International Airport is owned and operated by Bengaluru International Airport Limited (BIAL). Spanning over 4,000 acres, Kempagowda International Airport is located north of Bangalore.\u00a0</p><p>Kempagowda International Airport is deemed one of the busiest airports in India. <strong>Bangalore Airport Advertising </strong>offer high-volume traffic, large captive audiences, and the availability of unique advertising options that engages the customer.\u00a0</p><p><b>Bangalore Airport Advertising</b> will help brands with visibility and is a good option to display new products or services to a wide audience of varied demographic. Passengers of various demographics and backgrounds are exposed to <strong>Bangalore Airport Advertising</strong>, offering interactive advertising options. <strong>Place Your Bangalore Airport Ads Now!</strong></p>",
+              "heading": "Advertise on Bangalore Airport Now!",
+              "_id": "6347e90eb1ee4939057a8ced"
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>Bangalore Airport Advertisement</strong></h2><p><strong>Bangalore Airport Advertisement </strong>is a relatively new practice compared to other forms of conventional advertising. Through all-day exposure due to extended layovers or travel time, <strong>Airport Advertisement</strong> will target a large-scale audience.</p><p><strong>Bangalore Airport Advertisement</strong> offers companies a wide range of innovative advertising opportunities that promote their products and services.</p><h2><strong>Bangalore Airport Ads</strong></h2><p><strong>Bangalore Airport Ads</strong> are an attractive option for companies looking to improve their visibility. Being inundated with <strong>Airport Ads,</strong> companies look to increase sales and awareness using this marketing strategy.</p><p>With so many people travelling using airports, <strong>Bangalore Airport Ads</strong> are a great way for businesses to promote their brands.</p><h2><strong>Bangalore Airport Advertising Rates</strong></h2><p><strong>Looking for Airport Advertising Rates</strong>? <strong>Bangalore Airport Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Bangalore Airport Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Bangalore Airport Advertisement Rates</strong></h3><p>Each <strong>Bangalore Airport Branding </strong>media option will have various<strong> Bangalore Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><strong>Bangalore Airport</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Bangalore Airport Advertising</strong> placement options are available at discounted <strong>Bangalore Airport Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Bangalore Airport Advertising Cost</strong></h3><p><strong>Bangalore Airport Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Bangalore Airport Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airport Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airport Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Bangalore Airport Advertising</strong>\u201d page which will include all the media options and <strong>Bangalore Airport Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Bangalore Airport Advertising Agency</strong></h2><p>The Media Ant is <strong>one of India\u2019s leading airport advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\" target=\"_blank\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\" target=\"_blank\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\" target=\"_blank\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airport advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\" target=\"_blank\"><strong>airport advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> in best possible rates available and flawless execution of your airport advertisement.</p><p>Our <strong>best rates for </strong><a href=\"https://www.themediaant.com/airport\"><strong>advertising in airport </strong></a>are available online on our website.\u00a0</p><p>As part of the execution process in <strong>airport advertising</strong>, The Media Ant will provide advertisers with images of the airport advertisement.</p><p><a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Get the best rates to place your Airport Advertising from The Media Ant</strong></a></p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airport in India </strong>through The Media Ant's <strong>airport advertising planning tools</strong>.\u00a0</p><p>You can contact us through , Phone, or Email. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p><h3><strong>\u00a0Bangalore Airport Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airport Advertising</strong>:</p><h4><strong>Why Do Advertising In Bangalore Airport?</strong></h4><p><strong>Airport Advertising </strong>will help your company in building its brand recognition and display its products or services. <strong>Advertising in Bangalore Airport </strong>can be done for various promotional activities.\u00a0</p><ul><li><strong>Advertising to the right target audience: Advertising in Bangalore Airport </strong>is considered the best since Bangalore Airport is the busiest airport in India in terms of passenger traffic.\u00a0<strong>Airport Advertising</strong> audiences belong to various\u00a0<a href=\"https://blog.themediaant.com/understanding-basics-nccs\"><strong>NCCS </strong></a>socio-economic groups and have the highest consumer hold and education.</li><li><strong>Advertising to a captive audience: Advertising in Bangalore Airport </strong>can act as a crucial marketing tactic that can help various SMEs and businesses.</li><li><strong>Advertising across barriers:</strong> With huge international and national foot traffic, advertising in airports can help businesses with their growth and find new innovative ways to market themselves. <strong>Bangalore Airport Advertising </strong>will include areas like FNB, Baggage Claim, Retail, Security Check-in, and Boarding Gates, which are the most popular advertising areas</li></ul><h4><strong>Who Are Bangalore Airport Advertising Target Audience?</strong></h4><p><strong>Advertising in Bangalore Airport </strong>is considered one of the busiest airports in India, having the most passenger foot traffic. <strong>Bangalore Airport Advertising</strong> will help with the company\u2019s brand recognition and display of its products or services.</p><p><strong>Bangalore Airport Advertising </strong>targets audiences of ages between 21 - 40 years of age. Most audiences who are targeted through <strong>Bangalore Airport Advertising</strong> are mostly affluent and have the luxury of spending an exorbitant amount on products and services.\u00a0</p><h4><strong>How Much Does It Cost To Advertise in Bangalore Airport?</strong></h4><p>Each <strong>Bangalore Airport Advertising </strong>media option will have various<strong> Bangalore Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor. The Media Ant pricing models for Airport Advertising are some of the best in the market offering companies the best prices for airport advertising deals.</p><h4><strong>How Do You Advertise in Bangalore Airport?</strong></h4><p>The Media Ant is one of India\u2019s leading airport advertising agencies that helps you with marketing and brand recognition needs. We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country.\u00a0\u00a0Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your <strong>airport advertisement</strong>.</p>",
+              "_id": "6347e90eb1ee4939057a8cee",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "6347e90eb1ee4939057a8cea",
+          "heading": ""
+        }
+      ],
+      "toolName": "airport",
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Bengaluru",
+              "short_name": "Bengaluru",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Bangalore Urban",
+              "short_name": "Bangalore Urban",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Karnataka",
+              "short_name": "KA",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "Bengaluru, Karnataka, India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 13.173706,
+                "lng": 77.8826809
+              },
+              "southwest": {
+                "lat": 12.7342888,
+                "lng": 77.3791981
+              }
+            },
+            "location": {
+              "lat": 12.9715987,
+              "lng": 77.5945627
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 13.173706,
+                "lng": 77.8826809
+              },
+              "southwest": {
+                "lat": 12.7342888,
+                "lng": 77.3791981
+              }
+            }
+          },
+          "place_id": "ChIJbU60yXAWrjsR4E9-UejD3_g",
+          "types": [
+            "locality",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in_ka_bengaluru",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              77.5945627,
+              12.9715987
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Sandisk",
+              "hyperLink": ""
+            },
+            {
+              "value": "NAVI AMC LIMITED",
+              "hyperLink": ""
+            },
+            {
+              "value": "Sonyliv",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Past Advertisers"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Domestic",
+              "value": 87,
+              "hyperLink": ""
+            },
+            {
+              "name": "International",
+              "value": 13,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Travel Type",
+          "description": "Per Year"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "16-20",
+                  "value": 3
+                },
+                {
+                  "name": "21 - 40",
+                  "value": 80
+                },
+                {
+                  "name": "60>",
+                  "value": 1
+                },
+                {
+                  "name": "Others",
+                  "value": 16
+                }
+              ]
+            }
+          ],
+          "title": "User %",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "Per Year",
+              "stats": [
+                {
+                  "name": "Service Industry",
+                  "value": 62
+                },
+                {
+                  "name": "Business",
+                  "value": 15
+                },
+                {
+                  "name": "Students",
+                  "value": 8
+                },
+                {
+                  "name": "Others",
+                  "value": 15
+                }
+              ]
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Occupation"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "Per Year",
+              "stats": [
+                {
+                  "name": "Solo Traveller",
+                  "value": 52
+                },
+                {
+                  "name": "Family",
+                  "value": 29
+                },
+                {
+                  "name": "Friends",
+                  "value": 11
+                },
+                {
+                  "name": "Others",
+                  "value": 6
+                }
+              ]
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Passenger Type"
+        }
+      ],
+      "_mediaOptions": [],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/bangalore-airport-advertising/media-kit-Bangalore+Airport.pptx",
+      "location": "Bengaluru",
+      "locality": "",
+      "city": "Bengaluru",
+      "content": "<p>Named after the founder of Bengaluru, Kempegowda International Airport is the crown jewel of the garden city.\u00a0Bangalore Airport is one of the busiest airports in India, with many\u00a0domestic and international travelers including business executives, affluent families, etc.\u00a0Advertising in the airport can give brands high visibility and exposure creating a memorable impression on travellers spending high dwell time.</p>",
+      "relatedMedias": [
+        {
+          "_id": "660e7ffba357307935575ec5",
+          "toolName": "airport",
+          "name": "Printing & Mounting Bangalore",
+          "urlSlug": "printing-mounting-bangalore-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/660e7ffba357307935575ec5/1712226797171/Untitled_logo.jpg"
+        }
+      ],
+      "title": "Advertising in Bangalore Airport",
+      "description": "<p>When it comes to getting people to see your product, service or promotion, there\u2019s no better place to advertise than  Airport. With thousands of flights, thousands of employees passing through  Airport terminals, your message is sure to make an impression. With airline travel remaining remarkably consistent throughout the year, passengers are a captive audience as they have to pass through significant holding areas of the airport such as ticketing, security and baggage claim. \u00a0With all passengers following common paths through the terminal, this allows you to target your preferred audience.</p>                            <p> Airport is a haven of style and taste. A place to relax. This is a chance to reach an exclusive audience of premium travellers in a relaxed and receptive mood. Regardless of trip purpose, over 80% of all passengers spend up to 30 minutes in each: ticketing, security and baggage claim. About 90% of all travelers arrive to the airport 1+ hours prior to departure.</p>                            <p>Airport advertising in  delivers your message to business and leisure travelers. Whether you\u2019re trying to raise awareness about your brand, product or service, or encourage point-of-sale, Airport ads are the way to go. Choose from a variety of traditional and experiential displays and locations that are best suited for your campaign.</p>                            <p>There is also a wide variety of innovative advertising opportunities aimed at helping you deliver your marketing objectives. We work with you to design a range of fully integrated campaigns, from the subtlest brochures to interactive digital posters and bespoke experiential opportunities.</p><p></p><h3>Advantages of Bangalore Airport Advertising:</h3><ol>            <li>Targeted reach to corporate professionals, decision makers and household bread winners</li><li>Direct Access to SEC A-B consumers </li><li>Target age group of 25 - 55 years</li><li>High dwell time and uncluttered environment ( According to AC Neilsen Survey, atleast 73% passengers view Airport advertisements ) </li><li>Scope for innovating marketing activities</li></ol><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Bangalore Airport  Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Bangalore Airport Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best  Advertising Agency in ."
+    }
+  },
+  "__N_SSP": true
+}

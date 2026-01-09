@@ -1,0 +1,1450 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "560489d38ead0ee770f6090a",
+      "artWorkFormats": [],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "digital",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "cost",
+        "price",
+        "rate",
+        "livemint",
+        "news",
+        "website",
+        "english",
+        "leaderboard - banner",
+        "banner",
+        "banner 1",
+        "Livemint",
+        "News",
+        "Website",
+        "English",
+        "5.5 Mn",
+        "Monthly Impressions",
+        "Leaderboard - Banner",
+        "Banner",
+        "Banner 1",
+        "Native - In Feed",
+        "Native - In Feed Stories",
+        "Leaderboard",
+        "Medium Rectangle Banner",
+        "Leaderboard, Top",
+        "Medium Rectangle Banner, Right",
+        "Native Banner & Text",
+        "Native Banner & Text - Story Page",
+        "Business and Finance",
+        "Pre Roll Video",
+        "Impressions/Month",
+        "Economy and Finance",
+        "9.3 Mn",
+        "Leaderboard - Home Page",
+        "Medium Rectangle Banner - Home Page",
+        "Half Page Banner - Home Page",
+        "Medium Rectangle Banner, Bottom - Home Page",
+        "Banner, Bottom - Home Page",
+        "Leaderboard - Story Page",
+        "Medium Rectangle Banner - Story Page",
+        "Half Page Banner - Story Page",
+        "Skyscraper - Story Page",
+        "Medium Rectangle Banner, Bottom - Story Page",
+        "Banner, Bottom - Story Page",
+        "Banner - Run On Site",
+        "Unique Visitors/Month",
+        "2.32 Mn",
+        "Page Views/Month",
+        "13.91 Mn",
+        "live mint",
+        "Livemint.com",
+        "Page Push Banner",
+        "Article",
+        "Video ad",
+        "Roadblock Banner",
+        "Video Ad",
+        "Masthead Banner",
+        "Livemint, Website",
+        "livemint.com",
+        "livemint.in",
+        "India",
+        "Video",
+        "Social Media Post",
+        "13 Mn",
+        "Monthly Active Users",
+        "RoadBlock",
+        "33",
+        "Business",
+        "CPM",
+        "Fixed",
+        "Managed",
+        "IN",
+        "YouTube",
+        "CPC",
+        "Geo",
+        "Audience",
+        "Age",
+        "mint",
+        33,
+        33
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f6090a/1719997990620/Untitled%20design%20%2850%29_logo.png",
+      "thumbnail": "/images/medias/560489d38ead0ee770f6090a/560489d38ead0ee770f6090a.jpg",
+      "imageUrl": "/images/medias/560489d38ead0ee770f6090a/560489d38ead0ee770f6090a.jpg",
+      "views": 11980,
+      "uniqueId": 33,
+      "name": "Livemint",
+      "website": "",
+      "urlSlug": "livemint-advertising",
+      "about": "",
+      "mediaOptions": [
+        {
+          "_id": "59e6fe147dc2a063501eca9d",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specs",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1737545606562-1736495398872-Ad_Specifications%20%281%29.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic",
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "68907dcf10584ae3a8869167"
+            },
+            {
+              "defaultValue": "Standard Banner",
+              "name": "Banner Type",
+              "type": "select",
+              "values": [
+                "Standard Banner",
+                "Rich Media(innovative)Banner"
+              ],
+              "difference": [],
+              "_id": "68907dcf10584ae3a8869168"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age",
+                "Gender",
+                "Interest",
+                "Retargeting",
+                "Contextual",
+                "Custom Audience",
+                "Income"
+              ],
+              "difference": [],
+              "_id": "68907dcf10584ae3a8869169"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 2 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age",
+                "Gender",
+                "Interest",
+                "Custom Audience",
+                "Contextual",
+                "Retargeting",
+                "Income"
+              ],
+              "difference": [],
+              "_id": "68907dcf10584ae3a886916a"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "1290X250 - Billboard",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1657005747179/1290X250%20-%20Billboard_logo.png",
+              "type": "image",
+              "_id": "62c3e774830ca75b1ca43a82"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1656413959076/mint%20banner2_logo.png",
+              "type": "image",
+              "_id": "62bae006a044213c3e01b772"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1656413959078/mint%20banner3_logo.png",
+              "type": "image",
+              "_id": "62bae006a044213c3e01b773"
+            },
+            {
+              "name": "300X250 - Medium Rectangle",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1657005760272/300X250%20-%20Medium%20Rectangle_logo.png",
+              "type": "image",
+              "_id": "62c3e774830ca75b1ca43a83"
+            },
+            {
+              "name": "320X480 - Mobile Interstitial",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1657005790167/320X480%20-%20Mobile%20Interstitial_logo.png",
+              "type": "image",
+              "_id": "62c3e774830ca75b1ca43a85"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.1031,
+              "discountedRate": 0.0937,
+              "minimumBilling": 9999.9451
+            }
+          },
+          "lastUpdated": "2025-07-14T10:06:19.424Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "Banner is an image-based ad format that includes two types: Standard Banners, which are simple static image ads, and Rich Media Banners, which have interactive elements like animations, or clickable features to drive more engagement this is like innovative ad format. This ad format also supports various targeting options to help you reach the right audience. Pricing is based on CPM (Cost Per 1,000 impressions) and may vary depending on the targeting options you select.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "5a606286e7f9f6528fd503cd",
+          "name": "Article",
+          "type": "Popular Media",
+          "_template": "678ddcbd85c6f123d6f92d5c",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Text"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "article",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "No commitment",
+              "name": "Page Views",
+              "type": "select",
+              "values": [
+                "No commitment",
+                "100K"
+              ],
+              "difference": [],
+              "_id": "6336e8046eab6906036aacff"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1754300126832/Articel_logo.png",
+              "type": "image",
+              "_id": "68907f0510584ae3a886c1b1"
+            },
+            {
+              "name": "Livemint - Article Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1571226234795/livemint%201_logo.PNG",
+              "type": "image",
+              "_id": "5da7028a28dc0307279e7fb1"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 75900,
+              "discountedRate": 69000,
+              "minimumBilling": 69000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:06:21.420Z",
+          "description": "Article ad is a format where your brand message is shared through a written article or story on a website or app. It looks like regular content but is designed to promote your product, service, or campaign in an informative and engaging way. This helps build trust with the audience and allows you to share detailed information. There are two types of article ads: PR Articles, which are published on the site or app without any guaranteed views, and Performance-Based Articles, which come with a certain number of assured views.",
+          "unit": "Per Article"
+        },
+        {
+          "_id": "5b20c6928d2f6765fe33b88c",
+          "name": "RoadBlock",
+          "type": "Premium Media",
+          "_template": "5d136a249094db71666ad9fa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specs",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "roadblock",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPD(Cost Per day)",
+              "name": "BuyType",
+              "type": "select",
+              "values": [
+                "CPD(Cost Per day)"
+              ],
+              "difference": [],
+              "_id": "688cb2ba5301d16feabc7af2"
+            },
+            {
+              "defaultValue": "Pan India",
+              "name": "Targeting",
+              "type": "select",
+              "values": [
+                "Pan India"
+              ],
+              "difference": [],
+              "_id": "688cb4be514d68faa7d262a6"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1656415232930/roadblock%20mint_logo.png",
+              "type": "image",
+              "_id": "62bae4080fec1a3c50aa170a"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time (in days)",
+              "type": "number",
+              "value": 2,
+              "_id": "61d55bae9ba6fd47bb7bbc1e"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/16LurfSIwyEcXedS9hm6APZFXH2WuVPradDaEyUjpO6M/edit#gid=1080143528)",
+              "_id": "61d55bae9ba6fd47bb7bbc1f"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61d55bae9ba6fd47bb7bbc20"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Daily",
+              "_id": "61d55bae9ba6fd47bb7bbc21"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "Pixels",
+              "_id": "61d55bae9ba6fd47bb7bbc22"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": ".JPG",
+              "_id": "61d55bae9ba6fd47bb7bbc23"
+            },
+            {
+              "key": "Estimated Impressions",
+              "type": "string",
+              "value": "1,500,000",
+              "_id": "5ed77997490e772fb945e437"
+            },
+            {
+              "key": "Estimated Views",
+              "type": "string",
+              "value": "350,000",
+              "_id": "5ed77997490e772fb945e438"
+            },
+            {
+              "key": "Estimated Click Through Rate",
+              "type": "string",
+              "value": "0.10-0.20%",
+              "_id": "5ed77997490e772fb945e439"
+            },
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Image",
+              "_id": "61d55bae9ba6fd47bb7bbc27"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Roadblock advertising is one of the most impactful ways to dominate a digital platform. With roadblock ads, your brand takes over an entire platform or its specific sections for a set duration, ensuring 100% share of voice. These ads are ideal for creating a powerful first impression, launching a product, or driving large-scale brand awareness. Whether on websites, apps, or OTT platforms, roadblock advertising guarantees maximum visibility and unmatched attention from your audience.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Roadblock Ads Cost\u00a0</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of {{name}} roadblock ads typically ranges from \u20b91.5 lakhs to \u20b950 lakhs or more. For smaller platforms or niche websites, the cost may start at \u20b91.5 lakhs for a 24-hour takeover. In contrast, premium platforms like high-traffic apps or OTT services may command rates as high as \u20b950 lakhs for the same duration, depending on their audience size and traffic volume\u200b</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">To get a tailored quote for your campaign, </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">contact The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where we ensure you get the best rates and maximize ROI for your roadblock ad campaigns.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Ads Benefits</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>100% Brand Visibility:</b> Roadblock ads give your brand exclusive attention, ensuring that no competing ads distract your audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> With total control over the platform, you can target a broad audience all at once, making it perfect for high-impact campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Boosted Brand Recall:</b> Roadblock ads create a lasting impression, especially during events, product launches, or seasonal sales.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Customizable Formats: </b>From homepage takeovers to app launch screens, roadblock ads offer creative flexibility to match your campaign goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High ROI:</b> With complete dominance of the platform, roadblock ads often yield excellent engagement and conversion rates.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Looking to dominate {{name}} with roadblock ads? Let The Media Ant help you craft and execute a campaign that stands out!</span></p>",
+            "metaTags": {
+              "title": "{{name}} Roadblock  Advertisement | {{name}} Roadblock  Ad Cost",
+              "description": "Advertise on {{name}} with affordable Roadblock  ads. Find the best {{name}} Roadblock  ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Roadblock Ads on {{name}}"
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 1144000,
+              "discountedRate": 1040000,
+              "minimumBilling": 1040000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:06:23.225Z",
+          "description": "Roadblock is an ad format where your ad takes over the entire website or app for one full day, ensuring maximum visibility and reach. It helps create high impact by displaying your brand prominently across all pages during that day.",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "689086eff2213da66243b348",
+          "name": "Brand Integration Video",
+          "type": "Premium Media",
+          "_template": "63db661bd7cf1214690b422f",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".Mp4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "brand-integration-video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Online Video Interview",
+              "name": "Ad Format",
+              "type": "select",
+              "values": [
+                "Online Video Interview",
+                "Offline Video Interview"
+              ],
+              "difference": [],
+              "_id": "689086eff2213da66243b34f"
+            },
+            {
+              "defaultValue": "100k view on youtube+ 50K impression on LinkedIn and x",
+              "name": "Views",
+              "type": "select",
+              "values": [
+                "100k view on youtube+ 50K impression on LinkedIn and x"
+              ],
+              "difference": [],
+              "_id": "689086eff2213da66243b350",
+              "showName": ""
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1754302135327/offline%20video_logo.png",
+              "type": "image",
+              "_id": "689086eff2213da66243b352"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1754302135297/Online%20Video_logo.png",
+              "type": "image",
+              "_id": "689086eff2213da66243b351"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 511500,
+              "discountedRate": 465000,
+              "minimumBilling": 465000
+            }
+          },
+          "description": "Brand Integration Video is a premium ad format where your brand is promoted through an interview featuring an Mint moderator along with your brand leader. It is available in two types: Virtual Interview, which is conducted online and published on YouTube via LiveMint channels, and One-to-One Video Interview, which is recorded face-to-face and also published on the same platforms. Both formats include 1 video interview and 2 social media posts on LinkedIn and X (formerly Twitter) to promote the content. The estimated reach is 100K views on YouTube and 50K impressions per social media post.",
+          "unit": "Per Video"
+        },
+        {
+          "_id": "6908394f3abbb69a7533dfc1",
+          "name": "Listicle",
+          "type": "Popular Media",
+          "_template": "67470443c39231eca92d4b38",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "required": true,
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "required": true,
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "listicle",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "100K",
+              "name": "Guaranteed Views Per Article",
+              "type": "select",
+              "values": [
+                "100K"
+              ],
+              "difference": [],
+              "_id": "6908394f3abbb69a7533dfc6"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1762146599980/Listicle%20Live%20mint_logo.png",
+              "type": "image",
+              "_id": "6908394f3abbb69a7533dfc7"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 382000,
+              "discountedRate": 348000,
+              "minimumBilling": 348000
+            }
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "LiveMint offers a Listicle Ad option where brands are featured within engaging editorial-style articles, such as \u201cTop 5 Investment Apps\u201d or \u201cBest Lifestyle Products.\u201d The client\u2019s product is highlighted naturally within the content, along with clickable links that lead users to the brand\u2019s website, Amazon, Flipkart, or other purchase platforms for easy shopping. Once the target views are achieved, the product links can be replaced with other brand promotions. For special campaigns, LiveMint also provides widget integration showing the product logo, price, and a call-to-action under related article lists, along with the option to include coupon codes. This ad format effectively blends storytelling, visibility, and direct engagement for impactful brand promotion.",
+          "unit": "Per Article"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 37000000,
+          "formatted_value": "37M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: Publisher(April 2024) Data"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "Fixed"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Managed"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Business"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "businessNature": "Newspaper",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<p><span>LiveMint is India's second-largest business newspaper published by HT Media Ltd, the Delhi-based media group which also publishes the Hindustan Times. It mostly targets readers who are business executives and policymakers. It is India's first newspaper to be published in the Berliner format.</span></p><p><strong>Livemint Epaper ads </strong><span>help companies to make awareness among the readers which helps companies to boost their brand visibility. </span><strong>Livemint Epaper Ads </strong><span>can assist to get a wider reach for your brand. By </span><strong>Advertising on the Livemint website</strong><span> companies, can build brand recognition all over India.\u00a0</span></p><p><strong>Livemint Epaper Ads</strong><span> contribute to building brand reputation and developing people's awareness of brand products or services. </span><strong>Livemint Epaper Ads</strong><span> can be published in various options including Banner Ads, Roadblock Ads, Video Ads, and more. You can find the available ad options on the website.\u00a0</span></p><p><a href=\"https://www.themediaant.com/digital/livemint-website-advertising\"><strong>Livemint\u00a0 E- paper Ad</strong><span>s</span></a><span>\u00a0are the best options for brands to get reach their desired marketing segment and target audience. Through </span><strong>Livemint Website Advertisement</strong><span> companies can select the best available options regarding their requirements.</span></p>",
+              "_id": "632b09071425841aa604e83f",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2 style=\"text-align: justify;\"><strong>Livemint Website Advertising Options</strong></h2><p style=\"text-align: justify;\"><strong>Livemint website Advertising Options</strong><span> is one of India's news publications by HT Media Ltd that was founded on February 1, 2007. Livemint Website will provide daily national, international, and business news. Since it has high popularity among business executives Livemint Advertisement is the best option for your company. </span><strong>Advertising on the Livemint website</strong><span> helps you to get wide exposure for your brand. On the website, you can find various media options like Video ads, Banner ads, Roadblock Ads, and more. </span><strong>Livemint E-paper Ads</strong><span> contribute to building brand reputation and developing people's awareness of brand products or services.</span></p><p style=\"text-align: justify;\"><a href=\"https://www.themediaant.com/digital/livemint-website-advertising\"><strong>Livemint E-paper Ad</strong><span>s</span></a><span> is one of the best options for brands to get reach their desired marketing segment and target audience. Through </span><strong>Livemint Website Advertisement</strong><span> companies can select the best available options regarding their requirements.</span></p>",
+              "_id": "632b09071425841aa604e840",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2 style=\"text-align: justify;\"><strong>Livemint Advertising Rates</strong></h2><p style=\"text-align: justify;\"><strong>Livemint Advertising Rates </strong>can be found by visiting the \u201cTop Choice\u201d section on \u201cAdvertise on Livemint\u201d which will include all the <a href=\"https://www.themediaant.com/digital\"><strong>digital advertising ad options</strong></a> the companies can choose from, according to their requirements. Various ad options like video ads, banner ads, and more are available for Livemint Advertisement at discounted rates, from which brands and companies can select according to their requirements.</p><p style=\"text-align: justify;\">Advertisers can monitor their digital ad campaigns through our online monitoring dashboard on their mobile phones.</p><p style=\"text-align: justify;\"><a href=\"https://www.themediaant.com/mash\"><strong>Check</strong> <strong>the best rates to advertise on digital platforms</strong></a> in The Media Ant's digital advertising planning tools.\u00a0</p><p style=\"text-align: justify;\">You can check out discounted <strong>Livemint Advertising Rates </strong>on the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>. Companies can pick the ads option most relevant to their needs and requirements.</p>",
+              "heading": "",
+              "_id": "620de4b3c7d1dd7533342eab"
+            },
+            {
+              "type": "text",
+              "content": "<h2 style=\"text-align: justify;\"><strong>Livemint Website Ad Agency</strong></h2><p style=\"text-align: justify;\"><a href=\"https://www.themediaant.com/\"><span>The Media Ant</span></a><span> is India's one of leading </span><a href=\"https://www.themediaant.com/digital\"><span>digital advertising agencies</span></a><span>. With a presence across top cities like Mumbai, Delhi, and Bangalore, we are India's best digital advertising agency. We help advertisers plan, buy, execute, and monitor their Livemint ad campaigns. Our in-house performance team ensures that your Livemint Website advertising campaigns are monitored to ensure the best performance.</span></p><p style=\"text-align: justify;\"><span>In addition to this, we can also measure campaign engagement for relevant campaigns. As a leading digital ad agency, The Media Ant assures the best advertising rate and flawless execution of your campaigns in connected TV ads. Get the best rates to place your ad on any digital platform of your choice.\u00a0</span></p><p style=\"text-align: justify;\"><span>Our best rates for advertising on the Livemint Website are available on our online monitoring dashboard which will help you to monitor the campaign from your phone. You can check the best rates to advertise on various platforms in the digital advertising planning tool on The Media Ant. You can contact us over , Phone, or email. Contact details are mentioned in the Contact Us section of the website.</span></p>",
+              "heading": "",
+              "_id": "5d820c7e4274b70fd966a308"
+            },
+            {
+              "type": "text",
+              "content": "<h3 style=\"text-align: justify;\"><strong>FAQs for Livemint Epaper Advertisement</strong></h3><h3 style=\"text-align: justify;\"><strong>How do I book ads on Livemint website?\u00a0</strong></h3><p style=\"text-align: justify;\">The Media Ant is India\u2019s leading digital advertising agency that provides the best rates for all your digital advertising needs. Having a presence across India in major cities like Bangalore, Mumbai, and Delhi.</p><p style=\"text-align: justify;\">We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/ad-campaign-brief\"><strong>digital advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the best advertising plans in India and monitors them to ensure flawless execution and the best performance. Our best rates for advertising on any digital platform are available online on our website.\u00a0</p><p style=\"text-align: justify;\">The Media Ant also measures campaign engagement and provides you with the best rates for digital advertising campaigns. You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the best rates to advertise your brand on various digital platforms in The Media Ant's digital advertising planning tools.\u00a0</p><h4 style=\"text-align: justify;\"><strong>How much does it cost to advertise on Livemint website?</strong></h4><p style=\"text-align: justify;\"><a href=\"https://www.themediaant.com/digital\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></p><p style=\"text-align: justify;\">You can contact us through , Phone, or Email. <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a> contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><h4 style=\"text-align: justify;\"><strong>Who Are the Target Audiences for Livemint Advertising?</strong></h4><ul style=\"text-align: justify;\"><li>Around 35% of the target audience of Livemint Advertising belongs to the 18 - 24 age group for the <strong>Livemint website</strong>.</li><li>Around 57% of the target audience of Livemeint Advertising belongs to the 25 - 34 age group for the<strong> Livemint App.</strong></li><li>Around 87& are the male audience and 13% are the female audience for <strong>Livemint App.</strong></li><li>Around 61% are the male audience and 39% are the female audience for <strong>Livemint Website.</strong></li></ul><h5 style=\"text-align: justify;\"><strong>Why Advertise on Livemint?</strong></h5><p style=\"text-align: justify;\">Livemint is a leading business news portal with a PAN India presence. The portal highly engages 3.8M Monthly Unique Viewers. Livemint allows brands to do in-feed ads which are the best in terms of engagement response to ads. With various targeting options, Livemint makes sure to reach the right target audience. Livemint gains maximum traffic from the age group 15-34. Since this age group has a high buying power, Livemint becomes the perfect platform to target them.</p><h5 style=\"text-align: justify;\">\u00a0</h5>",
+              "heading": "",
+              "_id": "620de78fb3c0367520336645"
+            }
+          ],
+          "modified": true,
+          "_id": "5d1601ca9094db71666b91a5",
+          "heading": ""
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/livemint-website-advertising/media-kit-Live+Mint+2018.pptx",
+      "toolName": "digital",
+      "categories": [
+        "Business"
+      ],
+      "relatedLinks": [],
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 76,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 24,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "12-15",
+                  "value": 1
+                },
+                {
+                  "name": "16-19",
+                  "value": 18
+                },
+                {
+                  "name": "20-29",
+                  "value": 40
+                },
+                {
+                  "name": "30-39",
+                  "value": 15
+                },
+                {
+                  "name": "40-49",
+                  "value": 10
+                },
+                {
+                  "name": "50+",
+                  "value": 16
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Bangalore",
+                  "value": 8
+                },
+                {
+                  "name": "Mumbai",
+                  "value": 7
+                },
+                {
+                  "name": "Delhi",
+                  "value": 6
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 6
+                },
+                {
+                  "name": "Chennai",
+                  "value": 4
+                },
+                {
+                  "name": "Ahmedabad",
+                  "value": 4
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 3
+                },
+                {
+                  "name": "Kochi",
+                  "value": 2
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "City Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Maharashtra",
+                  "value": 34
+                },
+                {
+                  "name": "Karnataka",
+                  "value": 16
+                },
+                {
+                  "name": "Telangana",
+                  "value": 15
+                },
+                {
+                  "name": "Tamil Nadu",
+                  "value": 15
+                },
+                {
+                  "name": "Gujarat",
+                  "value": 10
+                },
+                {
+                  "name": "West Bengal",
+                  "value": 10
+                },
+                {
+                  "name": "Kerala",
+                  "value": 5
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "State Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 16
+                },
+                {
+                  "name": "Mid",
+                  "value": 34
+                },
+                {
+                  "name": "Low",
+                  "value": 50
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Income Level Distribution"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "IBM(View)",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1661434155858/kyndryl%20LM.pptx"
+            },
+            {
+              "value": "Intel(View)",
+              "hyperLink": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1661434155753/Intel%20LM.pptx"
+            },
+            {
+              "value": "Prestige Estates(View)",
+              "hyperLink": "https://dl.themediaant.com/drive/634ff25cc4588a6408eb97cd"
+            },
+            {
+              "value": "Hosa Chigaru(View)",
+              "hyperLink": "https://dl.themediaant.com/drive/634ff25cc4588a6408eb97cd"
+            }
+          ],
+          "title": "Case Studies"
+        },
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "Fintech Festival",
+              "hyperLink": ""
+            },
+            {
+              "value": "Binomo",
+              "hyperLink": ""
+            },
+            {
+              "value": "Navi",
+              "hyperLink": ""
+            },
+            {
+              "value": "Future Generali",
+              "hyperLink": ""
+            },
+            {
+              "value": "MYRE Capital",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Mobile",
+                  "value": 92
+                },
+                {
+                  "name": "Desktop",
+                  "value": 8
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Platform Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "States in %",
+              "stats": [
+                {
+                  "name": "Uttar Pradesh",
+                  "value": 15
+                },
+                {
+                  "name": "Punjab & Haryana",
+                  "value": 9
+                },
+                {
+                  "name": "Bihar",
+                  "value": 5
+                },
+                {
+                  "name": "Madhya Pradesh",
+                  "value": 4
+                },
+                {
+                  "name": "Rajasthan",
+                  "value": 5
+                },
+                {
+                  "name": "Assam & North East",
+                  "value": 3
+                },
+                {
+                  "name": "Chhattisgarh & Jharkhand",
+                  "value": 3
+                },
+                {
+                  "name": "Himachal Pradesh & Uttarakhand",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "heading": "Cities in %",
+              "stats": [
+                {
+                  "name": "Pune",
+                  "value": 4
+                },
+                {
+                  "name": "Lucknow",
+                  "value": 4
+                },
+                {
+                  "name": "Patna",
+                  "value": 4
+                },
+                {
+                  "name": "Indore",
+                  "value": 3
+                },
+                {
+                  "name": "Agra",
+                  "value": 3
+                },
+                {
+                  "name": "Coimbatore",
+                  "value": 2
+                },
+                {
+                  "name": "Nagpur",
+                  "value": 2
+                },
+                {
+                  "name": "Bhubaneswar",
+                  "value": 2
+                },
+                {
+                  "name": "Jaipur",
+                  "value": 3
+                },
+                {
+                  "name": "Ludhiana",
+                  "value": 1
+                },
+                {
+                  "name": "Guwahati",
+                  "value": 1
+                },
+                {
+                  "name": "Durgapur",
+                  "value": 1
+                },
+                {
+                  "name": "Gurgaon",
+                  "value": 1
+                },
+                {
+                  "name": "Visakhapatnam",
+                  "value": 1
+                },
+                {
+                  "name": "Panipat",
+                  "value": 1
+                },
+                {
+                  "name": "Siliguri",
+                  "value": 1
+                },
+                {
+                  "name": "Chandigarh",
+                  "value": 1
+                },
+                {
+                  "name": "Ghaziabad",
+                  "value": 1
+                },
+                {
+                  "name": "Mysuru",
+                  "value": 1
+                },
+                {
+                  "name": "Jodhpur",
+                  "value": 1
+                },
+                {
+                  "name": "Srinagar",
+                  "value": 1
+                },
+                {
+                  "name": "Jammu",
+                  "value": 1
+                },
+                {
+                  "name": "Noida",
+                  "value": 1
+                },
+                {
+                  "name": "Surat",
+                  "value": 1
+                },
+                {
+                  "name": "Bhopal",
+                  "value": 1
+                },
+                {
+                  "name": "Agartala",
+                  "value": 1
+                },
+                {
+                  "name": "Sonipat",
+                  "value": 1
+                },
+                {
+                  "name": "Pimpri-Chinchwad",
+                  "value": 1
+                },
+                {
+                  "name": "Shimla",
+                  "value": 1
+                },
+                {
+                  "name": "Thiruvananthapuram",
+                  "value": 1
+                },
+                {
+                  "name": "Madurai",
+                  "value": 1
+                },
+                {
+                  "name": "Vadodara",
+                  "value": 1
+                },
+                {
+                  "name": "Varanasi",
+                  "value": 1
+                },
+                {
+                  "name": "Ranchi",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "User",
+          "subTitle": "Other Area Covered"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Business",
+      "content": "<p>LiveMint is a trusted business news source that covers the latest news and trends in business, finance, etc offering a comprehensive analysis of the Indian and global markets.\u00a0LiveMint's users are mainly business professionals, investors, and decision-makers interested in the latest business news. Offering high-quality journalism, Livemint Ads offer credibility by establishing trust and increasing visibility.\u00a0</p>",
+      "relatedMedias": [
+        {
+          "_id": "560489d38ead0ee770f60946",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f60946/1663309701494/mcontrol%20logo_logo.png",
+          "name": "Money Control",
+          "urlSlug": "money-control-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "560489d38ead0ee770f6095b",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f6095b/1719996403804/Untitled%20design%20%2845%29_logo.png",
+          "name": "Economic Times",
+          "urlSlug": "economic-times-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "560489d38ead0ee770f608ec",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f608ec/1565810036778/560489d38ead0ee770f608ec.jpg",
+          "name": "The Hindu Business Line",
+          "urlSlug": "the-hindu-business-line-advertising",
+          "toolName": "digital"
+        }
+      ],
+      "title": "Livemint Advertising Cost"
+    },
+    "metaTags": {
+      "title": "Livemint Advertising Cost | Livemint Ads | Advertise On Livemint",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Livemint at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Livemint ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

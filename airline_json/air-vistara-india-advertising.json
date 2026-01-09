@@ -1,0 +1,1181 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "57c6768ff895db996e460b7a",
+      "artWorkFormats": [],
+      "categories": [
+        "Airline"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Airline - Vistara, India",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "0.20%",
+        "75.2%",
+        "Boarding Pass",
+        "Luggage Tag",
+        "Inflight Sampling",
+        "Product Sampling",
+        "Inflight  Sampling",
+        "11",
+        "Yes",
+        "1",
+        "2",
+        "79%",
+        "0.21%",
+        "6",
+        "151",
+        "3088",
+        "2.97%",
+        "226,938",
+        "63",
+        "1,890",
+        "1.55",
+        "225,103",
+        "64",
+        "1,969",
+        "75.20%",
+        "205,157",
+        "61",
+        "1,892",
+        "69.20%",
+        "0.00%",
+        "2,32,371",
+        "68",
+        "2,123",
+        "0.23%",
+        "260,447",
+        "70",
+        "2,181",
+        "74.40%",
+        "0.68%",
+        "304,154",
+        "73",
+        "2,260",
+        "85.10%",
+        "0.40%",
+        "7",
+        "3,03,208",
+        "13",
+        "2,268",
+        "1.13%",
+        "Seat Back Panel",
+        "2,70,016",
+        "65",
+        "2,024",
+        "5",
+        "85%",
+        "0.10%",
+        "Vistara airlines\tVistara flight",
+        "2,96,589",
+        "2,270",
+        "83.60%",
+        "0.35%",
+        "86.80%",
+        "2,446",
+        "79",
+        "3,80,116",
+        "3,84,365",
+        "82",
+        "2,554",
+        "86.40%",
+        "3,48,947",
+        "85",
+        "2,627",
+        "84.60%",
+        "0.76%",
+        "Cabin Differentiators",
+        "0.26%",
+        "84.10%",
+        "2,735",
+        "88",
+        "3,61,728",
+        "3,69,694",
+        "94",
+        "2,910",
+        "80.20%",
+        "0.48%",
+        "0.53%",
+        "87.70%",
+        "2,986",
+        "96",
+        "4,12,711",
+        "Seat Back Branding",
+        "Meal Box Branding",
+        "20",
+        "3.80%",
+        "88.20%",
+        "3,181",
+        "103",
+        "4,42,122",
+        "88.8%",
+        "4,71,499",
+        "113",
+        "3,491",
+        "85.70%",
+        "0.51%",
+        "4,52,177",
+        "109",
+        "3,385",
+        "84%",
+        "0.59%",
+        "451,473",
+        "110",
+        "3,405",
+        "0.12%",
+        "434,761",
+        "112",
+        "3,470",
+        "79.70%",
+        "0.06%",
+        "India",
+        "415,000",
+        "78.50%",
+        "0.60%",
+        "5.30%",
+        "478,133",
+        "116",
+        "3582",
+        "83.10%",
+        "4.00%",
+        "452,362",
+        "101",
+        "3,137",
+        "89.10%",
+        "0.82%",
+        "Airline",
+        "IN",
+        "Meal Tray Placement",
+        "Domestic"
+      ],
+      "tables": [],
+      "urlSlug": "air-vistara-india-advertising",
+      "name": "Air Vistara India",
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/57c6768ff895db996e460b7a/1565808746975/6cbc1c338dd32491d133e5b563044d59.jpg",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 1280691,
+          "formatted_value": "1.3M",
+          "icon": "SeatPassenger",
+          "toolTip": "Source : DGCA, April 2024"
+        },
+        {
+          "showName": "Total Operating Destinations",
+          "value": 32,
+          "formatted_value": 32,
+          "toolTip": "Domestic (Source : Vistara Airline, April 2024)"
+        },
+        {
+          "showName": "Airport Type",
+          "value": "Domestic"
+        },
+        {
+          "showName": "Avg Seats in a Flight",
+          "value": 160,
+          "formatted_value": 160,
+          "toolTip": "Source : Vistara Airline, April 2022"
+        },
+        {
+          "showName": "Occupancy Rate",
+          "value": 89,
+          "formatted_value": 89,
+          "toolTip": "89%"
+        },
+        {
+          "showName": "Fleet Size",
+          "value": 60,
+          "formatted_value": 60,
+          "toolTip": "Source : Vistara Airline, April 2024"
+        },
+        {
+          "showName": "Avg Journey Time (Hrs)",
+          "value": 1,
+          "formatted_value": 1
+        },
+        {
+          "showName": "Market Share",
+          "value": 9.9,
+          "formatted_value": 9.9,
+          "toolTip": "Source : Livemint, April 2024"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airline"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5ac38817a4914a36aced8a23",
+          "name": "Seat Back Branding",
+          "type": "Popular Media",
+          "_template": "5ac38173a4914a36aced89a9",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 7,
+              "formatted_value": 7
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 21.75
+                },
+                {
+                  "key": "Height",
+                  "value": 5.35
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "CDR/AI/PDF"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Rs. 10,000 Per Aircraft"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "seat-back-branding",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Exclusive"
+              ],
+              "_id": "62ebc365969445679cb97d1f",
+              "type": "select",
+              "defaultValue": "Exclusive",
+              "name": "Printing & Mounting Charges",
+              "difference": [],
+              "show": false
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "626bc4735079243c8d14ea8c",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651229792754/Seat%20Back%20Branding%202_logo.jpg",
+              "type": "image",
+              "name": "Back Seat Branding"
+            },
+            {
+              "_id": "626bc4735079243c8d14ea8d",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651229792779/Seat%20Back%20Branding_logo.jpg",
+              "type": "image",
+              "name": "Back Seat Branding"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 180000,
+              "discountedRate": 160000,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2021-02-19T07:29:41.565Z",
+          "ribbon": {
+            "recommended": false,
+            "value": "50 % Off",
+            "color": "darkorange"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393472974/Seat.png",
+          "description": "Currently, the status is unavailable due to the upcoming merger with Air India. Rates haven't been released yet. Register yourself to get the automated notification for the rates or any upcoming updates related to the media.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "5ac38817a4914a36aced8a22",
+          "name": "Inflight Sampling",
+          "type": "Premium Media",
+          "_template": "5ac37657a4914a36aced8830",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 14,
+              "formatted_value": 14
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "Should be Less than 30 grams"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Other related details",
+              "value": "[Need to Know](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1665149157313-Inflight%20Sample%20info.docx)"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Detail shared by Airline Authority"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the start of the campaign only"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            }
+          ],
+          "urlSlug": "inflight-sampling",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "_id": "6437983a085e8606353c4959",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1681365010190/sample_logo.jpg",
+              "type": "image",
+              "name": "Vistara India Airlines-Inflight Sampling Advertising-Option"
+            },
+            {
+              "_id": "5de74c45ce984a3e388b19cd",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1575439422940/PHOTO-2019-12-04-11-06-13_logo.jpg",
+              "type": "image",
+              "name": "Vistara India Airlines-Inflight Sampling Advertising-Option 1"
+            },
+            {
+              "_id": "5db95d8f35a3a534454cc2c9",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1572429143745/Picture5_logo.jpg",
+              "type": "image",
+              "name": "Vistara India Airlines-Inflight Sampling Advertising-Option 2"
+            },
+            {
+              "_id": "62ebc365969445679cb97d27",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1659617551279/vistara%20inflight%20sample_logo.png",
+              "type": "image"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 5,
+              "discountedRate": 4,
+              "minimumBilling": 1200000
+            }
+          },
+          "lastUpdated": "2021-06-01T10:33:01.026Z",
+          "ribbon": {
+            "recommended": false,
+            "value": "50% Off",
+            "color": "darkorange"
+          },
+          "description": "Currently, the status is unavailable due to the upcoming merger with Air India. Rates haven't been released yet. Register yourself to get the automated notification for the rates or any upcoming updates related to the media.",
+          "unit": "Per Sample"
+        },
+        {
+          "_id": "626bc3df5079243c8d14ea52",
+          "name": "Meal Tray Placement",
+          "type": "Premium Media",
+          "_template": "626bae0bf58f4b3c9d5f07ad",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 14,
+              "formatted_value": 14
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the start of the campaign only"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            }
+          ],
+          "urlSlug": "meal-tray-placement",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "_id": "626bae0bf58f4b3c9d5f07b0",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651223984028/Meal%20Tray%20Placement_logo.jpg",
+              "type": "image"
+            },
+            {
+              "_id": "626bae0bf58f4b3c9d5f07b1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651224023414/Meal%20Tray%20Placement%202_logo.jpg",
+              "type": "image"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 4,
+              "cardRate": 5,
+              "minimumBilling": 1200000
+            }
+          },
+          "description": "Currently, the status is unavailable due to the upcoming merger with Air India. Rates haven't been released yet. Register yourself to get the automated notification for the rates or any upcoming updates related to the media.",
+          "unit": "Per Unit"
+        },
+        {
+          "_id": "626be1755079243c8d14f276",
+          "name": "Inflight Streaming",
+          "type": "Premium Media",
+          "_template": "626bd4995079243c8d14ebda",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 45,
+              "formatted_value": 45
+            },
+            {
+              "showName": "Span",
+              "value": 2,
+              "formatted_value": 2,
+              "unit": "months"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "CREATIVE SPEC",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 1280
+                },
+                {
+                  "key": "Height",
+                  "value": 768
+                },
+                {
+                  "key": "Unit",
+                  "value": "Pixels"
+                },
+                {
+                  "key": "Format",
+                  "value": "CDR/AI/PDF"
+                },
+                {
+                  "key": "Frame Structure",
+                  "value": "Anamorphic And Full Frame"
+                },
+                {
+                  "key": "Aspect Ratio",
+                  "value": "16:9 And 4:3"
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "Banners - Home screen - 728 x 90 px, Footer\u00a0Banner\u00a0- 300 x 250 px, Menu\u00a0Banner\u00a0- 160 x 600 px"
+                },
+                {
+                  "key": "Placement",
+                  "value": "Logo/Text should be 25% to 30% inside the Creative Area"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "10"
+            }
+          ],
+          "urlSlug": "inflight-streaming",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Pre-Roll Ad",
+                "Microsite",
+                "All Banner",
+                "All Banner & Pre-Roll Ad"
+              ],
+              "_id": "626bd4995079243c8d14ebdb",
+              "type": "select",
+              "defaultValue": "All Banner",
+              "name": "Ad Type",
+              "difference": []
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "626be1755079243c8d14f27a",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651234480075/Streaming_logo.jpg",
+              "type": "image"
+            },
+            {
+              "_id": "626be1755079243c8d14f27b",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1651234484422/Streaming%202_logo.jpg",
+              "type": "image"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 450000,
+              "cardRate": 495000,
+              "minimumBilling": null
+            }
+          },
+          "description": "Currently, the status is unavailable due to the upcoming merger with Air India. Rates haven't been released yet. Register yourself to get the automated notification for the rates or any upcoming updates related to the media.",
+          "unit": "Per Aircraft Per Month"
+        },
+        {
+          "_id": "633c1e9cc0aa1a05f03b2786",
+          "name": "Boarding Pass",
+          "type": "Popular Media",
+          "_template": "5926916bcb8c0ac24220dd44",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 20,
+              "formatted_value": 20
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "month"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec - Boarding Pass",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 20.3
+                },
+                {
+                  "key": "Height",
+                  "value": 8.2
+                },
+                {
+                  "key": "Unit",
+                  "value": "cm"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/AI/CDR"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1666846721683-VISTARA_Boarding%20Pass_Template%20%281%29.pdf)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Restrictions",
+              "value": "The minimum order quantity below 8 Lakh is subject to approval from the Airline authority"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1677581068801-AIRLINES%20PPT%20%281%29.pptx)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click Here To View City Wise Quantity](https://tma-live.s3.amazonaws.com/uploads/1715597161039-media-kit-Vistara_Media_Avenues%2B%281%29.jpg)    #77% of all passengers use the Physical Boarding Pass."
+            },
+            {
+              "key": "Printing and Mounting Charges",
+              "value": "Inclusive"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph"
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the start of the campaign only"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            }
+          ],
+          "urlSlug": "boarding-pass",
+          "variablePricingUnits": [
+            {
+              "values": [
+                "Pan India"
+              ],
+              "_id": "6641b988b5aa5ce2e7493dd3",
+              "type": "select",
+              "defaultValue": "Pan India",
+              "name": "Location",
+              "difference": []
+            },
+            {
+              "values": [
+                "Economy",
+                "Premium Economy",
+                "Business"
+              ],
+              "_id": "6528e12000848639052b69af",
+              "type": "select",
+              "defaultValue": "Economy",
+              "name": "Class",
+              "difference": []
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "6641b988b5aa5ce2e7493dd5",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1715578500260/Vistara%20Pass_logo.jpg",
+              "type": "image",
+              "name": "Boarding Pass"
+            },
+            {
+              "_id": "6641f2abc376b0e63bf6f3f1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1715597963289/Vistara%20p_logo.jpg",
+              "type": "image",
+              "name": "Boarding Pass"
+            },
+            {
+              "_id": "6641bb41575925c6f98178ed",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1715583783264/Vistara%20Pas_logo.jpg",
+              "type": "image",
+              "name": "Boarding Pass"
+            },
+            {
+              "_id": "6641bb41575925c6f98178ee",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1715583786950/Vistara%20Pa_logo.jpg",
+              "type": "image",
+              "name": "Boarding Pass"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 0,
+              "cardRate": 0,
+              "minimumBilling": null
+            }
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393486803/Boarding%20Pass.png",
+          "description": "Currently, the status is unavailable due to the upcoming merger with Air India. Rates haven't been released yet. Register yourself to get the automated notification for the rates or any upcoming updates related to the media.",
+          "unit": "Per Quantity"
+        }
+      ],
+      "views": 11128,
+      "serviceTaxPercentage": 18,
+      "note": "",
+      "referenceImages": [
+        {
+          "imageUrl": "/images/medias/57c6768ff895db996e460b7a/referenceImages/d646838ea021c2931da87c2deb573dab.jpg",
+          "name": "Luggage Tag"
+        },
+        {
+          "imageUrl": "/images/medias/57c6768ff895db996e460b7a/referenceImages/a1cb4b5b58ae1e23b55065706647230e.jpg",
+          "name": "Boarding Pass"
+        },
+        {
+          "name": "Inflight Sampling",
+          "imageUrl": "/images/medias/57c6768ff895db996e460b7a/referenceImages/2b9f0fdfe4bd5060e865f37ef2939b7e.jpg"
+        }
+      ],
+      "sections": [
+        {
+          "_id": "634fec18c4588a6408eb901b",
+          "heading": "",
+          "contents": [
+            {
+              "_id": "637885ec8e40ef5ccfd600f2",
+              "type": "text",
+              "content": "<p>Air Vistara is an affordable luxury domestic airline that started operations 7 years ago and offers various marketing options offering a wide reach through brand promotion to the affluent.\u00a0<strong>Air Vistara Advertising</strong>\u00a0builds brand visibility using interactive media options to deliver a high impact in minimal time.\u00a0<strong>Air Vistara Advertising</strong>\u00a0are unique and attractive that catches the attention of potential customers who spend a high dwell time.</p>",
+              "heading": ""
+            },
+            {
+              "_id": "634fec18c4588a6408eb901e",
+              "type": "text",
+              "content": "<p><strong>Air Vistara India Advertising</strong> is a marketing strategy is an overall business plan that aims to reach prospective consumers and turn them into customers. <strong>Airline Branding</strong> can promote companies using their brand logo or message on various advertising options.</p><p>Through interactive means, <strong>Air Vistara India Advertising</strong> targets a wide audience who travel on air and engages them using innovative methods. <strong>Place Your Airline Branding Now!</strong></p>",
+              "heading": "Advertising on Air Vistara"
+            },
+            {
+              "_id": "634fec18c4588a6408eb901f",
+              "type": "text",
+              "content": "<h2><strong>Air Vistara India Advertisement</strong></h2><p><strong>Air Vistara India Advertisement </strong>help companies in increasing customer loyalty and boosting sales by advertising to travellers across the demographic. By targeting travellers, <strong>Airline Advertisement</strong> focuses on boosting brand recall and helps promote new products and services.</p><p><strong>Air Vistara India Advertisement </strong>is a relatively new mode of advertising that is a part of large-scale marketing options.</p><h2><strong>Air Vistara India Ads</strong></h2><p><strong>Air Vistara India Ads</strong> enables companies to attract more customers in a competitive market. India is one of the fastest growing aviation markets with its domestic passenger traffic forecast to grow by more than 10% annually over the next 20 years. Through <strong>Airline Branding</strong>, companies will be able to increase their consumers\u2019 trust and brand loyalty.\u00a0</p><p><strong>Air Vistara India Ads</strong> use the right branding tactics to get better scope for customer engagement.\u00a0</p><h2><strong>Air Vistara India Advertising Rates</strong></h2><p><strong>Looking for Airline Advertising Rates</strong>? <strong>Air Vistara India Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Air Vistara India Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Air Vistara India Advertisement Rates</strong></h3><p>Each <strong>Air Vistara India Advertising </strong>media option will have various<strong> Air Vistara India Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><a href=\"https://www.themediaant.com/roas-calculator\"><strong>Get the best rates to place your Airline Advertising from The Media Ant</strong></a></p><p><strong>Air Vistara India</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Air Vistara India Advertising</strong> placement options are available at discounted <strong>Air Vistara India Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Air Vistara India Advertising Cost</strong></h3><p><strong>Air Vistara India Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Air Vistara India Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airline Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airline Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Air Vistara India Advertising</strong>\u201d page which will include all the media options and <strong>Air Vistara India Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Air Vistara India Advertising Agency</strong></h2><p><strong>Want to do Advertising in Air Vistara India? </strong>The Media Ant is <strong>one of India\u2019s leading airline advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airline advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airline advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airline </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your airline advertisement.</p><p><a href=\"https://www.themediaant.com/airport?categories=Airline\"><strong>Our best rates for advertising in airlines are available online on our website.\u00a0</strong></a></p><p>As part of the execution process in <strong>airline advertising</strong>, The Media Ant will provide advertisers with images of the airline advertisement.</p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airline in India </strong>through The Media Ant's <strong>airline advertising planning tools</strong>.\u00a0</p><p>You can contact us through , Phone, or Email to place your <strong>Airline Branding</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><h3><strong>Air Vistara India Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airline Advertising</strong>:</p><h4><strong>Can you advertise on a plane?</strong></h4><p><strong>Advertising in Airlines</strong> is possible in most airlines that allow it. <strong>Airline Advertising</strong> offers companies an advantage over their competitors by targeting a wide range of audiences from different demographics.\u00a0</p><p>Through <strong>advertising on Airlines</strong>, companies can captivate their audience and engage them in areas they are likely to spend more time in.\u00a0</p><h4><strong>What are some Airline Advertising options available?</strong></h4><p><strong>Airline Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airline Branding </strong>can engage audiences.\u00a0\u00a0Some media options available for <strong>Airline Advertising</strong> include in-flight sampling, overhead bin panels, cabin ads, and more.</p>",
+              "heading": ""
+            }
+          ],
+          "modified": true
+        }
+      ],
+      "toolName": "airport",
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 66,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 34,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Gender"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Business",
+              "value": 66,
+              "hyperLink": ""
+            },
+            {
+              "name": "Leisure",
+              "value": 34,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Travel purpose"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "< 20",
+                  "value": 10
+                },
+                {
+                  "name": "21 - 35",
+                  "value": 25
+                },
+                {
+                  "name": "36 - 45",
+                  "value": 40
+                },
+                {
+                  "name": "46 - 59",
+                  "value": 20
+                },
+                {
+                  "name": "60 >",
+                  "value": 5
+                }
+              ]
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Age"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": ">5 Lacs",
+                  "value": 5
+                },
+                {
+                  "name": "5 - 12 Lacs",
+                  "value": 21
+                },
+                {
+                  "name": "13 - 20 Lacs",
+                  "value": 38
+                },
+                {
+                  "name": "21 - 28 Lacs",
+                  "value": 30
+                },
+                {
+                  "name": "28 Lacs <",
+                  "value": 6
+                }
+              ]
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Income"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "Corporate",
+                  "value": 33
+                },
+                {
+                  "name": "SME",
+                  "value": 29
+                },
+                {
+                  "name": "Govt",
+                  "value": 5
+                },
+                {
+                  "name": "PSU",
+                  "value": 9
+                },
+                {
+                  "name": "Others",
+                  "value": 24
+                }
+              ]
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Occupation"
+        }
+      ],
+      "_mediaOptions": [],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/air-vistara-india-advertising/media-kit-Vistara_Media_Avenues+%281%29.pptx",
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "content": "<p>Inspired by the Sanskrit word Vistaar, meaning limitless expanse, Vistara Airlines has taken its namesake quite literally by capturing a limitless sky. With captive passengers from different demographics, Air Vistara can help the brand target a wide affluent audience. Air Vistara Ads will help build visibility and credibility among potential customers who spend high dwell time in the aircraft.</p>",
+      "relatedMedias": [
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a3",
+          "name": "IndiGo Airlines",
+          "urlSlug": "indigo-airlines-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a3/1565806230600/a449046fdfa4256443afaa79c3167c8d.jpg",
+          "toolName": "airport"
+        },
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a9",
+          "name": "SpiceJet Airlines",
+          "urlSlug": "spicejet-airlines-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a9/1659614464059/logo_logo.png",
+          "toolName": "airport"
+        },
+        {
+          "_id": "55f09bbf8ead0ec50c8b45a8",
+          "name": "Air India Express",
+          "urlSlug": "air-india-express-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45a8/1743507066166/Air%20India%20Express%20Logo_logo.jpg",
+          "toolName": "airport"
+        }
+      ],
+      "title": "Advertising in Air Vistara India",
+      "about": "",
+      "description": "<p>Air Vistara India advertising is a proven method for successful campaign, as it gives you the opportunity to promote your brand to  monthly travelers. Using Air Vistara India digital and print platforms you can engage and interact with passengers, from trip planning to touch down and beyond.</p><p>Travelling inspires people and removes them from the distractions of their everyday routine. This is the perfect moment for brands to reach and engage with a real audience when they have the time, focus and mind-set to respond.  passengers tend to spend money and make decisions in their local community.  A high level of this highly desirable captive audience are the business decision makers because corporate executives often fly out regardless of the ticket cost \u2013 it is a matter of convenience because time is money!</p><h3>Benefits For Advertisers And Partners</h3><p></p><ul><li>The opportunity to communicate directly with this captive audience: make them taste your product, highlight your special offer and generate direct response.</li><li>Use a premium environment for your campaign: the airline, with no distractions from home life/work. </li><li>Highest brand recall and most effective impact of your advertising campaign without significant stray.</li></ul><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Air Vistara India Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Air Vistara India  Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best Air Vistara India Advertising Agency here."
+    }
+  },
+  "__N_SSP": true
+}

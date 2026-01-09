@@ -1,0 +1,883 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55f09bbf8ead0ec50c8b45b4",
+      "artWorkFormats": [],
+      "categories": [
+        "Airport"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "West India",
+          "state": "Gujarat",
+          "city": "Ahmedabad"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Airport - Ahmedabad",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "930835",
+        "Airport",
+        "India",
+        "West India",
+        "Gujarat",
+        "Ahmedabad",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Luggage Trolley",
+        "Tarmac Coach - Interior",
+        "Departure Area",
+        "Tarmac Coach - Exterior",
+        "Arrival Area",
+        "Outside Area",
+        "Newspaper Stickers - Economic Times",
+        "GJ",
+        "IN",
+        "303334",
+        "279423500",
+        "8",
+        "493125000",
+        "65722000",
+        "4",
+        "Signage",
+        "Static Panel",
+        "Customize Media",
+        "Digital Screen",
+        "Lightbox",
+        "Sardar Vallabhbhai Patel International Airport",
+        "Backlit Panel"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Ahmedabad Airport",
+      "urlSlug": "ahmedabad-airport-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 1016887,
+          "formatted_value": "1M",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Domestic Travellers",
+          "value": 834442,
+          "formatted_value": "834.4K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "International Travellers",
+          "value": 182445,
+          "formatted_value": "182.4K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Number of Terminals",
+          "value": 1,
+          "formatted_value": 1
+        },
+        {
+          "showName": "Airport Type",
+          "value": "International"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airport"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "6710fe5a4936ba6c65c21c32",
+          "name": "Digital Screen",
+          "type": "Popular Media",
+          "_template": "62305460b6636e50cdd53775",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 10,
+              "formatted_value": 10,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1729166073623-Ahmedabad+Airport+Digital+Screen+Dimension+Details.pptx)"
+                },
+                {
+                  "key": "Format",
+                  "value": ".Mp4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "digital-screen",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Digital Totem",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Digital Totem",
+                "Digital Panel",
+                "Digital Pod"
+              ],
+              "difference": [],
+              "_id": "6835935e6ccb5488deb5124e"
+            },
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1",
+                "Terminal 1 & 2"
+              ],
+              "difference": [],
+              "_id": "6835935e6ccb5488deb5124f"
+            },
+            {
+              "defaultValue": "Departure",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Departure",
+                "Arrival"
+              ],
+              "difference": [],
+              "_id": "6710fe5a4936ba6c65c21c36"
+            },
+            {
+              "defaultValue": "Domestic Security Hold Area",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Domestic Security Hold Area",
+                "Arrival Conveyor Belts",
+                "Domestic & International Departure Security Hold Area"
+              ],
+              "difference": [],
+              "_id": "6710fe5a4936ba6c65c21c37"
+            },
+            {
+              "defaultValue": "6 W x 11 H Ft. (Package of 3 Units)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "6 W x 11 H Ft. (Package of 3 Units)",
+                "12 W x 4 H Ft. (Package of 10 Units - Double Sided)",
+                "2160 W x 3840 H px (Package of 40 Units)"
+              ],
+              "difference": [],
+              "_id": "6710fe5a4936ba6c65c21c38"
+            },
+            {
+              "defaultValue": "10 Sec In Every 2 Min.",
+              "name": "Ad Duration",
+              "type": "select",
+              "values": [
+                "10 Sec In Every 2 Min."
+              ],
+              "difference": [],
+              "_id": "6835935e6ccb5488deb51253"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "SHA Waiting Hall - 6 W x 11 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729165753770/Screenshot%202024-10-17%20171843_logo.png",
+              "type": "image",
+              "_id": "6710fe5a4936ba6c65c21c3e"
+            },
+            {
+              "name": "SHA Waiting Hall - 6 W x 11 H Ft",
+              "url": "https://tma-live.s3.amazonaws.com/referenceArtworks/1729165753747/Screenshot%202024-10-17%20171855_logo.png",
+              "type": "image",
+              "_id": "6710fe5a4936ba6c65c21c3f"
+            },
+            {
+              "name": "SHA Waiting Hall - 6 W x 11 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729165753738/Screenshot%202024-10-17%20171850_logo.png",
+              "type": "image",
+              "_id": "6710fe5a4936ba6c65c21c3d"
+            },
+            {
+              "name": "Conveyor Belts - 12 W x 4 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729165671212/Screenshot%202024-10-17%20153824_logo.png",
+              "type": "image",
+              "_id": "6710fe5a4936ba6c65c21c39"
+            },
+            {
+              "name": "Conveyor Belts - 12 W x 4 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729165671182/Screenshot%202024-10-17%20153833_logo.png",
+              "type": "image",
+              "_id": "6710fe5a4936ba6c65c21c3a"
+            },
+            {
+              "name": "Conveyor Belts - 12 W x 4 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729165671215/Screenshot%202024-10-17%20153855_logo.png",
+              "type": "image",
+              "_id": "6710fe5a4936ba6c65c21c3b"
+            },
+            {
+              "name": "Conveyor Belts - 12 W x 4 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729165671253/Screenshot%202024-10-17%20153842_logo.png",
+              "type": "image",
+              "_id": "6710fe5a4936ba6c65c21c3c"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1752841536578/Screenshot%202025-07-18%20175501_logo.png",
+              "type": "image",
+              "_id": "687a3da504caaa8279e34dac"
+            },
+            {
+              "name": "Terminal 1 & 2 - Domestic & International Departure Security Hold Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1752841536598/Screenshot%202025-07-18%20175511_logo.png",
+              "type": "image",
+              "_id": "687a3da504caaa8279e34dad"
+            },
+            {
+              "name": "Terminal 1 & 2 - Domestic & International Departure Security Hold Area",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1752841545179/Screenshot%202025-07-18%20175524_logo.png",
+              "type": "image",
+              "_id": "687a3da504caaa8279e34dae"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 44000,
+              "discountedRate": 40000,
+              "minimumBilling": 400000
+            }
+          },
+          "lastUpdated": "2025-05-27T09:41:21.229Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "You can book ads on digital screens located inside the airport, with two types of screens available. Digital Panel (Double Sided) and Digital Pod (Single Sided) ads are displayed for 10 seconds in a 2 Min loop (approx ad impressions 660 times a day). The screens operate 22 hours a day, ensuring continuous visibility to airport visitors.",
+          "unit": "Per Package Per Day"
+        },
+        {
+          "_id": "671105ceef3216f2f8f72078",
+          "name": "Lightbox",
+          "type": "Popular Media",
+          "_template": "63621be4a83d9716037ad9e5",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1729166101625-Ahmedabad+Airport+Backlit+Board+Dimension+Details.pptx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "lightbox",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1"
+              ],
+              "difference": [],
+              "_id": "6835935e6ccb5488deb51261"
+            },
+            {
+              "defaultValue": "Arrival",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Arrival",
+                "Departure"
+              ],
+              "difference": [],
+              "_id": "671105ceef3216f2f8f7207e"
+            },
+            {
+              "defaultValue": "Arrival Exit Gate",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Arrival Exit Gate",
+                "Check In Hall",
+                "Domestic Security Hold Area"
+              ],
+              "difference": [],
+              "_id": "671105ceef3216f2f8f7207f"
+            },
+            {
+              "defaultValue": "3.5 W x 7 H Ft. (Package of 4 Units)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "3.5 W x 7 H Ft. (Package of 4 Units)",
+                "30 W x 8 H Ft. (Package of 2 Units)",
+                "18 W x 6 H Ft. (Only 1 Unit)"
+              ],
+              "difference": [],
+              "_id": "671105ceef3216f2f8f72080"
+            },
+            {
+              "defaultValue": "Back Lit",
+              "name": "Lit Type",
+              "type": "select",
+              "values": [
+                "Back Lit"
+              ],
+              "difference": [],
+              "_id": "6835935e6ccb5488deb51265"
+            },
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "67110f83139b44d535e62d7c"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Arrival Exit Gate - 3.5 W x 7 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729167960648/Screenshot%202024-10-17%20175508_logo.png",
+              "type": "image",
+              "_id": "671105ceef3216f2f8f72081"
+            },
+            {
+              "name": "Check In Hall - 30 W x 8 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729167960652/Screenshot%202024-10-17%20175525_logo.png",
+              "type": "image",
+              "_id": "671105ceef3216f2f8f72082"
+            },
+            {
+              "name": "Check In Hall - 30 W x 8 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729167960708/Screenshot%202024-10-17%20175518_logo.png",
+              "type": "image",
+              "_id": "671105ceef3216f2f8f72083"
+            },
+            {
+              "name": "Domestic Security Hold Area - 18 W x 6 H Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729167960677/Screenshot%202024-10-17%20175542_logo.png",
+              "type": "image",
+              "_id": "671105ceef3216f2f8f72084"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 890800,
+              "discountedRate": 809800,
+              "minimumBilling": 809800
+            }
+          },
+          "lastUpdated": "2025-05-27T10:03:29.190Z",
+          "description": "Lightbox Advertising is an interactive display ad that will showcase brand promotion on backlit screens. These lightbox ads are customizable ads available in different dimensions across the airport in arrival and departure areas and more.",
+          "unit": "Per Package Per Month"
+        },
+        {
+          "_id": "671112b44936ba6c65c233f3",
+          "name": "Hoarding",
+          "type": "Popular Media",
+          "_template": "622f34b4eb302050bbfed9e5",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specifications",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "Format",
+                  "value": "PDF/CDR/AI"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1729166121445-Ahmedabad%20Airport%20Hoarding%20Dimension%20Details.pptx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click Here To View](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1678951074131-airport%20campaign%20guidelines%20.pptx)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "Photograph with Newspaper Date"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "2"
+            }
+          ],
+          "urlSlug": "hoarding",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Terminal 1",
+              "name": "Terminal",
+              "type": "select",
+              "values": [
+                "Terminal 1"
+              ],
+              "difference": [],
+              "_id": "6835935e6ccb5488deb5126f"
+            },
+            {
+              "defaultValue": "Arrival",
+              "name": "Area",
+              "type": "select",
+              "values": [
+                "Arrival"
+              ],
+              "difference": [],
+              "_id": "6835935e6ccb5488deb51270"
+            },
+            {
+              "defaultValue": "Entry/Exit Road",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Entry/Exit Road"
+              ],
+              "difference": [],
+              "_id": "671112b44936ba6c65c233f7"
+            },
+            {
+              "defaultValue": "20 W x 10 H Ft. (Only 1 Unit)",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "20 W x 10 H Ft. (Only 1 Unit)"
+              ],
+              "difference": [],
+              "_id": "671112b44936ba6c65c233f8"
+            },
+            {
+              "defaultValue": "Back Lit",
+              "name": "Lit Type",
+              "type": "select",
+              "values": [
+                "Back Lit"
+              ],
+              "difference": [],
+              "_id": "671112b44936ba6c65c233f9"
+            },
+            {
+              "defaultValue": "Inclusive",
+              "name": "Printing & Mounting Charges",
+              "type": "select",
+              "values": [
+                "Inclusive"
+              ],
+              "difference": [],
+              "_id": "671112b44936ba6c65c233fa"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Entry/Exit Road",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1729171641037/Screenshot%202024-10-17%20185713_logo.png",
+              "type": "image",
+              "_id": "671112b44936ba6c65c233fb"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 902000,
+              "discountedRate": 820000,
+              "minimumBilling": 820000
+            }
+          },
+          "lastUpdated": "2025-05-27T10:23:17.640Z",
+          "description": "Advertisements will be displayed on hoardings which are placed in the exit area in the airport premises.",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "689c395b4fbfdc56316054c1",
+          "name": "Printing & Mounting",
+          "type": "Other Media",
+          "_template": "660e80b621d48515986d5dfd",
+          "attributes": [],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "printing-and-mounting",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1754907276118/Printing%20%26%20Mounting%20-%20Reference_logo_logo.jpg",
+              "type": "image",
+              "_id": "6899c28dbeada9c596dcce64"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {}
+          },
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Only printing and Mounting work will be done."
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55f09bbf8ead0ec50c8b45b4/1565808537476/6c718ab28e5fc7f1d07e0e70836cf811.jpg",
+      "thumbnail": "/images/medias/55f09bbf8ead0ec50c8b45b4/55f09bbf8ead0ec50c8b45b4.jpg",
+      "imageUrl": "/images/medias/55f09bbf8ead0ec50c8b45b4/55f09bbf8ead0ec50c8b45b4.jpg",
+      "views": 7923,
+      "serviceTaxPercentage": 18,
+      "connectivities": [],
+      "note": "The above prices are exclusive of printing and mounting charges, kindly refer data section for the same.",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>Ahmedabad Airport Advertisement</strong></h2><p><strong>Ahmedabad Airport Advertisement </strong>is a relatively new practice compared to other forms of conventional advertising. Through all-day exposure due to extended layovers or travel time, <strong>Airport Advertisements</strong> will target a large-scale audience.</p><p><strong>Ahmedabad Airport Advertisement</strong> offers companies a wide range of innovative advertising opportunities that promote their products and services. <strong>Airport Advertisement</strong> is the most successful form of advertising. By placing <strong>advertisements in airports</strong>, brands have a captive audience who are likely to be well-off and in need of their product or service.</p><h2><strong>Ahmedabad Airport Ads</strong></h2><p><strong>Ahmedabad Airport Ads</strong> are an attractive option for companies looking to improve their visibility. Being inundated with <strong>Airport Ads,</strong> companies look to increase sales and awareness using this marketing strategy.</p><p>With so many people travelling using airports, <strong>Ahmedabad Airport Ads</strong> are a great way for businesses to promote their brands. <strong>Airport Ads</strong> also improve credibility by being visible throughout the airport where passengers may see them from one end to the other as they move through security, board planes and walk about.\u00a0</p><p>Brands should focus on developing an <strong>airport advertising campaign</strong> that will grab attention but also serve some type of purpose for those viewing it</p><h2><strong>Ahmedabad Airport Advertising Rates</strong></h2><p><strong>Looking for Airport Advertising Rates</strong>? <strong>Ahmedabad Airport Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Ahmedabad Airport Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Ahmedabad Airport Advertisement Rates</strong></h3><p>Each <strong>Ahmedabad Airport Branding </strong>media option will have various<strong> Ahmedabad Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><strong>Ahmedabad Airport</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Ahmedabad Airport Advertising</strong> placement options are available at discounted <strong>Ahmedabad Airport Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Ahmedabad Airport Advertising Cost</strong></h3><p><strong>Ahmedabad Airport Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Ahmedabad Airport Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airport Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airport Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Ahmedabad Airport Advertising</strong>\u201d page which will include all the media options and <strong>Ahmedabad Airport Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Ahmedabad Airport Advertising Agency</strong></h2><p><strong>Want to do Advertising in Ahmedabad Airport? </strong>The Media Ant is <strong>one of India\u2019s leading airport advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\" target=\"_blank\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\" target=\"_blank\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airport advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> in best possible rates available and flawless execution of your airport advertisement.</p><p>Our <strong>best rates for </strong><a href=\"https://www.themediaant.com/airport\" target=\"_blank\"><strong>advertising in airports\u00a0</strong></a>are available online on our website.\u00a0</p><p>As part of the execution process in <strong>airport advertising</strong>, The Media Ant will provide advertisers with images of the airport advertisement.</p><p><a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Get the best rates to place your Airport Advertising from The Media Ant</strong></a></p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airport in India </strong>through The Media Ant's <strong>airport advertising planning tools</strong>.\u00a0</p><p>You can contact us by Phone or Email, which are mentioned on the contact page. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>\u00a0Ahmedabad Airport Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airport Advertising</strong>:</p><h4><strong>Why Do Advertising In Ahmedabad Airport?</strong></h4><p><strong>Airport Advertising </strong>will help your company in building its brand recognition and display its products or services. <strong>Advertising in Ahmedabad Airport </strong>can be done for various promotional activities.\u00a0</p><ul><li><strong>Advertising to the right target audience: Advertising in Ahmedabad Airport </strong>is considered the best since Ahmedabad Airport is the busiest airport in India in terms of passenger traffic. Most\u00a0<strong>Airport Advertising</strong> audiences are of good\u00a0<a href=\"https://blog.themediaant.com/understanding-basics-nccs\" target=\"_blank\"><strong>NCCS </strong></a>socio-economic status and have the highest consumer hold and better education.</li><li><strong>Advertising to a captive audience: Advertising in Ahmedabad Airport </strong>can act as a crucial marketing tactic that can help various SMEs and businesses.</li><li><strong>Advertising across barriers:</strong> With huge international and national foot traffic, advertising in airports can help businesses with their growth and find new innovative ways to market themselves. <strong>Ahmedabad Airport Advertising </strong>will include areas like FNB, Baggage Claim, Retail, Security Check-in, and Boarding Gates, which are the most popular advertising areas</li></ul><h4><strong>Who Are Ahmedabad Airport Advertising Target Audience?</strong></h4><p><strong>Advertising in Ahmedabad Airport </strong>is considered one of the busiest airports in India, having the most passenger foot traffic. <strong>Ahmedabad Airport Advertising</strong> will help with the company\u2019s brand recognition and display of its products or services.</p><p><strong>Ahmedabad Airport Advertising </strong>targets audiences of ages between 21 - 40 years of age. Most audiences who are targeted through <strong>Ahmedabad Airport Advertising</strong> are mostly affluent and have the luxury of spending an excessive amount on products and services.\u00a0</p><h4><strong>How Much Does It Cost To Advertise in Ahmedabad Airport?</strong></h4><p>Each <strong>Ahmedabad Airport Advertising </strong>media option will have various<strong> Ahmedabad Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor. The Media Ant pricing models for Airport Advertising are some of the best in the market offering companies the best prices for airport advertising deals.</p><h4><strong>How Do You Advertise in Ahmedabad Airport?</strong></h4><p>The Media Ant is one of India\u2019s leading airport advertising agencies that helps you with marketing and brand recognition needs. We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country.\u00a0</p><p>Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your <strong>airport advertisement</strong>.</p><h4><strong>Are There Any Advertising Restrictions On Airport?</strong></h4><p>Any restrictions related to an\u00a0<strong>advertisement in Airports</strong> will be mentioned on the website. The Media Ant offers you the <strong>best rates in airport advertising</strong> with accurate information. We also help you in planning, buying and executing all your airport advertising campaigns.\u00a0</p><p>Brands will be able to target a receptive audience who comparatively pay more attention in an airport.\u00a0</p><h4><strong>What are some Airport Advertising options available?</strong></h4><p><strong>Airport Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airport Branding </strong>can engage audiences.\u00a0</p><p>Some media options available for <strong>Airport Branding</strong>\u00a0will be displayed in arrival, departure, lounge, and more.\u00a0</p><h4><strong>How Are Airport Advertised?</strong></h4><p><strong>Advertising in Airport</strong> is a form of out-of-home (OOH) marketing strategy, which is most effective because it provides direct and continuous exposure to target audiences in their most receptive state: outside their homes, during leisure time.</p><p><strong>Advertisements in Airports</strong> will give the impression of high-quality of brands to potential customers. These <strong>Airport ads</strong> may be on LED screens and monitors, or even on signs in front of boarding gates. The introduction of <strong>airport branding</strong> has helped many companies make their mark at airports across the country.\u00a0</p><p><strong>Branding in Airport </strong>will leave an impression on the brand and helps build recall. Some people are likely to buy brand products or take up their services immediately after being introduced to them through <strong>advertisements at airport</strong>.</p><h4><strong>How Effective Is Airport Advertising?</strong></h4><p><strong>Advertising in Airports </strong>provides brands with a top-scale identity. The airport industry offers attractive marketing options that cater to a wide range of audiences. Compared to other forms of advertising, brands will have better scope for huge consumer engagement and drive contextually relevant communication through <strong>advertisement in Airports</strong>. With Airports looking for new ways to increase revenues, advertisers have been investing in <b>branding</b>\u00a0<strong>at airports</strong>.\u00a0</p><p><strong>Airport Advertising </strong>provides the perfect opportunity for product placement. The interactive aspect of this marketing campaign has led companies to invest more in <strong>advertisements in Airports </strong>to create a more high impact.\u00a0</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "6347e685b1ee4939057a860c",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John",
+            "reportsTo": "58216864520e910a38419a17",
+            "role": "Category - Manager"
+          },
+          "activity": [
+            {
+              "_id": "639021566861ee230f5a3033",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-12-07T05:15:02.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-10-13T10:20:53.460Z",
+          "updatedAt": "2022-12-07T05:15:02.363Z",
+          "__v": 0
+        }
+      ],
+      "toolName": "airport",
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Ahmedabad",
+              "short_name": "Ahmedabad",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Ahmedabad",
+              "short_name": "Ahmedabad",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Gujarat",
+              "short_name": "GJ",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "Ahmedabad, Gujarat, India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 23.1378156,
+                "lng": 72.7053737
+              },
+              "southwest": {
+                "lat": 22.902676,
+                "lng": 72.4534827
+              }
+            },
+            "location": {
+              "lat": 23.022505,
+              "lng": 72.5713621
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 23.1863814,
+                "lng": 72.7696027
+              },
+              "southwest": {
+                "lat": 22.8541054,
+                "lng": 72.3898825
+              }
+            }
+          },
+          "place_id": "ChIJSdRbuoqEXjkRFmVPYRHdzk8",
+          "types": [
+            "locality",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in_gj_ahmedabad",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              72.5713621,
+              23.022505
+            ]
+          }
+        }
+      ],
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "Ahmedabad",
+      "locality": "",
+      "city": "Ahmedabad",
+      "content": "<p><strong>Ahmedabad Airport Advertising </strong>offers high-volume traffic by targeting captive passengers like tourists, business travellers etc, who spend considerable time in the airport.\u00a0<strong>Ahmedabad Airport Ads</strong> promote brand visibility through unique advertising options that engage potential customers and deliver high impact to an affluent audience by adding brand value and improving credibility.\u00a0</p>",
+      "relatedMedias": [],
+      "title": "Advertising in Ahmedabad Airport",
+      "description": "<p>When it comes to getting people to see your product, service or promotion, there\u2019s no better place to advertise than  Airport. With thousands of flights, thousands of employees passing through  Airport terminals, your message is sure to make an impression. With airline travel remaining remarkably consistent throughout the year, passengers are a captive audience as they have to pass through significant holding areas of the airport such as ticketing, security and baggage claim. \u00a0With all passengers following common paths through the terminal, this allows you to target your preferred audience.</p>                            <p> Airport is a haven of style and taste. A place to relax. This is a chance to reach an exclusive audience of premium travellers in a relaxed and receptive mood. Regardless of trip purpose, over 80% of all passengers spend up to 30 minutes in each: ticketing, security and baggage claim. About 90% of all travelers arrive to the airport 1+ hours prior to departure.</p>                            <p>Airport advertising in  delivers your message to business and leisure travelers. Whether you\u2019re trying to raise awareness about your brand, product or service, or encourage point-of-sale, Airport ads are the way to go. Choose from a variety of traditional and experiential displays and locations that are best suited for your campaign.</p>                            <p>There is also a wide variety of innovative advertising opportunities aimed at helping you deliver your marketing objectives. We work with you to design a range of fully integrated campaigns, from the subtlest brochures to interactive digital posters and bespoke experiential opportunities.</p><p></p><h3>Advantages of Ahmedabad Airport Advertising:</h3><ol>            <li>Targeted reach to corporate professionals, decision makers and household bread winners</li><li>Direct Access to SEC A-B consumers </li><li>Target age group of 25 - 55 years</li><li>High dwell time and uncluttered environment ( According to AC Neilsen Survey, atleast 73% passengers view Airport advertisements ) </li><li>Scope for innovating marketing activities</li></ol><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Ahmedabad Airport  Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Ahmedabad Airport Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best  Advertising Agency in ."
+    }
+  },
+  "__N_SSP": true
+}

@@ -1,0 +1,524 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "596386fba5feec10a3e03aec",
+      "artWorkFormats": [],
+      "categories": [
+        "Performance Marketing"
+      ],
+      "geography": [],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Google Display",
+        "Google",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "Google - Display",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Search Engine",
+        "Website",
+        "English",
+        "On Request",
+        "Impressions/Month",
+        "Google - Video",
+        "Google Ad",
+        "Banner",
+        "Video",
+        "Packages",
+        "Self-serve",
+        "Yes",
+        "Social Media",
+        "Google Display, Website",
+        "Pincode",
+        "Age",
+        "Gender",
+        "Device",
+        "Custom Audience",
+        "Income Group",
+        "Retargeting",
+        "Interest Based Targeting",
+        "Language",
+        "Income",
+        "Hyperlocal",
+        "ImpressionsMonth",
+        "Avg CTR",
+        "0.5%",
+        "CPC",
+        "Performance Marketing",
+        "India",
+        "IN",
+        "Discovery",
+        "Self",
+        "CPM",
+        "Lead Generation",
+        "CPL",
+        "Google Display,Website",
+        "Audience"
+      ],
+      "tables": [],
+      "urlSlug": "google-display-advertising",
+      "name": "Google Display",
+      "isActive": 1,
+      "mediaOptions": [
+        {
+          "_id": "598a9eda420c3c1917b606c6",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Image",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG, GIF, PNG"
+                },
+                {
+                  "key": "Max File Size",
+                  "value": "200 KB"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1737545606562-1736495398872-Ad_Specifications%20%281%29.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "required": true,
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "required": true,
+              "value": "At the end of the campaign only"
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM",
+                "CPC"
+              ],
+              "difference": [],
+              "_id": "5f4e7943226c411220163d04"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic"
+              ],
+              "difference": [],
+              "_id": "68d4d5b05b4417f5de0e25ba"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "Level 1 Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Interest",
+                "Age",
+                "Gender"
+              ],
+              "difference": [],
+              "_id": "68d4d5b05b4417f5de0e25bb"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Google Display, Website - Banner Advertising Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1610867624698/banner%20_logo.png",
+              "type": "image",
+              "_id": "6003e3b440ad1637b37b2a43"
+            },
+            {
+              "name": "Google Display, Website - Banner Advertising Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1611291084854/new%20banner_logo.png",
+              "type": "image",
+              "_id": "600a59dab169ee7148cd64b9"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 1.188,
+              "discountedRate": 1.08,
+              "minimumBilling": 10000.800000000001
+            }
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "Banner ads on Google Display are image-based ads shown across Google\u2019s Display Network. Pricing mainly works on a CPM and CPC(Cost per 1,000 impressions and Cost per Click) basis, and while the rates mentioned on the site are standard, the final price may vary depending on the specific campaign requirements.",
+          "unit": "Per Impressions"
+        }
+      ],
+      "logo": "https://tma-live.s3.amazonaws.com/medias/596386fba5feec10a3e03aec/1720164543844/DISPLAY%20NETWORK_logo.png",
+      "attributes": [
+        {
+          "showName": "Medium",
+          "value": "Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Self"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Performance Marketing"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "views": 59491,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>Google Display Advertisement</strong></h2><p><strong>Looking to Place A Digital Advertisement? Google Display Advertising </strong>will help with a targeted, data-driven advertising strategy for reaching consumers in every stage of the buying funnel and moving them from one stage of the buying funnel to the next.\u00a0<strong>Google Display Advertising</strong> promotes business, products, and services to generate brand visibility, sales, and more among a large number of people.\u00a0</p><h2><strong>Google Display Ads</strong></h2><p><strong>Confused On Which Platform To Place Your Digital Ads? Google Display Ads </strong>will help companies with an impressive <a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Return On Investment</strong></a> for their marketing campaigns. The advertising sector is always changing and evolving, with <strong>Digital Advertising</strong> becoming a key player in the industry.\u00a0</p><p><strong>Google Display Ads</strong> will help companies increase their marketing performance and build traction in their target markets using minimal effort. <strong>Online Advertising in Google Display</strong>also comes with a massive amount of data. You can track the performance and target different audiences based on their preferences.\u00a0</p><h2><strong>Google Display Advertisement Cost</strong></h2><p><strong>Google Display Advertisement Cost</strong> will depend on the various media ad options chosen by the advertisers. Our pricing models for <strong>Google Display Advertisement Rates </strong>are as per the ad option chosen and customise accordingly.<br/></p><p><a href=\"https://www.themediaant.com/ad-campaign-brief\" target=\"_blank\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></p><h3><strong>Google Display Advertisement Rates</strong></h3><p><strong>Google Display Advertisement Rates </strong>can be found by visiting the \u201cTop Choice\u201d section on \u201c<strong>Advertise on Google Display</strong>\u201d will include all the <a href=\"https://www.themediaant.com/digital\"><strong>digital advertising ad options</strong></a> the companies can choose from according to their requirements. Various ad options like video ads, banner ads, and more are available for <strong>Google Display Advertisement</strong> at discounted rates, from which brands and companies can select according to their requirements.</p><h3><strong>Google Display Advertising Rates</strong></h3><p>Throug campaign execution proofs, advertisers will be able to monitor their <strong>digital ad campaigns</strong>. <a href=\"https://www.themediaant.com/mash\" target=\"_blank\"><strong>Check the best rates to advertise on digital platforms</strong></a> in The Media Ant's <strong>digital advertising planning tools</strong>.\u00a0</p><p>You can check out discounted <strong>Google Display Advertisement Cost</strong> on the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>. Companies can pick the ads option most relevant to their needs and requirements.</p><h2><strong>Google Display Advertisement Agency</strong></h2><p><strong>Looking to Advertise on Google Display App? </strong>The Media Ant is <strong>India\u2019s leading digital advertising agency</strong> that provides the <strong>best rates for all your digital advertising needs</strong>. Having a presence across India in major cities like Bangalore, Mumbai, and Delhi.</p><p><strong>Where Can I Get The Best Digital Advertising Prices? </strong>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/ad-campaign-brief\" target=\"_blank\"><strong>digital advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best advertising plans in India</strong> and monitors them to ensure flawless execution and the best performance. <a href=\"https://www.themediaant.com/ads?tools=digital\" target=\"_blank\"><strong>Check Out</strong> <strong>Our Previous Ads for Digital Platforms</strong></a></p><p><strong>Who Does Digital Advertising? </strong>The Media Ant also measures campaign engagement and provides you with the <strong>best rates for</strong> <strong>digital advertising campaigns</strong>. You can check the <strong>best rates to advertise your brand on various digital platforms</strong> in The Media Ant's <strong>digital advertising planning</strong> tools.\u00a0</p><p><a href=\"https://www.themediaant.com/digital\" target=\"_blank\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></p><p>You can contact us by Phone, or Email. <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>FAQs for Advertising for Google Display</strong></h3><h4><strong>How Can I Book Slots For Google Display Advertisement?</strong></h4><p>Brands can book ad slots for <strong>Google Display Advertisement </strong>by visiting the official website of The Media Ant. Companies can pick and choose their media ad options by logging into the website, selecting their ad option, and customizing it in the bag.\u00a0</p><p>Having a solid fanbase, <strong>advertising on</strong> <strong>Google Display </strong>will provide brands and companies with a mass target audience. With a wide viewership, <strong>Google Display</strong> is suitable for most companies and brands looking to launch new products, revamp their brand image and increase their brand awareness.\u00a0</p><h4><strong>Why Should I Advertise Google Display Ads?</strong></h4><p>With a stronghold, <strong>Advertising for</strong> <strong>Google Display</strong> is suitable for companies and brands looking to target a mass audience. <strong>Google Display</strong> has big brand advertisers and sponsors from FMCG, E-Commerce, Wellness, Mobile Accessories, BFSI, Automobiles, and Service Provider backgrounds.\u00a0</p><p><strong>What Do You Get By Placing Google Display Ads? </strong>Sponsors can find media options that meet all their advertising requirements. <strong>Google Display Ad Rates</strong> and ad options offered by The Media Ant can help build brand awareness of your company.</p><h4><strong>Who Can Help Me With Google Display Advertisements?</strong></h4><p><strong>Want to Place Your Digital Advertisement? Advertising for Google Display </strong>can be advertised by visiting the official website of The Media Ant. Sponsors can select their <strong>Google Display</strong> <strong>Ads</strong>, add them to the bag, checkout, and pay on the website.\u00a0</p><p>Sponsors can reach out to our in-house digital advertising team for more information on <strong>Google Display Advertisement </strong><strong>rates</strong>.</p><h4><strong>What Happens After Google Display Advertisement Is Displayed?</strong></h4><p>After displaying <strong>Google Display</strong> <strong>Advertisement,</strong> sponsors will receive execution proof. Execution proofs will include screenshots of the ads and campaign reports of their progress over the duration of <strong>Google Display</strong> <strong>Advertisements</strong>.</p><h4><strong>What Is Google Display Ad Cost?</strong></h4><p><strong>Google Display Ad Cost </strong>differs from media option to media option, which the clients can pick and choose from on our official website of The Media Ant. The Media Ant is a leading ad-buying platform that helps you with all your advertising needs. We aim to provide you with the best-discounted rates and have a presence in Bengaluru, Mumbai, and Delhi.</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "632d7c8d8b9ee4332b650a00",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John"
+          },
+          "activity": [
+            {
+              "_id": "632d815286375135f520cc70",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-23T09:50:10.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "632dacbad777e93aeb663a46",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-23T12:55:22.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "633175b24e885d5ca4b30df8",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-26T09:49:38.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "633176bb4e885d5ca4b30e02",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-26T09:54:03.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "6332d76e2cf92460749c4301",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-27T10:58:54.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63367774c0aa1a05f03a6557",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-30T04:58:28.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "635241fa46fb9507a05b6e29",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-10-21T06:53:46.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63bbd36d2e004a3ade0ba4f8",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-09T08:42:21.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63bd0eae2a95fd3ac9f5afd9",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-10T07:07:26.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63c007722a95fd3ac9f80308",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-12T13:13:22.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63da1665d7cf1214690ac4df",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-01T07:36:05.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63da443fe3b7561454e5203c",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-01T10:51:43.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "64b0fcea5787e627984558c4",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-07-14T07:44:42.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "67a062fbf7eb72d3d818086c",
+              "_user": "58216864520e910a38419a17",
+              "timestamp": "2025-02-03T06:32:27.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "67a4a31df9e45013048e6314",
+              "_user": "63e08afaca85761fda1de704",
+              "timestamp": "2025-02-06T11:55:09.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "67aeef5130e3dad170f7eb70",
+              "_user": "58216864520e910a38419a17",
+              "timestamp": "2025-02-14T07:22:57.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "67af01ef216165d183c70919",
+              "_user": "63e08afaca85761fda1de704",
+              "timestamp": "2025-02-14T08:42:23.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-09-23T09:29:49.263Z",
+          "updatedAt": "2025-02-14T08:42:23.092Z",
+          "__v": 0
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "toolName": "digital",
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/google-display-google-advertising/media-kit-Advertising%20on%20Google.pptx",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Performance Marketing",
+      "content": "<p><strong></strong></p><p><strong style=\"font-size: 14px;\">Google Display Ads\u00a0</strong><span style=\"font-size: 14px;float: none;\">help\u00a0reach more people and target consumers using online channels at every sales funnel stage.\u00a0</span><strong style=\"font-size: 14px;\">Google Display Ads\u00a0</strong><span style=\"font-size: 14px;float: none;\">are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales.\u00a0With  monthly active users,\u00a0</span><b style=\"font-size: 14px;\">Google Display Ads</b><span style=\"font-size: 14px;float: none;\">\u00a0target a large-scale audience using precision retargeting.</span><br/><b></b></p><p></p>",
+      "relatedMedias": [
+        {
+          "_id": "58abc539c1bdeb016b218614",
+          "urlSlug": "google-search-advertising",
+          "name": "Google Search",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/58abc539c1bdeb016b218614/1613470260496/google%20search_logo.png",
+          "toolName": "digital"
+        },
+        {
+          "_id": "59314be8f4ff29423d1b8566",
+          "urlSlug": "amazon-website-advertising",
+          "name": "Amazon, Website",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/59314be8f4ff29423d1b8566/1565810422265/ca74b93b8a2040fba8f9f6bd9eb138eb.jpg",
+          "toolName": "digital"
+        },
+        {
+          "_id": "5b0e941e244d0516710028ee",
+          "urlSlug": "google-app-install-advertising",
+          "name": "Google App Install",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5b0e941e244d0516710028ee/1613646374245/google%20play%20store_logo.jpg",
+          "toolName": "digital"
+        }
+      ],
+      "title": "Google Display Advertising Cost",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "Google Display Advertising Cost | Google Display Ads | Advertise On Google Display",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Google Display at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Google Display ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

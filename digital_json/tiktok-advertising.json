@@ -1,0 +1,813 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "5c514ced1f136d10a3afddde",
+      "artWorkFormats": [],
+      "categories": [
+        "Entertainment"
+      ],
+      "geography": [],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "TikTok, App",
+        "App",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "English",
+        "52 Mn",
+        "Monthly Active Users",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "tik tok",
+        "musically",
+        "Banner",
+        "Video",
+        "Roadblock Banner",
+        "RoadBlock",
+        "Age",
+        "Gender",
+        "Device",
+        "Section",
+        "Retargeting",
+        "Interest Based Targeting",
+        "Language",
+        "144 Mn",
+        "Entertainment, Fashion and Lifestyle",
+        "Income",
+        "CPM",
+        "CPI",
+        "Entertainment",
+        "India",
+        "IN",
+        "TikTok"
+      ],
+      "tables": [],
+      "urlSlug": "tiktok-advertising",
+      "name": "TikTok",
+      "isActive": 1,
+      "mediaOptions": [
+        {
+          "_id": "5c5185121f136d10a3afe357",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM",
+                "CPC"
+              ],
+              "difference": [],
+              "_id": "5dfb68a1351f647e46b6f20f"
+            },
+            {
+              "defaultValue": "Pan India",
+              "name": "Geography",
+              "type": "select",
+              "values": [
+                "Pan India",
+                "Specific State",
+                "Specific City"
+              ],
+              "difference": [],
+              "_id": "5cd41568212a9b7439dec539"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Gender",
+              "type": "select",
+              "values": [
+                "Any",
+                "Male",
+                "Female"
+              ],
+              "difference": [],
+              "_id": "5cd41568212a9b7439dec538"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Age Targeting",
+              "type": "select",
+              "values": [
+                "Any",
+                "13-17",
+                "18-24",
+                "25-34",
+                "35-44",
+                "45-54",
+                "55+"
+              ],
+              "difference": [],
+              "_id": "5e1d66e0927a3c03bab321eb"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Day Part",
+              "type": "select",
+              "values": [
+                "Any",
+                "Specific"
+              ],
+              "difference": [],
+              "_id": "5df77f6f31ea2f6532afba14"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Interest Category",
+              "type": "select",
+              "values": [
+                "Any",
+                "Specific"
+              ],
+              "difference": [],
+              "_id": "5df77f6f31ea2f6532afba16"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "OS targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Required"
+              ],
+              "difference": [],
+              "_id": "5cd41568212a9b7439dec536"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Language Targeting",
+              "type": "select",
+              "values": [
+                "Any",
+                "Specific"
+              ],
+              "difference": [],
+              "_id": "5df77f6f31ea2f6532afba17"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Device Price ( USD )",
+              "type": "select",
+              "values": [
+                "Any",
+                "Specific"
+              ],
+              "difference": [],
+              "_id": "5df77f6f31ea2f6532afba15"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Connection Type",
+              "type": "select",
+              "values": [
+                "Any",
+                "3G",
+                "2G",
+                "4G",
+                "WiFi"
+              ],
+              "difference": [],
+              "_id": "5e1d66e0927a3c03bab321e5"
+            },
+            {
+              "defaultValue": "Retargeting",
+              "name": "Custom Audience Targeting",
+              "type": "select",
+              "values": [
+                "Retargeting",
+                "Lookalike Audience"
+              ],
+              "difference": [],
+              "_id": "5df77f6f31ea2f6532afba18"
+            },
+            {
+              "defaultValue": "Any",
+              "name": "Carrier Targeting",
+              "type": "select",
+              "values": [
+                "Any",
+                "Specifc"
+              ],
+              "difference": [],
+              "_id": "5e1d66e0927a3c03bab321e3"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "TikTok - Video Advertising Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1579868550035/06%20PM%20%282%29_logo.jpeg",
+              "type": "image",
+              "_id": "5e2ae1bfc4fea53812d37f73"
+            },
+            {
+              "name": "TikTok - Video Advertising Option2",
+              "url": "IqXdfgRUcSU",
+              "type": "video",
+              "_id": "5e21819ade0c6e03a9107f42",
+              "thumbnail": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1679467430273/IqXdfgRUcSU_thumbnail.webp"
+            },
+            {
+              "name": "TikTok - Video Advertising Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1579868550117/27%20PM%20%281%29_logo.jpeg",
+              "type": "image",
+              "_id": "5e2ae1bfc4fea53812d37f71"
+            },
+            {
+              "name": "TikTok - Video Advertising Option 4",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1579868550134/34%20PM_logo.jpeg",
+              "type": "image",
+              "_id": "5e2ae1bfc4fea53812d37f70"
+            },
+            {
+              "name": "TikTok - Video Advertising Option 5",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1579868550067/21%20PM_logo.jpeg",
+              "type": "image",
+              "_id": "5e2ae1bfc4fea53812d37f6f"
+            },
+            {
+              "name": "TikTok - Video Advertising Option 6",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1579868550041/21%20PM%20%282%29_logo.jpeg",
+              "type": "image",
+              "_id": "5e2ae1bfc4fea53812d37f6e"
+            },
+            {
+              "name": "TikTok - Video Advertising Option 7",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1579868550112/34%20PM%20%281%29_logo.jpeg",
+              "type": "image",
+              "_id": "5e2ae1bfc4fea53812d37f6d"
+            },
+            {
+              "name": "TikTok - Video Advertising Option 8",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1576500873305/25_logo.png",
+              "type": "image",
+              "_id": "5df77f6f31ea2f6532afba1f"
+            },
+            {
+              "name": "TikTok - Video Advertising Option 9",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1576500873275/26_logo.png",
+              "type": "image",
+              "_id": "5df77f6f31ea2f6532afba1e"
+            },
+            {
+              "name": "TikTok - Video Advertising Option 10",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1576500873291/27_logo.png",
+              "type": "image",
+              "_id": "5df77f6f31ea2f6532afba1d"
+            },
+            {
+              "name": "TikTok - Video Advertising Option 11",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1576500873226/28_logo.png",
+              "type": "image",
+              "_id": "5df77f6f31ea2f6532afba1c"
+            },
+            {
+              "name": "Sample Creative",
+              "url": "https://youtu.be/as5xXZtbSvQ",
+              "type": "video",
+              "_id": "5eda5b0a98eb7e3cfa47822b"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "'Terms and Conditions Apply' is a must in the video creative"
+              ],
+              "_id": "5e2ae1bfc4fea53812d37f5b"
+            },
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Horizontal(1280*720)/Vertical(720*1280)/Square(640*640)",
+                "Duration - 5-60s",
+                "Recommended format: .mp4, .mov, .mpeg, .avi or .gif",
+                "File size: Up to 500 MB",
+                "Safe Zone To left: 44px To right: 140px To top: 130px To botttom: 483-484px"
+              ],
+              "_id": "5e2ae1bfc4fea53812d37f5a"
+            },
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Brand Name - 30 characters including spaces",
+                "Brand Logo - 120X120 PX - Circular logo",
+                "Campaign Title - 80 Characters including spaces"
+              ],
+              "_id": "5e2ae1bfc4fea53812d37f59"
+            },
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "GST certificate is mandatory"
+              ],
+              "_id": "5e2ae1bfc4fea53812d37f58"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0,
+              "discountedRate": 0,
+              "minimumBilling": 0
+            }
+          },
+          "lastUpdated": "2020-06-02T05:38:01.567Z",
+          "ribbon": {
+            "color": "mediumblue",
+            "recommended": false,
+            "value": "On Offer"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "The status is unavailable as the platform currently does not offer any ad options.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "5c5185121f136d10a3afe354",
+          "name": "RoadBlock",
+          "type": "Premium Media",
+          "_template": "5d136a249094db71666ad9fa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "roadblock",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "First View-  Takeover (PAN INDIA)",
+              "name": "Type",
+              "type": "select",
+              "values": [
+                "First View-  Takeover (PAN INDIA)"
+              ],
+              "difference": [],
+              "_id": "5cd41568212a9b7439dec532"
+            },
+            {
+              "defaultValue": "PAN India",
+              "name": "Geography",
+              "type": "select",
+              "values": [
+                "PAN India"
+              ],
+              "difference": [],
+              "_id": "5cda9f6d8f28561c4a0148b4"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "TikTok - RoadBlock Advertising Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565857546401/b50dba0586b658b10e3a9db962352286.jpg",
+              "type": "image",
+              "_id": "5cd4217c212a9b7439dedb74"
+            },
+            {
+              "name": "TikTok - RoadBlock Advertising Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565857546401/1c546540e5138c9885e15d6fa7110ee4.JPG",
+              "type": "image",
+              "_id": "5c5185121f136d10a3afe355"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Estimated Impressions",
+              "type": "string",
+              "value": "20000000 in 1 Day",
+              "_id": "5e2ae1bfc4fea53812d37f4f"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Roadblock advertising is one of the most impactful ways to dominate a digital platform. With roadblock ads, your brand takes over an entire platform or its specific sections for a set duration, ensuring 100% share of voice. These ads are ideal for creating a powerful first impression, launching a product, or driving large-scale brand awareness. Whether on websites, apps, or OTT platforms, roadblock advertising guarantees maximum visibility and unmatched attention from your audience.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Roadblock Ads Cost\u00a0</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of {{name}} roadblock ads typically ranges from \u20b91.5 lakhs to \u20b950 lakhs or more. For smaller platforms or niche websites, the cost may start at \u20b91.5 lakhs for a 24-hour takeover. In contrast, premium platforms like high-traffic apps or OTT services may command rates as high as \u20b950 lakhs for the same duration, depending on their audience size and traffic volume\u200b</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">To get a tailored quote for your campaign, </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">contact The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where we ensure you get the best rates and maximize ROI for your roadblock ad campaigns.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Ads Benefits</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>100% Brand Visibility:</b> Roadblock ads give your brand exclusive attention, ensuring that no competing ads distract your audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> With total control over the platform, you can target a broad audience all at once, making it perfect for high-impact campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Boosted Brand Recall:</b> Roadblock ads create a lasting impression, especially during events, product launches, or seasonal sales.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Customizable Formats: </b>From homepage takeovers to app launch screens, roadblock ads offer creative flexibility to match your campaign goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High ROI:</b> With complete dominance of the platform, roadblock ads often yield excellent engagement and conversion rates.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Looking to dominate {{name}} with roadblock ads? Let The Media Ant help you craft and execute a campaign that stands out!</span></p>",
+            "metaTags": {
+              "title": "{{name}} Roadblock  Advertisement | {{name}} Roadblock  Ad Cost",
+              "description": "Advertise on {{name}} with affordable Roadblock  ads. Find the best {{name}} Roadblock  ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Roadblock Ads on {{name}}"
+            }
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0,
+              "discountedRate": 0,
+              "minimumBilling": 0
+            }
+          },
+          "lastUpdated": "2020-06-02T05:38:08.031Z",
+          "description": "The status is unavailable as ad space on the website is inexistent.",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "5ed5e9d7b3f660031cfb7a74",
+          "name": "App Install",
+          "type": "Other Media",
+          "_template": "5cecc839146fdf2855442d14",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)",
+              "required": true
+            }
+          ],
+          "urlSlug": "app-install",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "TikTok - App Install\u00a0 Advertising Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1591077248873/15%20AM%20%282%29_logo.jpeg",
+              "type": "image",
+              "_id": "5ed5e9d7b3f660031cfb7a76"
+            },
+            {
+              "name": "TikTok - App Install\u00a0 Advertising Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1591077248891/15%20AM_logo.jpeg",
+              "type": "image",
+              "_id": "5ed5e9d7b3f660031cfb7a77"
+            },
+            {
+              "name": "TikTok - App Install\u00a0 Advertising Option 3",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1591077248860/15%20AM%20%281%29_logo.jpeg",
+              "type": "image",
+              "_id": "5ed5e9d7b3f660031cfb7a78"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "Unavailable",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0,
+              "discountedRate": 0,
+              "minimumBilling": 0
+            }
+          },
+          "description": "The status is unavailable as the platform is not in operation.",
+          "unit": "Per Install"
+        }
+      ],
+      "attributes": [
+        {
+          "showName": "Medium",
+          "value": "App",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "CPI"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Managed"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ]
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Entertainment"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5c514ced1f136d10a3afddde/1565809428273/44ebc2e5ecf3cef5aa1ebc9660872b60.jpg",
+      "serviceTaxPercentage": 18,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>TikTok Advertisement</strong></h2><p><strong>Looking to Place A Digital Advertisement? TikTok Advertising </strong>will help with a targeted, data-driven advertising strategy for reaching consumers in every stage of the buying funnel and moving them from one stage of the buying funnel to the next.\u00a0<strong>TikTok Advertising</strong> promotes business, products, and services to generate brand visibility, sales, and more among a large number of people.\u00a0</p><h2><strong>TikTok Ads</strong></h2><p><strong>Confused On Which Platform To Place Your Digital Ads? TikTok Ads </strong>will help companies with an impressive <a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Return On Investment</strong></a> for their marketing campaigns. The advertising sector is always changing and evolving, with <strong>Digital Advertising</strong> becoming a key player in the industry.\u00a0</p><p><strong>TikTok Ads</strong> will help companies increase their marketing performance and build traction in their target markets using minimal effort. <strong>Online Advertising in TikTok</strong>also comes with a massive amount of data. You can track the performance and target different audiences based on their preferences.\u00a0</p><h2><strong>TikTok Advertisement Cost</strong></h2><p><strong>TikTok Advertisement Cost</strong> will depend on the various media ad options chosen by the advertisers. Our pricing models for <strong>TikTok Advertisement Rates </strong>are as per the ad option chosen and customise accordingly.<br/></p><p><a href=\"https://www.themediaant.com/ad-campaign-brief\" target=\"_blank\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></p><h3><strong>TikTok Advertisement Rates</strong></h3><p><strong>TikTok Advertisement Rates </strong>can be found by visiting the \u201cTop Choice\u201d section on \u201c<strong>Advertise on TikTok</strong>\u201d will include all the <a href=\"https://www.themediaant.com/digital\"><strong>digital advertising ad options</strong></a> the companies can choose from according to their requirements. Various ad options like video ads, banner ads, and more are available for <strong>TikTok Advertisement</strong> at discounted rates, from which brands and companies can select according to their requirements.</p><h3><strong>TikTok Advertising Rates</strong></h3><p>Throug campaign execution proofs, advertisers will be able to monitor their <strong>digital ad campaigns</strong>. <a href=\"https://www.themediaant.com/mash\" target=\"_blank\"><strong>Check the best rates to advertise on digital platforms</strong></a> in The Media Ant's <strong>digital advertising planning tools</strong>.\u00a0</p><p>You can check out discounted <strong>TikTok Advertisement Cost</strong> on the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>. Companies can pick the ads option most relevant to their needs and requirements.</p><h2><strong>TikTok Advertisement Agency</strong></h2><p><strong>Looking to Advertise on TikTok App? </strong>The Media Ant is <strong>India\u2019s leading digital advertising agency</strong> that provides the <strong>best rates for all your digital advertising needs</strong>. Having a presence across India in major cities like Bangalore, Mumbai, and Delhi.</p><p><strong>Where Can I Get The Best Digital Advertising Prices? </strong>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/ad-campaign-brief\" target=\"_blank\"><strong>digital advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best advertising plans in India</strong> and monitors them to ensure flawless execution and the best performance. <a href=\"https://www.themediaant.com/ads?tools=digital\" target=\"_blank\"><strong>Check Out</strong> <strong>Our Previous Ads for Digital Platforms</strong></a></p><p><strong>Who Does Digital Advertising? </strong>The Media Ant also measures campaign engagement and provides you with the <strong>best rates for</strong> <strong>digital advertising campaigns</strong>. You can check the <strong>best rates to advertise your brand on various digital platforms</strong> in The Media Ant's <strong>digital advertising planning</strong> tools.\u00a0</p><p><a href=\"https://www.themediaant.com/digital\" target=\"_blank\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></p><p>You can contact us by Phone, or Email. <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>FAQs for Advertising for TikTok</strong></h3><h4><strong>How Can I Book Slots For TikTok Advertisement?</strong></h4><p>Brands can book ad slots for <strong>TikTok Advertisement </strong>by visiting the official website of The Media Ant. Companies can pick and choose their media ad options by logging into the website, selecting their ad option, and customizing it in the bag.\u00a0</p><p>Having a solid fanbase, <strong>advertising on</strong> <strong>TikTok </strong>will provide brands and companies with a mass target audience. With a wide viewership, <strong>TikTok</strong> is suitable for most companies and brands looking to launch new products, revamp their brand image and increase their brand awareness.\u00a0</p><h4><strong>Why Should I Advertise TikTok Ads?</strong></h4><p>With a stronghold, <strong>Advertising for</strong> <strong>TikTok</strong> is suitable for companies and brands looking to target a mass audience. <strong>TikTok</strong> has big brand advertisers and sponsors from FMCG, E-Commerce, Wellness, Mobile Accessories, BFSI, Automobiles, and Service Provider backgrounds.\u00a0</p><p><strong>What Do You Get By Placing TikTok Ads? </strong>Sponsors can find media options that meet all their advertising requirements. <strong>TikTok Ad Rates</strong> and ad options offered by The Media Ant can help build brand awareness of your company.</p><h4><strong>Who Can Help Me With TikTok Advertisements?</strong></h4><p><strong>Want to Place Your Digital Advertisement? Advertising for TikTok </strong>can be advertised by visiting the official website of The Media Ant. Sponsors can select their <strong>TikTok</strong> <strong>Ads</strong>, add them to the bag, checkout, and pay on the website.\u00a0</p><p>Sponsors can reach out to our in-house digital advertising team for more information on <strong>TikTok Advertisement </strong><strong>rates</strong>.</p><h4><strong>What Happens After TikTok Advertisement Is Displayed?</strong></h4><p>After displaying <strong>TikTok</strong> <strong>Advertisement,</strong> sponsors will receive execution proof. Execution proofs will include screenshots of the ads and campaign reports of their progress over the duration of <strong>TikTok</strong> <strong>Advertisements</strong>.</p><h4><strong>What Is TikTok Ad Cost?</strong></h4><p><strong>TikTok Ad Cost </strong>differs from media option to media option, which the clients can pick and choose from on our official website of The Media Ant. The Media Ant is a leading ad-buying platform that helps you with all your advertising needs. We aim to provide you with the best-discounted rates and have a presence in Bengaluru, Mumbai, and Delhi.</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "632d7c8d8b9ee4332b650a00",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John",
+            "reportsTo": "58216864520e910a38419a17",
+            "role": "Category - Manager"
+          },
+          "activity": [
+            {
+              "_id": "632d815286375135f520cc70",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-23T09:50:10.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "632dacbad777e93aeb663a46",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-23T12:55:22.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "633175b24e885d5ca4b30df8",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-26T09:49:38.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "633176bb4e885d5ca4b30e02",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-26T09:54:03.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "6332d76e2cf92460749c4301",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-27T10:58:54.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63367774c0aa1a05f03a6557",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-09-30T04:58:28.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "635241fa46fb9507a05b6e29",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-10-21T06:53:46.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63bbd36d2e004a3ade0ba4f8",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-09T08:42:21.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63bd0eae2a95fd3ac9f5afd9",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-10T07:07:26.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63c007722a95fd3ac9f80308",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-12T13:13:22.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63da1665d7cf1214690ac4df",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-01T07:36:05.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63da443fe3b7561454e5203c",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-01T10:51:43.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-09-23T09:29:49.263Z",
+          "updatedAt": "2023-02-01T10:51:43.742Z",
+          "__v": 0
+        }
+      ],
+      "views": 17911,
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/tiktok-app-advertising/media-kit-TikTok+Media+Kit+2019.pdf",
+      "toolName": "digital",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Entertainment",
+      "content": "<p><strong></strong></p><p><strong style=\"font-size: 14px;\">TikTok Ads\u00a0</strong><span style=\"font-size: 14px;float: none;\">help\u00a0reach more people and target consumers using online channels at every sales funnel stage.\u00a0</span><strong style=\"font-size: 14px;\">TikTok Ads\u00a0</strong><span style=\"font-size: 14px;float: none;\">are an innovative way to showcase products/services for brand awareness and boost visibility by engaging customers to drive repeat sales.\u00a0With  monthly active users,\u00a0</span><b style=\"font-size: 14px;\">TikTok Ads</b><span style=\"font-size: 14px;float: none;\">\u00a0target a large-scale audience using precision retargeting.</span><br/><b></b></p><p></p>",
+      "relatedMedias": [
+        {
+          "_id": "5f27a1f32192d81f44802331",
+          "toolName": "digital",
+          "name": "Chingari",
+          "urlSlug": "chingari-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5f27a1f32192d81f44802331/1720089782291/Untitled%20design%20%2897%29_logo.png"
+        },
+        {
+          "_id": "606aa34d05dfb8515fd96442",
+          "toolName": "digital",
+          "name": "Glance App",
+          "urlSlug": "glance-app-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/606aa34d05dfb8515fd96442/1622723364654/glance_logo.jpg"
+        },
+        {
+          "_id": "5c5d58f3f7c0fc0300d064ee",
+          "urlSlug": "airtel-tv-advertising",
+          "name": "Airtel TV",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/5c5d58f3f7c0fc0300d064ee/1565811373242/b392e05e4108f819217a6591701f9fc7.jpg",
+          "toolName": "digital"
+        }
+      ],
+      "title": "TikTok Advertising Cost",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "TikTok Advertising Cost | TikTok Ads | Advertise On TikTok",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on TikTok at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted TikTok ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

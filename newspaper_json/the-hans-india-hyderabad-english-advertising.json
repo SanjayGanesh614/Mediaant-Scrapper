@@ -1,0 +1,582 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "55e986d98ead0e42788b4a81",
+      "urlSlug": "the-hans-india-hyderabad-english-advertising",
+      "editionName": "Hyderabad",
+      "geography": [
+        {
+          "country": "India",
+          "region": "South India",
+          "state": "Telangana",
+          "city": "Hyderabad",
+          "pincode": "500058"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "620634b4c7d1dd75333387fa",
+          "name": "Jacket Both Sides",
+          "type": "Premium Media",
+          "_template": "615457078e979016e6ee774f",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "Day"
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Specification: Newspaper:",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": "PDF/X1a"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Other artwork related details",
+                  "value": "[Artwork Creation Guideline](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/referenceArtworks/1743672239730/GuidelinestoCreatePDF-X-1a%20%281%29.pdf)"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Jacket Front Side",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 33
+                },
+                {
+                  "key": "Height",
+                  "value": 45
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "name": "Jacket Back Side",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 33
+                },
+                {
+                  "key": "Height",
+                  "value": 50
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675665321677-Print%20Pre%20%26%20Post%20Execution%20Guidelines.pdf)"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf) for newspaper availability details."
+            },
+            {
+              "key": "Art work submission deadline",
+              "value": "Creative should be received by the ops team 48 hours prior to the campaign going live. Creative should be received before 5 pm, which is to be shared with the publication for approval. Any changes related to the campaign must be informed 72 hours prior to the campaign going live. No creative work will be done on Saturday and Sunday."
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# [Soft copies](https://dl.themediaant.com/drive/62fb81ba2032075e64dfa5e0) will be provided within 24hrs after the campaign goes live. # If hard copy images are required, the same will be provided within 2 working days. # No hard copy images will be provided for the Regional Newspaper."
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Every day the execution takes place"
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "Not applicable since we are sharing the newspaper copy within the same day of execution"
+            },
+            {
+              "key": "Other related details",
+              "value": "[Click here for newspaper availability details](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1675424322907-Newspaper%20Infographic%20%281%29.pdf)"
+            }
+          ],
+          "urlSlug": "jacket-both-sides",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1677221855922/JBOTH_logo.jpg",
+              "type": "image",
+              "_id": "63f8617dfe4cb6643060ee30"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time",
+              "type": "number",
+              "value": 2,
+              "_id": "615543028e979016e6eea368"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://drive.google.com/file/d/1Avec80a9rjh0Nejkfh7m_K9H8oEHDuAI/view?usp=sharing)",
+              "_id": "616fedd1830900261fbdd5a3"
+            },
+            {
+              "key": "First Proof of Execution",
+              "type": "number",
+              "value": 1,
+              "_id": "615543028e979016e6eea36a"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Daily",
+              "_id": "615543028e979016e6eea36b"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "cm",
+              "_id": "6156aa73df8ada16d693b976"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "PDF/X1a",
+              "_id": "6156b22ddf8ada16d693bcf1"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit#gid=0)",
+              "_id": "616fedd1830900261fbdd5a8"
+            },
+            {
+              "key": "Campaign Report Cadence",
+              "type": "string",
+              "value": "Daily",
+              "_id": "6156aa73df8ada16d693b979"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 1650000,
+              "discountedRate": 940500,
+              "minimumBilling": null
+            }
+          },
+          "lastUpdated": "2023-08-10T12:43:16.411Z",
+          "description": "An extra page with 2 printed sides is added before the front page.",
+          "unit": "Per Insert"
+        }
+      ],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55e986d98ead0e42788b4a81/1677223891292/the%20hans%20india%20logo_logo.png",
+      "thumbnail": "/images/medias/55e986d98ead0e42788b4a81/55e986d98ead0e42788b4a81.jpg",
+      "imageUrl": "/images/medias/55e986d98ead0e42788b4a81/55e986d98ead0e42788b4a81.jpg",
+      "name": "The Hans India, Hyderabad, English",
+      "views": 16140,
+      "searchKeyWords": [
+        "newspaper",
+        "newspapers",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "jacket front page",
+        "jacket front inside",
+        "pointer ad",
+        "pointer advertisement",
+        "pointer advertising",
+        "the hans india",
+        "main",
+        "general interest",
+        "hyderabad",
+        "telangana",
+        "english",
+        "daily",
+        "The Hans India",
+        "General Interest",
+        "Hyderabad",
+        "English",
+        "Daily",
+        "India",
+        "South India",
+        "Telangana",
+        "500058",
+        "page1",
+        "page3",
+        "last page",
+        "any page",
+        "TheHans",
+        "TheHans India",
+        "TheHansIndia",
+        "TheHans Newspaper",
+        "The The Hans India",
+        "The Hans India, Hyderabad",
+        "TheHans, Hyderabad",
+        1302,
+        "Custom Sized Ads",
+        "Fixed Size",
+        "Jacket",
+        "Skybus",
+        "TG",
+        "IN",
+        "Quarter Page",
+        "Half Page",
+        "Full Page",
+        1302,
+        1302
+      ],
+      "attributes": [
+        {
+          "showName": "Circulation",
+          "value": 78098,
+          "formatted_value": "78.1K",
+          "icon": "AccountGroupOutline",
+          "toolTip": "Source: Publication, circulation dropped by 20% after the COVID"
+        },
+        {
+          "showName": "Print Day",
+          "value": "Daily",
+          "icon": "Calendar"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ],
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "NewsPaper Type",
+          "value": "Main"
+        },
+        {
+          "showName": "Area covered",
+          "value": "Hyderabad"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "General Interest"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "uniqueId": 1302,
+      "otherEditions": [
+        {
+          "_id": "55e986d98ead0e42788b4a72",
+          "urlSlug": "the-hans-india-main-vijayawada",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55e986d98ead0e42788b4a72/1565805072888/55e986d98ead0e42788b4a72.jpg",
+          "name": "The Hans India, Vijayawada - Main"
+        },
+        {
+          "_id": "55e986d98ead0e42788b4a73",
+          "urlSlug": "the-hans-india-main-visakhapatnam",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55e986d98ead0e42788b4a73/1565807587045/55e986d98ead0e42788b4a73.jpg",
+          "name": "The Hans India, Visakhapatnam - Main"
+        },
+        {
+          "_id": "55e986d98ead0e42788b4a75",
+          "urlSlug": "the-hans-india-main-english-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55e986d98ead0e42788b4a75/1565810017947/55e986d98ead0e42788b4a75.jpg",
+          "name": "The Hans India, Main, English"
+        },
+        {
+          "_id": "55e986d98ead0e42788b4a76",
+          "urlSlug": "the-hans-india-main-warangal",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55e986d98ead0e42788b4a76/1565810017948/55e986d98ead0e42788b4a76.jpg",
+          "name": "The Hans India, Warangal - Main"
+        }
+      ],
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>Book The Hans India, Hyderabad, English Advertisement</strong></h2><p><strong>The Hans India, Hyderabad, English </strong>has a wide range of audiences who are interested in Regional, National, and International News. <strong>The Hans India, Hyderabad, English </strong>is one of the most trusted newspaper brands.\u00a0<strong>The Hans India, Hyderabad, English Advertisement\u00a0</strong>will help advertisers to build trust with their audience.\u00a0The Hans India, Hyderabad, English Advertisement will also boost visibility to a city-wide audience and help with brand recall.</p><h2><strong>The Hans India, Hyderabad, English Advertising Cost\u00a0</strong></h2><p><strong>Looking to Place Your The Hans India, Hyderabad, English Newspaper Ads? The Hans India, Hyderabad, English Advertising Cost </strong>may vary depending on the size and placement of the <strong>Advertisement in The Hans India, Hyderabad, English</strong>.\u00a0Our pricing models for <strong>The Hans India, Hyderabad, English Advertising Cost </strong>will show the cheapest possible rates to advertise in The Hans India, Hyderabad, English.</p><h3><strong>The Hans India, Hyderabad, English Advertising Rates</strong></h3><p><strong>The Hans India, Hyderabad, English Advertising </strong>has the option to customize the ads depending on the advertiser's budget. It also offers other popular media options like Quarter Page Ads, Full Page Ads, Jacket Front Ads, Jacket Back Ads, Skybus, and more.\u00a0<strong>The Hans India, Hyderabad, English Advertising Rates\u00a0</strong>will depend on the size and the position of the advertisement that is chosen by the advertisers.</p><h3><strong>The Hans India, Hyderabad, English Advertisement Rates\u00a0</strong></h3><p><strong>Want to Place The Hans India, Hyderabad, English Ads? The Hans India, Hyderabad, English Advertisement</strong> options are available at discounted rates, out of which brands and companies can select the required sizes according to their requirements.\u00a0</p><p>You can check out the best discounted <strong>The Hans India, Hyderabad, English Advertisement Rates</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>. Companies can pick the package most relevant to their needs.\u00a0</p><h2><strong>The Hans India, Hyderabad, English Advertising Agencies\u00a0</strong></h2><p><strong>Looking to Place Your The Hans India, Hyderabad, English Advertising? </strong><a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a> is <strong>one of India\u2019s leading newspaper advertising agencies</strong> that helps you with advertising and brand targeting strategies.</p><p>With a presence across top Indian cities like <a href=\"https://www.themediaant.com/newspaper?location=Bangalore%2C%20Karnataka%2C%20India&locationId=ChIJbU60yXAWrjsR4E9-UejD3_g\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/newspaper?location=Mumbai%2C%20Maharashtra%2C%20India&locationId=ChIJwe1EZjDG5zsRaYxkjY_tpF0\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/newspaper?location=Delhi%2C%20India&locationId=ChIJL_P_CXMEDTkRw0ZdG-0GVvw\"><strong>Delhi</strong></a>, The Media Ant ensures you a one-stop solution for all your <strong>newspaper advertising</strong> needs.\u00a0</p><p>We help you plan, buy, and execute all your <strong>newspaper advertising campaigns</strong> across the country. Our in-house team ensures to provide you with the <strong>best The Hans India, Hyderabad, English Newspaper Branding plans</strong> at the best possible rates available and flawless execution of the <strong>The Hans India, Hyderabad, English Newspaper Advertising</strong>.</p><p>As part of the execution process in <strong>newspaper advertising</strong>, The Media Ant will provide both soft copy and hard copy to advertisers with images of The Hans India, Hyderabad, English newspaper, within two working days.</p><p><strong></strong>You can contact us by Phone or Email, which are mentioned on the contact page. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>The Hans India, Hyderabad, English Advertisement FAQs</strong></h3><p>Here are some frequently asked questions in\u00a0<strong>The Hans India, Hyderabad, English Advertisement</strong>:</p><h4><strong>How Can I Get An Ad In The Hans India, Hyderabad, English?</strong></h4><p><strong>The Hans India, Hyderabad, English Ads </strong>can be booked by visiting The Media Ant website, where advertisers can choose the available newspaper ad option or customize the ads based on the budget.\u00a0</p><h4><strong>How Much Does It Cost To Put An Ad On The Hans India, Hyderabad, English?</strong></h4><p>To place your advertisement in <strong>The Hans India, Hyderabad, English</strong>, advertisers must select the size and placement of their ads in the newspaper. <strong>The Hans India, Hyderabad, English Advertising\u00a0</strong>is customizable and its price will vary depending on the ad requirements.\u00a0</p><h4><strong>Why Should I Advertise On The Hans India, Hyderabad, English?</strong></h4><p>The Hans India, Hyderabad, English is one of the most trusted sources of news among a large number of readers. This makes <strong>The Hans India, Hyderabad, English Advertising</strong> a good option for advertisers to place advertisements and target a valuable audience.\u00a0</p><h4><strong>How Will Advertising On The Hans India, Hyderabad, English Help My Brand?</strong></h4><p><strong>The Hans India, Hyderabad, English Newspaper </strong>is one of the most reliable newspapers in the city, making it a trustworthy platform to <strong>place your newspaper advertisement</strong>.\u00a0<strong>Newspaper Ads </strong>are customizable and can be chosen by the advertisers based on their ad creatives and the impact they would like to create.</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "634e812ac4588a6408eb6599",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John",
+            "reportsTo": "58216864520e910a38419a17",
+            "role": "Category - Manager"
+          },
+          "activity": [
+            {
+              "_id": "634e82b1c4588a6408eb664d",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-10-18T10:40:49.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "635bac80a83d9716037a646f",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-10-28T10:18:40.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63c8edfcddcc5b44d2ded0f6",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-19T07:15:08.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63da5c35d7cf1214690b0794",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-01T12:33:57.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63dcdb2ae3b7561454e5cffd",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-03T10:00:10.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-10-18T10:34:18.046Z",
+          "updatedAt": "2023-02-03T10:00:10.326Z",
+          "__v": 0
+        }
+      ],
+      "serviceTaxPercentage": 5,
+      "publication": "The Hans India",
+      "toolName": "newspaper",
+      "artWorkFormats": [],
+      "pastAdvertisers": [],
+      "rjList": [],
+      "tables": [],
+      "categories": [
+        "General Interest"
+      ],
+      "dimensions": {
+        "regularOptions": {
+          "fullPage": {
+            "width": 33,
+            "height": 52,
+            "imageUrl": "/images/mediaOptions/newspaper/fullPage.png"
+          },
+          "halfPage": {
+            "width": 33,
+            "height": 25,
+            "imageUrl": "/images/mediaOptions/newspaper/halfPage.png"
+          },
+          "quarterPage": {
+            "width": 16,
+            "height": 25,
+            "imageUrl": "/images/mediaOptions/newspaper/quarterPage.png"
+          }
+        }
+      },
+      "eCopy": {},
+      "faqs": [
+        {
+          "_id": "60d96fa659f64c1544cf8109",
+          "isActive": 1,
+          "question": "What is Hanging Ad?",
+          "answer": "<p><span style=\"color: rgb(38, 50, 56);\">The ad which appears on the top right corner of the newspaper is called \"Hanging Ad\". Typically the size of these ads are 8 x 8, 10 x 10, 15x 8 etc.</span></p>"
+        }
+      ],
+      "relatedLinks": [],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Hyderabad",
+              "short_name": "Hyderabad",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Telangana",
+              "short_name": "TG",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "Hyderabad, Telangana, India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 17.6078088,
+                "lng": 78.6561694
+              },
+              "southwest": {
+                "lat": 17.2168886,
+                "lng": 78.1599217
+              }
+            },
+            "location": {
+              "lat": 17.385044,
+              "lng": 78.486671
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 17.6078088,
+                "lng": 78.6561694
+              },
+              "southwest": {
+                "lat": 17.2168886,
+                "lng": 78.1599217
+              }
+            }
+          },
+          "place_id": "ChIJx9Lr6tqZyzsRwvu6koO3k64",
+          "types": [
+            "locality",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in_tg_hyderabad",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.486671,
+              17.385044
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Hyderabad",
+                  "value": 100
+                }
+              ]
+            }
+          ],
+          "title": "Readership Profile",
+          "subTitle": "City Wise Circulation Breakup"
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/the-hans-india-hyderabad-english-advertising/media-kit-media%20kit%20the%20hans%20india.pdf",
+      "_mediaOptions": [],
+      "location": "Hyderabad",
+      "locality": "",
+      "city": "Hyderabad",
+      "content": "<p>The Hans India, Hyderabad, English with a circulation of around 78098 is one of the most popular English newspaper. The Hans India, Hyderabad, English helps build trustworthiness through association covering different topics. This newspaper helps showcase ads to a wide audience, improving visibility and delivering high impact by prompting potential customers in making purchases.</p>",
+      "relatedMedias": [],
+      "title": "Advertising in The Hans India, Hyderabad, English Newspaper",
+      "about": ""
+    },
+    "metaTags": {
+      "title": "The Hans India, Hyderabad, English Newspaper Advertising Rates | Book Ads In The Hans India, Hyderabad, English Newspaper",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "keyWords": [
+        "Magazines advertising rates",
+        "Magazines ad rates,  Magazines media kit",
+        "Magazines card rates",
+        "Magazines advertisement details",
+        "Magazines pricing details",
+        "how to advertise in  Magazines in India",
+        "Magazines media rates",
+        "Magazines advertising manager",
+        "Magazines contact details",
+        "Magazines advertising contact",
+        "Magazines media contact",
+        "back cover",
+        "double spread",
+        "full page",
+        "inside back cover",
+        "inside front cover",
+        "circulation",
+        "frequency",
+        "readership",
+        "bleed",
+        "non bleed",
+        "cost of advertising in magazines",
+        "magazine rate card, ad magazine india"
+      ],
+      "description": "Book The Hans India, Hyderabad, English classified ads easily at affordable costs via the media ant. Get The Hans India, Hyderabad, English Newspaper Advertisement in Hyderabad.",
+      "content": ""
+    }
+  },
+  "__N_SSP": true
+}

@@ -1,0 +1,566 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "59faf370434b5a467eaf138c",
+      "urlSlug": "hoarding-girgaon-mumbai-16082",
+      "name": "Hoarding - Girgaon, Mumbai",
+      "isActive": 1,
+      "location": "Bandra East",
+      "mediaOptions": [
+        {
+          "_id": "59faf432434b5a467eaf13a1",
+          "name": "Hoarding",
+          "type": "Popular Media",
+          "_template": "59198c6acb8c0a9724fda72e",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 7,
+              "formatted_value": 7,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "name": "Creative Specs",
+              "type": "image",
+              "fields": [
+                {
+                  "key": "Width",
+                  "value": 40
+                },
+                {
+                  "key": "Height",
+                  "value": 20
+                },
+                {
+                  "key": "Unit",
+                  "value": "ft"
+                },
+                {
+                  "key": "TotalArea",
+                  "value": "800 Sqft"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Start Date Execution Proof- Images will be provided within 24hrs once the campaign is live. (Lit Images will take a minimum of 2 working days). # Mid Monitoring Proof- Mid Monitoring Images will be provided only for 30+ days of campaigns. # End Date Images Proof- [Images](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1691749518507-Hoarding%20Sample.jpg) and [Summary Report](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1691748894366-Summary%20Report%20%281%29.pptx) will be provided within 5-7 working days after the completion of the campaign. # Image PPT - It will consist of an Image with a newspaper, a close shot, and a long shot. # If the site is LIT - Then, LIT images will be provided.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "Start and End of the campaign",
+              "required": true
+            },
+            {
+              "key": "End of the campaign execution proof (In Days)",
+              "value": "1"
+            },
+            {
+              "key": "Documents Required",
+              "value": "NA"
+            }
+          ],
+          "urlSlug": "hoarding",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "_id": "5ba0efb5c2b7d53eea85df5f",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856804013/d0733620cc498cf0e0479632612eb2b6.png",
+              "type": "image",
+              "name": "Hoarding"
+            }
+          ],
+          "executionDetails": [
+            {
+              "_id": "6087d15ed37520193e898419",
+              "key": "Lead Time",
+              "value": "3 Days",
+              "type": "string"
+            },
+            {
+              "_id": "6087d15ed37520193e89841a",
+              "key": "Rate Per Square Feet",
+              "value": 1125,
+              "type": "number"
+            },
+            {
+              "_id": "5f4b1b79c9bdf216fcf60b34",
+              "key": "Printing And Mounting Charges",
+              "value": "12000",
+              "type": "string"
+            },
+            {
+              "_id": "6087d15ed37520193e89841c",
+              "key": "Area",
+              "value": "800 Sq. Ft.",
+              "type": "string"
+            },
+            {
+              "_id": "6087d15ed37520193e89841d",
+              "key": "Dimension",
+              "value": [
+                "40 W x 20 H Ft."
+              ],
+              "type": "tags"
+            },
+            {
+              "_id": "6087d15ed37520193e89841e",
+              "key": "Need To Provide",
+              "value": "Artwork in CDR/AI/PDF Format",
+              "type": "string"
+            },
+            {
+              "_id": "6087d15ed37520193e89841f",
+              "key": "Proof Of Execution",
+              "value": "Execution Images With Newspaper",
+              "type": "string"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Hoarding</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Hoardings are large-format outdoor advertising structures strategically placed along busy roads, highways, intersections, and high-traffic zones across {{location}}. These towering billboards provide maximum visibility to thousands of commuters, pedestrians, and travelers daily, making them one of the most powerful outdoor advertising formats for building brand awareness and recall.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Hoardings in {{location}} are typically sized between 10x20 feet to 40x20 feet and are positioned at eye-level or elevated locations to ensure uninterrupted visibility from a distance. They work exceptionally well for mass-market campaigns, product launches, event promotions, and building top-of-mind awareness as they capture attention during daily commutes when people are most receptive to visual messaging.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">What makes hoardings particularly effective is their ability to create a dominant brand presence in specific geographical areas. Whether placed near commercial hubs, residential neighborhoods, or along major arterial roads in {{location}}, hoardings deliver repeated exposure to your target audience, reinforcing your brand message day after day. With strategic placement and compelling creative, hoardings transform everyday routes into powerful brand touchpoints.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Hoarding Cost</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of hoarding advertising in {{location}} depends on factors like site location, size, traffic density, visibility, and campaign duration. Prime locations along major highways, commercial districts, and high-footfall areas typically command premium rates, while hoardings in emerging or residential zones are more budget-friendly.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Monthly rental costs for hoardings in {{location}} generally range from \u20b925,000 to \u20b92,50,000 per site. Standard hoardings (10x20 to 20x20 feet) in moderate-traffic areas cost between \u20b925,000 to \u20b975,000 per month, while premium hoardings in high-visibility locations like main roads, arterial highways, or near airports cost \u20b91,00,000 to \u20b92,50,000 or more per month.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Additional costs include printing charges (\u20b940-\u20b9120 per sq ft) and mounting charges (\u20b95,000-\u20b915,000 per site). For a typical 3-month hoarding campaign covering 5-10 strategic locations in {{location}}, total investment including production and installation can range from \u20b93,00,000 to \u20b915,00,000 depending on site selection and creative specifications.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The Media Ant helps you identify the best hoarding locations in {{location}} based on your target audience, negotiate competitive rates, and manage end-to-end execution\u2014ensuring maximum ROI from your outdoor advertising investment.</span></p>"
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "discountedRate": 30000,
+              "cardRate": 33000,
+              "minimumBilling": 210000
+            }
+          },
+          "lastUpdated": "2021-04-27T08:54:54.443Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/outdoor/1566393500049/Hoarding.png",
+          "description": "Hoarding media provides constant brand visibility and reaches a wide audience in high-traffic areas. It enhances brand recall, targets local customers, and stands out without digital competition. Additionally, it supports other marketing channels for a stronger advertising impact.",
+          "unit": "Per Day",
+          "dimension": "40 W x 20 H Ft."
+        },
+        {
+          "_id": "61bb33c03844b41458ac8fdf",
+          "name": "Printing Charges",
+          "type": "Other Media",
+          "_template": "61b9e92196e7633342dcee04",
+          "attributes": [
+            {
+              "showName": "Lead Time (in days)",
+              "value": 2,
+              "formatted_value": 2
+            },
+            {
+              "showName": "Span",
+              "value": 2,
+              "formatted_value": 2,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "printing-charges",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665572173388/printing%20cartoon_logo.jpg",
+              "type": "image",
+              "_id": "63469d51495c692e226ad287"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Printing Charges</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Printing charges for outdoor advertising refer to the costs involved in producing high-quality visual materials for outdoor media formats such as billboards, hoardings, bus shelters, unipoles, gantries, and wall wraps. These charges cover the specialized printing processes required to create weather-resistant, durable, and vibrant outdoor creatives that can withstand various environmental conditions in {{location}}.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Outdoor printing uses advanced techniques like flex printing, vinyl printing, backlit printing, or digital large-format printing to ensure your brand message remains crisp, colorful, and visible even under harsh sunlight, rain, or dust. The quality of printing directly impacts the visibility and effectiveness of your outdoor campaign, making it a critical investment for brands looking to dominate high-traffic locations.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Whether it's a massive highway billboard or a series of transit ads across {{location}}, professional printing ensures your brand makes a lasting impression on daily commuters, pedestrians, and travelers, maximizing reach and brand recall in strategic outdoor locations.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Printing Cost</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of outdoor printing in {{location}} varies based on the media format, material type, size, and finish required. For standard flex printing on billboards and hoardings, prices typically range from \u20b940 to \u20b9120 per square foot. Premium options like backlit printing for bus shelters or unipoles cost between \u20b9120 to \u20b9300 per square foot, while specialized materials like vinyl wraps, mesh printing, or weather-resistant laminates may range from \u20b980 to \u20b9250 per square foot.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">For large-scale outdoor campaigns across {{location}}, total printing charges can range from \u20b930,000 to \u20b95,00,000 or more depending on the size, quantity of sites, and material specifications. Working with a media agency like The Media Ant ensures you get competitive printing rates, quality assurance, timely production, and seamless installation\u2014helping your brand shine across the outdoor landscape of {{location}}.</span></p>"
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 11,
+              "discountedRate": 10,
+              "minimumBilling": 8000
+            }
+          },
+          "lastUpdated": "2021-12-21T14:43:55.944Z",
+          "description": "Extra charges will be applicable for printing. For more information feel free to call us at 080-67415510 or email us at help@TheMediaAnt.com.",
+          "unit": "Per Sq. Ft."
+        },
+        {
+          "_id": "61bb8730a1bb7918e3a526aa",
+          "name": "Mounting Charges",
+          "type": "Other Media",
+          "_template": "61b9edd7d876ed33304c570c",
+          "attributes": [
+            {
+              "showName": "Lead Time (in days)",
+              "value": 1,
+              "formatted_value": 1
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "mounting-charges",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1665571730446/hoarding%20cartoon%20%281%29_logo.jpg",
+              "type": "image",
+              "_id": "63469b9c495c692e226ad282"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1639638464620/Mounting%20desi_logo.jpg",
+              "type": "image",
+              "_id": "61bae5c2d876ed33304c62fa"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Mounting Charges</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Mounting charges for outdoor advertising refer to the installation and setup costs involved in physically mounting printed creatives onto outdoor media structures like billboards, hoardings, unipoles, gantries, bus shelters, and building facades across {{location}}. These charges cover the skilled labor, equipment, safety measures, and technical expertise required to securely install your brand communication in high-visibility locations.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Professional mounting involves using specialized equipment such as hydraulic lifts, cranes, scaffolding, and safety harnesses to ensure the creative is installed perfectly\u2014taut, aligned, and damage-free. The mounting team also ensures proper tensioning of flex materials, secure fastening to prevent wind damage, and weatherproofing to maximize the lifespan of your outdoor campaign in {{location}}'s varying climatic conditions.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Quality mounting is crucial for campaign effectiveness\u2014poorly installed creatives can sag, tear, or become illegible, wasting your advertising investment. Whether it's a premium high-street hoarding or a network of transit shelters, expert mounting ensures your brand looks professional and impactful throughout the campaign duration in {{location}}.</span></p><h2 dir=\"ltr\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Mounting Cost</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of mounting outdoor advertisements in {{location}} varies based on the media format, site accessibility, height, and installation complexity. For standard billboards and hoardings, mounting charges typically range from \u20b93,000 to \u20b915,000 per site. High-elevation structures like unipoles and gantries require specialized equipment and cost between \u20b98,000 to \u20b930,000 per installation.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Transit media like bus shelter mounting is relatively simpler and ranges from \u20b9500 to \u20b92,500 per shelter, while complex installations like building wraps, skywalk panels, or metro pillar ads may cost \u20b910,000 to \u20b950,000 or more depending on the scale and location accessibility in {{location}}.</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">For large outdoor campaigns across multiple sites, total mounting charges can range from \u20b925,000 to \u20b93,00,000 or higher. Partnering with The Media Ant ensures you get experienced mounting teams, proper safety compliance, competitive rates, and on-time installation\u2014giving you peace of mind that your outdoor campaign in {{location}} is executed flawlessly.</span></p>"
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 5,
+              "discountedRate": 4,
+              "minimumBilling": 3200
+            }
+          },
+          "lastUpdated": "2021-12-21T09:22:04.411Z",
+          "description": "Extra charges will be applicable for mounting. For more information feel free to call us at 080-67415510 or email us at help@TheMediaAnt.com.",
+          "unit": "Per Sq. Ft."
+        }
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "West India",
+          "state": "Maharashtra",
+          "city": "Mumbai",
+          "pincode": "400007",
+          "locality": "Bharat Nagar"
+        },
+        {
+          "country": "India",
+          "region": "West India",
+          "state": "Maharashtra",
+          "city": "Mumbai",
+          "pincode": "400007",
+          "locality": "Grant Road"
+        },
+        {
+          "country": "India",
+          "region": "West India",
+          "state": "Maharashtra",
+          "city": "Mumbai",
+          "pincode": "400007",
+          "locality": "NS Patkar Marg"
+        },
+        {
+          "country": "India",
+          "region": "West India",
+          "state": "Maharashtra",
+          "city": "Mumbai",
+          "pincode": "400007",
+          "locality": "Tardeo"
+        },
+        {
+          "country": "India",
+          "region": "West India",
+          "state": "Maharashtra",
+          "city": "Mumbai",
+          "pincode": "400007",
+          "locality": "SV Marg"
+        }
+      ],
+      "attributes": [
+        {
+          "showName": "Media Type",
+          "value": "Hoarding",
+          "icon": "SignCaution"
+        },
+        {
+          "showName": "Lighting",
+          "value": "NON LIT",
+          "icon": "LightbulbOnOutline"
+        },
+        {
+          "showName": "ID",
+          "value": 16082
+        },
+        {
+          "showName": "Unique Reach (Per day)",
+          "value": "93400",
+          "formatted_value": "93.4K",
+          "icon": "Account"
+        },
+        {
+          "showName": "Total Impressions",
+          "value": "20472300",
+          "formatted_value": "20.5M"
+        },
+        {
+          "showName": "Quantity",
+          "value": 1,
+          "formatted_value": 1
+        }
+      ],
+      "searchKeyWords": [
+        "Hoarding - Girgaon, Mumbai",
+        "16082",
+        "outdoor",
+        "NON LIT",
+        "Hoarding",
+        "Small",
+        "India",
+        "West India",
+        "Maharashtra",
+        "Mumbai",
+        "Bharat Nagar",
+        "400007",
+        "Grant Road",
+        "N.S.Patkar Marg",
+        "Tardeo",
+        "S V Marg",
+        "Marine Drive",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "16082",
+        "Bandra East",
+        "MH",
+        "IN",
+        "400051",
+        "High Visibility Site",
+        "High Visibility"
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/59faf370434b5a467eaf138c/1565811293962/07eb4bb5e1876422ddf175ed47c38c8a.png",
+      "views": 586,
+      "serviceTaxPercentage": 18,
+      "toolName": "outdoor",
+      "artWorkFormats": [],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "rjList": [],
+      "sections": [
+        {
+          "_id": "6371e87d8f67b662a177fe24",
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>Hoarding Advertising in Bandra East</strong></h2><p><strong>Hoarding Advertising in Bandra East</strong> significantly enhances long-term brand recall and offers extensive reach. Strategically placed in high-traffic areas, these <strong>Hoardings in Bandra East</strong> ensure high visibility to passersby, pedestrians, and commuters. As people quickly notice them, Hoarding Ads attract potential customers and maintain brand awareness, making them ideal for showcasing new products, services, or offers.</p><p><strong>Hoarding Ads in Bandra East</strong> are a classic form of <a href=\"https://www.themediaant.com/outdoor\"><strong>outdoor advertising</strong></a> that effectively boosts brand positioning and demand generation. The size and placement of these Hoardings ensure they are hard to miss, delivering a strong return on investment (ROI) by generating valuable leads. By utilizing engaging content,<strong> Hoarding Ads in Bandra East </strong>amplify a brand's reach and enhance its image, proving to be a popular and effective choice for building brand awareness and promoting new offerings.</p><p>Calculate Your <a href=\"https://www.themediaant.com/roas-calculator\">Return On Investment (ROI)</a> with The Media Ant!</p><p><strong>Billboard Ads</strong> are one of the <a href=\"https://www.themediaant.com/blog/outdoor-advertising-examples/\">most popular outdoor advertising options</a> that will help build awareness of the brand.</p><h2><strong>Hoarding Advertising Cost in Bandra East</strong></h2><p><strong>Hoarding Advertising Rates in Bandra East</strong> may vary depending on what is quoted by the vendor. Various Hoarding Advertising placement options are available at discounted rates, from which brands and companies can select according to their requirements. Our pricing models for <strong>Billboard Advertising Price in Bandra East</strong> are among the best in the market, offering advertisers some of the top options for Hoarding advertising.</p><h2><strong>Why Opt for Hoardings in </strong><strong>Bandra East</strong><strong>?</strong></h2><p>Hoarding Advertising is one of the most popular advertising options in Bandra East due to the following reasons:</p><ul><li>Owing to slow-moving traffic in Bandra East. This gives a lot of time and opportunity to the advertisers to draw commuters\u2019 attention through advertisements on hoardings.</li><li>Advertising on hoardings in specific areas can also help in hyperlocal targeting.</li><li>Bus shelters and hoarding advertising in Bandra East can be customized with innovative creative, making them stand out.</li><li>Unlike other advertising media, hoarding advertising cannot be switched off, changed, skipped or blocked.</li></ul><h2><strong>Hoarding Advertising Agency</strong></h2><p><a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>, one of India\u2019s leading hoarding advertising agencies, offers comprehensive solutions for your advertising and brand recognition needs. With a presence in top cities like Bangalore, Mumbai, and Delhi, we provide a one-stop solution for all your outdoor advertising requirements. Our services include planning, buying, executing, and monitoring outdoor advertising campaigns nationwide.\u00a0</p><p>Our in-house team ensures the best hoarding branding plans at competitive rates and flawless execution. You can find our best rates for advertising on <strong>The Media Ant</strong> website. As part of our service, we provide advertisers with images of the campaign.\u00a0</p><p>Contact us by phone or email, with details available on our website.</p><h2><strong>Explore Hoarding Advertising Costs Across Major Cities</strong></h2><p><a href=\"https://www.themediaant.com/outdoor?mediaTypes=Hoarding&location=Bengaluru\">Hoarding Advertising Cost in Bangalore</a></p><p><a href=\"https://www.themediaant.com/outdoor?mediaTypes=Hoarding&location=Hyderabad\">Hoarding Advertising Cost in Hyderabad</a></p><p><a href=\"https://www.themediaant.com/outdoor?mediaTypes=Hoarding&location=Mumbai\">Hoarding Advertising Cost in Mumbai</a></p><p><a href=\"https://www.themediaant.com/outdoor?mediaTypes=Hoarding&location=delhi\">Hoarding Advertising Cost in Delhi</a></p><p><a href=\"https://www.themediaant.com/outdoor?mediaTypes=Hoarding&location=Chennai\">Hoarding Advertising Cost in Chennai</a></p><p><a href=\"https://www.themediaant.com/outdoor?mediaTypes=Hoarding&location=Pune\">Hoarding Advertising Cost in Pune</a></p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2><strong>FAQs on Hoarding Advertising in Bandra East</strong></h2><p>Here are some frequently asked questions on Hoarding Advertising:</p><h3><strong>1. How much does it cost to advertise on hoardings in Bandra East?</strong></h3><p><strong>Hoarding Ads</strong> or Billboard Ad costs vary depending on the number of days the advertisement will be on display and the rates fixed by the vendor, which depends on the size and area where the hoarding is located.\u00a0</p><p>Check the <strong>best rates</strong> to advertise your brand on outdoor advertising options in <strong>The Media Ant'</strong>s outdoor advertising planning tools.\u00a0</p><h3><strong>2. How do I book hoarding ads in Bandra East?</strong></h3><p>To book your Hoarding Ads, visit The Media Ant website and check out our hoarding advertising page using which you can select your hoarding based on location. After selecting your Hoarding, you can check it out to the bag, where you can find the cost estimate for the Hoarding advertisement depending on the number of days it will be available.\u00a0</p><p>With a presence across top Indian cities like <a href=\"https://www.themediaant.com/outdoor?location=Bangalore%2C%20Karnataka%2C%20India&locationId=ChIJbU60yXAWrjsR4E9-UejD3_g&mediaTypes=Hoarding\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/outdoor?location=Mumbai%2C%20Maharashtra%2C%20India&locationId=ChIJwe1EZjDG5zsRaYxkjY_tpF0&mediaTypes=Hoarding\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/outdoor?location=Delhi%2C%20India&locationId=ChIJLbZ-NFv9DDkRQJY4FbcFcgM&mediaTypes=Hoarding\"><strong>Delhi</strong></a>, The Media Ant ensures a one-stop solution for all your outdoor advertising needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/outdoor\"><strong>outdoor advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the best Hoarding Branding plans at the best possible rates available and flawless execution of the Hoarding advertising.</p><h3><strong>3. How Effective Is Hoarding Advertising in Bandra East?</strong></h3><p>Hoarding Advertising is the most effective type of advertising, that is placed in various high-traffic areas and will feature various graphic and visual designs that will help build awareness of your brand products or services. Using Hoardings, brands can build brand recall and they offer hyperlocal targeting.\u00a0</p><p>Ads on Hoardings are an extremely effective way to target a large number of people in a short span of time. These ads on hoardings will boost brand positioning and will help drive sales through lead generation.</p><h3><strong>4. How Tall Are Advertising Hoardings in Bandra East?</strong></h3><p>Hoardings can be of different sizes depending on the board offered in the specific area. These ads in hoardings can be available in various sizes in different locations. They can be an extremely effective way of promotional space that will showcase brand products or services to a large-scale audience.</p><h3><strong>5. What Are The Different Types Of Hoarding Ads in Bandra East?</strong></h3><p>Hoardings are easily visible to people travelling or using the road. Ads on Hoardings are usually located in high-traffic areas or along busy roads or in areas where they are easily visible to people passing by. Ads on Hoardings frequently helps with large-scale advertising targeting a wide range of audience in a hyperlocal area.</p>",
+              "heading": ""
+            }
+          ],
+          "heading": ""
+        }
+      ],
+      "tables": [],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Bharat Nagar",
+              "short_name": "Bharat Nagar",
+              "types": [
+                "political",
+                "sublocality",
+                "sublocality_level_2"
+              ]
+            },
+            {
+              "long_name": "Bandra East",
+              "short_name": "Bandra East",
+              "types": [
+                "political",
+                "sublocality",
+                "sublocality_level_1"
+              ]
+            },
+            {
+              "long_name": "Mumbai",
+              "short_name": "Mumbai",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Mumbai Suburban",
+              "short_name": "Mumbai Suburban",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Maharashtra",
+              "short_name": "MH",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            },
+            {
+              "long_name": "400051",
+              "short_name": "400051",
+              "types": [
+                "postal_code"
+              ]
+            }
+          ],
+          "formatted_address": "Bharat Nagar, Bandra East, Mumbai, Maharashtra 400051, India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 19.0663449,
+                "lng": 72.8623151
+              },
+              "southwest": {
+                "lat": 19.0601019,
+                "lng": 72.854677
+              }
+            },
+            "location": {
+              "lat": 18.955725,
+              "lng": 72.812998
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 19.0663449,
+                "lng": 72.8623151
+              },
+              "southwest": {
+                "lat": 19.0601019,
+                "lng": 72.854677
+              }
+            }
+          },
+          "place_id": "ChIJQRcgLufI5zsRhhGrLE2T100",
+          "types": [
+            "political",
+            "sublocality",
+            "sublocality_level_2"
+          ],
+          "geoIndex": 0,
+          "hash": "in_mh_mumbai_bandra-east",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              72.812998,
+              18.955725
+            ]
+          }
+        }
+      ],
+      "categories": [],
+      "parivarthanSyncedAt": "2025-12-24T22:34:48.161Z",
+      "dimensions": [
+        "40W X 20H"
+      ],
+      "locality": "Bandra East",
+      "city": "Mumbai",
+      "faqs": [
+        {
+          "question": "What is the minimum duration for which I can book a hoarding?",
+          "answer": "<p>There is no minimum duration. You can book it even for a day.\u00a0</p>"
+        }
+      ],
+      "content": "<p><b>Hoardings in Bandra East</b> improve long-term brand recall and offer wide reach. They are typically found in hyperlocal areas with large crowds which offer high visibility to passersby, pedestrians, and commuters.\u00a0As people quickly notice them, <b>Hoardings</b>\u00a0attract potential customers and maintain brand awareness. <strong>Hoarding Ads</strong> are generally used to showcase new products/services/offers.</p>",
+      "relatedMedias": [
+        {
+          "_id": "68e7a7062f05e6ba42faa268",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1760010867463/19.jpg",
+          "name": "Hoarding - Bandra East Mumbai, 103911",
+          "toolName": "outdoor",
+          "urlSlug": "hoarding-bandra-east-mumbai-103911"
+        },
+        {
+          "_id": "692833c1f995dbe40057b508",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1764241578364/1.jpg",
+          "name": "Hoarding - Bandra East Mumbai, 109199",
+          "toolName": "outdoor",
+          "urlSlug": "hoarding-bandra-east-mumbai-109199"
+        },
+        {
+          "_id": "6909c0d19b745ad8d3f0d480",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/uploads/mediaLogos/1762243660361/10.jpeg",
+          "name": "Hoarding - Bandra East Mumbai, 106369",
+          "toolName": "outdoor",
+          "urlSlug": "hoarding-bandra-east-mumbai-106369"
+        }
+      ],
+      "title": "Advertising on Hoarding in Bandra East  16082",
+      "about": "<p>Hoarding Advertising in Bandra East displays promotional campaigns to potential customers and helps improve visibility and brand recall. Hoarding Ads in Bandra East helps deliver results  targeting a localized reach through repeated advertising using various real-life ad options. Hoarding Advertising in Bandra East will reach out to a wide range of target audiences who commute via road. </p>"
+    },
+    "metaTags": {
+      "title": "Hoarding Advertising Cost in Bandra East  16082",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Find out the cost of Hoarding Advertising in Bandra East  16082. Get key insights on pricing and optimize your advertising budget for Outdoor Advertising."
+    }
+  },
+  "__N_SSP": true
+}

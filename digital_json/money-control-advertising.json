@@ -1,0 +1,1346 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "560489d38ead0ee770f60946",
+      "artWorkFormats": [],
+      "categories": [
+        "Business"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Money Control",
+        "Business and Finance",
+        "Website",
+        "digital",
+        "cost",
+        "price",
+        "rate",
+        "English",
+        "4.3 Mn",
+        "Unique Visitors/Month",
+        "26.7 Mn",
+        "Impressions/Month",
+        "Banner - Website",
+        "Article - Website",
+        "Jacket and Skinning Banner - Website",
+        "Jacket Banner - Website",
+        "Skinning Banner - Website",
+        "Video",
+        "Banner - App",
+        "Interstitial Banner - App",
+        "Native Banner & Text - App",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Banner",
+        "Article",
+        "Roadblock Banner",
+        "Jacket Banner",
+        "Interstitial Banner",
+        "Native Banner",
+        "moneycontrol",
+        "Video ad",
+        "Money Control, Website",
+        "moneycontrol.com",
+        "moneycontrol.in",
+        "India",
+        "Social Media Post",
+        "Native Ad",
+        "Monthly Active Users",
+        "Packages",
+        "RoadBlock",
+        "Interest Based Targeting",
+        "46 Mn+",
+        "Monthly Reach",
+        "7.7 Mn+",
+        "daily Reach",
+        93,
+        "Business",
+        "CPM",
+        "Fixed",
+        "CPC",
+        "Managed",
+        "IN",
+        "Push Notification",
+        "Native",
+        "Podcast",
+        "Geo",
+        "Age",
+        "Gender",
+        "Audience",
+        93
+      ],
+      "tables": [],
+      "isActive": 1,
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f60946/1663309701494/mcontrol%20logo_logo.png",
+      "thumbnail": "/images/medias/560489d38ead0ee770f60946/560489d38ead0ee770f60946.jpg",
+      "imageUrl": "/images/medias/560489d38ead0ee770f60946/560489d38ead0ee770f60946.jpg",
+      "views": 23234,
+      "uniqueId": 93,
+      "name": "Money Control",
+      "website": "",
+      "urlSlug": "money-control-advertising",
+      "about": "",
+      "mediaOptions": [
+        {
+          "_id": "5bffb3b76dbf6b0d09373d73",
+          "name": "Banner",
+          "type": "Popular Media",
+          "_template": "590c4eef8ead0ea97af7c385",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Unit",
+                  "value": "px"
+                },
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1736495398872-Ad_Specifications.xlsx)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Estimated CTR",
+              "value": "0.1%-0.2%"
+            },
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPM",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPM",
+                "CPC(Cost Per Click)"
+              ],
+              "difference": [],
+              "_id": "63bd8cf72a95fd3ac9f65673"
+            },
+            {
+              "defaultValue": "Programmatic",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Programmatic",
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "6308aba708c9886e911bbef7"
+            },
+            {
+              "defaultValue": "Standard Banner",
+              "name": "Banner Type",
+              "type": "select",
+              "values": [
+                "Standard Banner",
+                "Native Banner"
+              ],
+              "difference": [],
+              "_id": "5cda91fb8f28561c4a013237"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Interest",
+                "Audience",
+                "Age & Gender"
+              ],
+              "difference": [],
+              "_id": "62badb50a044213c3e01b567"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "2 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Interest",
+                "Audience",
+                "Age & Gender"
+              ],
+              "difference": [],
+              "_id": "62badb50a044213c3e01b568"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1599736785336/24%20PM_logo.png",
+              "type": "image",
+              "_id": "5f5a0d0492b88a201fc197dc"
+            },
+            {
+              "name": "",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1657005381820/728X90%20-%20Leaderboard_logo.png",
+              "type": "image",
+              "_id": "62c3e58e96a28c5b0a121932"
+            },
+            {
+              "name": "Programmatic Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1737369193090/image%20%282%29_logo.png",
+              "type": "image",
+              "_id": "678e4d2723843d438bd8accd"
+            },
+            {
+              "name": "Programmatic Banner",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1737369198086/image%20%283%29_logo.png",
+              "type": "image",
+              "_id": "678e4d2723843d438bd8acce"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Creative Lead Time (in days)",
+              "type": "number",
+              "value": 2,
+              "_id": "61d544dd57fc4d47a99f1f2d"
+            },
+            {
+              "key": "Proof of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/16LurfSIwyEcXedS9hm6APZFXH2WuVPradDaEyUjpO6M/edit#gid=1080143528)",
+              "_id": "61d544dd57fc4d47a99f1f2e"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61d544dd57fc4d47a99f1f2f"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Daily",
+              "_id": "61d544dd57fc4d47a99f1f30"
+            },
+            {
+              "key": "Creative Measurement Unit",
+              "type": "string",
+              "value": "Pixels",
+              "_id": "61d544dd57fc4d47a99f1f32"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": ".JPG",
+              "_id": "5eafe4b327f2f9494de18866"
+            },
+            {
+              "key": "Estimated Click Through Rate",
+              "type": "string",
+              "value": "0.3%",
+              "_id": "5f86db8ac1c1b473cad42c44"
+            },
+            {
+              "key": "File Size",
+              "type": "string",
+              "value": "150 KB",
+              "_id": "61d544dd57fc4d47a99f1f36"
+            },
+            {
+              "key": "Ad Type",
+              "type": "select",
+              "value": "Image",
+              "_id": "5eafe4b327f2f9494de18867"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "2 working days",
+              "_id": "5fb75ea9012a691a5b3b41c3"
+            },
+            {
+              "key": "Resolution",
+              "type": "string",
+              "value": "300 px",
+              "_id": "62bc26c5a044213c3e01dd3a"
+            }
+          ],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"font-size: 30px;\"><span style=\"font-size: 16pt;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Banner Ads</b></span></h2><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner ads are a highly effective way to\u00a0</span><a href=\"https://www.themediaant.com/digital\" style=\"background-color: transparent;\"><span style=\"font-size: 11pt;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">promote your brand across various digital media platforms</span></a><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">. These visually engaging ads can greatly enhance your online visibility, helping you reach a wider audience. Below, we cover all the essential aspects of banner ads, including their costs and templates that work best for platforms like {{name}}.</span></p><p dir=\"ltr\" style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}} Banner Advertisement Cost</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The cost of running {{name}} banner ads varies based on several key factors:</span></p><ul style=\"font-size: 14px;\"><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Platform:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Different digital platforms have varying costs. For example, Instagram generally has higher costs due to its large user base and high engagement levels. Platforms like Hotstar may have more flexible pricing, especially during live events like sports or entertainment shows.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Format:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">The type of ad you choose (static, animated, or interactive) can affect the cost. Interactive or video-based ads typically cost more than standard image-based banner ads, as they offer higher engagement rates.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Audience Targeting:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">\u00a0Advanced targeting options (like demographics, interests, behaviors, and location) help you reach a specific audience, but more precise targeting usually leads to higher costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Ad Placement:\u00a0</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">Premium placements, such as the top of a page or during high-traffic moments (e.g., live streaming of a popular event), can increase costs.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Campaign Duration:</b></span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>\u00a0</b>Longer campaigns tend to be more expensive overall, but they often provide better long-term exposure and engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\"><b>Bidding Strategy:</b>\u00a0</span><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">On many platforms, you can choose between cost-per-click (CPC) or cost-per-thousand-impressions (CPM) pricing models. CPC charges you for each click on your banner, while CPM charges for every thousand impressions your ad receives.</span></p></li></ul><p style=\"font-size: 14px;\"><span style=\"background-color: transparent;font-size: 11pt;\">By carefully selecting the right platform, targeting options, and ad format, businesses can effectively manage banner advertisement costs on {{name}} while achieving strong visibility and engagement.</span></p><p style=\"font-size: 14px;\"><b style=\"background-color: transparent;font-size: 16pt;\">{{name}}\u00a0 Banner Advertisement Rates</b></p><p dir=\"ltr\" style=\"font-size: 14px;\"><span style=\"font-size: 11pt;background-color: transparent;vertical-align: baseline;\">{{name}} Banner Advertisement Rates typically range from \u20b9100 to \u20b93,000 per 1,000 impressions (CPM) or \u20b95 to \u20b950 per click (CPC), depending on factors such as platform type, audience targeting, and ad format. For instance, social media platforms like Instagram may charge higher rates due to their extensive reach and engagement, while display ads on websites might offer more competitive pricing. Understanding these rates is crucial for businesses aiming to optimize their advertising budget effectively.</span></p>",
+            "metaTags": {
+              "heading": "Banner Ads on {{name}}",
+              "title": "{{name}} Banner Advertisement | {{name}} Banner Ad Cost",
+              "description": "Advertise on {{name}} with affordable banner ads. Find the best {{name}} banner ad costs and let our ad agency help you get the best deals for your brand."
+            },
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.06875,
+              "discountedRate": 0.0625,
+              "minimumBilling": 10000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:04:29.906Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393514108/Banner.png",
+          "description": "Advertising on the Moneycontrol website offers advertisers the flexibility to choose between CPM (Cost Per Thousand Impressions) and CPC (Cost Per Click) formats, catering to diverse campaign objectives. Advertisers can utilize standard banner ads, which are highly visible and designed to capture attention with prominent placement across the site. Additionally, native banner ads are available, seamlessly blending with the website\u2019s content for a more organic user experience. This dual offering allows brands to either focus on maximizing visibility and impressions or driving direct engagement through clicks, ensuring that campaigns align perfectly with their marketing goals.",
+          "unit": "Per Impression"
+        },
+        {
+          "_id": "605de3790075047bb772172c",
+          "name": "RoadBlock",
+          "type": "Premium Media",
+          "_template": "5d136a249094db71666ad9fa",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative specs",
+              "fields": [
+                {
+                  "key": "Format",
+                  "value": ".JPG"
+                },
+                {
+                  "key": "Resolution",
+                  "value": 300
+                },
+                {
+                  "key": "Detailed Dimension",
+                  "value": "On Request"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "roadblock",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "CPD(Cost Per Day)",
+              "name": "Buy Type",
+              "type": "select",
+              "values": [
+                "CPD(Cost Per Day)"
+              ],
+              "difference": [],
+              "_id": "68651c804a2d84a6506b0082"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Money Control - Roadblock Ad Reference",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1640007592783/Picture4_logo.png",
+              "type": "image",
+              "_id": "61c08855a537932f9a3d7866"
+            },
+            {
+              "name": "Money Control - Roadblock Ad Reference",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1616765123760/listing%20SS_logo.png",
+              "type": "image",
+              "_id": "605de3790075047bb7721730"
+            },
+            {
+              "name": "Money Control - Roadblock Ad Reference",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1616765123778/listing%20SS2_logo.png",
+              "type": "image",
+              "_id": "605de3790075047bb7721731"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Roadblock advertising is one of the most impactful ways to dominate a digital platform. With roadblock ads, your brand takes over an entire platform or its specific sections for a set duration, ensuring 100% share of voice. These ads are ideal for creating a powerful first impression, launching a product, or driving large-scale brand awareness. Whether on websites, apps, or OTT platforms, roadblock advertising guarantees maximum visibility and unmatched attention from your audience.</span></p><p dir=\"ltr\"><span style=\"background-color: transparent;font-size: 16pt;\"><b>{{name}} Roadblock Ads Cost\u00a0</b></span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of {{name}} roadblock ads typically ranges from \u20b91.5 lakhs to \u20b950 lakhs or more. For smaller platforms or niche websites, the cost may start at \u20b91.5 lakhs for a 24-hour takeover. In contrast, premium platforms like high-traffic apps or OTT services may command rates as high as \u20b950 lakhs for the same duration, depending on their audience size and traffic volume\u200b</span></p><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">To get a tailored quote for your campaign, </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">contact The Media Ant</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">, where we ensure you get the best rates and maximize ROI for your roadblock ad campaigns.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Roadblock Ads Benefits</b></span></h2><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>100% Brand Visibility:</b> Roadblock ads give your brand exclusive attention, ensuring that no competing ads distract your audience.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Massive Reach:</b> With total control over the platform, you can target a broad audience all at once, making it perfect for high-impact campaigns.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Boosted Brand Recall:</b> Roadblock ads create a lasting impression, especially during events, product launches, or seasonal sales.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Customizable Formats: </b>From homepage takeovers to app launch screens, roadblock ads offer creative flexibility to match your campaign goals.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High ROI:</b> With complete dominance of the platform, roadblock ads often yield excellent engagement and conversion rates.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Looking to dominate {{name}} with roadblock ads? Let The Media Ant help you craft and execute a campaign that stands out!</span></p>",
+            "metaTags": {
+              "title": "{{name}} Roadblock  Advertisement | {{name}} Roadblock  Ad Cost",
+              "description": "Advertise on {{name}} with affordable Roadblock  ads. Find the best {{name}} Roadblock  ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Roadblock Ads on {{name}}"
+            }
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 639100,
+              "discountedRate": 581000,
+              "minimumBilling": 581000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:04:31.492Z",
+          "description": "Roadblock Ads are a high-impact advertising format that provides advertisers with exclusive visibility across an entire platform for a specified duration, typically 24 hours. This format ensures that no other ads are displayed during the campaign period, allowing the brand to dominate the platform and capture the audience's undivided attention. Ideal for major product launches, announcements, or events, Roadblock Ads guarantee maximum reach and engagement by delivering a cohesive and uninterrupted brand message. With this approach, advertisers can create a strong, lasting impression, leveraging the full potential of the platform to enhance brand recall and awareness.",
+          "unit": "Per Day"
+        },
+        {
+          "_id": "5bd946aa20db277dd6f76361",
+          "name": "Article",
+          "type": "Premium Media",
+          "_template": "590c4ef88ead0ea97af7c595",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "article",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Money Control-Article Advertising-Option 1",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1599737045264/MC%20ARTICLE%201_logo.png",
+              "type": "image",
+              "_id": "5f5a0d0492b88a201fc197f4"
+            },
+            {
+              "name": "Money Control-Article Advertising-Option 2",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1599737057141/51%20PM_logo.png",
+              "type": "image",
+              "_id": "5f5a0d0492b88a201fc197f5"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 382800,
+              "discountedRate": 348000,
+              "minimumBilling": 348000
+            }
+          },
+          "lastUpdated": "2025-07-14T10:04:32.935Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393526977/Sponsored-Content-Image-%26-Text.png",
+          "description": "Article Ads on platforms are a type of sponsored content where advertisers create articles that look similar to regular editorial content. These articles are designed to engage readers by providing useful or entertaining information while subtly promoting the advertiser's brand, product, or service. They blend seamlessly with style and topics, ensuring they resonate with the platform's audience. These ads are strategically placed to maximize visibility and are targeted to specific user segments based on interests and behaviour And they run across both desktop and mobile platforms.",
+          "unit": "Per Article"
+        },
+        {
+          "_id": "5aec3b958f1b4d5a198d7f91",
+          "name": "Video",
+          "type": "Popular Media",
+          "_template": "593fb6065366565e26ecec55",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "day"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "video",
+              "name": "Creative Specs",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://dl.themediaant.com/drive/63ff6ecbfe4cb66430645d56)"
+                },
+                {
+                  "key": "Unit",
+                  "value": ".px"
+                },
+                {
+                  "key": "Frames per second",
+                  "value": "25"
+                },
+                {
+                  "key": "Aspect Ratio",
+                  "value": "16:9"
+                },
+                {
+                  "key": "Container",
+                  "value": ".MP4"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [
+            {
+              "key": "Campaign Guidlines",
+              "value": "[Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1684921494507-Digital%20%287%29.pdf)"
+            }
+          ],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "# Analytics and POE Report will be provided - (POE Report which includes the Impressions, reach, clicks, etc). It provides the KPI as per the campaign. # Reports will be provided after 24hrs once the campaign goes live (Saturday & Sunday - Excluded). # Screenshots Not available for programmatic campaigns. However, for direct campaigns, screenshots will be provided. [Click here](https://tma-live.s3.ap-south-1.amazonaws.com/uploads/1752485904149-Sample+Report+Digital+%281%29.xlsx) to view the sample report.",
+              "required": true
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 1,
+              "required": true
+            },
+            {
+              "key": "Proof Of Execution Frequency",
+              "type": "select",
+              "values": [
+                "",
+                "At the start of the campaign only",
+                "At the end of the campaign only",
+                "Start and End of the campaign",
+                "Every day the execution takes place",
+                "Weekly",
+                "Fortnightly",
+                "Monthly"
+              ],
+              "value": "At the end of the campaign only",
+              "required": true
+            }
+          ],
+          "urlSlug": "video",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Direct",
+              "name": "Execution Mode",
+              "type": "select",
+              "values": [
+                "Direct"
+              ],
+              "difference": [],
+              "_id": "68651d8f279e933b9c4c790c"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "1 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age & Gender",
+                "Interest",
+                "Audience"
+              ],
+              "difference": [],
+              "_id": "63ff74c6fe4cb664306470f3"
+            },
+            {
+              "defaultValue": "Not Required",
+              "name": "2 Level Targeting",
+              "type": "select",
+              "values": [
+                "Not Required",
+                "Geo",
+                "Age & Gender",
+                "Interest",
+                "Audience"
+              ],
+              "difference": [],
+              "_id": "63ff74c6fe4cb664306470f4"
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Money Control-Video Advertising",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1588937825412/Gender%20-%20Split%20%2859%29_logo.png",
+              "type": "image",
+              "_id": "5eb54a1b4188a10e180ce0d9"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false,
+            "metaTags": {
+              "content": "",
+              "title": "{{name}} Video Advertisement | {{name}} Video Ad Cost",
+              "description": "Advertise on {{name}} with affordable video ads. Find the best {{name}} video ad costs and let our ad agency help you get the best deals for your brand.",
+              "heading": "Video Ads on {{name}}"
+            },
+            "description": "<h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Advertising</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">{{name}} video advertising is one of the most powerful ways to capture attention and communicate your brand\u2019s story. Platforms like {{name}}, including YouTube, Hotstar, and others, allow businesses to reach millions with tailored video ads that fit any campaign goal, whether it\u2019s brand awareness, lead generation, or direct sales.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Cost</b>\u00a0</span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">The cost of video ads on platforms like {{name}} can vary significantly, depending on factors such as ad format, target audience, and bidding strategies. Here\u2019s a general cost range for {{name}} video ads in India:</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Basic Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Starting at around \u20b91 per view, budget-friendly campaigns allow advertisers to reach a broad audience at minimal cost, typically with skippable ads or CPV (Cost Per View) bidding.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Mid-Range Campaigns:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> For more precise targeting and competitive ad formats, costs generally range from \u20b910 to \u20b9100 per 1,000 impressions (CPM). This is ideal for brands looking for stronger engagement with targeted audiences.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Premium Range:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>For highly targeted or exclusive placements, costs can go up to \u20b9500 or more per 1,000 impressions. This range is suitable for brands aiming for maximum impact with high-quality, non-skippable ads or sponsorship placements.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">These cost ranges give advertisers flexibility to choose ad types and budgets based on campaign goals and audience reach.</span></p><h2 dir=\"ltr\" style=\"background-color: #ffffff;\"><span style=\"font-size: 16pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>{{name}} Video Ads Benefits</b></span></h2><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">Using video ads on {{name}} delivers multiple benefits that elevate your brand\u2019s presence and engagement. By creating a visual connection with your audience, {{name}} ads help build brand recognition, foster trust, and boost conversions.</span></p><ul><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Enhanced Audience Reach and Visibility:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} has a massive, diverse audience, allowing your brand to connect with millions of viewers across various demographics and interests. With widespread reach, video ads on {{name}} help create awareness quickly and position your brand prominently in the digital space.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>High Engagement and Retention Rates:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b> </b>Video content is proven to capture and hold audience attention more effectively than static or text ads. By using eye-catching visuals, clear messaging, and an appealing story, {{name}} video ads increase engagement rates, which leads to higher recall and brand awareness.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Advanced Targeting Capabilities:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} video ads offer precise targeting features, enabling you to reach users based on location, age, interests, behavior, and even viewing habits. These targeting options ensure your ad reaches the most relevant audience, increasing the likelihood of engagement and conversion.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Flexible Ad Formats to Suit Campaign Goals:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> {{name}} supports various ad formats, including skippable ads, non-skippable ads, bumper ads, and interactive ads, allowing you to select the format that aligns best with your campaign objectives. These options ensure that brands can deliver messages effectively, whether aiming for short-term awareness or long-term engagement.</span></p></li><li dir=\"ltr\" style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"><b>Cost-Efficiency through Targeted Bidding:</b></span><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> Video advertising on {{name}} allows for cost-efficient bidding strategies such as cost-per-view (CPV), cost-per-click (CPC), or cost-per-thousand impressions (CPM). With this flexibility, brands can maximize reach or engagement while optimizing budget allocation.</span></p></li></ul><p dir=\"ltr\"><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\">With these benefits, {{name}} video ads enable businesses to go beyond mere visibility and drive meaningful engagement, turning viewers into loyal customers. </span><a href=\"https://www.themediaant.com/contact-us\"><span style=\"font-size: 11pt;color: #1155cc;background-color: transparent;text-decoration: underline;vertical-align: baseline;\">Contact us</span></a><span style=\"font-size: 11pt;color: #000000;background-color: transparent;vertical-align: baseline;\"> today to create a customized {{name}} video advertising strategy that leverages these powerful benefits for your brand.</span></p>",
+            "title": "",
+            "about": ""
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 0.383,
+              "discountedRate": 0.348,
+              "minimumBilling": 99999.88799999999
+            }
+          },
+          "lastUpdated": "2025-07-14T10:04:34.495Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/digital/1566393480995/Video.png",
+          "description": "Moneycontrol also offers video advertising options, allowing brands to engage audiences through dynamic and visually compelling content. Video ads can be strategically placed across the platform, delivering immersive storytelling opportunities. This format provides advertisers with a powerful medium to capture attention and effectively convey their message, making it ideal for creating a lasting impression and enhancing audience interaction.",
+          "unit": "Per Impression"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "attributes": [
+        {
+          "showName": "Monthly Unique Users",
+          "value": 64000000,
+          "formatted_value": "64M",
+          "icon": "AccountMultiple",
+          "toolTip": "Source: Publisher(May 2023) Data"
+        },
+        {
+          "showName": "Medium",
+          "value": "App and Website",
+          "icon": "MonitorCellphoneStar"
+        },
+        {
+          "showName": "Pricing Model",
+          "value": [
+            "CPM",
+            "Fixed"
+          ]
+        },
+        {
+          "showName": "Bid Type",
+          "value": "Self and Managed"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Business"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>Money Control Advertisement</strong></h2><p><strong>Advertisements on Money Control</strong><span> Website ensure that your brand has the best visibility by advertising on their website. </span><strong>Money control advertisements </strong><span>will follow various pricing models of charging and have rates that vary depending on the type of ad you want to advertise.</span></p>",
+              "_id": "62f3843478e2524367e4a061",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2 style=\"text-align: justify;\"><strong>Money Control Ads</strong></h2><p style=\"text-align: justify;\"><span>With over 66 million monthly users, Money Control Website offers various advertising media options such as banner ads, video ads, articles, social media posts, and more.\u00a0</span></p><p style=\"text-align: justify;\"><strong>Money Control Ads</strong><span> is a good option for companies looking to advertise their products and services to a large-scale audience. Advertising in Money Control will help companies in increasing brand recognition and boost visibility.</span></p>",
+              "_id": "6368de47cd5efe2f1260c9bb",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2 style=\"text-align: justify;\"><strong>Money Control Advertisement Rates</strong></h2><p style=\"text-align: justify;\"><strong>Money Control Advertisement Rates </strong><span>can be found at discounted prices in the \u201cTop Choice\u201d section on \u201c</span><strong>Advertise on\u00a0 Money Control Website</strong><span>\u201d on The Media Ant website. </span><strong>Money Control Advertisement Rates</strong><span> will include all the </span><a href=\"https://www.themediaant.com/digital\"><strong>digital advertising</strong></a><span> ad options a company can choose according to their requirements.</span></p><p style=\"text-align: justify;\"><span>Various ad options offered for </span><strong>Money Control Advertisements</strong><span> include roadblock ads, video ads, banner ads, and more are available at discounted rates, from which brands and companies can select according to their requirements.</span></p><p style=\"text-align: justify;\"><span>You can check out discounted </span><strong>Money Control Advertisement Rates </strong><span>on the official website of </span><a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a><span>. Companies can pick the </span><strong>Money Control Ad</strong><span> option most relevant to their needs and requirement.</span></p>",
+              "_id": "6368de47cd5efe2f1260c9bc",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3 style=\"text-align: justify;\"><strong>Money Control Advertisement Cost</strong></h3><p style=\"text-align: justify;\"><strong>Money Control Advertising Cost </strong><span>varies according to the various ad options chosen by the brands. Our pricing models for </span><strong>Money Control Advertisement Cost</strong><span> are per ad option chosen.</span></p><p style=\"text-align: justify;\"><strong>Money Control Advertisement Cost </strong><span>will depend on the ad option the client chooses. Each advertising ad option will include various options to\u00a0 </span><strong>Advertise on Money Control Website </strong><span>like pre-roll and mid-roll ads, promotional videos, social media posts, and branding tags.\u00a0</span></p>",
+              "_id": "6368de47cd5efe2f1260c9bd",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h2 style=\"text-align: justify;\"><strong>Money Control Advertising Agency</strong></h2><p style=\"text-align: justify;\"><strong>Looking to Advertise on Money Control website?</strong><span> The Media Ant is one of </span><strong>India\u2019s leading digital advertising agencies</strong><span> that helps you with advertising and brand awareness needs. With a presence across top Indian cities like Bangalore, Mumbai, and Delhi, </span><a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a><span> ensures you a one-stop solution for all your advertising needs.\u00a0</span></p><p style=\"text-align: justify;\"><span>We help you plan, buy, execute and monitor all your </span><a href=\"https://www.themediaant.com/ad-campaign-brief\"><strong>digital advertising campaigns</strong></a><span> across the country. Our in-house team ensures to provide you with the </span><strong>best advertising plans in India</strong><span> and monitors them to ensure flawless execution and the best performance.\u00a0</span></p><p style=\"text-align: justify;\"><strong>Want to Place Your Money Control Ads?</strong><span>\u00a0 Our </span><strong>best rates for advertising on the digital platform in India</strong><span> are available online on our website. The Media Ant also measures campaign engagement and provides you with the best rates possible in digital advertising.</span></p><p style=\"text-align: justify;\"><a href=\"https://www.themediaant.com/digital\"><strong>Get the best rates to place your ad on any digital platform on The Media Ant</strong></a></p><p style=\"text-align: justify;\"><span>Advertisers can monitor their ad campaigns through our online monitoring dashboard on their mobile phones. Check the </span><strong>recent best rates to advertise your brand</strong><span> on various digital platforms in The Media Ant's </span><strong>digital advertising planning tools</strong><span>. Go check out our </span><a href=\"https://www.themediaant.com/roas-calculator\"><strong>ROAS Calculator</strong></a><span> to find your return on ad spend.\u00a0</span></p><p style=\"text-align: justify;\"><span>You can contact us through , Phone, or Email to place your Money Control Advertisement. The Media Ant contact details are available in the </span><a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a><span> section of our website.</span></p>",
+              "_id": "6368de47cd5efe2f1260c9be",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3 style=\"text-align: justify;\"><strong>FAQ\u2019s to advertise on Money Control Website</strong></h3><h4 style=\"text-align: justify;\"><strong>What is Money Control?</strong></h4><p style=\"text-align: justify;\">Money Control is a leading Indian financial news and online media company with a wide reach across India, headquartered in Mumbai. Moneycontrol has been an important source of news and analysis for investors and professionals in the stock markets.\u00a0</p><p style=\"text-align: justify;\">Money Control is a free-to-read Indian business and financial paper in the English language for people looking to consume economic and financial information.\u00a0</p><h4 style=\"text-align: justify;\"><strong>How to advertise on Money Control Website?</strong></h4><p style=\"text-align: justify;\">Brands can book slots to <strong>advertise on Money Control Website </strong>by visiting the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>. Companies can pick and choose their media ad options by logging into the website, selecting their ad option, and customizing it in the bag.\u00a0</p><p style=\"text-align: justify;\">Having a solid user base, <strong>Money Control\u00a0</strong>will provide brands and companies with a mass target audience. With a particular niche of the audience, it is suitable for most companies.\u00a0</p><h4 style=\"text-align: justify;\"><strong>What are the Target Audiences for Money Control Advertisements?</strong></h4><p style=\"text-align: justify;\"><strong>Money Control Advertisements </strong>are targeted in four areas, which are Section Targeting, Geographical Targeting, Device-based Targeting, and Portfolio Targeting. The main target audience for the Money Control Website is intellectual people who are highly educated. Some target audiences of the Money Control Website include:</p><ul style=\"text-align: justify;\"><li>With major users being between the ages of 25-34 years, Advertisements on Money Control cater to the millennial generation.</li><li>Premium audience with good intuition about finance and economics.</li></ul><p style=\"text-align: justify;\"><strong>Money Control Advertisements </strong>will target audiences with a more personalized approach.</p><h4 style=\"text-align: justify;\"><strong>Who does Money Control Advertisement?</strong></h4><p style=\"text-align: justify;\"><strong>Money Control Advertisements </strong>are done by companies looking to increase their brand awareness and traffic to their website. Some of the industries who does money control Advertisement are mentioned below-</p><ul style=\"text-align: justify;\"><li><strong>BFSI Companies </strong>advertise the most on the financial news website, Money Control. <strong>Advertising on Money Control</strong> website proves to be good for companies who work in finance and economics.\u00a0</li><li><strong>Telecom Companies </strong>like Airtel and more, have advertisements showcasing their products and services to their customers using <strong>Money Control Advertising</strong>.\u00a0</li><li><strong>Consumer Durables Companies </strong>like Bajaj Electricals Ltd, Blue Star Ltd, and Whirlpool have a good target audience while <strong>advertising in Money Control</strong>.</li></ul><p style=\"text-align: justify;\"><strong>Advertising on Money Control Website </strong>will help companies target the right audience. Around 85% of the users on the Money Control website are highly discerning with the need to read financial information.\u00a0</p><p style=\"text-align: justify;\">Money Control has been a leading finance portal in India for a long time now. Money Control guides and tips its readers on managing and investing their funds in the right direction. Money Control also tracks the stock market constantly to keep its readers updated. Get all Media Option Details & Advertising Rates for Money Control Website at The Media Ant.</p><h4 style=\"text-align: justify;\"><strong>Why Advertise on Money Control Website?</strong></h4><p style=\"text-align: justify;\">Money Control is a leading financial portal with a PAN India presence. The portal highly engages 46M+ Monthly Unique Viewers. Money Control allows brands to do in-feed ads which are the best in terms of engagement response to ads.</p><ul style=\"text-align: justify;\"><li>On average per user spends 12 minutes on each visit.</li><li>With geography and section-based targeting Money Control lets brands reach out to the right targeted audience.</li><li>Money Control has a lesser bounce rate than any other top financial portal.</li><li>Money Control Advertisement has a great social presence.</li></ul><p style=\"text-align: justify;\">\u00a0</p>",
+              "_id": "6368de47cd5efe2f1260c9bf",
+              "heading": ""
+            }
+          ],
+          "modified": true,
+          "_id": "6082d2b71a88fb50b7564f77",
+          "heading": ""
+        }
+      ],
+      "businessNature": "Information Portal",
+      "toolName": "digital",
+      "faqs": [
+        {
+          "question": "How long will it take for my ad to go live?",
+          "answer": "<p>Once the campaign is confirmed, it may take up to 48 hours for the ad to go live.\u00a0</p>"
+        },
+        {
+          "question": "Is there a chance that my ad can get paused in the middle of a campaign?",
+          "answer": "<p>Yes. All platforms prioritize Roadblocks over ROS ads and hence in case of such a premium booking, the delivery of your ad will be paused, and the campaign might need to be extended.<br/></p>"
+        },
+        {
+          "question": "Can the impressions be distributed equally across he campaign?",
+          "answer": "<p>Daily impression delivery doesn\u2019t remain constant but can fluctuate by up to 200%.</p>"
+        },
+        {
+          "answer": "<p>The clicks shown on the report may not match the actual visits (as per your analytics) to the website as there is usually a significant click to drop off rate. Every click recorded by the advertiser's dashboard does not end up on the landing page which causes this discrepancy.<br/></p><p>You can click <a href=\"https://strategus.com/2016/08/click-discrepancies-google-analytics/\" target=\"_blank\"><u>here</u></a> to understand in detail the tech reason for the discrepancy in these two numbers.\u00a0</p>",
+          "question": "Can there be a difference between number of clicks reported by the publisher to clicks being shown in my Google analytics?"
+        },
+        {
+          "question": "What is the difference between CPM and CPC pricing?",
+          "answer": "<p>CPM stands for Cost per mille viz. Cost per Thousand Impression. You pay when your ad is shown 1000 times.\u00a0</p><p>CPC stands for Cost per Click. You pay when someone clicks on your ad.</p>"
+        }
+      ],
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "KPT Pipes",
+              "hyperLink": ""
+            },
+            {
+              "value": "Binomo",
+              "hyperLink": ""
+            },
+            {
+              "value": "NAVI AMC LIMITED",
+              "hyperLink": ""
+            },
+            {
+              "value": "Symbiosis",
+              "hyperLink": ""
+            },
+            {
+              "value": "Navi",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "Male",
+              "value": 70,
+              "hyperLink": ""
+            },
+            {
+              "name": "Female",
+              "value": 30,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Users in %",
+          "subTitle": "Gender Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "in %",
+              "stats": [
+                {
+                  "name": "18-24",
+                  "value": 21
+                },
+                {
+                  "name": "25-34",
+                  "value": 29
+                },
+                {
+                  "name": "35-44",
+                  "value": 17
+                },
+                {
+                  "name": "45-54",
+                  "value": 14
+                },
+                {
+                  "name": "55-64",
+                  "value": 11
+                },
+                {
+                  "name": "65+",
+                  "value": 8
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Age Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Mumbai",
+                  "value": 17
+                },
+                {
+                  "name": "Delhi",
+                  "value": 5
+                },
+                {
+                  "name": "Bangalore",
+                  "value": 5
+                },
+                {
+                  "name": "Chennai",
+                  "value": 5
+                },
+                {
+                  "name": "Hyderabad",
+                  "value": 4
+                },
+                {
+                  "name": "Ahmedabad",
+                  "value": 4
+                },
+                {
+                  "name": "Kolkata",
+                  "value": 2
+                },
+                {
+                  "name": "Kochi",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "City Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Maharashtra",
+                  "value": 26
+                },
+                {
+                  "name": "Karnataka",
+                  "value": 6
+                },
+                {
+                  "name": "Tamil Nadu",
+                  "value": 6
+                },
+                {
+                  "name": "Gujarat",
+                  "value": 6
+                },
+                {
+                  "name": "West Bengal",
+                  "value": 4
+                },
+                {
+                  "name": "Telangana",
+                  "value": 4
+                },
+                {
+                  "name": "Kerala",
+                  "value": 2
+                }
+              ]
+            }
+          ],
+          "title": "User",
+          "subTitle": "State Wise Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "High",
+                  "value": 16
+                },
+                {
+                  "name": "Mid",
+                  "value": 37
+                },
+                {
+                  "name": "Low",
+                  "value": 47
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Income Level Distribution"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Shoppers",
+                  "value": 7
+                },
+                {
+                  "name": "Travel",
+                  "value": 7
+                },
+                {
+                  "name": "News And Politics",
+                  "value": 5
+                },
+                {
+                  "name": "Lifestyle And Hobbies",
+                  "value": 4
+                },
+                {
+                  "name": "Beauty And Wellness",
+                  "value": 4
+                },
+                {
+                  "name": "Food And Dining",
+                  "value": 4
+                },
+                {
+                  "name": "Banking And Finance",
+                  "value": 3
+                },
+                {
+                  "name": "Sports And Fitness",
+                  "value": 3
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Behaviour"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "In %",
+              "stats": [
+                {
+                  "name": "Financial Services",
+                  "value": 10
+                },
+                {
+                  "name": "Employment",
+                  "value": 5
+                },
+                {
+                  "name": "Education",
+                  "value": 5
+                },
+                {
+                  "name": "Consumer Electronics",
+                  "value": 2
+                },
+                {
+                  "name": "Travel",
+                  "value": 2
+                },
+                {
+                  "name": "Auto And Vehicles",
+                  "value": 2
+                }
+              ]
+            }
+          ],
+          "title": "Users",
+          "subTitle": "Other Profiling"
+        },
+        {
+          "type": "twoDimensional",
+          "data": [
+            {
+              "heading": "States in %",
+              "stats": [
+                {
+                  "name": "Uttar Pradesh",
+                  "value": 7
+                },
+                {
+                  "name": "Rajasthan",
+                  "value": 3
+                },
+                {
+                  "name": "Madhya Pradesh",
+                  "value": 4
+                },
+                {
+                  "name": "Bihar",
+                  "value": 3
+                },
+                {
+                  "name": "Haryana",
+                  "value": 2
+                },
+                {
+                  "name": "Andhra Pradesh",
+                  "value": 1
+                },
+                {
+                  "name": "Assam",
+                  "value": 1
+                },
+                {
+                  "name": "Odisha",
+                  "value": 1
+                },
+                {
+                  "name": "Punjab",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "heading": "Cities in%",
+              "stats": [
+                {
+                  "name": "Lucknow",
+                  "value": 4
+                },
+                {
+                  "name": "Pune",
+                  "value": 3
+                },
+                {
+                  "name": "Patna",
+                  "value": 3
+                },
+                {
+                  "name": "Indore",
+                  "value": 3
+                },
+                {
+                  "name": "Nagpur",
+                  "value": 2
+                },
+                {
+                  "name": "Jaipur",
+                  "value": 2
+                },
+                {
+                  "name": "Agra",
+                  "value": 2
+                },
+                {
+                  "name": "Bhubaneswar",
+                  "value": 1
+                },
+                {
+                  "name": "Coimbatore",
+                  "value": 1
+                },
+                {
+                  "name": "Guwahati",
+                  "value": 1
+                },
+                {
+                  "name": "Ludhiana",
+                  "value": 1
+                },
+                {
+                  "name": "Chandigarh",
+                  "value": 1
+                },
+                {
+                  "name": "Durgapur",
+                  "value": 1
+                },
+                {
+                  "name": "Siliguri",
+                  "value": 1
+                },
+                {
+                  "name": "Surat",
+                  "value": 1
+                },
+                {
+                  "name": "Visakhapatnam",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "title": "User",
+          "subTitle": "Other Area Covered"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "categoryName": "Business",
+      "content": "<p>Money Control is Asia's leading business and finance news platform targeting users with an interest in the economic market and the finance sector.\u00a0<strong>Money Control Ads </strong>are cost-effective and build brand awareness by targeting the user base through personalized ad options. Money control ads boost visibility and engage the audience using innovative strategies and increase awareness of the brand.</p>",
+      "relatedMedias": [
+        {
+          "_id": "560489d38ead0ee770f6095b",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f6095b/1719996403804/Untitled%20design%20%2845%29_logo.png",
+          "name": "Economic Times",
+          "urlSlug": "economic-times-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "560489d38ead0ee770f608ec",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f608ec/1565810036778/560489d38ead0ee770f608ec.jpg",
+          "name": "The Hindu Business Line",
+          "urlSlug": "the-hindu-business-line-advertising",
+          "toolName": "digital"
+        },
+        {
+          "_id": "560489d38ead0ee770f6090a",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/560489d38ead0ee770f6090a/1719997990620/Untitled%20design%20%2850%29_logo.png",
+          "name": "Livemint",
+          "urlSlug": "livemint-advertising",
+          "toolName": "digital"
+        }
+      ],
+      "title": "Money Control Advertising Cost"
+    },
+    "metaTags": {
+      "title": "Money Control Advertising Cost | Money Control Ads | Advertise On Money Control",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Book an ad instantly on Money Control at affordable & discounted cost to boost your brand\u2019s reach. Explore discounted Money Control ads cost!"
+    }
+  },
+  "__N_SSP": true
+}

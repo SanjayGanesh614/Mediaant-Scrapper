@@ -1,0 +1,1062 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "570c99a88ead0ec143de86bb",
+      "artWorkFormats": [],
+      "categories": [
+        "Airport"
+      ],
+      "geography": [
+        {
+          "country": "India",
+          "region": "North India",
+          "state": "Uttar Pradesh",
+          "city": "Varanasi"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "Airport - Varanasi",
+        "airport",
+        "airplane",
+        "aeroplane",
+        "flight",
+        "208335",
+        "Airport",
+        "India",
+        "North India",
+        "Uttar Pradesh",
+        "Varanasi",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "Outside Area",
+        "Luggage Trolley",
+        "Tarmac Coach - Interior",
+        "Arrival Area",
+        "Departure Area",
+        "122226",
+        "UP",
+        "IN",
+        "430134000",
+        "6",
+        "707842000",
+        "11",
+        "2",
+        "13"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Varanasi Airport",
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/570c99a88ead0ec143de86bb/1565810366273/525290e12c93baa99ae328aba71f0548.jpg",
+      "thumbnail": "/images/medias/570c99a88ead0ec143de86bb/570c99a88ead0ec143de86bb.jpg",
+      "imageUrl": "/images/medias/570c99a88ead0ec143de86bb/570c99a88ead0ec143de86bb.jpg",
+      "urlSlug": "varanasi-airport-advertising",
+      "about": "",
+      "attributes": [
+        {
+          "showName": "Monthly Passengers",
+          "value": 302300,
+          "formatted_value": "302.3K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Domestic Travellers",
+          "value": 292136,
+          "formatted_value": "292.1K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "International Travellers",
+          "value": 10164,
+          "formatted_value": "10.2K",
+          "icon": "SeatPassenger",
+          "toolTip": "(Source - AAI, Sep 2025)"
+        },
+        {
+          "showName": "Number of Terminals",
+          "value": 2,
+          "formatted_value": 2
+        },
+        {
+          "showName": "Airport Type",
+          "value": "International"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Airport"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "mediaOptions": [
+        {
+          "_id": "5a687646168b28762bda7d51",
+          "name": "Outside Area",
+          "type": "Premium Media",
+          "_template": "5b7aa54bef784323c0a88998",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "outside-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "3 x 6 ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "3 x 6 ft"
+              ],
+              "difference": [],
+              "_id": "5eb3e9b4c48743048ad09a93",
+              "show": true
+            },
+            {
+              "defaultValue": "Approch Road",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Approch Road"
+              ],
+              "difference": [],
+              "_id": "5eb3e9b4c48743048ad09a94",
+              "show": true
+            },
+            {
+              "defaultValue": "Pole Kiosk",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Pole Kiosk"
+              ],
+              "difference": [],
+              "_id": "5eb3e9b4c48743048ad09a95",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Pole Kiosk - 3 x 6 ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856372272/3309c1cdc0beeee81248041079c2a04d.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ad68"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "3 x 6 ft"
+              ],
+              "_id": "5eb3e9b4c48743048ad09a8e"
+            },
+            {
+              "key": "Filter Possible",
+              "type": "string",
+              "value": "55 Units are available",
+              "_id": "5eb3e9b4c48743048ad09a8f"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3e9b4c48743048ad09a90"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR format",
+              "_id": "5eb3e9b4c48743048ad09a91"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5eb3e9b4c48743048ad09a92"
+            }
+          ],
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 36600,
+              "discountedRate": 32940,
+              "minimumBilling": 32940
+            }
+          },
+          "lastUpdated": "2020-05-11T05:35:34.821Z",
+          "description": "Ad will be displayed on the unipole  and polekiosk .",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5aab5ce65ef0eb320b8f733a",
+          "name": "Luggage Trolley",
+          "type": "Other Media",
+          "_template": "5ce540afdc63a71f3b0a60b3",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "luggage-trolley",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "With Printing",
+              "name": "Printing",
+              "type": "select",
+              "values": [
+                "With Printing"
+              ],
+              "difference": [],
+              "_id": "5eb3e9b4c48743048ad09ab5",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856372273/97bfe0cdab6199c1e55d8d3e2483e778.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ad6b"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354041195/3_logo.jpg",
+              "type": "image",
+              "_id": "61f397d72e8a2529e86215d1"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354041240/1_logo.jpg",
+              "type": "image",
+              "_id": "61f397d72e8a2529e86215d2"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354041200/7_logo.jpg",
+              "type": "image",
+              "_id": "61f397d72e8a2529e86215d3"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354041241/6_logo.jpg",
+              "type": "image",
+              "_id": "61f397d72e8a2529e86215d4"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354041198/8_logo.jpg",
+              "type": "image",
+              "_id": "61f397d72e8a2529e86215d5"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354041197/4_logo.jpg",
+              "type": "image",
+              "_id": "61f397d72e8a2529e86215d6"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354041214/9_logo.jpg",
+              "type": "image",
+              "_id": "61f397d72e8a2529e86215d7"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354041189/2_logo.jpg",
+              "type": "image",
+              "_id": "61f397d72e8a2529e86215d8"
+            },
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1643354041332/5_logo.jpg",
+              "type": "image",
+              "_id": "61f397d72e8a2529e86215d9"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "[\"On Request\"]"
+              ],
+              "_id": "61fcc0792e8a2529e862c307"
+            },
+            {
+              "key": "Creative Lead Time In Days",
+              "type": "string",
+              "value": "2",
+              "_id": "61fcc0792e8a2529e862c308"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/presentation/d/1KDNucZJaRvUwj-A5Emn5HnPqqnE1YulC/edit#slide=id.p1)",
+              "_id": "61fcc0792e8a2529e862c309"
+            },
+            {
+              "key": "First Proof of Execution(in Days)",
+              "type": "number",
+              "value": 1,
+              "_id": "61fcc0792e8a2529e862c30a"
+            },
+            {
+              "key": "Proof Of Execution Cadence",
+              "type": "string",
+              "value": "Twice",
+              "_id": "61fcc0792e8a2529e862c30b"
+            },
+            {
+              "key": "Creative Format",
+              "type": "string",
+              "value": "CDR/AI/PDF",
+              "_id": "61fcc0792e8a2529e862c30c"
+            },
+            {
+              "key": "Campaign End Report",
+              "type": "string",
+              "value": "[Click here to view](https://docs.google.com/spreadsheets/d/1SUtK-fpPcN8Ejsk5OFHWi2NTuDPIpzfrC-tUSYWRcps/edit?usp=sharing)",
+              "_id": "61fcc0792e8a2529e862c30d"
+            },
+            {
+              "key": "Printing And Mounting Charges",
+              "type": "string",
+              "value": "All Inclusive",
+              "_id": "61fcc0792e8a2529e862c30e"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 1300,
+              "discountedRate": 1100,
+              "minimumBilling": 220000
+            }
+          },
+          "lastUpdated": "2019-01-02T10:06:34.604Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "description": "Ad will be displayed on the trolley.",
+          "unit": "Per Trolley Per Month"
+        },
+        {
+          "_id": "5ac1faca29c5350dab63542c",
+          "name": "Tarmac Coach - Interior",
+          "type": "Other Media",
+          "_template": "5a5c56720255ef13a35b6642",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "tarmac-coach-interior",
+          "variablePricingUnits": [],
+          "referenceArtworks": [
+            {
+              "name": "Grab Handles and Static Panels",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856372273/ec510be11394dd2b3cab961f25866b24.PNG",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ad6c"
+            },
+            {
+              "name": "Static Panel",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856372273/11d8addb8f99db7ea240f115ee5ee8c3.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ad6d"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions will be given at the time of confirmation",
+                "Printing and Mounting charges - Rs 8,000 extra"
+              ],
+              "_id": "5eb3e9b4c48743048ad09ab9"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3e9b4c48743048ad09aba"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR",
+              "_id": "5eb3e9b4c48743048ad09abb"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photograph of the Ad",
+              "_id": "5eb3e9b4c48743048ad09abc"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 72222,
+              "discountedRate": 65000,
+              "minimumBilling": 65000
+            }
+          },
+          "lastUpdated": "2020-05-11T05:50:51.101Z",
+          "ribbon": {
+            "color": "ribbon-gray"
+          },
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/airport/1566393083958/bus.png",
+          "description": "Grab Handles and Static Panels : Advertisement will be displayed on 25 - 30 grab handles and 8 static panels inside the tarmac coaches.\nDigital Screens : A 10 secs video advertisement will be played for 175 times per day on the Digital screen placed at the tarmac coaches. Average time spent by the passengers are 7 to 10 minutes in a coach and average footfall is 600 per day, in Mumbai Airport on 20 Screens the ad will be played.",
+          "unit": "Per Month"
+        },
+        {
+          "_id": "5b050e7628dfed064aea8c30",
+          "name": "Arrival Area",
+          "type": "Popular Media",
+          "_template": "5bea8cbc3e70e779cd04f79d",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "arrival-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Domestic Arrivals Conveyor Belt",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Domestic Arrivals Conveyor Belt",
+                "International Conveyor Belt",
+                "Arrival Building Towards Exit",
+                "Terminal Exit"
+              ],
+              "difference": [],
+              "_id": "5eb3e9b4c48743048ad09ae5",
+              "show": true
+            },
+            {
+              "defaultValue": "8 x 4 Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "8 x 4 Ft",
+                "16 x 1 Ft",
+                "15 x 4  Ft",
+                "12 x 4 Ft",
+                "45 x 15 Ft",
+                "20 x 4 Ft",
+                "40 x 4 Ft",
+                "12 x 6 Ft",
+                "20 x 6 Ft",
+                "40 x 6 Ft",
+                "30 x 4 Ft"
+              ],
+              "difference": [],
+              "_id": "5eb3e9b4c48743048ad09ae4",
+              "show": true
+            },
+            {
+              "defaultValue": "Back Lit Panel",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Back Lit Panel",
+                "Conveyor Belt Strip"
+              ],
+              "difference": [],
+              "_id": "5eb3e9b4c48743048ad09ae6",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Domestic Arrivals Conveyor Belt - 8 x 4 Ft - Back Lit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589174248634/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a002320"
+            },
+            {
+              "name": "Domestic Arrivals Conveyor Belt -  16 x 1 Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589174345377/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a002321"
+            },
+            {
+              "name": "International Conveyor Belt -  15 x 4 Ft - Back Lit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589174409933/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a002322"
+            },
+            {
+              "name": "Domestic Arrivals Conveyor Belt -  12 x 4 Ft - Back Lit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589174476625/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a002323"
+            },
+            {
+              "name": "Arrival Building Towards Exit -  45 x 15 Ft - Back Lit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589174542311/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a002324"
+            },
+            {
+              "name": "Arrival Building Towards Exit - 20 x 4 Ft - Back Lit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589174634483/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a002325"
+            },
+            {
+              "name": "Arrival Building Towards Exit - 40 x 4 Ft - Back Lit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589174692889/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a002326"
+            },
+            {
+              "name": "Arrival Building Towards Exit - 12 x 6 Ft - Back Lit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589174867904/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a002327"
+            },
+            {
+              "name": "Terminal Exit - 20 x 6 Ft - Back Lit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589175027500/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a002328"
+            },
+            {
+              "name": "Terminal Exit - 40 x 6 Ft - Back Lit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589175107384/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a002329"
+            },
+            {
+              "name": "Arrival Building Towards Exit -  45 x 15 Ft - Back Lit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589175170715/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a00232a"
+            },
+            {
+              "name": "Arrival Building Towards Exit - 30 x 4 Ft - Back Lit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589175238827/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a00232b"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions are mentioned in advanced pricing"
+              ],
+              "_id": "5eb3e9b4c48743048ad09ae0"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3e9b4c48743048ad09ae1"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR format",
+              "_id": "5eb3e9b4c48743048ad09ae2"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5eb3e9b4c48743048ad09ae3"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 97600,
+              "discountedRate": 87840,
+              "minimumBilling": 87840
+            }
+          },
+          "lastUpdated": "2020-05-11T05:17:01.603Z",
+          "description": "Ad will be displayed on the media options like back Lit panel or Back Lit Standee at the airport.",
+          "unit": "Per Unit Per Month"
+        },
+        {
+          "_id": "5b050e7628dfed064aea8c22",
+          "name": "Departure Area",
+          "type": "Popular Media",
+          "_template": "5b7a9a80160df0175524db74",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 30,
+              "formatted_value": 30,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [],
+          "urlSlug": "departure-area",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "15 x 5 Ft",
+              "name": "Dimension",
+              "type": "select",
+              "values": [
+                "15 x 5 Ft",
+                "30 x 5 Ft",
+                "40 x 5 Ft",
+                "20 x 5 Ft",
+                "18 x 10 Ft",
+                "4 x 12 Ft",
+                "3 x 6 Ft",
+                "20 x 10 Ft"
+              ],
+              "difference": [],
+              "_id": "5eb3e9b4c48743048ad09b0a",
+              "show": true
+            },
+            {
+              "defaultValue": "Departure Entrance",
+              "name": "Location",
+              "type": "select",
+              "values": [
+                "Departure Entrance",
+                "Departure Check In Counters",
+                "Beside Check In Counter",
+                "Domestic SHA Ground Floor"
+              ],
+              "difference": [],
+              "_id": "5eb3e9b4c48743048ad09b0b",
+              "show": true
+            },
+            {
+              "defaultValue": "Back Lit Panel",
+              "name": "Media Type",
+              "type": "select",
+              "values": [
+                "Back Lit Panel",
+                "Back Lit Standee"
+              ],
+              "difference": [],
+              "_id": "5eb3e9b4c48743048ad09b0c",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "name": "Back Lit Signage - Departure Entrance - 15 x 4 ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856372273/cd1a4ef358e5ada54122166406e24931.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ad7a"
+            },
+            {
+              "name": "Back Lit Panel - Beside check in counter - 20 x 10 ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856372273/80bb6e1a6b94d3dd38c46f270099f67c.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ad78"
+            },
+            {
+              "name": "Behind Check-In Counter - 40 x 5 Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856372273/027dc01f2b51fb00c3fa20cf779be583.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ad79"
+            },
+            {
+              "name": "Back Lit Signage - Domestic SHA ground floor - 35 x 5 ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1565856372273/9b0a8c6621c3e99c067a1b542e15336b.jpg",
+              "type": "image",
+              "_id": "5ba0efb2c2b7d53eea85ad7d"
+            },
+            {
+              "name": "Departure Entrance - 30 x 5 Ft - Back Lit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589175718936/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a002340"
+            },
+            {
+              "name": "Departure Entrance - 30 x 5 Ft - Back Lit",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589175791763/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a002341"
+            },
+            {
+              "name": "Back Lit Standee - Domestic SHA Ground Floor - 4 x 12 Ft",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1589176376497/2_logo.jpg",
+              "type": "image",
+              "_id": "5eb8e854921d050e0a002342"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Dimension",
+              "type": "tags",
+              "value": [
+                "Dimensions are mentioned in advanced pricing"
+              ],
+              "_id": "5eb3e9b4c48743048ad09b06"
+            },
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "1 Week",
+              "_id": "5eb3e9b4c48743048ad09b07"
+            },
+            {
+              "key": "Need To Provide",
+              "type": "string",
+              "value": "Creative in CDR format",
+              "_id": "5eb3e9b4c48743048ad09b08"
+            },
+            {
+              "key": "Proof Of Execution",
+              "type": "string",
+              "value": "Photographs",
+              "_id": "5eb3e9b4c48743048ad09b09"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 122000,
+              "discountedRate": 109800,
+              "minimumBilling": 109800
+            }
+          },
+          "lastUpdated": "2020-05-11T05:49:20.477Z",
+          "description": "Ad can be displayed on the Back Lit Box at departure area",
+          "unit": "Per Unit Per Month"
+        }
+      ],
+      "views": 5673,
+      "serviceTaxPercentage": 18,
+      "note": "The above prices are inclusive of Printing and Mounting charges, if applicable",
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "<h2><strong>Varanasi Airport Advertisement</strong></h2><p><strong>Varanasi Airport Advertisement </strong>is a relatively new practice compared to other forms of conventional advertising. Through all-day exposure due to extended layovers or travel time, <strong>Airport Advertisements</strong> will target a large-scale audience.</p><p><strong>Varanasi Airport Advertisement</strong> offers companies a wide range of innovative advertising opportunities that promote their products and services. <strong>Airport Advertisement</strong> is the most successful form of advertising. By placing <strong>advertisements in airports</strong>, brands have a captive audience who are likely to be well-off and in need of their product or service.</p><h2><strong>Varanasi Airport Ads</strong></h2><p><strong>Varanasi Airport Ads</strong> are an attractive option for companies looking to improve their visibility. Being inundated with <strong>Airport Ads,</strong> companies look to increase sales and awareness using this marketing strategy.</p><p>With so many people travelling using airports, <strong>Varanasi Airport Ads</strong> are a great way for businesses to promote their brands. <strong>Airport Ads</strong> also improve credibility by being visible throughout the airport where passengers may see them from one end to the other as they move through security, board planes and walk about.\u00a0</p><p>Brands should focus on developing an <strong>airport advertising campaign</strong> that will grab attention but also serve some type of purpose for those viewing it</p><h2><strong>Varanasi Airport Advertising Rates</strong></h2><p><strong>Looking for Airport Advertising Rates</strong>? <strong>Varanasi Airport Advertising Rates </strong>may vary depending on the media option chosen by the advertiser. Our pricing models for <strong>Varanasi Airport Advertising Rates</strong> are some of the best in the market, offering the best prices.\u00a0</p><h3><strong>Varanasi Airport Advertisement Rates</strong></h3><p>Each <strong>Varanasi Airport Branding </strong>media option will have various<strong> Varanasi Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor.\u00a0</p><p><strong>Varanasi Airport</strong> <strong>Advertising Rate Card </strong>will also be based on the duration and placement of the advertisement. Various <strong>Varanasi Airport Advertising</strong> placement options are available at discounted <strong>Varanasi Airport Advertisement Rates</strong>, out of which brands and companies can select according to their requirements.\u00a0</p><h3><strong>Varanasi Airport Advertising Cost</strong></h3><p><strong>Varanasi Airport Advertising Price </strong>depends on the media option that the advertisers select. You can check out the <strong>best discounted</strong> <strong>Varanasi Airport Advertising Cost</strong>, by visiting the official website of <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a>.\u00a0</p><p>Companies can pick <strong>Airport Ad options</strong> most relevant to their needs and their brand requirements.\u00a0</p><p><strong>Looking for Airport Advertising Cost? </strong>Visit the \u201cTop Choice\u201d section on \u201c<strong>Varanasi Airport Advertising</strong>\u201d page which will include all the media options and <strong>Varanasi Airport Advertising Cost </strong>from the companies can choose from according to their requirements.</p><h2><strong>Varanasi Airport Advertising Agency</strong></h2><p><strong>Want to do Advertising in Varanasi Airport? </strong>The Media Ant is <strong>one of India\u2019s leading airport advertising agencies</strong> that helps you with marketing and brand recognition needs. With a presence across top Indian cities like <a href=\"https://www.themediaant.com/airport/airport-bangalore-advertising\" target=\"_blank\"><strong>Bangalore</strong></a>, <a href=\"https://www.themediaant.com/airport/airport-mumbai-advertising\" target=\"_blank\"><strong>Mumbai</strong></a>, and <a href=\"https://www.themediaant.com/airport/airport-delhi-advertising\"><strong>Delhi</strong></a>, <a href=\"https://www.themediaant.com/\" target=\"_blank\"><strong>The Media Ant</strong></a> ensures you a one-stop solution for all your <strong>airport advertising</strong> needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> in best possible rates available and flawless execution of your airport advertisement.</p><p>Our <strong>best rates for </strong><a href=\"https://www.themediaant.com/airport\" target=\"_blank\"><strong>advertising in airports\u00a0</strong></a>are available online on our website.\u00a0</p><p>As part of the execution process in <strong>airport advertising</strong>, The Media Ant will provide advertisers with images of the airport advertisement.</p><p><a href=\"https://www.themediaant.com/roas-calculator\" target=\"_blank\"><strong>Get the best rates to place your Airport Advertising from The Media Ant</strong></a></p><p>You can monitor your ad campaigns on our online monitoring dashboard on your mobile phone. Check the <strong>best rates to advertise your brand at any airport in India </strong>through The Media Ant's <strong>airport advertising planning tools</strong>.\u00a0</p><p>You can contact us by Phone or Email, which are mentioned on the contact page. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\" target=\"_blank\"><strong>Contact Us</strong></a> section of our website.</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>\u00a0Varanasi Airport Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Airport Advertising</strong>:</p><h4><strong>Why Do Advertising In Varanasi Airport?</strong></h4><p><strong>Airport Advertising </strong>will help your company in building its brand recognition and display its products or services. <strong>Advertising in Varanasi Airport </strong>can be done for various promotional activities.\u00a0</p><ul><li><strong>Advertising to the right target audience: Advertising in Varanasi Airport </strong>is considered the best since Varanasi Airport is the busiest airport in India in terms of passenger traffic. Most\u00a0<strong>Airport Advertising</strong> audiences are of good\u00a0<a href=\"https://blog.themediaant.com/understanding-basics-nccs\" target=\"_blank\"><strong>NCCS </strong></a>socio-economic status and have the highest consumer hold and better education.</li><li><strong>Advertising to a captive audience: Advertising in Varanasi Airport </strong>can act as a crucial marketing tactic that can help various SMEs and businesses.</li><li><strong>Advertising across barriers:</strong> With huge international and national foot traffic, advertising in airports can help businesses with their growth and find new innovative ways to market themselves. <strong>Varanasi Airport Advertising </strong>will include areas like FNB, Baggage Claim, Retail, Security Check-in, and Boarding Gates, which are the most popular advertising areas</li></ul><h4><strong>Who Are Varanasi Airport Advertising Target Audience?</strong></h4><p><strong>Advertising in Varanasi Airport </strong>is considered one of the busiest airports in India, having the most passenger foot traffic. <strong>Varanasi Airport Advertising</strong> will help with the company\u2019s brand recognition and display of its products or services.</p><p><strong>Varanasi Airport Advertising </strong>targets audiences of ages between 21 - 40 years of age. Most audiences who are targeted through <strong>Varanasi Airport Advertising</strong> are mostly affluent and have the luxury of spending an excessive amount on products and services.\u00a0</p><h4><strong>How Much Does It Cost To Advertise in Varanasi Airport?</strong></h4><p>Each <strong>Varanasi Airport Advertising </strong>media option will have various<strong> Varanasi Airport Advertisement Rates</strong> depending on the media option chosen and prices set by the vendor. The Media Ant pricing models for Airport Advertising are some of the best in the market offering companies the best prices for airport advertising deals.</p><h4><strong>How Do You Advertise in Varanasi Airport?</strong></h4><p>The Media Ant is one of India\u2019s leading airport advertising agencies that helps you with marketing and brand recognition needs. We help you plan, buy, execute and monitor all your <a href=\"https://www.themediaant.com/airport\"><strong>airport advertising campaigns</strong></a> across the country.\u00a0</p><p>Our in-house team ensures to provide you with the <strong>best </strong><strong>Airport </strong><strong>Branding plans</strong> at the best possible rates available and flawless execution of your <strong>airport advertisement</strong>.</p><h4><strong>Are There Any Advertising Restrictions On Airport?</strong></h4><p>Any restrictions related to an\u00a0<strong>advertisement in Airports</strong> will be mentioned on the website. The Media Ant offers you the <strong>best rates in airport advertising</strong> with accurate information. We also help you in planning, buying and executing all your airport advertising campaigns.\u00a0</p><p>Brands will be able to target a receptive audience who comparatively pay more attention in an airport.\u00a0</p><h4><strong>What are some Airport Advertising options available?</strong></h4><p><strong>Airport Advertising</strong> is available in various formats and can be found in areas where people will spend enough time. Using innovative and interactive advertising options, <strong>Airport Branding </strong>can engage audiences.\u00a0</p><p>Some media options available for <strong>Airport Branding</strong>\u00a0will be displayed in arrival, departure, lounge, and more.\u00a0</p><h4><strong>How Are Airport Advertised?</strong></h4><p><strong>Advertising in Airport</strong> is a form of out-of-home (OOH) marketing strategy, which is most effective because it provides direct and continuous exposure to target audiences in their most receptive state: outside their homes, during leisure time.</p><p><strong>Advertisements in Airports</strong> will give the impression of high-quality of brands to potential customers. These <strong>Airport ads</strong> may be on LED screens and monitors, or even on signs in front of boarding gates. The introduction of <strong>airport branding</strong> has helped many companies make their mark at airports across the country.\u00a0</p><p><strong>Branding in Airport </strong>will leave an impression on the brand and helps build recall. Some people are likely to buy brand products or take up their services immediately after being introduced to them through <strong>advertisements at airport</strong>.</p><h4><strong>How Effective Is Airport Advertising?</strong></h4><p><strong>Advertising in Airports </strong>provides brands with a top-scale identity. The airport industry offers attractive marketing options that cater to a wide range of audiences. Compared to other forms of advertising, brands will have better scope for huge consumer engagement and drive contextually relevant communication through <strong>advertisement in Airports</strong>. With Airports looking for new ways to increase revenues, advertisers have been investing in <b>branding</b>\u00a0<strong>at airports</strong>.\u00a0</p><p><strong>Airport Advertising </strong>provides the perfect opportunity for product placement. The interactive aspect of this marketing campaign has led companies to invest more in <strong>advertisements in Airports </strong>to create a more high impact.\u00a0</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "6347e685b1ee4939057a860c",
+          "createdBy": {
+            "_id": "6279ed758816da7f3bc3a9bf",
+            "email": "ritu@themediaant.com",
+            "firstName": "Ritu",
+            "lastName": "John",
+            "name": "Ritu John",
+            "reportsTo": "58216864520e910a38419a17",
+            "role": "Category - Manager"
+          },
+          "activity": [
+            {
+              "_id": "639021566861ee230f5a3033",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2022-12-07T05:15:02.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63bff9d12a95fd3ac9f7e40d",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-12T12:15:13.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63d772eae3b7561454e32a74",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-01-30T07:34:02.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "63da5c74e3b7561454e5329c",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-02-01T12:35:00.000Z",
+              "description": "About Section updated"
+            },
+            {
+              "_id": "641ac6014d99061697c4470d",
+              "_user": "6279ed758816da7f3bc3a9bf",
+              "timestamp": "2023-03-22T09:10:25.000Z",
+              "description": "About Section updated"
+            }
+          ],
+          "createdAt": "2022-10-13T10:20:53.460Z",
+          "updatedAt": "2023-03-22T09:10:25.891Z",
+          "__v": 0
+        }
+      ],
+      "mediaKitUrl": "https://tma-live.s3.ap-south-1.amazonaws.com/media/airport-varanasi-advertising/media-kit-media-kit-Varanasi%2BAirport.pptx",
+      "toolName": "airport",
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "Varanasi",
+              "short_name": "Varanasi",
+              "types": [
+                "locality",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Varanasi",
+              "short_name": "Varanasi",
+              "types": [
+                "administrative_area_level_2",
+                "political"
+              ]
+            },
+            {
+              "long_name": "Uttar Pradesh",
+              "short_name": "UP",
+              "types": [
+                "administrative_area_level_1",
+                "political"
+              ]
+            },
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "Varanasi, Uttar Pradesh, India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 25.395665,
+                "lng": 83.0607605
+              },
+              "southwest": {
+                "lat": 25.2458603,
+                "lng": 82.9214574
+              }
+            },
+            "location": {
+              "lat": 25.3176452,
+              "lng": 82.9739144
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 25.395665,
+                "lng": 83.0607605
+              },
+              "southwest": {
+                "lat": 25.2458603,
+                "lng": 82.9214574
+              }
+            }
+          },
+          "place_id": "ChIJTc_rb7ctjjkRtfA_hRAXE2g",
+          "types": [
+            "locality",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in_up_varanasi",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              82.9739144,
+              25.3176452
+            ]
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the ad duration for advertising in Airline and Airports?",
+          "answer": "<p>Unless specifically mentioned, the rates are for a month.\u00a0</p>"
+        },
+        {
+          "question": "I am doing a campaign in an airline and on an airport for the first time. What all should I be aware of?",
+          "answer": "<ol><li>Post confirmation and payment,\u00a0 it can take up to 3 weeks for a campaign to go live\u200b</li><li>Airline and Airports have strict guidelines on the kind of ads they can carry. Your ad might get rejected or you might be asked for changes</li></ol><ul></ul>"
+        }
+      ],
+      "demographics": [
+        {
+          "type": "textList",
+          "data": [
+            {
+              "value": "LIC",
+              "hyperLink": ""
+            },
+            {
+              "value": "State Bank Of India",
+              "hyperLink": ""
+            },
+            {
+              "value": "Bank of Baroda",
+              "hyperLink": ""
+            },
+            {
+              "value": "Amazon",
+              "hyperLink": ""
+            },
+            {
+              "value": "Zomato",
+              "hyperLink": ""
+            }
+          ],
+          "title": "Advertisers"
+        },
+        {
+          "type": "oneDimensional",
+          "data": [
+            {
+              "name": "International",
+              "value": 82,
+              "hyperLink": ""
+            },
+            {
+              "name": "Domestic",
+              "value": 18,
+              "hyperLink": ""
+            }
+          ],
+          "title": "Passenger %",
+          "subTitle": "Type"
+        }
+      ],
+      "_mediaOptions": [],
+      "location": "Varanasi",
+      "locality": "",
+      "city": "Varanasi",
+      "content": "<p><strong>Varanasi Airport Advertising </strong>offers high-volume traffic by targeting captive passengers like tourists, business travellers etc, who spend considerable time in the airport.\u00a0<strong>Varanasi Airport Ads</strong> promote brand visibility through unique advertising options that engage potential customers and deliver high impact to an affluent audience by adding brand value and improving credibility.\u00a0</p>",
+      "relatedMedias": [],
+      "title": "Advertising in Varanasi Airport",
+      "description": "<p>When it comes to getting people to see your product, service or promotion, there\u2019s no better place to advertise than  Airport. With thousands of flights, thousands of employees passing through  Airport terminals, your message is sure to make an impression. With airline travel remaining remarkably consistent throughout the year, passengers are a captive audience as they have to pass through significant holding areas of the airport such as ticketing, security and baggage claim. \u00a0With all passengers following common paths through the terminal, this allows you to target your preferred audience.</p>                            <p> Airport is a haven of style and taste. A place to relax. This is a chance to reach an exclusive audience of premium travellers in a relaxed and receptive mood. Regardless of trip purpose, over 80% of all passengers spend up to 30 minutes in each: ticketing, security and baggage claim. About 90% of all travelers arrive to the airport 1+ hours prior to departure.</p>                            <p>Airport advertising in  delivers your message to business and leisure travelers. Whether you\u2019re trying to raise awareness about your brand, product or service, or encourage point-of-sale, Airport ads are the way to go. Choose from a variety of traditional and experiential displays and locations that are best suited for your campaign.</p>                            <p>There is also a wide variety of innovative advertising opportunities aimed at helping you deliver your marketing objectives. We work with you to design a range of fully integrated campaigns, from the subtlest brochures to interactive digital posters and bespoke experiential opportunities.</p><p></p><h3>Advantages of Varanasi Airport Advertising:</h3><ol>            <li>Targeted reach to corporate professionals, decision makers and household bread winners</li><li>Direct Access to SEC A-B consumers </li><li>Target age group of 25 - 55 years</li><li>High dwell time and uncluttered environment ( According to AC Neilsen Survey, atleast 73% passengers view Airport advertisements ) </li><li>Scope for innovating marketing activities</li></ol><p></p><p></p><h3>How The Media Ant Can Help You</h3><p></p><p>The Media Ant is an advertising agency with a flair for promoting products and services to the airport industry. We pride ourselves on providing opportunities for our clients, pointing their brands in the right direction and making them soar. Consider us your new Jet A fuel. Our aviation and airport advertising and marketing services put your product or service where it needs to be\u2026soaring above the competition. From print communications and online media to video and viral channels, The Media Ant always finds a way to engage your audience and get your business on the right path.</p>"
+    },
+    "metaTags": {
+      "title": "Varanasi Airport  Advertising Rates",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Varanasi Airport Advertising is a proven way to increase your sales. Find the media option fitting your budget in just few clicks. Discover from the Best  Advertising Agency in ."
+    }
+  },
+  "__N_SSP": true
+}

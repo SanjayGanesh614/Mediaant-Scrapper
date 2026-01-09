@@ -1,0 +1,568 @@
+{
+  "pageProps": {
+    "media": {
+      "_id": "56ae20558ead0e9c3a8b45d9",
+      "artWorkFormats": [],
+      "categories": [
+        "Others"
+      ],
+      "geography": [
+        {
+          "country": "India"
+        }
+      ],
+      "otherEditions": [],
+      "pastAdvertisers": [],
+      "relatedLinks": [],
+      "rjList": [],
+      "searchKeyWords": [
+        "tv",
+        "television",
+        "advertise",
+        "advertisement",
+        "advertising",
+        "all india",
+        "tata sky tv",
+        "movies",
+        "news",
+        "music",
+        "hindi",
+        "Tata Sky TV",
+        "Music",
+        "News",
+        "Movies",
+        "Hindi",
+        "India",
+        "All India",
+        "All Day Plan",
+        "Channel 100, Mon-Fri, RODP",
+        "S&S Banner, Mon-Sun, 18:00-23:00",
+        "S&S Banner, Mon-Sun, RODP",
+        "Guide, Mon-Sun, 18:00-23:00",
+        "Guide, Mon-Sun, RODP",
+        "Channel 100, Mon-Fri, 18:00-23:00",
+        "Channel 100, Sat-Sun, 18:00-23:00",
+        "Channel 100, Sat-Sun, RODP",
+        "Channel 100 Gold, Mon-Fri, 18:00-23:00",
+        "Channel 100 Gold, Mon-Fri, RODP",
+        "Channel 100, Mon-Fri",
+        "Channel 100, Sat-Sun",
+        "Channel 100 Gold, Mon-Fri",
+        "Channel 100 Gold, Mon-Fri, Non Prime Time",
+        "S&S Banner, Mon-Sun, Non Prime Time",
+        "Guide, Mon-Sun, Non Prime Time",
+        "Channel 100, Sat-Sun, Non Prime Time",
+        "Channel 100, Mon-Fri, Non Prime Time",
+        "No",
+        "Channel 100, Mon-Sun, Prime Time",
+        "Channel 100, Prime-Time, Mon-Sun",
+        "Channel 100, Non Prime Time, Mon-Sun",
+        "Channel 100 Gold, Prime Time, Mon-Sun",
+        "Channel 100 Gold, Non Prime Time, Mon-Sun",
+        "Channel 100 Platinum, Prime Time, Mon-Sun",
+        "Channel 100 Platinum, Non Prime Time, Mon-Sun",
+        "Guide, Non Prime Time, Mon-Sun",
+        "Guide, 18:00-23:00, Mon-Sun",
+        "S&S Banner, Non Prime Time, Mon-Sun",
+        "S&S Banner, 18:00-23:00, Mon-Sun",
+        "Current Affairs and Updates",
+        "Channel 100 Non Prime Time, Mon-Sun",
+        "Channel 100, Prime Time, Mon-Sun",
+        "12000000",
+        "5500000",
+        "500000",
+        "12,000,000",
+        "5,500,000",
+        "DTH",
+        "TataSky",
+        "TataSkyTV",
+        "TataSky TV",
+        "Channel 100",
+        "Channel 100 Gold, Prime Time, Mon-Fri",
+        "Channel 100 Gold, Non Prime Time, Mon-Fri",
+        "Channel 100 Gold",
+        "Mixed Time",
+        "Channel 100 Platinum",
+        "S&S Banner, Mon-Sun",
+        "Guide, Mon-Sun",
+        "Default Landing Channel - 100",
+        "Video Ad",
+        "DTH & Cable Network",
+        "Video Ad - Tata Sky Channels",
+        "S&S Banner",
+        "25000",
+        "Default Landing Channel",
+        "tele vision",
+        "Others",
+        "IN",
+        "SS Banner, Mon-Sun",
+        "SS Banner",
+        "Tata Play",
+        "English",
+        "Search and Scan Banner Banner",
+        "Guide Banner",
+        "Search and Scan Banner",
+        "18:00 - 24:00"
+      ],
+      "tables": [],
+      "isActive": 1,
+      "name": "Tata Play",
+      "urlSlug": "tata-play-tv-advertising",
+      "about": "Traditional airtime advertising is the most cost effective way to reach large audiences at a time when they are relaxed, receptive and enjoying some time watching their favorite programmes.Tata Play is the premier provider of real-world entertainment, offering a signature mix of compelling, high-end production values and vivid cinematography that consistently represent quality for viewers. Tata Play advertising unrivalled ability to create business profit, sales and numerous other positive effects were enjoyed by many new or returning brands to Television channels last year. However, for first-timers wanting to make the step up to Television channel advertising, it can seem a little daunting, which is why we\u2019ve put together this section of the website to guide you through it all.Whatever your budget: gain inspiration from other advertisers who have dipped their toes in the TV waters with great success; be able to get to grips with some of that Tata Play advertising jargon, and a whole lot more besides.Whatever your budget: gain inspiration from other advertisers who have dipped their toes in the TV waters with great success; be able to get to grips with some of that Tata Play advertising jargon, and a whole lot more besides.Before launching into this toothsome section, let\u2019s remind ourselves of some of the reasons why Tata Play Television advertising is so brilliant at creating success for brands and businesses both in the short-term and the long-term.",
+      "programs": [],
+      "mediaOptions": [
+        {
+          "_id": "59ba20288181913e9af04648",
+          "name": "Default Landing Channel",
+          "type": "Other Media",
+          "_template": "5909b5148ead0ea67af7ca9a",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Reach"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [],
+          "additionalInfo": [],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#[Telecast Certificate - It will be provided within15 days of campaign completion](https://dl.themediaant.com/drive/62611e4d8a9e3a66a3e8b210),#[Log Timings - It will be provided on daily/weekly basis](https://dl.themediaant.com/drive/62611e829a1bf26692118179)"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            }
+          ],
+          "urlSlug": "default-landing-channel",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Mixed",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed",
+                "Prime Time"
+              ],
+              "difference": [],
+              "_id": "5cef86957a5af957cf168b53",
+              "show": true
+            },
+            {
+              "defaultValue": "SD - Channel 100",
+              "name": "Set Top Box",
+              "type": "select",
+              "values": [
+                "Binge+ Channel 100 Gold",
+                "HD - Channel 100 Gold",
+                "SD - Channel 100"
+              ],
+              "difference": [],
+              "_id": "5cef86957a5af957cf168b52",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1650882835346/tvc_logo.PNG",
+              "type": "image",
+              "_id": "626679298088212b5fcf1d51"
+            }
+          ],
+          "executionDetails": [
+            {
+              "key": "Lead Time",
+              "type": "string",
+              "value": "2 Days",
+              "_id": "5e65eb6df050ae30ac7cfe79"
+            },
+            {
+              "key": "Documents Required",
+              "type": "tags",
+              "value": [
+                "Address Proof",
+                "GST Certificate",
+                "Certificate of Incorporation / Business License",
+                "PAN Card"
+              ],
+              "_id": "5e65eb6df050ae30ac7cfe7a"
+            }
+          ],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 42350,
+              "discountedRate": 38500,
+              "minimumBilling": 500000
+            }
+          },
+          "lastUpdated": "2021-05-04T12:10:19.929Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393524607/time.png",
+          "description": "Default landing channel is a screen that appears when the Set-top box is turned on. Slide ads can be played on this screen. The ad will appear throughout the day for a duration of 7 secs whenever someone switches on the Set Top Box. SD and HD and the newly introduced binge, are all of the boxes that support this ad type.  # Binge+ is a Set Top Box that enables subscribers to watch both live TV and OTT content (when connected to the internet) on one device, without switching between multiple HDMI ports. OTT content that the user can watch on this Set Top Box includes VOD, 7 days catchup shows from Tata Play and content from 12 premium apps. This offering provides the best of both worlds on one Set-Top Box.",
+          "unit": "Per Five Minute Slot"
+        },
+        {
+          "_id": "59ba20288181913e9af04642",
+          "name": "Search and Scan Banner",
+          "type": "Premium Media",
+          "_template": "5909b5148ead0ea67af7ca98",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Image"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://dl.themediaant.com/drive/628dcc09a07b307e2206fe42)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#[Telecast Certificate - It will be provided within15 days of campaign completion](https://dl.themediaant.com/drive/62611e4d8a9e3a66a3e8b210),#[Log Timings - It will be provided on daily/weekly basis](https://dl.themediaant.com/drive/62611e829a1bf26692118179)"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            }
+          ],
+          "urlSlug": "search-and-scan-banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Mixed",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed",
+                "Prime Time"
+              ],
+              "difference": [],
+              "_id": "5cef86957a5af957cf168b42",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/referenceArtworks/1650882849204/ss%20banner_logo.PNG",
+              "type": "image",
+              "_id": "626679298088212b5fcf1d59"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 42350,
+              "discountedRate": 38500,
+              "minimumBilling": 500000
+            }
+          },
+          "lastUpdated": "2021-05-04T12:10:45.837Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393521984/time.png",
+          "description": "Search and Scan Banners appear on the screen every time the channel is changed. It appears on every channel. 9 hour slots are in rotation with other brands and 18 hour slots are only one brand all day.",
+          "unit": "Per Hour"
+        },
+        {
+          "_id": "59ba20288181913e9af04640",
+          "name": "Guide Banner",
+          "type": "Premium Media",
+          "_template": "626281389a1bf2669211a06a",
+          "attributes": [
+            {
+              "showName": "Used For",
+              "value": "Impact"
+            },
+            {
+              "showName": "Ad Type",
+              "value": "Video"
+            },
+            {
+              "showName": "Lead Time (in days)",
+              "value": 3,
+              "formatted_value": 3
+            },
+            {
+              "showName": "Span",
+              "value": 1,
+              "formatted_value": 1,
+              "unit": "days"
+            }
+          ],
+          "creativeSpecs": [
+            {
+              "type": "image",
+              "name": "Creative Spec",
+              "fields": [
+                {
+                  "key": "Detailed Dimension",
+                  "value": "[Click here to view](https://dl.themediaant.com/drive/628dcc12a07b307e2206fe43)"
+                }
+              ]
+            }
+          ],
+          "additionalInfo": [],
+          "sop": [
+            {
+              "key": "Proof Of Execution",
+              "value": "#[Telecast Certificate - It will be provided within15 days of campaign completion](https://dl.themediaant.com/drive/62611e4d8a9e3a66a3e8b210),#[Log Timings - It will be provided on daily/weekly basis](https://dl.themediaant.com/drive/62611e829a1bf26692118179)"
+            },
+            {
+              "key": "First Proof Of Execution(In Days)",
+              "type": "number",
+              "value": 2
+            }
+          ],
+          "urlSlug": "guide-banner",
+          "variablePricingUnits": [
+            {
+              "defaultValue": "Mixed",
+              "name": "Time Band",
+              "type": "select",
+              "values": [
+                "Mixed",
+                "Prime Time"
+              ],
+              "difference": [],
+              "_id": "5cef86957a5af957cf168b3c",
+              "show": true
+            }
+          ],
+          "referenceArtworks": [
+            {
+              "_id": "5ba0dd89832c8335ed2609af",
+              "url": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/referenceArtworks/1566393524607/e69596b503d8c3faa1dd9005de8d76c1.jpg",
+              "type": "image",
+              "name": "Guide Banner"
+            }
+          ],
+          "executionDetails": [],
+          "seo": {
+            "static": false
+          },
+          "showName": "On Request",
+          "rates": {
+            "defaultRates": {
+              "cardRate": 54450,
+              "discountedRate": 49500,
+              "minimumBilling": 500000
+            }
+          },
+          "lastUpdated": "2021-05-04T12:10:56.150Z",
+          "icon": "https://tma-live.s3.ap-south-1.amazonaws.com/mediaOptionTemplates/icons/television/1566393524607/time.png",
+          "description": "The guide is used by the viewer to determine what to watch and understand current and future programs. The banner will appear above the guide which will deliver high recall.",
+          "unit": "Per Hour"
+        }
+      ],
+      "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/56ae20558ead0e9c3a8b45d9/1650624707813/tata%20play_logo.jpg",
+      "thumbnail": "/images/medias/56ae20558ead0e9c3a8b45d9/56ae20558ead0e9c3a8b45d9.jpg",
+      "imageUrl": "/images/medias/56ae20558ead0e9c3a8b45d9/56ae20558ead0e9c3a8b45d9.jpg",
+      "views": 17208,
+      "attributes": [
+        {
+          "showName": "Monthly Cume Reach",
+          "value": 24473664,
+          "formatted_value": "24.5M",
+          "toolTip": "Total of SD, HD and Binge"
+        },
+        {
+          "showName": "Language",
+          "value": [
+            "English"
+          ],
+          "icon": "AccountVoice"
+        },
+        {
+          "showName": "Prime Time",
+          "value": "18:00 - 24:00",
+          "icon": "ClockOutline"
+        },
+        {
+          "showName": "Categories",
+          "value": [
+            "Others"
+          ],
+          "icon": "Group"
+        }
+      ],
+      "serviceTaxPercentage": 18,
+      "sections": [
+        {
+          "contents": [
+            {
+              "type": "text",
+              "content": "",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<p>With <strong>over  24473664   monthly reach</strong>,\u00a0<strong>Tata Play Advertising</strong> will target a wide range of audiences and ensures a boost in visibility.\u00a0<strong>Advertising on TV</strong> is a reliable tool that gives your brand a personality and is effective for businesses that rely on repeated advertising. <strong>Place Your TV Ads Now!</strong></p><h2><strong>Tata Play Advertisement</strong></h2><p><strong>Tata Play Advertisement </strong>ensures companies with visibility of their products and services. Tata Play is a English language 24-hr TV Channel that has garnered a large following among the people. With a massive fan following, <strong>Advertising on TV</strong> will build brand position and nurture proper leads.\u00a0</p><p><strong>Tata Play Advertisement</strong> significantly raises the chance of targeted marketing among the right audiences and helps boost sales. Airing commercials on TV will help boost awareness and improves brand recognition among potential customers.\u00a0</p><h2><strong>Tata Play Ads</strong></h2><p><strong>With a reach of  24473664 , Tata Play Ads</strong> will help advertisers ensure maximum visibility for their brand and help bring in new customers and retain old ones. People trust TVs so <strong>advertising in TV</strong> can drive market shares and improve the brand image.\u00a0</p><p><strong>Tata Play Ads</strong> will showcase various advertising options like pre-roll, mid-roll, and post-roll video <strong>TV ads</strong>. <strong>Television Ads</strong> will help companies establish their brand position and funnel sales using demand generation.\u00a0</p><h2><strong>Tata Play Advertising Cost</strong></h2><p><strong>Want to Get Television Advertising Cost? Tata Play Advertisement Cost </strong>may vary depending on the time slot chosen by the brands. Our pricing models for <strong>Tata Play Advertising Cost</strong> are according to the media options selected by the advertisers.</p><p>Advertisers can choose to play their <strong>Tata Play Advertisement </strong>during their favourite show as pre-roll, mid-roll, and post-roll video ads. Advertisement in Television is helpful to reach a vast audience.</p><h3><strong>Tata Play Advertising Rates</strong></h3><p><strong>Tata Play Advertising Rates </strong>will depend on the media option the client chooses, the total seconds of the ad\u2019s airtime, and the frequency of ads per day. Each television advertising option will include various options for <strong>Tata Play Advertising </strong>like pre-roll and mid-roll ads and promotional videos.\u00a0</p><p><strong>Tata Play Advertising Rates </strong>will depend on the media options the advertisers have selected based on their requirements.\u00a0</p><p><a href=\"https://www.themediaant.com/mash\"><strong>Check Tata Play Advertising Rates offered by The Media Ant</strong></a></p><p><strong>Tata Play Advertisement Rates</strong> will range according to the timeframe of the video ad, its timeslot, and more. <strong>Tata Play Advertisement Rates</strong> are available at discounted rates, from which brands and companies can select their timeslot according to their requirements and availability.</p><p>To find the best rates for TV Advertising can be found in the \u201cTop Choice\u201d section on \u201c<strong>Advertising on Tata Play</strong>\u201d page which will include all the <a href=\"https://www.themediaant.com/television\"><strong>television advertising</strong></a> media ad options and their rates which you can choose from according to their requirements.\u00a0</p><p>You can check out discounted <strong>Television Advertisement Rates </strong>on the official website of <a href=\"https://www.themediaant.com/\"><strong>The Media Ant</strong></a>. Companies can pick the ad options most relevant to their needs.</p><h2><strong>Television Advertising Agency</strong></h2><p><strong>Looking to Place Your Ads in TV? </strong><a href=\"https://www.themediaant.com/\"><strong>The Media Ant </strong></a>is <strong>one of India\u2019s leading television advertising agencies</strong> that helps you with advertising and brand recognition needs.\u00a0</p><p>With a presence across top Indian cities like <strong>Bangalore</strong>, <strong>Mumbai</strong>, and <strong>Delhi</strong>, The Media Ant ensures you a one-stop solution for all your television advertising needs.\u00a0</p><p>We help you plan, buy, execute and monitor all your <strong>television advertising campaigns</strong> across the country. Our in-house team ensures to provide you with the <strong>best </strong><strong>TV </strong><strong>Adverts plans</strong> at the best possible rates available and flawless execution of the advertising in television.</p><p>Our <strong>best rates for advertising on TV platforms</strong> are available online on our website. As part of the execution process in <strong>television advertising</strong>, The Media Ant will provide advertisers with broadcast certificates.</p><p>You can contact us through Phone, or Email for all your <strong>ads in TV</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><h2><strong>Tata Play</strong><strong> Contact Number to Book Ads</strong></h2><p>To book advertisements on Television, brands can turn to The Media Ant, a leading media buying and advertising agency that can help you with the latest market rates for all your TV advertising needs.\u00a0</p><p>The Media Ant will provide you with the <strong>best advertising rates for television advertising</strong> and flawlessly executing your TV campaigns.\u00a0</p><p>You can contact us by Phone, or Email to place your <strong>ads on TV</strong>. The Media Ant contact details are available in the <a href=\"https://www.themediaant.com/contact-us\"><strong>Contact Us</strong></a> section of our website.</p><p><strong>Tata Play Contact Number </strong>for Booking Ads is 080-67415510</p><p>As part of our execution process, advertisers will be provided with timely updates and the broadcast certificate that proves that their advertisement has been broadcasted.\u00a0</p>",
+              "heading": ""
+            },
+            {
+              "type": "text",
+              "content": "<h3><strong>Tata Play Advertising FAQs</strong></h3><p>Here are some frequently asked questions about <strong>Tata Play Advertisement</strong>:</p><h4><strong>Who Should Do Tata Play Advertising?</strong></h4><p><strong>Tata Play Advertisement </strong>is done by various companies looking to create a major impact by targeting a large-scale audience.\u00a0</p><ul><li><strong>Home Products:</strong> Home Product Companies like Lizol, Unilever, and more have been doing <strong>advertisements in television</strong> for a long time. Over the years we have seen an <strong>increase</strong><strong>in ad volumes</strong> for home products, the sector will continue to thrive by<strong> Advertising in television.</strong></li><li><strong><strong>Automobiles: </strong></strong>Companies like Hyundai Motors, Mahindra & Mahindra, and more have been using advertisements in television to showcase new products and services they are to provide. Most consumers being exposed to Ads in tv, being from <a href=\"https://blog.themediaant.com/understanding-basics-nccs\">varied NCCS socio-economic backgrounds</a> are an excellent audience to target such brands.</li><li><strong>Consumer Durables</strong>: Recently, consumer durable companies like Bajaj Electricals Ltd, Blue Star Ltd, Whirlpool, and more have had a <strong>6% increase in ad volumes</strong> through <strong>Advertising in TV</strong>.\u00a0</li><li><strong>Women Products</strong>: Companies like Nykaa, and Johnson & Johnson have been doing <strong>Tata Play Advertisements</strong> for a long time. Recently around 22% of ad volumes were spent only on <strong>TV Advertising</strong>.</li><li><strong>E-commerce:</strong> Companies like Snapdeal, Flipkart, <a href=\"https://www.themediaant.com/digital/amazon-website-advertising\"><strong>Amazon</strong></a>, and more have used <strong>Tata Play Advertising </strong>slots to market their products and services.</li><li><strong>FMCG</strong>: Companies like Hindustan Lever Ltd, ITC Ltd, Nestle Ltd, Godrej Consumer Products, and more have been some brands that have successfully done <strong>Tata Play Ads</strong>. With <strong>ad volume growth of over 22%</strong> in 2021, FMCG products have been dominating <a href=\"https://www.themediaant.com/television\"><strong>TV Advertising</strong></a> market in recent years, making <strong>Tata Play Ads</strong> a good option for them.</li></ul><h4><strong>Why Should I Do Tata Play Advertisement?</strong></h4><p><strong>Tata Play Advertising </strong>has strong viewership and a good reputation among its fans, making it a good option for advertisers. <strong>Tata Play Advertisement </strong>will help companies in building strong relationships with their viewers through innovative advertising and will help bring in new customers.</p><p><strong>Tata Play Advertising </strong>will also help advertisers in showcasing their products and services in an authentic way.</p><h4><strong>How Does TV Advertising Work?</strong></h4><p>TV Adverts have a large-scale viewership with a loyal audience. The popularity of television advertising is understandable because it can be effective and necessary. Television Advertising has a high impact on viewers and attracts loyal viewers.</p><p>Ads on TV allow for quick responses from customers by following up on advertisements in real-time as they are being aired or streamed live online. Advertising on TV is a reliable tool that gives your brand a personality and is effective for businesses</p><h4><strong>How Much Does TV Advertising Cost?</strong></h4><p>Television Advertisement Rates will range according to the timeframe of the video ad, its timeslot, and more. Advertisement Rates on TV are available at discounted rates, from which brands and companies can select their timeslot according to their requirements and availability.</p><p>To get the best rates for advertisement on TV visit <a href=\"https://www.themediaant.com/\">The Media Ant</a> website.\u00a0</p><h4><strong>How Will Customers Engage With TV Ads?</strong></h4><p>Advertising on TV will convey the brand message with sight, sound, and motion, providing brand products or services with instant trustworthiness. Advertisement on TV will target a wide range of audiences and ensures a boost in visibility for brands or companies looking to sell their product/service.</p><p>Through advertisements in TV, brands will be able to engage the audience and build awareness about the brand as well as build recall.\u00a0</p>",
+              "heading": ""
+            }
+          ],
+          "heading": "",
+          "_id": "6399beb2dbdc3042f8eca689"
+        }
+      ],
+      "isHD": false,
+      "toolName": "television",
+      "geos": [
+        {
+          "address_components": [
+            {
+              "long_name": "India",
+              "short_name": "IN",
+              "types": [
+                "country",
+                "political"
+              ]
+            }
+          ],
+          "formatted_address": "India",
+          "geometry": {
+            "bounds": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            },
+            "location": {
+              "lat": 20.593684,
+              "lng": 78.96288
+            },
+            "location_type": "APPROXIMATE",
+            "viewport": {
+              "northeast": {
+                "lat": 35.513327,
+                "lng": 97.39535869999999
+              },
+              "southwest": {
+                "lat": 6.4626999,
+                "lng": 68.1097
+              }
+            }
+          },
+          "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+          "types": [
+            "country",
+            "political"
+          ],
+          "geoIndex": 0,
+          "hash": "in",
+          "location": {
+            "type": "Point",
+            "coordinates": [
+              78.96288,
+              20.593684
+            ]
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "For the cost mentioned on the site how many times would my ad be shown?",
+          "answer": "<p>Shared rate for Television is per second. Let me explain this through an example.\u00a0</p><p>Rate Star Plus - Rs 2,000 per sec</p><p>Length of your ad - 20 seconds</p><p>So every time your ad gets played, you would need to pay Rs 2000 X 20 = Rs 40,000</p><p><br/></p><p>Now, if you play this ad 10 times it would cost Rs 40,000 X 10 = Rs 400,000</p>"
+        }
+      ],
+      "demographics": [],
+      "_mediaOptions": [],
+      "location": "India",
+      "locality": "",
+      "city": "",
+      "content": "<p><strong>Tata Play Advertising</strong> is one of the most common and effective forms of marketing that offers a large reach during a short span of time. <strong>Television Advertising</strong> has a high impact on viewers and attracts loyal viewers. <strong>TV Advertising </strong>conveys the brand message with sight, sound, and motion, providing brand products or services with instant trustworthiness.</p>",
+      "relatedMedias": [
+        {
+          "_id": "55fb00a28ead0e79178b5df6",
+          "name": "Hathway Digital",
+          "urlSlug": "hathway-digital-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/55fb00a28ead0e79178b5df6/1565808544159/6ee9909caa12f9138c861869b75e793f.png",
+          "toolName": "television"
+        },
+        {
+          "_id": "56ae20548ead0e9c3a8b45d8",
+          "name": "Dish TV",
+          "urlSlug": "dish-tv-tv-advertising",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/56ae20548ead0e9c3a8b45d8/1565808615004/56ae20548ead0e9c3a8b45d8.jpg",
+          "toolName": "television"
+        },
+        {
+          "_id": "571f00718ead0ecc2351a397",
+          "logo": "https://tma-live.s3.ap-south-1.amazonaws.com/medias/571f00718ead0ecc2351a397/1565810366275/abe33739f5a0bb5b477f645104d5888d.png",
+          "name": "Airtel TV",
+          "urlSlug": "airtel-tv-tv-advertising",
+          "toolName": "television"
+        }
+      ],
+      "title": "Advertising in Tata Play"
+    },
+    "metaTags": {
+      "title": "Tata Play Advertising Rates | Tata Play Advertising",
+      "twitter": {
+        "card": "website",
+        "site": "@themediaant"
+      },
+      "facebook": {
+        "type": "type",
+        "siteName": "TheMediaAnt",
+        "admins": ""
+      },
+      "description": "Reach a wider audience with Tata Play Advertising through The Media Ant. Discover the best rates and book your TV ad campaign today!"
+    }
+  },
+  "__N_SSP": true
+}
